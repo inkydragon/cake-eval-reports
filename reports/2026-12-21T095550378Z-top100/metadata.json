@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "id": "2026-12-21T095550378Z-top100",
+  "name": "top100",
+  "started_ms": "1797846950378",
+  "elapsed_ms": 357753,
+  "cake_eval_version": "0.3.0-dev",
+  "generator_version": "0.3.0-dev",
+  "toolchain": "moon 0.1.20261207 (454d7df 2026-12-07)\nmoonc v1.0.0-rc2+ca74ebe6d (2026-12-04)\nmoonrun 0.1.20261207 (454d7df 2026-12-07)",
+  "backend": "wasm-gc",
+  "source": "community",
+  "complete": true,
+  "limits": {
+    "timeout_ms": 300000,
+    "disk_bytes": 536870912
+  },
+  "total": 100,
+  "real": 100,
+  "real_passed": 86,
+  "synthetic": 0,
+  "issues": 11,
+  "counts": {
+    "passed": 86,
+    "failed": 8,
+    "no_tests": 3,
+    "unsupported_backend": 3
+  },
+  "logs": {
+    "mode": "failed",
+    "max_mib": 1,
+    "files": 11,
+    "bytes": 41043,
+    "omitted": 59
+  }
+}

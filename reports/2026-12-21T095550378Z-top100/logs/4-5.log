@@ -1,0 +1,32 @@
+[stdout]
+warning /work/m1/requirement.mbt:43:39-43:44 Warning (deprecated): Use Compare::lt instead
+warning /work/m1/requirement.mbt:43:46-43:51 Warning (deprecated): Use Compare::le instead
+warning /work/m1/requirement.mbt:43:53-43:58 Warning (deprecated): Use Compare::ge instead
+warning /work/m1/requirement.mbt:43:69-43:74 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/basic/loc.mbt:161:35-161:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/basic/loc.mbt:161:42-161:47 Warning (deprecated): Use Compare::le instead
+warning /work/m2/basic/loc.mbt:161:49-161:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/basic/loc.mbt:161:65-161:70 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/basic/loc.mbt:181:36-181:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/basic/loc.mbt:181:43-181:48 Warning (deprecated): Use Compare::le instead
+warning /work/m2/basic/loc.mbt:181:50-181:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/basic/loc.mbt:181:66-181:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/basic/loc.mbt:211:36-211:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/basic/loc.mbt:211:43-211:48 Warning (deprecated): Use Compare::le instead
+warning /work/m2/basic/loc.mbt:211:50-211:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/basic/loc.mbt:211:66-211:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/tokens/tokens.mbt:437:46-437:51 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/tokens/tokens.mbt:437:53-437:58 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/tokens/tokens.mbt:437:60-437:65 Warning (deprecated): Use Compare::le instead
+warning /work/m2/tokens/tokens.mbt:437:67-437:72 Warning (deprecated): Use Compare::lt instead
+
+[stderr]
+Error: failed to run script moonbitlang/parser/yacc_parser parser.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbitlang/yacc@0.7.27 --no-comments --external-tokens ./yacc_parser/parser.mbty -o ./yacc_parser/parser.mbt'
+Error: failed to run script moonbitlang/parser/attribute parser.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbitlang/yacc@0.7.27 --input-mode array --external-tokens ./attribute/parser.mbty -o ./attribute/parser.mbt'
+Error: failed to run script moonbitlang/parser/mbti_parser mbti_parser.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbitlang/yacc@0.7.27 --input-mode array --external-tokens ./mbti_parser/mbti_parser.mbty -o ./mbti_parser/mbti_parser.mbt'
+Failed with 20 warnings, 0 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+cake-eval:yacc-ms=160
