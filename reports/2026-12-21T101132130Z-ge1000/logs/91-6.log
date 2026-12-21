@@ -1,0 +1,20 @@
+[stdout]
+warning :0:0-0:0 Warning (unresolved_type_variable): The type of this expression is Iter[_/0], which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/corpus_inputs_async_smoke_test.mbt:2:1-2:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/corpus_inputs_async_smoke_test.mbt:2:10-2:29 Warning (unused_value): Unused function 'verify_corpus_chunk'
+error /work/m0/corpus_inputs_async_smoke_test.mbt:3:17-3:28 Value readdir not found in package `fs`.
+warning /work/m0/corpus_inputs_async_smoke_test.mbt:6:8-6:12 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/corpus_inputs_async_smoke_test.mbt:6:13-6:23 Type _/0 has no method has_suffix.
+error /work/m0/corpus_inputs_async_smoke_test.mbt:17:18-17:31 Value read_file not found in package `fs`.
+warning /work/m0/moon.pkg:14:3-14:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/nfa_complex_fixture_file_test.mbt:7:4-7:19 Warning (unused_value): Unused function 'assert_has_edge'
+warning /work/m0/nfa_complex_fixture_file_test.mbt:20:4-20:25 Warning (unused_value): Unused function 'assert_nfa_node_shape'
+warning /work/m0/nfa_complex_fixture_file_test.mbt:32:4-32:23 Warning (unused_value): Unused function 'assert_render_smoke'
+warning /work/m0/rank_phase_parity_snapshot_test.mbt:184:1-184:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/rank_phase_parity_snapshot_test.mbt:190:16-190:29 Value read_file not found in package `fs`.
+warning /work/m0/repos_upstream_markdown_async_smoke_test.mbt:48:4-48:32 Warning (unused_value): Unused function 'repos_extract_mermaid_blocks'
+warning /work/m0/repos_upstream_markdown_async_smoke_test.mbt:71:4-71:33 Warning (unused_value): Unused function 'repos_supported_mermaid_block'
+warning /work/m0/test_support_bridge_test.mbt:91:4-91:40 Warning (unused_value): Unused function 'ts_expected_case_name_from_json_path'
+warning /work/m0/test_support_bridge_test.mbt:104:4-104:26 Warning (unused_value): Unused function 'ts_parse_padding_value'
+
+[stderr]

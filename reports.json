@@ -4,6 +4,41 @@
   "reports": [
     {
       "format": 1,
+      "id": "2026-12-21T101132130Z-ge1000",
+      "name": "ge1000",
+      "started_ms": "1797847892130",
+      "elapsed_ms": 935747,
+      "cake_eval_version": "0.3.0-dev",
+      "generator_version": "0.3.0-dev",
+      "toolchain": "moon 0.1.20261207 (454d7df 2026-12-07)\nmoonc v1.0.0-rc2+ca74ebe6d (2026-12-04)\nmoonrun 0.1.20261207 (454d7df 2026-12-07)",
+      "backend": "wasm-gc",
+      "source": "community",
+      "complete": true,
+      "limits": {
+        "timeout_ms": 300000,
+        "disk_bytes": 536870912
+      },
+      "total": 143,
+      "real": 143,
+      "real_passed": 125,
+      "synthetic": 0,
+      "issues": 15,
+      "counts": {
+        "passed": 125,
+        "failed": 12,
+        "no_tests": 3,
+        "unsupported_backend": 3
+      },
+      "logs": {
+        "mode": "failed",
+        "max_mib": 1,
+        "files": 15,
+        "bytes": 54030,
+        "omitted": 79
+      }
+    },
+    {
+      "format": 1,
       "id": "2026-12-21T095550378Z-top100",
       "name": "top100",
       "started_ms": "1797846950378",

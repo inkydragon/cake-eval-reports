@@ -1,0 +1,335 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CakeEval · ge1000 · 评测报告</title><style>:root{color-scheme:dark;--bg:#0d1119;--surface:#151c27;--line:#293344;--hint:#a1b0c6;--ink:#edf3ff;--mint:#63e2c0;--red:#ff9296;--blue:#98beff}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.55 system-ui,"Noto Sans CJK SC",sans-serif}
+header{background:#121923;border-bottom:1px solid var(--line)}
+header div,main{width:min(1160px,92%);margin:auto}
+header div,.intro,.note,form,h4{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header div{min-height:62px;color:var(--hint);gap:24px}
+strong{font-size:21px;letter-spacing:-.7px;color:var(--ink)}
+strong i{display:inline-block;width:21px;height:4px;transform:skew(-24deg);background:var(--mint);box-shadow:0 7px var(--mint),0 -7px var(--mint);margin:0 12px 5px 4px}
+time,output,h4 a{margin-left:auto}
+.intro,.note{justify-content:space-between}
+.intro{margin:28px 0 20px}
+h1,h2,h4,p{margin:0}
+h1{font-size:29px;letter-spacing:.02em}
+h2{font-size:19px;margin:28px 0 12px}
+h4{font-size:14px;margin:16px 0 8px}
+h4 code{color:var(--hint);font-weight:400}
+.intro p{color:var(--mint);margin-top:4px}
+.tool,code,pre,time,.num,output,tbody button{font:13px/1.6 ui-monospace,Consolas,monospace}
+.tool{max-width:100%;color:var(--hint)}
+pre{margin:0;padding:12px 16px;background:#0b1018;border-radius:6px;white-space:pre-wrap;overflow-wrap:anywhere;max-height:19rem;overflow:auto}
+code,summary,button{overflow-wrap:anywhere}
+.panel{background:var(--surface);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+aside{display:grid;grid-template-columns:repeat(9,1fr);padding:20px 0}
+aside div{padding-left:18%;border-left:1px solid var(--line);font-size:13px}
+aside div:first-child{border:0}
+aside b{display:block;font:600 29px/1.3 ui-monospace,monospace;margin-top:6px}
+.bar,.flow{display:flex;gap:4px}
+.bar i{height:5px;background:currentColor}
+.passed{color:var(--mint)}.failed{color:var(--red)}.unknown{color:#ffcf79}
+.resources{color:#ffb86c}.unsupported_backend{color:#94baff}.environment_error{color:#efa5dc}
+.skipped{color:#bcaee5}.no_tests{color:#b1c6dc}.not_run{color:var(--hint)}
+.note,.legend,footer,small,output{color:var(--hint);font-size:13px}
+.note{margin:12px 0 5px}
+.legend p{max-width:72ch;padding-top:6px}
+summary,button,select{cursor:pointer}
+summary::marker{color:var(--hint)}
+:focus-visible{outline:2px solid var(--mint);outline-offset:2px}
+h2 small,.failures small{display:inline-block;padding:0 8px;border:1px solid #364255;border-radius:20px;vertical-align:2px}
+.failures details+details,tbody{border-top:1px solid var(--line)}
+.failures summary{padding:9px 18px;font-weight:600;color:var(--red)}
+.failures a{display:grid;grid-template-columns:28% 82px 1fr 16px;align-items:baseline;padding:5px 18px 11px 36px;gap:10px}
+.failures code{color:#d1dbea;white-space:nowrap;text-overflow:ellipsis;overflow:hidden}
+.failures b{overflow-wrap:anywhere;font:500 14px ui-monospace,monospace}
+.failures a>span{font-size:13px;color:var(--hint)}
+.panel p{padding:18px}
+a,tbody button{color:var(--blue);text-decoration:none}
+a:hover,button:hover,summary:hover{color:var(--mint)}
+form{margin:0 0 14px;gap:8px}
+select,input,button{border:1px solid #39465b;border-radius:6px;padding:8px 12px;color:var(--ink);font:inherit;background:var(--surface);min-height:36px}
+input{width:min(310px,100%)}
+input::placeholder{color:var(--hint)}
+table{border-collapse:collapse;width:100%;text-align:left;table-layout:fixed}
+th,td{padding:13px 16px;font-weight:400}
+thead{background:#1b2533;color:#c3cfe0;font-size:13px}
+thead th:first-child{width:31%}thead th:nth-child(2){width:29%}thead th:nth-child(3){width:16%}thead th:nth-child(4){width:11%}
+tbody{scroll-margin-top:12px}
+tbody:hover,.failures a:hover,tbody:target{background:#1a2534}
+tbody button{font-weight:600;padding:0;background:none;border:0;text-align:left;min-height:0}
+tbody button::before{content:'▸';display:inline-block;width:16px;color:var(--hint)}
+tbody button[aria-expanded=true]::before{content:'▾'}
+.meta{display:block;overflow-wrap:anywhere;margin-left:16px;font:12px/1.7 ui-monospace,monospace}
+.flow{flex-wrap:wrap;gap:6px 12px}
+.step{position:relative;white-space:nowrap;font-size:13px;cursor:help}
+.step+.step::before{content:"";position:absolute;right:calc(100% + 3px);top:50%;width:6px;border-top:1px solid #63738a}
+.step:focus-visible{outline:1px solid currentColor;outline-offset:2px}
+.step:hover::after,:where(.table:not(:has(.step:hover))) .step:focus-visible::after{content:attr(data-status);position:absolute;z-index:2;bottom:calc(100% + 5px);left:50%;transform:translateX(-50%);background:#080d15;border:1px solid #405069;box-shadow:0 3px 10px #0005;border-radius:5px;padding:4px 8px;font-size:12px;pointer-events:none}
+.evidence{background:#111722}
+.evidence td{padding:18px 24px}
+.tag,.chip{border-radius:5px;font:600 12px/1.5 system-ui,sans-serif;display:inline-block;padding:3px 8px;background:color-mix(in srgb,currentColor 10%,transparent)}
+.chip{font-size:11px;color:#b3c1d4;background:#273244;margin-right:8px;padding:1px 6px}
+footer{text-align:center;padding:32px 0}
+@media(max-width:920px){
+  .table{overflow:auto}table{min-width:875px}
+  .failures a{grid-template-columns:1fr auto;padding-left:22px}
+  .failures code{white-space:normal}
+  aside{grid-template-columns:repeat(3,1fr);row-gap:16px}
+  aside div:nth-child(3n+1){border:0}
+}
+@media(max-width:600px){
+  header div{padding:10px 0;gap:4px 18px}time{width:100%}
+  .intro{margin-top:18px}.note{gap:4px}input{width:100%}
+  select,form button{padding:6px}output{width:100%}
+  table,tbody,th,td{display:block;min-width:0;width:100%}
+  thead{display:none}tr{display:grid;grid-template-columns:1fr auto auto;align-items:center;padding:12px}
+  th,td,.evidence td{padding:5px 0}
+  .step:first-child::after{left:0;transform:none}
+  th,td:nth-child(2),.evidence td{grid-column:1/-1}
+  td:nth-child(3)::before{content:'通过 / 失败 / 跳过';display:block;color:var(--hint);font-size:11px}
+  td:last-child{padding-left:12px}
+  .evidence{grid-template-columns:minmax(0,1fr)}
+  pre{padding:10px}
+}</style></head><body>
+<header><div><strong><i></i>CakeEval</strong><span>MoonBit　/　wasm-gc</span><time>2026-12-21  10:11:32 UTC</time></div></header>
+<main><p class=note><a href="../../index.html">← 报告首页</a></p><article class="intro"><div><h1>ge1000 · 评测报告</h1><p>143 个真实模块</p></div>
+<details class="tool"><summary>moon 0.1.20261207 (454d7df 2026-12-07)</summary><pre>moon 0.1.20261207 (454d7df 2026-12-07)
+moonc v1.0.0-rc2+ca74ebe6d (2026-12-04)
+moonrun 0.1.20261207 (454d7df 2026-12-07)</pre></details></article>
+<div class="panel"><aside><div>评测目标<b>143</b></div><div class="passed">通过<b>125</b></div><div class="failed">失败<b>12</b></div><div class="resources">资源限制<b>0</b></div><div class="unsupported_backend">后端不支持<b>3</b></div><div class="environment_error">环境异常<b>0</b></div><div class="no_tests">无测试<b>3</b></div><div class="skipped">全部跳过<b>0</b></div><div class="unknown">未判定<b>0</b></div></aside><div class="bar" aria-hidden="true"><i class="passed" style="flex:125"></i><i class="failed" style="flex:12"></i><i class="unsupported_backend" style="flex:3"></i><i class="no_tests" style="flex:3"></i></div></div>
+<div class="note"><span>12 个真实模块评测失败。已统计 132 个模块，25572 通过、84 失败、7 跳过、121 不支持。另有 11 个模块缺少测试计数。</span><span>评测 935747 ms　　</span></div>
+<p>汇总统计包含全部评测目标，详情仅展示异常目标。真实模块通过 125/143。</p>
+<details class="legend"><summary>状态说明</summary><p>资源限制、后端不支持和环境异常单独统计，不计入失败。通过要求至少实际运行一项测试且没有失败。无测试表示总数为 0，全部跳过表示有测试但均未运行。未判定表示证据不足，未运行表示该阶段未执行。测试数中的 — 表示未知。</p></details>
+<h2>失败与受限目标 <small>15</small></h2><article class="panel failures"><details open><summary>构建异常 <small>3</small></summary><a href="#target-0"><b>moonbitlang/parser</b><span>编译</span><code>Error: failed to run script moonbitlang/parser/yacc_parser parser.mbt (prebuild): /moon/bin/moon tool exec --shell &#39;moonx moonbitlang/yacc@0.7.27 --no-comments --external-tokens ./yacc_parser/parser.mbty -o ./yacc_parser/parser.mbt&#39;</code><span>↘</span></a>
+<a href="#target-4"><b>moonbit-community/cmark</b><span>编译</span><code>Error: failed to run script moonbit-community/cmark/char entities.mbt (prebuild): /moon/bin/moon tool exec --shell &#39;moonx ./src/char/gen_entities.mbtx ./src/char/entities.json &quot;./src/char/entities.mbt&quot;&#39;</code><span>↘</span></a>
+<a href="#target-10"><b>moonbit-community/moondiff</b><span>编译</span><code>Error: failed to run script moonbit-community/moondiff/version version.mbt (prebuild): /moon/bin/moon tool exec --shell &#39;moonx moonbit-community/gen_version@0.0.2 -o ./version/version.mbt&#39;</code><span>↘</span></a></details>
+<details open><summary>测试编译失败 <small>2</small></summary><a href="#target-1"><b>moonbit-community/unicodewidth</b><span>测试</span><code>unicodewidth_test.mbt:525:7-525:9 Parse error, unexpected token string, you may expect regex.</code><span>↘</span></a>
+<a href="#target-8"><b>bobzhang/beautiful_mermaid</b><span>测试</span><code>corpus_inputs_async_smoke_test.mbt:3:17-3:28 Value readdir not found in package `fs`.</code><span>↘</span></a></details>
+<details open><summary>编译失败 <small>1</small></summary><a href="#target-2"><b>moonbitlang/moonback</b><span>编译</span><code>app.mbt:113:10-113:32 The type @http.ServerConnection is undefined.</code><span>↘</span></a></details>
+<details open><summary>测试失败 <small>4</small></summary><a href="#target-3"><b>dowdiness/event-graph-walker</b><span>测试</span><code>panic Document: create node with missing parent · dowdiness/event-graph-walker/container.DocumentError.ParentNotFound</code><span>↘</span></a>
+<a href="#target-9"><b>moonrockz/ion</b><span>测试</span><code>Ion Hash conformance: identity serialization · moonbitlang/x/fs.IOError.IOError</code><span>↘</span></a>
+<a href="#target-13"><b>mizchi/zlib</b><span>测试</span><code>zlib round trip simple · @EXPECT_FAILED {&quot;loc&quot;: {&quot;filename&quot;:&quot;src/zlib_test.mbt&quot;,&quot;start_line&quot;:33,&quot;start_column&quot;:3,&quot;end_line&quot;:33,&quot;end_column&quot;:47}, &quot;args_loc&quot;: [{&quot;filename&quot;:&quot;src/zlib_test.mbt&quot;,&quot;start_line&quot;:33,&quot;start_column&quot;:11,&quot;end_line&quot;:33,&quot;end_column&quot;:26}, {&quot;filename&quot;:&quot;src/zlib_test.mbt&quot;,&quot;start_line&quot;:33,&quot;start_column&quot;:36,&quot;end_line&quot;:33,&quot;end_column&quot;:46}, null, null], &quot;expect&quot;: &quot;b&#39;\\x68&#39;&quot;, &quot;actual&quot;: &quot;104&quot;, &quot;expect_base64&quot;: &quot;YgAAACcAAABcAAAAeAAAADYAAAA4AAAAJwAAAA==&quot;, &quot;actual_base64&quot;: &quot;MQAAADAAAAA0AAAA&quot;}</code><span>↘</span></a>
+<a href="#target-14"><b>mizchi/font</b><span>测试</span><code>vorg/vert_origin_fallback · moonbitlang/x/fs.IOError.IOError</code><span>↘</span></a></details>
+<details open><summary>后端不支持 <small>3</small></summary><a href="#target-5"><b>moonbit-community/rabbita</b><span>编译</span><code>Selected package(s) do not support target backend &#39;wasm-gc&#39;: moonbit-community/rabbita ([js, native, wasm]), moonbit-community/rabbita/clipboard ([js, native, wasm]), moonbit-community/rabbita/cmd ([js, native, wasm]), moonbit-community/rabbita/common ([js, native, wasm]), moonbit-community/rabbita/dialog ([js, native, wasm]), moonbit-community/rabbita/dom ([js, native, wasm]), moonbit-community/rabbita/html ([js, native, wasm]), moonbit-community/rabbita/html/canvas ([js, native, wasm]), moonbit-community/rabbita/http ([js, native, wasm]), moonbit-community/rabbita/internal/any ([js, native, wasm]), moonbit-community/rabbita/internal/duplix ([js, native, wasm]), moonbit-community/rabbita/internal/key ([js, native, wasm]), moonbit-community/rabbita/internal/runtime ([js, native, wasm]), moonbit-community/rabbita/internal/slotmap ([js, native, wasm]), moonbit-community/rabbita/internal/vdom ([js, native, wasm]), moonbit-community/rabbita/js ([js, native, wasm]), moonbit-community/rabbita/nav ([js, native, wasm]), moonbit-community/rabbita/server ([native, wasm]), moonbit-community/rabbita/sub ([js, native, wasm]), moonbit-community/rabbita/svg ([js, native, wasm]), moonbit-community/rabbita/url ([js, native, wasm]), moonbit-community/rabbita/variant ([js, native, wasm]), moonbit-community/rabbita/websocket ([js, native, wasm])</code><span>↘</span></a>
+<a href="#target-6"><b>openlepus/moonsh</b><span>编译</span><code>Selected package(s) do not support target backend &#39;wasm-gc&#39;: openlepus/moonsh ([llvm, native, wasm]), openlepus/moonsh/console ([llvm, native, wasm]), openlepus/moonsh/jsonl ([llvm, native, wasm])</code><span>↘</span></a>
+<a href="#target-7"><b>moonbitstack/moonsqlite</b><span>编译</span><code>Package &#39;moonbitstack/moonsqlite&#39; does not support target backend &#39;wasm-gc&#39;. Supported backends: [js, native]</code><span>↘</span></a></details>
+<details open><summary>工作区准备失败 <small>2</small></summary><a href="#target-11"><b>moonrockz/moonspec</b><span>工作区</span><code>{&quot;version&quot;:1,&quot;status&quot;:&quot;failure&quot;,&quot;error&quot;:&quot;failed to load `/work/m11/moon.mod`: `exclude` is no longer supported in module manifests; use `.gitignore` or `.moonignore` to control packaged files. `.moonignore` overrides `.gitignore` in the same directory.&quot;,&quot;root&quot;:null,&quot;modules&quot;:[],&quot;edges&quot;:[],&quot;logs&quot;:[]}</code><span>↘</span></a>
+<a href="#target-12"><b>moonrockz/cucumber-expressions</b><span>工作区</span><code>{&quot;version&quot;:1,&quot;status&quot;:&quot;failure&quot;,&quot;error&quot;:&quot;failed to load `/work/m1/moon.mod`: `exclude` is no longer supported in module manifests; use `.gitignore` or `.moonignore` to control packaged files. `.moonignore` overrides `.gitignore` in the same directory.&quot;,&quot;root&quot;:null,&quot;modules&quot;:[],&quot;edges&quot;:[],&quot;logs&quot;:[]}</code><span>↘</span></a></details></article>
+<h2>异常目标</h2><form hidden><input type="search" aria-label="搜索名称" placeholder="搜索模块或包名…" autocomplete="off">
+<select aria-label="来源"><option value="">全部来源</option><option value="community">真实模块</option><option value="synthetic">合成样例</option></select>
+<select aria-label="结论"><option value="">全部结论</option><option value="failed">失败</option><option value="unsupported_backend">后端不支持</option></select><button type="reset">清空</button><output aria-live="polite"></output></form>
+<div class="panel table"><table><thead><tr><th>名称 · 点击展开</th><th>执行阶段</th><th>通过 / 失败 / 跳过</th><th>耗时</th><th>结论</th></tr></thead>
+<tbody id="target-0" data-name="moonbitlang/parser" data-origin="community" data-status="failed">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-0">moonbitlang/parser</button>
+<small class="meta">Module　指定 v0.4.10</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step failed" role="img" tabindex="0" aria-label="编译 · 失败" data-status="失败">编译</span><span class="step not_run" role="img" tabindex="0" aria-label="测试 · 未运行" data-status="未运行">测试</span></div></td><td class="num">—</td><td class="num">3330 ms</td><td><span class="tag failed">构建异常</span></td></tr>
+<tr id="details-0" class="evidence"><td colspan="5"><code>moonbitlang/parser@0.4.10</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　1017 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　1805 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　6 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　77 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　27 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">编译 · 失败</span> <code>exit 255　398 ms · 含预构建 150 ms</code> <a href="./logs/4-5.log">查看日志 ↗</a></h4><pre>
+Error: failed to run script moonbitlang/parser/yacc_parser parser.mbt (prebuild): /moon/bin/moon tool exec --shell &#39;moonx moonbitlang/yacc@0.7.27 --no-comments --external-tokens ./yacc_parser/parser.mbty -o ./yacc_parser/parser.mbt&#39;</pre></section><section><h4><span class="not_run">测试 · 未运行</span> <code>　</code> </h4></section></td></tr></tbody>
+<tbody id="target-1" data-name="moonbit-community/unicodewidth" data-origin="community" data-status="failed">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-1">moonbit-community/unicodewidth</button>
+<small class="meta">Module　指定 v0.2.1</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step passed" role="img" tabindex="0" aria-label="编译 · 通过" data-status="通过">编译</span><span class="step failed" role="img" tabindex="0" aria-label="测试 · 失败" data-status="失败">测试</span></div></td><td class="num">—</td><td class="num">3457 ms</td><td><span class="tag failed">测试编译失败</span></td></tr>
+<tr id="details-1" class="evidence"><td colspan="5"><code>moonbit-community/unicodewidth@0.2.1</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　925 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　1773 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　3 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　23 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　26 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">编译 · 通过</span> <code>exit 0　182 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">测试 · 失败</span> <code>exit 1　525 ms</code> <a href="./logs/19-6.log">查看日志 ↗</a></h4><pre>
+unicodewidth_test.mbt:525:7-525:9 Parse error, unexpected token string, you may expect regex.</pre></section></td></tr></tbody>
+<tbody id="target-2" data-name="moonbitlang/moonback" data-origin="community" data-status="failed">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-2">moonbitlang/moonback</button>
+<small class="meta">Module　指定 v0.9.0</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step failed" role="img" tabindex="0" aria-label="编译 · 失败" data-status="失败">编译</span><span class="step not_run" role="img" tabindex="0" aria-label="测试 · 未运行" data-status="未运行">测试</span></div></td><td class="num">—</td><td class="num">887 ms</td><td><span class="tag failed">编译失败</span></td></tr>
+<tr id="details-2" class="evidence"><td colspan="5"><code>moonbitlang/moonback@0.9.0</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　829 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>　1 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　2 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　8 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　8 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">编译 · 失败</span> <code>exit 255　39 ms</code> <a href="./logs/20-5.log">查看日志 ↗</a></h4><pre>
+app.mbt:113:10-113:32 The type @http.ServerConnection is undefined.</pre></section><section><h4><span class="not_run">测试 · 未运行</span> <code>　</code> </h4></section></td></tr></tbody>
+<tbody id="target-3" data-name="dowdiness/event-graph-walker" data-origin="community" data-status="failed">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-3">dowdiness/event-graph-walker</button>
+<small class="meta">Module　指定 v0.12.0</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step passed" role="img" tabindex="0" aria-label="编译 · 通过" data-status="通过">编译</span><span class="step failed" role="img" tabindex="0" aria-label="测试 · 失败" data-status="失败">测试</span></div></td><td class="num">1112 / 7 / 0</td><td class="num">17895 ms</td><td><span class="tag failed">测试失败</span></td></tr>
+<tr id="details-3" class="evidence"><td colspan="5"><code>dowdiness/event-graph-walker@0.12.0</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　1276 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　7061 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　2633 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　100 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　28 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">编译 · 通过</span> <code>exit 0　232 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">测试 · 失败</span> <code>exit 2　6565 ms</code> <a href="./logs/35-6.log">查看日志 ↗</a></h4><pre>
+panic Document: create node with missing parent · dowdiness/event-graph-walker/container.DocumentError.ParentNotFound</pre></section></td></tr></tbody>
+<tbody id="target-4" data-name="moonbit-community/cmark" data-origin="community" data-status="failed">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-4">moonbit-community/cmark</button>
+<small class="meta">Module　指定 v0.4.20</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step failed" role="img" tabindex="0" aria-label="编译 · 失败" data-status="失败">编译</span><span class="step not_run" role="img" tabindex="0" aria-label="测试 · 未运行" data-status="未运行">测试</span></div></td><td class="num">—</td><td class="num">12985 ms</td><td><span class="tag failed">构建异常</span></td></tr>
+<tr id="details-4" class="evidence"><td colspan="5"><code>moonbit-community/cmark@0.4.20</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　1693 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　10990 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　4 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　81 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　28 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">编译 · 失败</span> <code>exit 255　189 ms</code> <a href="./logs/40-5.log">查看日志 ↗</a></h4><pre>
+Error: failed to run script moonbit-community/cmark/char entities.mbt (prebuild): /moon/bin/moon tool exec --shell &#39;moonx ./src/char/gen_entities.mbtx ./src/char/entities.json &quot;./src/char/entities.mbt&quot;&#39;</pre></section><section><h4><span class="not_run">测试 · 未运行</span> <code>　</code> </h4></section></td></tr></tbody>
+<tbody id="target-5" data-name="moonbit-community/rabbita" data-origin="community" data-status="unsupported_backend">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-5">moonbit-community/rabbita</button>
+<small class="meta">Module　指定 v0.19.0</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step failed" role="img" tabindex="0" aria-label="编译 · 失败" data-status="失败">编译</span><span class="step not_run" role="img" tabindex="0" aria-label="测试 · 未运行" data-status="未运行">测试</span></div></td><td class="num">—</td><td class="num">5992 ms</td><td><span class="tag unsupported_backend">后端不支持</span></td></tr>
+<tr id="details-5" class="evidence"><td colspan="5"><code>moonbit-community/rabbita@0.19.0</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　1068 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　2116 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　2748 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　20 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　28 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">编译 · 失败</span> <code>exit 255　12 ms</code> <a href="./logs/48-5.log">查看日志 ↗</a></h4><pre>
+Selected package(s) do not support target backend &#39;wasm-gc&#39;: moonbit-community/rabbita ([js, native, wasm]), moonbit-community/rabbita/clipboard ([js, native, wasm]), moonbit-community/rabbita/cmd ([js, native, wasm]), moonbit-community/rabbita/common ([js, native, wasm]), moonbit-community/rabbita/dialog ([js, native, wasm]), moonbit-community/rabbita/dom ([js, native, wasm]), moonbit-community/rabbita/html ([js, native, wasm]), moonbit-community/rabbita/html/canvas ([js, native, wasm]), moonbit-community/rabbita/http ([js, native, wasm]), moonbit-community/rabbita/internal/any ([js, native, wasm]), moonbit-community/rabbita/internal/duplix ([js, native, wasm]), moonbit-community/rabbita/internal/key ([js, native, wasm]), moonbit-community/rabbita/internal/runtime ([js, native, wasm]), moonbit-community/rabbita/internal/slotmap ([js, native, wasm]), moonbit-community/rabbita/internal/vdom ([js, native, wasm]), moonbit-community/rabbita/js ([js, native, wasm]), moonbit-community/rabbita/nav ([js, native, wasm]), moonbit-community/rabbita/server ([native, wasm]), moonbit-community/rabbita/sub ([js, native, wasm]), moonbit-community/rabbita/svg ([js, native, wasm]), moonbit-community/rabbita/url ([js, native, wasm]), moonbit-community/rabbita/variant ([js, native, wasm]), moonbit-community/rabbita/websocket ([js, native, wasm])</pre></section><section><h4><span class="not_run">测试 · 未运行</span> <code>　</code> </h4></section></td></tr></tbody>
+<tbody id="target-6" data-name="openlepus/moonsh" data-origin="community" data-status="unsupported_backend">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-6">openlepus/moonsh</button>
+<small class="meta">Module　指定 v0.6.1</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step failed" role="img" tabindex="0" aria-label="编译 · 失败" data-status="失败">编译</span><span class="step not_run" role="img" tabindex="0" aria-label="测试 · 未运行" data-status="未运行">测试</span></div></td><td class="num">—</td><td class="num">6667 ms</td><td><span class="tag unsupported_backend">后端不支持</span></td></tr>
+<tr id="details-6" class="evidence"><td colspan="5"><code>openlepus/moonsh@0.6.1</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　899 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　5673 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　4 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　52 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　27 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">编译 · 失败</span> <code>exit 255　12 ms</code> <a href="./logs/49-5.log">查看日志 ↗</a></h4><pre>
+Selected package(s) do not support target backend &#39;wasm-gc&#39;: openlepus/moonsh ([llvm, native, wasm]), openlepus/moonsh/console ([llvm, native, wasm]), openlepus/moonsh/jsonl ([llvm, native, wasm])</pre></section><section><h4><span class="not_run">测试 · 未运行</span> <code>　</code> </h4></section></td></tr></tbody>
+<tbody id="target-7" data-name="moonbitstack/moonsqlite" data-origin="community" data-status="unsupported_backend">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-7">moonbitstack/moonsqlite</button>
+<small class="meta">Module　指定 v0.4.7</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step failed" role="img" tabindex="0" aria-label="编译 · 失败" data-status="失败">编译</span><span class="step not_run" role="img" tabindex="0" aria-label="测试 · 未运行" data-status="未运行">测试</span></div></td><td class="num">—</td><td class="num">8744 ms</td><td><span class="tag unsupported_backend">后端不支持</span></td></tr>
+<tr id="details-7" class="evidence"><td colspan="5"><code>moonbitstack/moonsqlite@0.4.7</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　982 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　3975 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　3266 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　466 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　38 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">编译 · 失败</span> <code>exit 255　17 ms</code> <a href="./logs/84-5.log">查看日志 ↗</a></h4><pre>
+Package &#39;moonbitstack/moonsqlite&#39; does not support target backend &#39;wasm-gc&#39;. Supported backends: [js, native]</pre></section><section><h4><span class="not_run">测试 · 未运行</span> <code>　</code> </h4></section></td></tr></tbody>
+<tbody id="target-8" data-name="bobzhang/beautiful_mermaid" data-origin="community" data-status="failed">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-8">bobzhang/beautiful_mermaid</button>
+<small class="meta">Module　指定 v0.2.3</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step passed" role="img" tabindex="0" aria-label="编译 · 通过" data-status="通过">编译</span><span class="step failed" role="img" tabindex="0" aria-label="测试 · 失败" data-status="失败">测试</span></div></td><td class="num">—</td><td class="num">6080 ms</td><td><span class="tag failed">测试编译失败</span></td></tr>
+<tr id="details-8" class="evidence"><td colspan="5"><code>bobzhang/beautiful_mermaid@0.2.3</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　2886 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　954 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　5 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　55 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　29 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">编译 · 通过</span> <code>exit 0　728 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">测试 · 失败</span> <code>exit 1　1423 ms</code> <a href="./logs/91-6.log">查看日志 ↗</a></h4><pre>
+corpus_inputs_async_smoke_test.mbt:3:17-3:28 Value readdir not found in package `fs`.</pre></section></td></tr></tbody>
+<tbody id="target-9" data-name="moonrockz/ion" data-origin="community" data-status="failed">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-9">moonrockz/ion</button>
+<small class="meta">Module　指定 v0.8.0</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step passed" role="img" tabindex="0" aria-label="编译 · 通过" data-status="通过">编译</span><span class="step failed" role="img" tabindex="0" aria-label="测试 · 失败" data-status="失败">测试</span></div></td><td class="num">587 / 12 / 0<small class="meta">59 不支持</small></td><td class="num">6241 ms</td><td><span class="tag failed">测试失败</span></td></tr>
+<tr id="details-9" class="evidence"><td colspan="5"><code>moonrockz/ion@0.8.0</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　896 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　2027 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　4 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　36 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　27 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">编译 · 通过</span> <code>exit 0　164 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">测试 · 失败</span> <code>exit 2　3087 ms</code> <a href="./logs/92-6.log">查看日志 ↗</a></h4><pre>
+Ion Hash conformance: identity serialization · moonbitlang/x/fs.IOError.IOError</pre></section></td></tr></tbody>
+<tbody id="target-10" data-name="moonbit-community/moondiff" data-origin="community" data-status="failed">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-10">moonbit-community/moondiff</button>
+<small class="meta">Module　指定 v0.1.5</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step failed" role="img" tabindex="0" aria-label="编译 · 失败" data-status="失败">编译</span><span class="step not_run" role="img" tabindex="0" aria-label="测试 · 未运行" data-status="未运行">测试</span></div></td><td class="num">—</td><td class="num">6763 ms</td><td><span class="tag failed">构建异常</span></td></tr>
+<tr id="details-10" class="evidence"><td colspan="5"><code>moonbit-community/moondiff@0.1.5</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　840 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　4997 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　6 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　113 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　31 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">编译 · 失败</span> <code>exit 255　776 ms · 含预构建 220 ms</code> <a href="./logs/103-5.log">查看日志 ↗</a></h4><pre>
+Error: failed to run script moonbit-community/moondiff/version version.mbt (prebuild): /moon/bin/moon tool exec --shell &#39;moonx moonbit-community/gen_version@0.0.2 -o ./version/version.mbt&#39;</pre></section><section><h4><span class="not_run">测试 · 未运行</span> <code>　</code> </h4></section></td></tr></tbody>
+<tbody id="target-11" data-name="moonrockz/moonspec" data-origin="community" data-status="failed">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-11">moonrockz/moonspec</button>
+<small class="meta">Module　指定 v0.13.0</small></th>
+<td><div class="flow"><span class="step failed" role="img" tabindex="0" aria-label="工作区 · 失败" data-status="失败">工作区</span><span class="step not_run" role="img" tabindex="0" aria-label="编译 · 未运行" data-status="未运行">编译</span><span class="step not_run" role="img" tabindex="0" aria-label="测试 · 未运行" data-status="未运行">测试</span></div></td><td class="num">—</td><td class="num">10610 ms</td><td><span class="tag failed">工作区准备失败</span></td></tr>
+<tr id="details-11" class="evidence"><td colspan="5"><code>moonrockz/moonspec@0.13.0</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　848 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　9437 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　11 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　305 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">工作区 · 失败</span> <code>exit 255　9 ms</code> <a href="./logs/113-4.log">查看日志 ↗</a></h4><pre>
+{&quot;version&quot;:1,&quot;status&quot;:&quot;failure&quot;,&quot;error&quot;:&quot;failed to load `/work/m11/moon.mod`: `exclude` is no longer supported in module manifests; use `.gitignore` or `.moonignore` to control packaged files. `.moonignore` overrides `.gitignore` in the same directory.&quot;,&quot;root&quot;:null,&quot;modules&quot;:[],&quot;edges&quot;:[],&quot;logs&quot;:[]}</pre></section><section><h4><span class="not_run">编译 · 未运行</span> <code>　</code> </h4></section><section><h4><span class="not_run">测试 · 未运行</span> <code>　</code> </h4></section></td></tr></tbody>
+<tbody id="target-12" data-name="moonrockz/cucumber-expressions" data-origin="community" data-status="failed">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-12">moonrockz/cucumber-expressions</button>
+<small class="meta">Module　指定 v0.6.2</small></th>
+<td><div class="flow"><span class="step failed" role="img" tabindex="0" aria-label="工作区 · 失败" data-status="失败">工作区</span><span class="step not_run" role="img" tabindex="0" aria-label="编译 · 未运行" data-status="未运行">编译</span><span class="step not_run" role="img" tabindex="0" aria-label="测试 · 未运行" data-status="未运行">测试</span></div></td><td class="num">—</td><td class="num">1162 ms</td><td><span class="tag failed">工作区准备失败</span></td></tr>
+<tr id="details-12" class="evidence"><td colspan="5"><code>moonrockz/cucumber-expressions@0.6.2</code><section><h4><span class="passed">解析 · 通过</span> <code>　1 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　1116 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　3 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　34 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">工作区 · 失败</span> <code>exit 255　8 ms</code> <a href="./logs/114-4.log">查看日志 ↗</a></h4><pre>
+{&quot;version&quot;:1,&quot;status&quot;:&quot;failure&quot;,&quot;error&quot;:&quot;failed to load `/work/m1/moon.mod`: `exclude` is no longer supported in module manifests; use `.gitignore` or `.moonignore` to control packaged files. `.moonignore` overrides `.gitignore` in the same directory.&quot;,&quot;root&quot;:null,&quot;modules&quot;:[],&quot;edges&quot;:[],&quot;logs&quot;:[]}</pre></section><section><h4><span class="not_run">编译 · 未运行</span> <code>　</code> </h4></section><section><h4><span class="not_run">测试 · 未运行</span> <code>　</code> </h4></section></td></tr></tbody>
+<tbody id="target-13" data-name="mizchi/zlib" data-origin="community" data-status="failed">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-13">mizchi/zlib</button>
+<small class="meta">Module　指定 v0.4.12</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step passed" role="img" tabindex="0" aria-label="编译 · 通过" data-status="通过">编译</span><span class="step failed" role="img" tabindex="0" aria-label="测试 · 失败" data-status="失败">测试</span></div></td><td class="num">27 / 9 / 0</td><td class="num">2550 ms</td><td><span class="tag failed">测试失败</span></td></tr>
+<tr id="details-13" class="evidence"><td colspan="5"><code>mizchi/zlib@0.4.12</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　1215 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　972 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　3 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　25 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　25 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">编译 · 通过</span> <code>exit 0　112 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">测试 · 失败</span> <code>exit 2　198 ms</code> <a href="./logs/117-6.log">查看日志 ↗</a></h4><pre>
+zlib round trip simple · @EXPECT_FAILED {&quot;loc&quot;: {&quot;filename&quot;:&quot;src/zlib_test.mbt&quot;,&quot;start_line&quot;:33,&quot;start_column&quot;:3,&quot;end_line&quot;:33,&quot;end_column&quot;:47}, &quot;args_loc&quot;: [{&quot;filename&quot;:&quot;src/zlib_test.mbt&quot;,&quot;start_line&quot;:33,&quot;start_column&quot;:11,&quot;end_line&quot;:33,&quot;end_column&quot;:26}, {&quot;filename&quot;:&quot;src/zlib_test.mbt&quot;,&quot;start_line&quot;:33,&quot;start_column&quot;:36,&quot;end_line&quot;:33,&quot;end_column&quot;:46}, null, null], &quot;expect&quot;: &quot;b&#39;\\x68&#39;&quot;, &quot;actual&quot;: &quot;104&quot;, &quot;expect_base64&quot;: &quot;YgAAACcAAABcAAAAeAAAADYAAAA4AAAAJwAAAA==&quot;, &quot;actual_base64&quot;: &quot;MQAAADAAAAA0AAAA&quot;}</pre></section></td></tr></tbody>
+<tbody id="target-14" data-name="mizchi/font" data-origin="community" data-status="failed">
+<tr><th scope="row"><button type="button" aria-expanded="true" aria-controls="details-14">mizchi/font</button>
+<small class="meta">Module　指定 v0.8.2</small></th>
+<td><div class="flow"><span class="step passed" role="img" tabindex="0" aria-label="安装 · 通过" data-status="通过">安装</span><span class="step passed" role="img" tabindex="0" aria-label="编译 · 通过" data-status="通过">编译</span><span class="step failed" role="img" tabindex="0" aria-label="测试 · 失败" data-status="失败">测试</span></div></td><td class="num">172 / 56 / 0</td><td class="num">20316 ms</td><td><span class="tag failed">测试失败</span></td></tr>
+<tr id="details-14" class="evidence"><td colspan="5"><code>mizchi/font@0.8.2</code><section><h4><span class="passed">解析 · 通过</span> <code>exit 0　948 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">依赖 · 通过</span> <code>exit 0　8572 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">获取 · 通过</span> <code>exit 0　7966 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">安装 · 通过</span> <code>exit 0　240 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">工作区 · 通过</span> <code>exit 0　30 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="passed">编译 · 通过</span> <code>exit 0　1045 ms</code> </h4><pre>
+日志：按发布策略省略</pre></section><section><h4><span class="failed">测试 · 失败</span> <code>exit 2　1515 ms</code> <a href="./logs/140-6.log">查看日志 ↗</a></h4><pre>
+vorg/vert_origin_fallback · moonbitlang/x/fs.IOError.IOError</pre></section></td></tr></tbody></table><p id="empty" hidden>没有匹配的目标，请调整筛选条件。</p></div>
+<footer>CakeEval　·　离线报告　/　统计限于本次输入，每行耗时为各阶段命令之和。</footer></main>
+<script>const form = document.querySelector('form');
+const [source, status] = form.querySelectorAll('select');
+const search = form.querySelector('input');
+const rows = [...document.querySelectorAll('tbody')];
+function expand(row, open) {
+  row.querySelector('button').setAttribute('aria-expanded', String(open));
+  row.querySelector('.evidence').hidden = !open;
+}
+function filter() {
+  const q = search.value.trim().toLowerCase();
+  let visible = 0;
+  for (const row of rows) {
+    const d = row.dataset;
+    row.hidden = !d.name.toLowerCase().includes(q) ||
+      (source.value && source.value !== d.origin) ||
+      (status.value && status.value !== d.status);
+    if (!row.hidden) visible++;
+  }
+  form.querySelector('output').textContent = '匹配 ' + visible + ' / ' + rows.length;
+  document.getElementById('empty').hidden = visible > 0;
+}
+for (const row of rows) {
+  expand(row, false);
+  row.querySelector('button').onclick = () => expand(row, row.querySelector('.evidence').hidden);
+}
+form.hidden = rows.length === 0;
+form.oninput = filter;
+form.onsubmit = e => e.preventDefault();
+form.onreset = () => queueMicrotask(filter);
+filter();
+function reveal(id) {
+  const row = document.getElementById(id);
+  if (!row || !rows.includes(row)) return;
+  if (row.hidden) { form.reset(); filter(); }
+  expand(row, true);
+  row.querySelector('button').focus({preventScroll:true});
+  row.scrollIntoView({block:'start'});
+}
+document.querySelectorAll('.failures a').forEach(a => {
+  a.onclick = () => reveal(a.hash.slice(1));
+});
+reveal(location.hash.slice(1));</script></body></html>

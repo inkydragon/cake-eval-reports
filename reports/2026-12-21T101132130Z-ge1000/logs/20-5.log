@@ -1,0 +1,83 @@
+[stdout]
+warning :0:0-0:0 Warning (unresolved_type_variable): The type of this expression is Map[_/0, _/1], which contains unresolved type variables. The type variable is default to Unit.
+warning :0:0-0:0 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/app.mbt:113:10-113:32 The type @http.ServerConnection is undefined.
+error /work/m0/app.mbt:114:15-114:27 The type @socket.Addr is undefined.
+error /work/m0/app.mbt:123:48-123:60 Expr Type Mismatch
+        has type : StringView
+        wanted   : String
+error /work/m0/connection_tracker.mbt:7:25-7:42 Value OsError not found in package `os_error`.
+error /work/m0/connection_tracker.mbt:23:10-23:32 The type @http.ServerConnection is undefined.
+error /work/m0/connection_tracker.mbt:34:10-34:32 The type @http.ServerConnection is undefined.
+warning /work/m0/connection_tracker.mbt:103:1-103:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/connection_tracker.mbt:105:6-105:25 The type @http.RequestHeader is undefined.
+warning /work/m0/connection_tracker.mbt:109:3-109:27 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/connection_tracker.mbt:119:1-119:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/connection_tracker.mbt:123:20-123:33 The type @http.Headers is undefined.
+warning /work/m0/connection_tracker.mbt:123:40-123:42 Warning (unresolved_type_variable): The type of this expression is Array[_/0], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/connection_tracker.mbt:124:20-124:32 The type @http.Cookie is undefined.
+warning /work/m0/connection_tracker.mbt:127:3-127:66 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/connection_tracker.mbt:137:1-137:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/connection_tracker.mbt:141:3-141:27 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/connection_tracker.mbt:151:1-151:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/connection_tracker.mbt:153:9-153:28 The type @http.RequestHeader is undefined.
+error /work/m0/connection_tracker.mbt:154:6-154:21 The type @websocket.Conn is undefined.
+error /work/m0/connection_tracker.mbt:156:3-156:30 Value from_http_server not found in package `websocket`.
+warning /work/m0/connection_tracker.mbt:156:3-156:46 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/connection_tracker.mbt:170:3-170:33 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/connection_tracker.mbt:202:3-202:72 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/connection_tracker.mbt:234:3-234:44 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/context.mbt:13:10-13:29 The type @http.RequestHeader is undefined.
+error /work/m0/context.mbt:13:56-13:68 The type @socket.Addr is undefined.
+error /work/m0/context.mbt:14:12-14:27 The type @websocket.Conn is undefined.
+error /work/m0/context.mbt:14:29-14:41 The type @socket.Addr is undefined.
+error /work/m0/cookie.mbt:2:42-2:54 The type @http.Cookie is undefined.
+error /work/m0/cookie.mbt:71:36-71:48 The type @http.Cookie is undefined.
+error /work/m0/cookie.mbt:75:20-75:32 Expr Type Mismatch
+        has type : TypedBox
+        wanted   : String
+error /work/m0/cookie.mbt:76:21-76:31 Constr Type Mismatch(constructor Some)
+        has type : _/0?
+        wanted   : StringView
+error /work/m0/headers.mbt:11:13-11:26 The type @http.Headers is undefined.
+warning /work/m0/headers.mbt:29:6-29:9 Warning (unresolved_type_variable): The type of this expression is (((Unit, _/0)) -> (_/1, _/0)) -> Iter[(String, String)], which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/headers.mbt:29:6-29:9 Warning (unresolved_type_variable): The type of this expression is (((_/0, _/1)) -> (_/2, _/1)) -> Iter[(String, String)], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/headers.mbt:31:8-31:14 Type Mismatch
+        has type : _/0
+        wanted   : tuple
+warning /work/m0/headers.mbt:64:62-64:65 Warning (unresolved_type_variable): The type of this expression is ((_/0) -> _/1) -> Iter[StringView], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/headers.mbt:64:73-64:77 Type _/0 has no method trim.
+error /work/m0/headers.mbt:94:12-94:24 The type @http.Cookie is undefined.
+warning /work/m0/headers.mbt:117:56-117:58 Warning (unresolved_type_variable): The type of this expression is Map[Unit, _/0], which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/headers.mbt:117:56-117:58 Warning (unresolved_type_variable): The type of this expression is Map[_/0, _/1], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/headers.mbt:140:36-140:49 The type @http.Headers is undefined.
+warning /work/m0/headers.mbt:200:43-200:45 Warning (unresolved_type_variable): The type of this expression is Map[Unit, _/0], which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/headers.mbt:200:43-200:45 Warning (unresolved_type_variable): The type of this expression is Map[_/0, _/1], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/headers.mbt:264:12-264:24 The type @http.Cookie is undefined.
+error /work/m0/headers.mbt:301:17-301:30 The type @http.Headers is undefined.
+warning /work/m0/headers.mbt:301:37-301:39 Warning (unresolved_type_variable): The type of this expression is Array[_/0], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/headers.mbt:317:17-317:30 The type @http.Headers is undefined.
+warning /work/m0/headers.mbt:317:37-317:39 Warning (unresolved_type_variable): The type of this expression is Array[_/0], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/listener.mbt:15:36-15:58 The type @http.ServerConnection is undefined.
+error /work/m0/listener.mbt:15:60-15:72 The type @socket.Addr is undefined.
+error /work/m0/listener.mbt:20:23-20:35 The type @http.Server is undefined.
+error /work/m0/listener.mbt:26:23-26:35 The type @http.Server is undefined.
+error /work/m0/module.mbt:197:10-197:29 The type @http.RequestMethod is undefined.
+error /work/m0/request.mbt:29:10-29:29 The type @http.RequestMethod is undefined.
+error /work/m0/responder.mbt:133:6-133:21 The type @websocket.Conn is undefined.
+error /work/m0/router.mbt:16:18-16:37 The type @http.RequestMethod is undefined.
+error /work/m0/router.mbt:26:44-26:63 The type @http.RequestMethod is undefined.
+error /work/m0/router.mbt:53:10-53:29 The type @http.RequestMethod is undefined.
+error /work/m0/router.mbt:82:10-82:29 The type @http.RequestMethod is undefined.
+error /work/m0/router.mbt:146:10-146:29 The type @http.RequestMethod is undefined.
+error /work/m0/router.mbt:171:10-171:29 The type @http.RequestMethod is undefined.
+warning /work/m0/util.mbt:37:5-37:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/util.mbt:42:6-42:18 The type @http.Server is undefined.
+error /work/m0/util.mbt:43:14-43:26 The type/trait @socket.Addr is not found.
+
+[stderr]
+Failed with 24 warnings, 43 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
