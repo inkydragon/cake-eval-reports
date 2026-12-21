@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': KKKIIO/moondark_postgresql/auth ([native]), KKKIIO/moondark_postgresql/database ([native]), KKKIIO/moondark_postgresql/files ([native]), KKKIIO/moondark_postgresql/sessions ([native]), KKKIIO/moondark_postgresql/tasks ([native])

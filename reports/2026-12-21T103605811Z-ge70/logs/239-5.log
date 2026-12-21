@@ -1,0 +1,49 @@
+[stdout]
+warning /work/m5/moon.pkg:9:3-9:7 Package manifest `/work/m5/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/easing/moon.pkg:8:3-8:7 Package manifest `/work/m0/src/easing/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m3/atomics/moon.pkg:12:3-12:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/js/api_resource_lite/moon.pkg:4:3-4:7 Package manifest `/work/m0/src/js/api_resource_lite/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/js/animation/moon.pkg:12:3-12:7 Package manifest `/work/m0/src/js/animation/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/examples/wc_counter/moon.pkg:9:3-9:7 Package manifest `/work/m0/src/examples/wc_counter/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/js/api_router_lite/moon.pkg:4:3-4:7 Package manifest `/work/m0/src/js/api_router_lite/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/x/stella/moon.pkg:14:3-14:7 Package manifest `/work/m0/src/x/stella/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m2/indexeddb/moon.pkg:16:3-16:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/dom/static/moon.pkg:16:3-16:7 Package manifest `/work/m0/src/dom/static/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/tests/router_csr/moon.pkg:12:3-12:7 Package manifest `/work/m0/src/tests/router_csr/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m2/canvas/moon.pkg:12:3-12:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/tests/counter_component/moon.pkg:10:3-10:7 Package manifest `/work/m0/src/tests/counter_component/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/tests/css_styles/moon.pkg:18:3-18:7 Package manifest `/work/m0/src/tests/css_styles/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/tests/counter_client/moon.pkg:12:3-12:7 Package manifest `/work/m0/src/tests/counter_client/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/tests/browser_components/moon.pkg:13:3-13:7 Package manifest `/work/m0/src/tests/browser_components/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/js/api/moon.pkg:23:3-23:7 Package manifest `/work/m0/src/js/api/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/js/api_signals/moon.pkg:8:3-8:7 Package manifest `/work/m0/src/js/api_signals/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/tests/ssr_test_component/moon.pkg:8:3-8:7 Package manifest `/work/m0/src/tests/ssr_test_component/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m8/chokidar/moon.pkg:8:3-8:10 `is-main: false` is deprecated; remove it.
+warning /work/m8/react_native/examples/expo-app/moon.pkg:9:3-9:7 Package manifest `/work/m8/react_native/examples/expo-app/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: Package `mizchi/js_node/v8` in module `mizchi/js_node` has the same import path as a major-version module. Consider renaming package `v8` to avoid ambiguity.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    0: Failed to build a build plan for the modules
+    1: Selected backend 'wasm-gc' is incompatible with the dependency graph. 'mizchi/luna/core/stream_render' requires 'mizchi/luna' whose active dependency graph does not support this backend. Dependency path: mizchi/luna/core/stream_render -> mizchi/luna

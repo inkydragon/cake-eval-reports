@@ -1,0 +1,198 @@
+[stdout]
+warning /work/m0/src/asan/globals.mbt:10:3-10:9 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/globals.mbt:95:5-95:11 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/instrument.mbt:332:12-332:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/asan/instrument.mbt:358:28-358:35 Warning (fragile_catch_all): 
+Found code that can be simplified:
+
+  try <expr> catch {
+    err => {
+      <cleanup code>
+      raise err
+    }
+  }
+
+If <cleanup code> does not mention `err` or perform `return`/`break`/`continue`, rewrite to:
+
+  errdefer <cleanup code>
+  <expr>
+
+Note: `try ... catch` will no longer capture async cancellation in the future, so using `catch` for cleanup is dangerous for async code.
+If your handler need to manipulate or inspect `err`, but contain cleanup code as well,
+it is still recommended to move the cleanup part to `errdefer` as well, leaving only the error inspecting part in `catch`.
+      
+warning /work/m0/src/asan/internal/nativemem/nativemem_other.mbt:60:8-60:12 Warning (reserved_keyword): The word `move` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/lsan.mbt:213:38-213:46 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/lsan.mbt:214:36-214:44 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/lsan.mbt:251:37-251:45 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/lsan.mbt:252:37-252:45 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/lsan.mbt:371:12-371:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/asan/lsan.mbt:446:12-446:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/asan/lsan.mbt:474:47-474:55 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/lsan.mbt:493:12-493:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/asan/options.mbt:374:36-374:45 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/asan/options.mbt:404:28-404:37 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/asan/options.mbt:410:35-410:44 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/asan/options.mbt:410:68-410:77 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/asan/report.mbt:57:3-57:7 Warning (unused_value): Unused variable 'self'
+warning /work/m0/src/asan/report.mbt:83:3-83:7 Warning (unused_value): Unused variable 'self'
+warning /work/m0/src/asan/report.mbt:89:7-89:12 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/report.mbt:90:16-90:21 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/report.mbt:90:36-90:41 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/report.mbt:90:48-90:53 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/report.mbt:91:31-91:36 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/report.mbt:91:54-91:59 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/report.mbt:91:72-91:77 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/report.mbt:91:84-91:89 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/report.mbt:100:3-100:7 Warning (unused_value): Unused variable 'self'
+warning /work/m0/src/asan/report.mbt:161:13-161:18 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/report.mbt:162:15-162:20 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/report.mbt:163:21-163:26 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/report.mbt:164:20-164:25 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/report.mbt:164:32-164:37 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/runtime.mbt:3:20-3:24 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/asan/runtime.mbt:129:12-129:20 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/runtime.mbt:137:3-137:9 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/runtime.mbt:153:20-153:24 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/asan/runtime.mbt:307:13-307:21 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/runtime.mbt:308:17-308:25 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/runtime.mbt:313:17-313:25 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/runtime.mbt:316:24-316:32 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/runtime.mbt:317:30-317:38 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/runtime.mbt:318:14-318:22 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/runtime.mbt:321:19-321:27 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/runtime.mbt:324:18-324:26 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/runtime.mbt:326:14-326:22 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/runtime.mbt:340:14-340:22 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/shadow.mbt:210:12-210:20 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/shadow.mbt:471:21-471:30 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/asan/shadow.mbt:471:53-471:62 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/asan/stack.mbt:167:3-167:7 Warning (unused_value): Unused variable 'self'
+warning /work/m0/src/asan/stack.mbt:171:7-171:12 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:172:8-172:13 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:173:19-173:24 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:216:11-216:16 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:217:12-217:17 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:217:34-217:39 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:218:11-218:16 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:220:13-220:18 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:221:25-221:30 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:239:11-239:16 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:240:12-240:17 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:241:11-241:16 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:242:39-242:44 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/stack.mbt:242:50-242:55 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/thread.mbt:98:29-98:33 Warning (unused_value): Unused variable 'self'
+warning /work/m0/src/asan/thread.mbt:139:3-139:9 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/thread.mbt:147:5-147:11 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/thread.mbt:178:23-178:30 Warning (fragile_catch_all): 
+Found code that can be simplified:
+
+  try <expr> catch {
+    err => {
+      <cleanup code>
+      raise err
+    }
+  }
+
+If <cleanup code> does not mention `err` or perform `return`/`break`/`continue`, rewrite to:
+
+  errdefer <cleanup code>
+  <expr>
+
+Note: `try ... catch` will no longer capture async cancellation in the future, so using `catch` for cleanup is dangerous for async code.
+If your handler need to manipulate or inspect `err`, but contain cleanup code as well,
+it is still recommended to move the cleanup part to `errdefer` as well, leaving only the error inspecting part in `catch`.
+      
+warning /work/m0/src/asan/thread.mbt:256:3-256:9 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/thread.mbt:258:63-258:69 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/thread.mbt:269:36-269:45 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/asan/types.mbt:83:20-83:24 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/asan/types.mbt:108:3-108:9 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/asan/types.mbt:132:20-132:24 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/asan/types.mbt:147:20-147:24 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/asan/vmem.mbt:8:20-8:24 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/asan/vmem.mbt:35:14-35:22 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/vmem.mbt:36:13-36:21 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/asan/vmem.mbt:315:23-315:27 Warning (reserved_keyword): The word `move` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/internal/nativemem/nativemem_other.mbt:60:8-60:12 Warning (reserved_keyword): The word `move` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/options.mbt:275:28-275:37 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/hwasan/options.mbt:281:35-281:44 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/hwasan/options.mbt:281:68-281:77 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/hwasan/runtime.mbt:98:13-98:21 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/hwasan/runtime.mbt:99:17-99:25 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/hwasan/runtime.mbt:103:14-103:22 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/hwasan/runtime.mbt:106:14-106:22 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/hwasan/runtime.mbt:107:14-107:22 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/hwasan/runtime.mbt:111:19-111:27 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/hwasan/shadow.mbt:91:12-91:20 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/hwasan/stack.mbt:118:3-118:7 Warning (unused_value): Unused variable 'self'
+warning /work/m0/src/hwasan/stack.mbt:122:7-122:12 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/stack.mbt:123:8-123:13 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/stack.mbt:124:27-124:32 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/stack.mbt:124:38-124:43 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/stack.mbt:139:11-139:16 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/stack.mbt:140:34-140:39 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/stack.mbt:142:35-142:40 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/stack.mbt:144:20-144:25 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/stack.mbt:146:35-146:40 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/thread.mbt:136:29-136:33 Warning (unused_value): Unused variable 'self'
+warning /work/m0/src/hwasan/thread.mbt:213:3-213:9 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/thread.mbt:221:5-221:11 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/thread.mbt:252:23-252:30 Warning (fragile_catch_all): 
+Found code that can be simplified:
+
+  try <expr> catch {
+    err => {
+      <cleanup code>
+      raise err
+    }
+  }
+
+If <cleanup code> does not mention `err` or perform `return`/`break`/`continue`, rewrite to:
+
+  errdefer <cleanup code>
+  <expr>
+
+Note: `try ... catch` will no longer capture async cancellation in the future, so using `catch` for cleanup is dangerous for async code.
+If your handler need to manipulate or inspect `err`, but contain cleanup code as well,
+it is still recommended to move the cleanup part to `errdefer` as well, leaving only the error inspecting part in `catch`.
+      
+warning /work/m0/src/hwasan/thread.mbt:330:3-330:9 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/thread.mbt:332:63-332:69 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/thread.mbt:343:36-343:45 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/hwasan/types.mbt:36:20-36:24 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/hwasan/types.mbt:61:3-61:9 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/hwasan/util.mbt:13:21-13:30 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/hwasan/util.mbt:13:53-13:62 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/hwasan/vmem.mbt:18:20-18:24 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/hwasan/vmem.mbt:44:14-44:22 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/hwasan/vmem.mbt:45:13-45:21 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/src/hwasan/vmem.mbt:314:23-314:27 Warning (reserved_keyword): The word `move` is reserved for possible future use. Please consider using another name.
+warning /work/m0/src/khwasan/internal/nativemem/moon.pkg:2:3-2:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m3/basic/loc.mbt:161:35-161:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/basic/loc.mbt:161:42-161:47 Warning (deprecated): Use Compare::le instead
+warning /work/m3/basic/loc.mbt:161:49-161:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/basic/loc.mbt:161:65-161:70 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/basic/loc.mbt:181:36-181:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/basic/loc.mbt:181:43-181:48 Warning (deprecated): Use Compare::le instead
+warning /work/m3/basic/loc.mbt:181:50-181:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/basic/loc.mbt:181:66-181:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/basic/loc.mbt:211:36-211:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/basic/loc.mbt:211:43-211:48 Warning (deprecated): Use Compare::le instead
+warning /work/m3/basic/loc.mbt:211:50-211:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/basic/loc.mbt:211:66-211:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/tokens/tokens.mbt:437:46-437:51 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/tokens/tokens.mbt:437:53-437:58 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/tokens/tokens.mbt:437:60-437:65 Warning (deprecated): Use Compare::le instead
+warning /work/m3/tokens/tokens.mbt:437:67-437:72 Warning (deprecated): Use Compare::lt instead
+
+[stderr]
+Error: failed to run script moonbitlang/parser/yacc_parser parser.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbitlang/yacc@0.7.27 --no-comments --external-tokens ./yacc_parser/parser.mbty -o ./yacc_parser/parser.mbt'
+Error: failed to run script moonbitlang/parser/attribute parser.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbitlang/yacc@0.7.27 --input-mode array --external-tokens ./attribute/parser.mbty -o ./attribute/parser.mbt'
+Failed with 133 warnings, 0 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+cake-eval:yacc-ms=220

@@ -1,0 +1,90 @@
+[stdout]
+warning /work/m0/moon.pkg:9:3-9:7 Package manifest `/work/m0/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+error /work/m0/core_test.mbt:144:1-145:46 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/core_test.mbt:148:1-149:14 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/core_test.mbt:153:16-153:30 Value try_sync not found in package `core`.
+warning /work/m0/core_test.mbt:153:16-153:45 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/core_test.mbt:154:5-154:12 The type Error is a abstract type and not an enum or enumview, so it does not have any constructor patterns.
+error /work/m0/core_test.mbt:162:16-162:30 Value try_sync not found in package `core`.
+warning /work/m0/core_test.mbt:162:16-162:43 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/core_test.mbt:163:5-163:12 The type Error is a abstract type and not an enum or enumview, so it does not have any constructor patterns.
+error /work/m0/core_test.mbt:198:1-199:115 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/core_test.mbt:204:5-204:22 Value export_sync not found in package `core`.
+error /work/m0/core_test.mbt:215:5-215:22 Value export_sync not found in package `core`.
+error /work/m0/core_test.mbt:230:13-230:32 Value assert_throws not found in package `core`.
+warning /work/m0/core_test.mbt:230:13-230:45 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/core_test.mbt:230:54-230:61 The type Error is a abstract type and not an enum or enumview, so it does not have any constructor patterns.
+error /work/m0/core_test.mbt:237:16-237:35 Value assert_throws not found in package `core`.
+warning /work/m0/core_test.mbt:237:16-237:50 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/core_test.mbt:237:59-237:66 The type Error is a abstract type and not an enum or enumview, so it does not have any constructor patterns.
+error /work/m0/core_test.mbt:243:3-243:27 Value assert_throws_with not found in package `core`.
+error /work/m0/core_test.mbt:248:3-248:27 Value assert_throws_with not found in package `core`.
+error /work/m0/core_test.mbt:252:1-253:56 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/core_test.mbt:297:25-297:39 Value try_sync not found in package `core`.
+warning /work/m0/core_test.mbt:297:25-300:12 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/core_test.mbt:298:5-298:29 Value assert_throws_with not found in package `core`.
+error /work/m0/core_test.mbt:301:5-301:12 The type Error is a abstract type and not an enum or enumview, so it does not have any constructor patterns.
+error /work/m0/core_test.mbt:309:25-309:39 Value try_sync not found in package `core`.
+warning /work/m0/core_test.mbt:309:25-312:12 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/core_test.mbt:310:5-310:29 Value assert_throws_with not found in package `core`.
+error /work/m0/core_test.mbt:313:5-313:12 The type Error is a abstract type and not an enum or enumview, so it does not have any constructor patterns.
+error /work/m0/core_test.mbt:320:25-320:43 Value from_entries not found in package `core`.
+error /work/m0/core_test.mbt:330:25-330:43 Value from_entries not found in package `core`.
+error /work/m0/core_test.mbt:381:1-382:15 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/core_test.mbt:385:1-386:13 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/core_test.mbt:389:1-390:20 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/core_test.mbt:393:1-394:26 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/core_test.mbt:398:18-398:39 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:407:18-407:39 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:416:18-416:39 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:427:18-427:39 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:433:18-433:39 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:439:18-439:39 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:448:18-448:40 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:459:18-459:40 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:469:18-469:38 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:476:18-476:38 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:487:18-487:38 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:497:18-497:40 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:504:18-504:40 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:515:18-515:40 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:525:11-525:32 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:530:13-530:42 The value identifier create_object_with_null_field is unbound.
+error /work/m0/core_test.mbt:553:15-553:37 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:554:15-554:36 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:555:16-555:36 The type @core.Nullable is undefined.
+error /work/m0/core_test.mbt:559:1-568:7 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/core_test.mbt:614:17-614:37 The type @core.Nullish is undefined.
+error /work/m0/core_test.mbt:623:17-623:37 The type @core.Nullish is undefined.
+error /work/m0/core_test.mbt:632:17-632:37 The type @core.Nullish is undefined.
+error /work/m0/core_test.mbt:641:17-641:38 The type @core.Nullish is undefined.
+error /work/m0/core_test.mbt:650:17-650:38 The type @core.Nullish is undefined.
+error /work/m0/core_test.mbt:660:17-660:38 The type @core.Nullish is undefined.
+error /work/m0/core_test.mbt:683:13-683:39 The type @core.TemplateStringsArray is undefined.
+error /work/m0/core_test.mbt:695:16-695:25 Value tag not found in package `core`.
+warning /work/m0/core_test.mbt:695:16-695:25 Warning (unresolved_type_variable): The type of this expression is ((?, Array[@mizchi/js_core.Any]) -> String, String, Array[_/0]) -> String, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core_test.mbt:701:16-701:25 Value tag not found in package `core`.
+error /work/m0/core_test.mbt:707:16-707:25 Value tag not found in package `core`.
+error /work/m0/core_test.mbt:716:16-716:25 Value tag not found in package `core`.
+error /work/m0/core_test.mbt:726:16-726:25 Value tag not found in package `core`.
+error /work/m0/core_test.mbt:735:16-735:25 Value tag not found in package `core`.
+error /work/m0/core_test.mbt:743:16-743:25 Value tag not found in package `core`.
+error /work/m0/core_test.mbt:754:15-754:41 The type @core.TemplateStringsArray is undefined.
+error /work/m0/core_test.mbt:760:13-760:22 Value tag not found in package `core`.
+error /work/m0/core_test.mbt:770:15-770:41 The type @core.TemplateStringsArray is undefined.
+error /work/m0/core_test.mbt:776:13-776:22 Value tag not found in package `core`.
+error /work/m0/ffi_spec_test.mbt:75:1-81:7 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/ffi_spec_test.mbt:84:1-90:7 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/ffi_spec_test.mbt:93:1-99:7 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/ffi_spec_test.mbt:102:1-103:33 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/ffi_spec_test.mbt:106:1-110:7 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/ffi_spec_test.mbt:113:1-117:7 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/ffi_spec_test.mbt:120:1-124:7 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/ffi_spec_test.mbt:127:1-128:28 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/ffi_spec_test.mbt:131:1-132:13 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/ffi_spec_test.mbt:135:1-136:15 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/ffi_spec_test.mbt:139:1-140:20 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/ffi_spec_test.mbt:143:1-144:41 extern "js" is unsupported in wasm-gc backend.
+warning /work/m0/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/async'
+
+[stderr]

@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': colmugx/acp ([native]), colmugx/acp/agent ([native]), colmugx/acp/agent/message ([native]), colmugx/acp/agent/protocol ([native]), colmugx/acp/client ([native]), colmugx/acp/client/message ([native]), colmugx/acp/client/protocol ([native]), colmugx/acp/connection ([native]), colmugx/acp/error ([native]), colmugx/acp/experimental ([native]), colmugx/acp/internal/broker ([native]), colmugx/acp/internal/typed ([native]), colmugx/acp/internal/wire ([native]), colmugx/acp/jsonrpc ([native]), colmugx/acp/method ([native]), colmugx/acp/protocol ([native]), colmugx/acp/protocol/session ([native]), colmugx/acp/runtime ([native]), colmugx/acp/tests/interop ([native]), colmugx/acp/tests/interop/agent-fixture ([native]), colmugx/acp/tests/interop/v2 ([native]), colmugx/acp/tests/interop/v2/agent-fixture ([native]), colmugx/acp/tests/invariants ([native]), colmugx/acp/tests/perf ([native]), colmugx/acp/transport ([native])

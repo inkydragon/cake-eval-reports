@@ -1,0 +1,48 @@
+[stdout]
+warning /work/m0/internal/sidecar/locate.mbt:7:1-7:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/internal/sidecar/locate.mbt:8:18-8:33 Value platform not found in package `async`.
+error /work/m0/internal/sidecar/locate.mbt:13:20-13:35 Value platform not found in package `async`.
+error /work/m0/internal/sidecar/locate.mbt:20:25-20:54 Value collect_stdout not found in package `async/process`.
+error /work/m0/internal/sidecar/locate.mbt:40:11-40:28 Value OSError not found in package `os_error`.
+error /work/m0/internal/sidecar/locate.mbt:41:7-41:30 Value errno_ENOTSUP not found in package `os_error`.
+error /work/m0/internal/sidecar/locate.mbt:47:11-47:28 Value OSError not found in package `os_error`.
+error /work/m0/internal/sidecar/locate.mbt:48:7-48:30 Value errno_ENOTSUP not found in package `os_error`.
+error /work/m0/internal/sidecar/locate.mbt:53:13-53:29 Value tmpdir not found in package `async/fs`.
+error /work/m0/internal/sidecar/locate.mbt:61:17-61:32 Value platform not found in package `async`.
+error /work/m0/internal/sidecar/locate.mbt:66:3-66:23 Value write_file not found in package `async/fs`.
+error /work/m0/internal/sidecar/locate.mbt:67:8-67:23 Value platform not found in package `async`.
+error /work/m0/internal/sidecar/locate.mbt:68:5-68:20 Value chmod not found in package `async/fs`.
+error /work/m0/internal/sidecar/sidecar.mbt:30:14-30:43 The type @async/process.WriteToProcess is undefined.
+error /work/m0/internal/sidecar/sidecar.mbt:31:16-31:46 The type @async/process.ReadFromProcess is undefined.
+error /work/m0/internal/sidecar/sidecar.mbt:56:33-56:64 Value write_to_process not found in package `async/process`.
+warning /work/m0/internal/sidecar/sidecar.mbt:58:14-58:30 Warning (unused_errdefer): This `errdefer` is useless
+error /work/m0/internal/sidecar/sidecar.mbt:59:5-59:37 Value read_from_process not found in package `async/process`.
+warning /work/m0/internal/sidecar/sidecar.mbt:62:14-62:30 Warning (unused_errdefer): This `errdefer` is useless
+warning /work/m0/internal/sidecar/sidecar.mbt:63:14-63:32 Warning (unused_errdefer): This `errdefer` is useless
+error /work/m0/internal/sidecar/sidecar.mbt:65:5-65:32 Value spawn_orphan not found in package `async/process`.
+warning /work/m0/internal/sidecar/sidecar.mbt:65:5-65:32 Warning (unresolved_type_variable): The type of this expression is (String, Array[_/0], Map[String, String], Unit, Unit) -> Int, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/sidecar/sidecar.mbt:163:10-163:25 Value platform not found in package `async`.
+error /work/m0/internal/sidecar/sidecar.mbt:164:14-164:37 Value wait_pid not found in package `async/process`.
+error /work/m0/internal/sidecar/sidecar.mbt:187:21-187:36 Value platform not found in package `async`.
+warning /work/m0/internal/sidecar/sidecar.mbt:193:5-193:8 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/internal/sidecar/sidecar.mbt:193:9-193:24 Value rmdir not found in package `async/fs`.
+warning /work/m0/internal/sidecar/sidecar.mbt:205:1-205:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/internal/sidecar/sidecar.mbt:208:13-208:42 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m1/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/io/reader.mbt:36:39-36:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+Failed with 19 warnings, 21 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project

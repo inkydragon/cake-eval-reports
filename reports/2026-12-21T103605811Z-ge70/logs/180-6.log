@@ -1,0 +1,432 @@
+[stdout]
+warning /work/m0/src/backend_contracts.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/backend_contracts.mbt:18:23-18:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/backend_contracts.mbt:30:23-30:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/backend_contracts.mbt:49:10-49:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/backend_contracts.mbt:59:10-59:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/backend_contracts.mbt:63:23-63:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/backend_contracts.mbt:106:51-106:59 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/backend_native_hooks_stub.mbt:114:56-114:64 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/backend_web_hooks_stub.mbt:108:50-108:58 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/blend.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/blend.mbt:27:23-27:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/blend.mbt:38:10-38:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/blend.mbt:42:23-42:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/blend.mbt:58:23-58:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/blend.mbt:72:23-72:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/contracts.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/contracts.mbt:52:10-52:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/contracts.mbt:56:23-56:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/contracts.mbt:69:10-69:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/contracts.mbt:73:23-73:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/contracts.mbt:140:10-140:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/contracts.mbt:210:10-210:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/contracts.mbt:214:23-214:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:2:45-2:53 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:5:46-5:54 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:8:44-8:52 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:11:45-11:53 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:14:47-14:55 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:17:52-17:60 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:20:53-20:61 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:62:42-62:50 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:65:43-65:51 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:68:41-68:49 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:71:42-71:50 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:74:44-74:52 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:77:49-77:57 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:80:50-80:58 Warning (deprecated): Use `Ref(x)` instead
+error /work/m0/src/contracts_wbtest.mbt:278:10-278:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:280:20-280:29 Type StubGraphicsDriver has no method new_image.
+  (hint: did you mean `GraphicsDriver::new_image`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:281:23-281:33 Type StubGraphicsDriver has no method new_shader.
+  (hint: did you mean `GraphicsDriver::new_shader`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:300:10-300:15 Type StubGraphicsDriver has no method begin.
+  (hint: did you mean `GraphicsDriver::begin`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:301:10-301:24 Type StubGraphicsDriver has no method draw_triangles.
+  (hint: did you mean `GraphicsDriver::draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:302:10-302:13 Type StubGraphicsDriver has no method end.
+  (hint: did you mean `GraphicsDriver::end`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:303:10-303:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:304:10-304:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:324:11-324:21 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:326:22-326:31 Type StubGraphicsDriver has no method new_image.
+  (hint: did you mean `GraphicsDriver::new_image`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:327:25-327:35 Type StubGraphicsDriver has no method new_shader.
+  (hint: did you mean `GraphicsDriver::new_shader`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:328:11-328:16 Type StubGraphicsDriver has no method begin.
+  (hint: did you mean `GraphicsDriver::begin`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:329:11-329:25 Type StubGraphicsDriver has no method draw_triangles.
+  (hint: did you mean `GraphicsDriver::draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:345:11-345:14 Type StubGraphicsDriver has no method end.
+  (hint: did you mean `GraphicsDriver::end`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:346:11-346:17 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:379:10-379:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:381:20-381:29 Type StubGraphicsDriver has no method new_image.
+  (hint: did you mean `GraphicsDriver::new_image`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:382:23-382:33 Type StubGraphicsDriver has no method new_shader.
+  (hint: did you mean `GraphicsDriver::new_shader`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:401:10-401:15 Type StubGraphicsDriver has no method begin.
+  (hint: did you mean `GraphicsDriver::begin`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:402:10-402:24 Type StubGraphicsDriver has no method draw_triangles.
+  (hint: did you mean `GraphicsDriver::draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:403:10-403:13 Type StubGraphicsDriver has no method end.
+  (hint: did you mean `GraphicsDriver::end`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:404:10-404:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:405:10-405:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:425:11-425:21 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:427:22-427:31 Type StubGraphicsDriver has no method new_image.
+  (hint: did you mean `GraphicsDriver::new_image`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:428:25-428:35 Type StubGraphicsDriver has no method new_shader.
+  (hint: did you mean `GraphicsDriver::new_shader`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:429:11-429:16 Type StubGraphicsDriver has no method begin.
+  (hint: did you mean `GraphicsDriver::begin`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:430:11-430:25 Type StubGraphicsDriver has no method draw_triangles.
+  (hint: did you mean `GraphicsDriver::draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:446:11-446:14 Type StubGraphicsDriver has no method end.
+  (hint: did you mean `GraphicsDriver::end`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:447:11-447:17 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:461:10-461:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:463:20-463:29 Type StubGraphicsDriver has no method new_image.
+  (hint: did you mean `GraphicsDriver::new_image`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:464:23-464:33 Type StubGraphicsDriver has no method new_shader.
+  (hint: did you mean `GraphicsDriver::new_shader`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:466:9-466:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:493:9-493:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:496:9-496:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:500:24-500:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:508:9-508:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:511:9-511:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:515:24-515:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:522:9-522:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:525:9-525:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:529:24-529:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:536:9-536:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:539:9-539:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:543:24-543:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:550:9-550:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:553:9-553:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:557:24-557:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:564:9-564:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:567:9-567:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:573:24-573:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:583:9-583:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:586:9-586:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:592:24-592:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:599:9-599:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:612:9-612:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:626:24-626:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:635:9-635:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:648:9-648:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:662:24-662:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1007:9-1007:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1008:9-1008:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1009:23-1009:28 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1025:10-1025:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1033:10-1033:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1041:10-1041:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1047:10-1047:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1058:10-1058:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1061:10-1061:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1063:10-1063:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1064:10-1064:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1065:10-1065:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1066:10-1066:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1067:10-1067:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1077:10-1077:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1080:10-1080:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1087:10-1087:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1098:23-1098:34 Type StubGraphicsDriver has no method read_pixels.
+  (hint: did you mean `GraphicsDriver::read_pixels`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1105:10-1105:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1107:23-1107:34 Type StubGraphicsDriver has no method read_pixels.
+  (hint: did you mean `GraphicsDriver::read_pixels`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/contracts_wbtest.mbt:1113:38-1113:46 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:1114:39-1114:47 Warning (deprecated): Use `Ref(x)` instead
+error /work/m0/src/contracts_wbtest.mbt:1135:10-1135:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1137:18-1137:29 Type StubGraphicsDriver has no method read_pixels.
+  (hint: did you mean `GraphicsDriver::read_pixels`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1163:10-1163:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1164:23-1164:34 Type StubGraphicsDriver has no method read_pixels.
+  (hint: did you mean `GraphicsDriver::read_pixels`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1195:10-1195:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1196:23-1196:34 Type StubGraphicsDriver has no method read_pixels.
+  (hint: did you mean `GraphicsDriver::read_pixels`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1257:9-1257:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1260:9-1260:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1263:24-1263:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1282:9-1282:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1285:9-1285:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1288:24-1288:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1295:9-1295:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1298:9-1298:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1301:24-1301:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1309:9-1309:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1313:9-1313:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1316:24-1316:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1345:9-1345:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1347:9-1347:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1350:24-1350:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1357:9-1357:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1360:9-1360:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1363:9-1363:31 Type SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1366:24-1366:29 Type SimpleCommandQueue has no method flush.
+  (hint: did you mean `CommandQueue::flush`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/contracts_wbtest.mbt:1384:34-1384:42 Warning (deprecated): Use `Ref(x)` instead
+error /work/m0/src/contracts_wbtest.mbt:1387:10-1387:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/contracts_wbtest.mbt:1393:31-1393:39 Warning (deprecated): Use `Ref(x)` instead
+error /work/m0/src/contracts_wbtest.mbt:1402:10-1402:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1417:10-1417:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/contracts_wbtest.mbt:1427:31-1427:39 Warning (deprecated): Use `Ref(x)` instead
+error /work/m0/src/contracts_wbtest.mbt:1437:10-1437:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1440:10-1440:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1446:10-1446:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1459:10-1459:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1460:10-1460:16 Type StubGraphicsDriver has no method resize.
+  (hint: did you mean `GraphicsDriver::resize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/contracts_wbtest.mbt:1486:10-1486:20 Type StubGraphicsDriver has no method initialize.
+  (hint: did you mean `GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/contracts_wbtest.mbt:1574:40-1574:48 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/contracts_wbtest.mbt:1597:40-1597:48 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/driver.mbt:78:10-78:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/driver.mbt:82:23-82:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/driver.mbt:120:10-120:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/driver.mbt:124:23-124:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/handle.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/handle.mbt:23:23-23:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/handle.mbt:54:10-54:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/handle.mbt:76:10-76:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/handle.mbt:80:23-80:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/handle.mbt:95:10-95:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/handle.mbt:99:23-99:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/public_api_test.mbt:8:16-8:36 Warning (test_unqualified_package): `create_null_graphics` is implicitly imported in test. Use `@gfx.create_null_graphics` instead.
+error /work/m0/src/public_api_test.mbt:9:10-9:20 Type @mizchi/gfx.StubGraphicsDriver has no method initialize.
+  (hint: did you mean `@mizchi/gfx.GraphicsDriver::initialize`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/public_api_test.mbt:10:20-10:29 Type @mizchi/gfx.StubGraphicsDriver has no method new_image.
+  (hint: did you mean `@mizchi/gfx.GraphicsDriver::new_image`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/public_api_test.mbt:11:23-11:33 Type @mizchi/gfx.StubGraphicsDriver has no method new_shader.
+  (hint: did you mean `@mizchi/gfx.GraphicsDriver::new_shader`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/public_api_test.mbt:12:16-12:30 Warning (test_unqualified_package): `new_dst_region` is implicitly imported in test. Use `@gfx.new_dst_region` instead.
+warning /work/m0/src/public_api_test.mbt:13:17-13:43 Warning (test_unqualified_package): `new_draw_triangles_command` is implicitly imported in test. Use `@gfx.new_draw_triangles_command` instead.
+warning /work/m0/src/public_api_test.mbt:20:5-20:14 Warning (test_unqualified_package): `BlendMode` is implicitly imported in test. Use `@gfx.BlendMode` instead.
+warning /work/m0/src/public_api_test.mbt:29:15-29:39 Warning (test_unqualified_package): `new_simple_command_queue` is implicitly imported in test. Use `@gfx.new_simple_command_queue` instead.
+error /work/m0/src/public_api_test.mbt:30:9-30:31 Type @mizchi/gfx.SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `@mizchi/gfx.CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/public_api_test.mbt:31:9-31:31 Type @mizchi/gfx.SimpleCommandQueue has no method enqueue_draw_triangles.
+  (hint: did you mean `@mizchi/gfx.CommandQueue::enqueue_draw_triangles`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/public_api_test.mbt:32:3-32:17 Warning (test_unqualified_package): `flush_commands` is implicitly imported in test. Use `@gfx.flush_commands` instead.
+warning /work/m0/src/public_api_test.mbt:42:7-42:16 Warning (test_unqualified_package): `BlendMode` is implicitly imported in test. Use `@gfx.BlendMode` instead.
+warning /work/m0/src/public_api_test.mbt:43:7-43:16 Warning (test_unqualified_package): `BlendMode` is implicitly imported in test. Use `@gfx.BlendMode` instead.
+warning /work/m0/src/public_api_test.mbt:44:7-44:16 Warning (test_unqualified_package): `BlendMode` is implicitly imported in test. Use `@gfx.BlendMode` instead.
+warning /work/m0/src/public_api_test.mbt:45:7-45:16 Warning (test_unqualified_package): `BlendMode` is implicitly imported in test. Use `@gfx.BlendMode` instead.
+warning /work/m0/src/public_api_test.mbt:48:20-48:29 Warning (test_unqualified_package): `BlendMode` is implicitly imported in test. Use `@gfx.BlendMode` instead.
+warning /work/m0/src/public_api_test.mbt:55:13-55:29 Warning (test_unqualified_package): `new_image_handle` is implicitly imported in test. Use `@gfx.new_image_handle` instead.
+warning /work/m0/src/public_api_test.mbt:56:16-56:33 Warning (test_unqualified_package): `new_shader_handle` is implicitly imported in test. Use `@gfx.new_shader_handle` instead.
+warning /work/m0/src/public_api_test.mbt:57:16-57:30 Warning (test_unqualified_package): `new_dst_region` is implicitly imported in test. Use `@gfx.new_dst_region` instead.
+warning /work/m0/src/public_api_test.mbt:58:17-58:43 Warning (test_unqualified_package): `new_draw_triangles_command` is implicitly imported in test. Use `@gfx.new_draw_triangles_command` instead.
+warning /work/m0/src/public_api_test.mbt:65:5-65:14 Warning (test_unqualified_package): `BlendMode` is implicitly imported in test. Use `@gfx.BlendMode` instead.
+warning /work/m0/src/public_api_test.mbt:80:16-80:35 Warning (test_unqualified_package): `FramebufferSnapshot` is implicitly imported in test. Use `@gfx.FramebufferSnapshot` instead.
+warning /work/m0/src/public_api_test.mbt:81:16-81:35 Warning (test_unqualified_package): `FramebufferSnapshot` is implicitly imported in test. Use `@gfx.FramebufferSnapshot` instead.
+warning /work/m0/src/public_api_test.mbt:91:13-91:33 Warning (test_unqualified_package): `ShaderCompileRequest` is implicitly imported in test. Use `@gfx.ShaderCompileRequest` instead.
+warning /work/m0/src/public_api_test.mbt:95:18-95:44 Warning (test_unqualified_package): `default_shader_entrypoints` is implicitly imported in test. Use `@gfx.default_shader_entrypoints` instead.
+warning /work/m0/src/public_api_test.mbt:107:13-107:26 Warning (test_unqualified_package): `UniformLayout` is implicitly imported in test. Use `@gfx.UniformLayout` instead.
+warning /work/m0/src/public_api_test.mbt:121:18-121:43 Warning (test_unqualified_package): `new_basic_shader_frontend` is implicitly imported in test. Use `@gfx.new_basic_shader_frontend` instead.
+warning /work/m0/src/public_api_test.mbt:122:13-122:33 Warning (test_unqualified_package): `ShaderCompileRequest` is implicitly imported in test. Use `@gfx.ShaderCompileRequest` instead.
+warning /work/m0/src/public_api_test.mbt:124:21-124:31 Warning (test_unqualified_package): `ShaderUnit` is implicitly imported in test. Use `@gfx.ShaderUnit` instead.
+warning /work/m0/src/public_api_test.mbt:126:18-126:44 Warning (test_unqualified_package): `default_shader_entrypoints` is implicitly imported in test. Use `@gfx.default_shader_entrypoints` instead.
+error /work/m0/src/public_api_test.mbt:129:25-129:41 Type @mizchi/gfx.BasicShaderFrontend has no method calc_source_hash.
+  (hint: did you mean `@mizchi/gfx.ShaderFrontend::calc_source_hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/public_api_test.mbt:130:25-130:41 Type @mizchi/gfx.BasicShaderFrontend has no method calc_source_hash.
+  (hint: did you mean `@mizchi/gfx.ShaderFrontend::calc_source_hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/queue.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:21:23-21:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:28:10-28:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:32:23-32:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:42:10-42:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:46:23-46:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:58:10-58:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:62:23-62:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:68:10-68:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:83:10-83:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:87:23-87:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:94:10-94:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:98:23-98:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:106:10-106:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:110:23-110:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:117:10-117:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:121:23-121:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:130:10-130:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:134:23-134:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:143:10-143:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:147:23-147:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:153:10-153:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:157:23-157:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:165:10-165:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:169:23-169:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:179:10-179:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:183:23-183:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:192:10-192:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:196:23-196:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:222:10-222:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:226:23-226:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:234:10-234:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:238:23-238:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:343:42-343:47 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:346:48-346:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:353:10-353:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:360:10-360:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:366:10-366:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/shader_contracts.mbt:370:23-370:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/shader_contracts.mbt:381:10-381:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/shader_contracts_wbtest.mbt:19:21-19:31 Type BasicShaderFrontend has no method compile_ir.
+  (hint: did you mean `ShaderFrontend::compile_ir`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:20:23-20:39 Type BasicShaderFrontend has no method calc_source_hash.
+  (hint: did you mean `ShaderFrontend::calc_source_hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:78:25-78:41 Type BasicShaderFrontend has no method calc_source_hash.
+  (hint: did you mean `ShaderFrontend::calc_source_hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:79:25-79:41 Type BasicShaderFrontend has no method calc_source_hash.
+  (hint: did you mean `ShaderFrontend::calc_source_hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:101:21-101:31 Type BasicShaderFrontend has no method compile_ir.
+  (hint: did you mean `ShaderFrontend::compile_ir`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:102:25-102:41 Type BasicShaderFrontend has no method calc_source_hash.
+  (hint: did you mean `ShaderFrontend::calc_source_hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:103:25-103:41 Type BasicShaderFrontend has no method calc_source_hash.
+  (hint: did you mean `ShaderFrontend::calc_source_hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:127:31-127:41 Type BasicShaderFrontend has no method compile_ir.
+  (hint: did you mean `ShaderFrontend::compile_ir`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:128:29-128:39 Type BasicShaderFrontend has no method compile_ir.
+  (hint: did you mean `ShaderFrontend::compile_ir`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:143:21-143:31 Type BasicShaderFrontend has no method compile_ir.
+  (hint: did you mean `ShaderFrontend::compile_ir`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:255:22-255:35 Type BasicBuiltinShaderSourceRepo has no method shader_source.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:260:21-260:34 Type BasicBuiltinShaderSourceRepo has no method shader_source.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:265:21-265:34 Type BasicBuiltinShaderSourceRepo has no method shader_source.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:270:22-270:35 Type BasicBuiltinShaderSourceRepo has no method shader_source.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:290:20-290:33 Type BasicBuiltinShaderSourceRepo has no method shader_source.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:291:21-291:34 Type BasicBuiltinShaderSourceRepo has no method shader_source.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:409:21-409:34 Type BasicBuiltinShaderSourceRepo has no method shader_source.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:649:22-649:38 Type BasicBuiltinShaderSourceRepo has no method shader_source_ex.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source_ex`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:650:22-650:38 Type BasicBuiltinShaderSourceRepo has no method shader_source_ex.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source_ex`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:663:16-663:32 Type BasicBuiltinShaderSourceRepo has no method shader_source_ex.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source_ex`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:667:16-667:32 Type BasicBuiltinShaderSourceRepo has no method shader_source_ex.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source_ex`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:681:16-681:29 Type BasicBuiltinShaderSourceRepo has no method shader_source.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:682:16-682:29 Type BasicBuiltinShaderSourceRepo has no method shader_source.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:695:16-695:32 Type BasicBuiltinShaderSourceRepo has no method shader_source_ex.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source_ex`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:696:16-696:32 Type BasicBuiltinShaderSourceRepo has no method shader_source_ex.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source_ex`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:722:18-722:31 Type BasicBuiltinShaderSourceRepo has no method shader_source.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:741:18-741:34 Type BasicBuiltinShaderSourceRepo has no method shader_source_ex.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source_ex`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:800:18-800:31 Type BasicBuiltinShaderSourceRepo has no method shader_source.
+  (hint: did you mean `BuiltinShaderSourceRepo::shader_source`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:934:26-934:36 Type BasicShaderFrontend has no method compile_ir.
+  (hint: did you mean `ShaderFrontend::compile_ir`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/shader_contracts_wbtest.mbt:935:29-935:39 Type BasicShaderFrontend has no method compile_ir.
+  (hint: did you mean `ShaderFrontend::compile_ir`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/surface.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/surface.mbt:24:23-24:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/surface.mbt:34:10-34:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/surface.mbt:38:23-38:30 Warning (deprecated): Use `Repr(x)` instead
+
+[stderr]

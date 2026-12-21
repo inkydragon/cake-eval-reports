@@ -1,0 +1,45 @@
+[stdout]
+error /work/m0/cmd/pdftextguard/main.mbt:6:1-31:7 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/cmd/pdftextguard/main.mbt:34:1-35:24 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/cmd/pdftextguard/main.mbt:38:1-39:24 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/cmd/pdftextguard/main.mbt:42:1-43:42 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/cmd/pdftextguard/markdown.mbt:2:1-3:98 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/cmd/pdftextguard/markdown.mbt:6:1-7:104 extern "js" is unsupported in wasm-gc backend.
+error /work/m0/cmd/pdftextguard/markdown.mbt:10:1-28:7 extern "js" is unsupported in wasm-gc backend.
+warning /work/m1/lz77.mbt:41:10-41:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/status.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/status.mbt:30:10-30:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/zlib/zlib.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/zlib/zlib.mbt:47:7-47:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/core/pdf_bytes.mbt:64:12-64:22 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/crypt_core/pdf_crypt_aes.mbt:87:42-87:52 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/crypt_core/pdf_crypt_aes.mbt:161:41-161:51 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/crypt_core/pdf_crypt_aes.mbt:188:41-188:51 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/crypt_core/pdf_crypt_aes_packed.mbt:101:35-101:54 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m3/crypt_core/pdf_crypt_aes_packed.mbt:105:35-105:54 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m3/crypt_core/pdf_crypt_aes_packed.mbt:132:8-132:27 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m3/crypt_core/pdf_crypt_aes_packed.mbt:132:47-132:66 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m3/crypt_core/pdf_crypt_aes_packed.mbt:135:8-135:27 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m3/crypt_core/pdf_crypt_aes_packed.mbt:135:47-135:66 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m3/pdf_content_page_json.mbt:142:23-142:33 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/pdf_content_serialize_concat.mbt:18:12-18:22 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/pdf_content_serialize_concat.mbt:56:12-56:22 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/pdf_crypt_aesv3.mbt:16:41-16:51 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/pdf_crypt_aesv3.mbt:148:49-148:59 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/pdf_crypt_aesv3.mbt:256:17-256:27 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/pdf_crypt_document_helpers.mbt:58:5-58:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/pdf_metadata_compat.mbt:375:13-375:23 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/pdf_page_import.mbt:416:16-416:26 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/pdf_page_spec_labels.mbt:26:4-26:14 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/pdf_page_spec_labels.mbt:39:15-39:25 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/pdf_page_spec_labels.mbt:46:3-46:13 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m3/pdf_ua_struct_tree_text.mbt:289:5-289:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m4/crypto/unused.mbt:23:48-23:65 Warning (deprecated): use `@simd.i32x4_const` instead
+warning /work/m4/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+
+[stderr]
+Failed with 30 warnings, 7 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project

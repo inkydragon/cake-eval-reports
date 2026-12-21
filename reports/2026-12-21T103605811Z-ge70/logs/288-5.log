@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': gaato/mttp ([js, native, wasm]), gaato/mttp/backend ([js, native, wasm]), gaato/mttp/codings ([js, native, wasm]), gaato/mttp/conn ([native, wasm]), gaato/mttp/fetch ([js]), gaato/mttp/files ([native, wasm]), gaato/mttp/internal/control ([native, wasm]), gaato/mttp/internal/socketconn ([native, wasm]), gaato/mttp/internal/testtls ([native, wasm]), gaato/mttp/runtime ([js, native, wasm]), gaato/mttp/server ([native, wasm]), gaato/mttp/trust ([js, native, wasm]), gaato/mttp/ws ([js, native, wasm])

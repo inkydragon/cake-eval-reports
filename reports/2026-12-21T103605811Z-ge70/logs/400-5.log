@@ -1,0 +1,9 @@
+[stdout]
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    0: Failed to run n2 graph
+    1: moonbitlang/yacc/parser/parser_test@RunPrebuild_1:0: input /work/m0/tests/ocaml_jsoncst_test/ocaml.mly missing

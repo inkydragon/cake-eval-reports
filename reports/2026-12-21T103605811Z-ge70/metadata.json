@@ -1,0 +1,35 @@
+{
+  "format": 1,
+  "id": "2026-12-21T103605811Z-ge70",
+  "name": "ge70",
+  "started_ms": "1797849365811",
+  "elapsed_ms": 4558192,
+  "cake_eval_version": "0.3.0-dev",
+  "generator_version": "0.3.0-dev",
+  "toolchain": "moon 0.1.20261207 (454d7df 2026-12-07)\nmoonc v1.0.0-rc2+ca74ebe6d (2026-12-04)\nmoonrun 0.1.20261207 (454d7df 2026-12-07)",
+  "backend": "wasm-gc",
+  "source": "community",
+  "complete": true,
+  "limits": {
+    "timeout_ms": 300000,
+    "disk_bytes": 536870912
+  },
+  "total": 533,
+  "real": 533,
+  "real_passed": 372,
+  "synthetic": 0,
+  "issues": 139,
+  "counts": {
+    "passed": 372,
+    "failed": 74,
+    "no_tests": 22,
+    "unsupported_backend": 65
+  },
+  "logs": {
+    "mode": "failed",
+    "max_mib": 1,
+    "files": 138,
+    "bytes": 713571,
+    "omitted": 685
+  }
+}

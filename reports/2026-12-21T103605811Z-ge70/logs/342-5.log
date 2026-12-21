@@ -1,0 +1,25 @@
+[stdout]
+warning /work/m0/cmd/main/main.mbt:42:1-42:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cmd/main/main.mbt:43:14-43:22 Value kind not found in package `fs`.
+warning /work/m0/cmd/main/main.mbt:43:14-43:28 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/cmd/main/main.mbt:46:14-46:26 The type/trait @fs.FileKind is not found.
+error /work/m0/cmd/main/main.mbt:49:14-49:27 Value file_size not found in package `fs`.
+warning /work/m0/cmd/main/main.mbt:49:14-49:33 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/cmd/main/main.mbt:57:3-57:16 Value read_text not found in package `fs`.
+warning /work/m0/cmd/main/main.mbt:57:3-57:22 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/cmd/main/main.mbt:83:1-83:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cmd/main/main.mbt:85:21-85:31 Value create not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:87:13-87:23 Value remove not found in package `fs`.
+warning /work/m0/cmd/main/main.mbt:87:13-87:54 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/cmd/main/main.mbt:87:13-87:72 Warning (unused_errdefer): This `errdefer` is useless
+error /work/m0/cmd/main/main.mbt:88:3-88:17 Value write_text not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:88:40-88:48 Value Full not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:89:3-89:13 Value rename not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:539:1-539:6 Cannot use `async fn main`: package moonbitlang/async is not imported.
+
+[stderr]
+Failed with 7 warnings, 10 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project

@@ -1,0 +1,74 @@
+[stdout]
+warning /work/m1/layout/dot/edge_semantics/edge_semantics.mbt:223:32-223:36 Warning (deprecated): Use radix= instead
+warning /work/m1/layout/dot/label_layout/record_layout/record_layout.mbt:172:41-172:57 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/node_geometry/node_geometry.mbt:523:15-523:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/node_geometry/node_geometry.mbt:540:15-540:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/node_geometry/node_geometry.mbt:580:9-580:25 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/node_geometry/node_geometry.mbt:602:9-602:25 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/mincross/remincross/remincross_pass.mbt:880:16-880:32 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/mincross/remincross/remincross_pass.mbt:881:18-881:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:272:18-272:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:273:23-273:39 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:274:24-274:40 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:284:23-284:39 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:291:15-291:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:303:23-303:39 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:304:28-304:44 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/positioning/output_maps/pipeline.mbt:181:18-181:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/positioning/output_maps/pipeline.mbt:187:15-187:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/positioning/x_constraints/constraint_graph_builder.mbt:742:22-742:38 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/positioning/x_flat_labels/flat_label_vnodes.mbt:325:23-325:39 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/positioning/x_flat_labels/flat_label_vnodes.mbt:408:14-408:30 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/curve_mode/guide_points.mbt:157:24-157:40 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/curve_mode/guide_points.mbt:163:33-163:49 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/edge_spline/shape_clip.mbt:615:19-615:35 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/execution/prepass.mbt:127:32-127:48 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/execution/prepass.mbt:129:18-129:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/precompute/parallel_offsets.mbt:375:27-375:43 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/precompute/parallel_offsets.mbt:377:25-377:41 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/self_edge/route_build.mbt:138:15-138:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/self_edge/route_build.mbt:215:15-215:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/self_edge/route_build.mbt:318:15-318:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/svg/svg.mbt:722:14-722:30 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/svg/svg.mbt:724:18-724:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/svg/svg.mbt:3670:41-3670:57 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:844:14-844:30 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:847:26-847:42 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:938:14-938:30 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:941:26-941:42 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:3237:41-3237:57 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:6028:20-6028:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/render/xdot/xdot.mbt:6070:15-6070:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/render/xdot/xdot.mbt:6096:13-6096:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/render/xdot/xdot.mbt:6171:14-6171:30 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:6174:26-6174:42 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m12/basic/loc.mbt:161:35-161:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m12/basic/loc.mbt:161:42-161:47 Warning (deprecated): Use Compare::le instead
+warning /work/m12/basic/loc.mbt:161:49-161:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m12/basic/loc.mbt:161:65-161:70 Warning (deprecated): Use Compare::gt instead
+warning /work/m12/basic/loc.mbt:181:36-181:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m12/basic/loc.mbt:181:43-181:48 Warning (deprecated): Use Compare::le instead
+warning /work/m12/basic/loc.mbt:181:50-181:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m12/basic/loc.mbt:181:66-181:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m12/basic/loc.mbt:211:36-211:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m12/basic/loc.mbt:211:43-211:48 Warning (deprecated): Use Compare::le instead
+warning /work/m12/basic/loc.mbt:211:50-211:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m12/basic/loc.mbt:211:66-211:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m12/tokens/tokens.mbt:437:46-437:51 Warning (deprecated): Use Compare::ge instead
+warning /work/m12/tokens/tokens.mbt:437:53-437:58 Warning (deprecated): Use Compare::gt instead
+warning /work/m12/tokens/tokens.mbt:437:60-437:65 Warning (deprecated): Use Compare::le instead
+warning /work/m12/tokens/tokens.mbt:437:67-437:72 Warning (deprecated): Use Compare::lt instead
+warning /work/m15/decimal/decimal.mbt:799:35-799:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m15/decimal/decimal.mbt:799:42-799:47 Warning (deprecated): Use Compare::le instead
+warning /work/m15/decimal/decimal.mbt:799:49-799:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m15/decimal/decimal.mbt:799:65-799:70 Warning (deprecated): Use Compare::gt instead
+
+[stderr]
+Error: failed to run script moonbitlang/parser/attribute parser.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbitlang/yacc@0.7.27 --input-mode array --external-tokens ./attribute/parser.mbty -o ./attribute/parser.mbt'
+Error: failed to run script moonbitlang/parser/mbti_parser mbti_parser.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbitlang/yacc@0.7.27 --input-mode array --external-tokens ./mbti_parser/mbti_parser.mbty -o ./mbti_parser/mbti_parser.mbt'
+Failed with 63 warnings, 0 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+cake-eval:yacc-ms=250

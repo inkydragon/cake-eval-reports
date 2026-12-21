@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': xziheng/testcontainers ([native]), xziheng/testcontainers/mysql ([native]), xziheng/testcontainers/postgres ([native]), xziheng/testcontainers/s3mock ([native])

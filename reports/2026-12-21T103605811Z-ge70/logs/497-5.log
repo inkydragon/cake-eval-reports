@@ -1,0 +1,25 @@
+[stdout]
+warning /work/m12/backend/linux/moon.pkg:39:3-39:7 Package manifest `/work/m12/backend/linux/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/coretext/moon.pkg:11:3-11:7 Package manifest `/work/m0/coretext/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/fontconfig/moon.pkg:11:3-11:7 Package manifest `/work/m0/fontconfig/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/text_protocol/moon.pkg:10:3-10:7 Package manifest `/work/m0/text_protocol/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/directwrite/moon.pkg:11:3-11:7 Package manifest `/work/m0/directwrite/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/cosmic_text/moon.pkg:13:3-13:7 Package manifest `/work/m0/cosmic_text/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m12/backend/android/moon.pkg:26:3-26:7 Package manifest `/work/m12/backend/android/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m13/web/moon.pkg:9:3-9:7 Package manifest `/work/m13/web/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m13/wechat/moon.pkg:9:3-9:7 Package manifest `/work/m13/wechat/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+
+[stderr]
+Warning: Legacy stdin JSON for prebuild script `build.mbtx` in module `wzzc-dev/moui_text_providers` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Warning: Legacy stdin JSON for prebuild script `build.mbtx` in module `wzzc-dev/moui` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Warning: Legacy stdin JSON for prebuild script `build.js` in module `wzzc-dev/window` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Warning: Duplicate import of package `moonbitlang/x/fs` in `test-import`.
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': wzzc-dev/moui_text_providers/coretext ([native]), wzzc-dev/moui_text_providers/cosmic_text ([native]), wzzc-dev/moui_text_providers/directwrite ([native]), wzzc-dev/moui_text_providers/fontconfig ([native]), wzzc-dev/moui_text_providers/text_protocol ([native])

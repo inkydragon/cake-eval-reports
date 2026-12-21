@@ -1,0 +1,70 @@
+[stdout]
+error /work/m0/ffi.mbt:7:1-7:67 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:10:1-10:69 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:13:1-20:37 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:23:1-28:25 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:31:1-32:71 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:35:1-35:63 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:38:1-38:65 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:41:1-41:69 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:44:1-44:77 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:47:1-47:75 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:50:1-50:75 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:53:1-53:79 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:56:1-61:22 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:64:1-64:76 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:67:1-68:67 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:71:1-71:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:74:1-74:70 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:77:1-77:60 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:80:1-80:44 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:83:1-83:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:86:1-86:58 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:89:1-89:77 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:92:1-92:70 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:95:1-95:86 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:98:1-98:83 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:101:1-101:75 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:104:1-104:67 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:107:1-107:64 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:110:1-110:69 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:113:1-113:70 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:116:1-117:93 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:120:1-120:76 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:123:1-123:78 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:126:1-126:74 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:129:1-129:86 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:132:1-132:85 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:135:1-136:88 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:139:1-139:73 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:142:1-142:70 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:145:1-146:79 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:149:1-149:61 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:152:1-152:75 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:155:1-156:67 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:159:1-160:67 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:163:1-164:98 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:167:1-168:61 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:171:1-172:81 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:175:1-176:87 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:179:1-180:56 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:183:1-183:56 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:186:1-186:64 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:189:1-189:44 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:192:1-192:65 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:195:1-196:88 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:199:1-200:85 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:203:1-204:81 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:207:1-208:77 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:211:1-212:81 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:215:1-216:77 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:219:1-220:68 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:223:1-224:68 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/ffi.mbt:227:1-228:93 extern "C" is unsupported in wasm-gc backend.
+
+[stderr]
+Failed with 0 warnings, 62 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project

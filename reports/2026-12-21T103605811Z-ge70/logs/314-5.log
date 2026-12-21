@@ -1,0 +1,8 @@
+[stdout]
+
+[stderr]
+Warning: Legacy stdin JSON for prebuild script `build.mbtx` in module `moonbit-community/proton_screen_monitor` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': moonbit-community/proton_screen_monitor ([native]), moonbit-community/proton_screen_monitor/tests/events ([native])

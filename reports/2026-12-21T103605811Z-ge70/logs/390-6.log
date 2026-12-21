@@ -1,0 +1,28 @@
+[stdout]
+warning /work/m0/src/jsonl.mbt:1045:5-1045:17 Warning (alert_visibility): Type `ParseError` will be changed to abstract.
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+verify: --record-length 2 is smaller than the layout length 4
+warning: --record-length 8 exceeds the layout length 4; the trailing 4 byte(s) of each record are outside the copybook and are NOT checked against any field
+verify: data length 9 is not a multiple of record length 8
+warning: --record-length 8 exceeds the layout length 4; the trailing 4 byte(s) of each record are outside the copybook and are NOT checked against any field
+verify: 1 record(s) OK, first 4 byte(s) of each record roundtrip byte-identical; the trailing 4 byte(s) per record are outside the copybook and are NOT part of the roundtrip
+warning: --record-length 8 exceeds the layout length 4; the trailing 4 byte(s) of each record are outside the copybook and are NOT checked against any field
+verify: 2 record(s) OK, first 4 byte(s) of each record roundtrip byte-identical; the trailing 4 byte(s) per record are outside the copybook and are NOT part of the roundtrip
+verify: 2 record(s) OK, byte-identical roundtrip
+verify: 2 record(s) OK, byte-identical roundtrip
+NOTE: 1 field(s) declare SYNC/SYNCHRONIZED. IBM half-word/full-word/double-word alignment is applied: slack bytes are inserted immediately before each such item and are included in the containing group length; a group with OCCURS that contains a SYNC item also carries trailing slack at the end of every occurrence. Record lengths and offsets therefore match a real z/OS compiler for these clauses. The slack bytes themselves are uncovered storage: they surface as hole segment(s) in the warning below, and their content on the host is undefined. Pin them with __filler_hex if you need to write records back.
+warning: this layout has 1 hole segment(s), 1 byte(s) at [1,2): no field in the copybook covers these bytes. They survive only through the bypass keys (__tail_hex / __filler_hex / __record_bytes) carrying them out of decode, so keep those keys. If they are gone (hand-written JSONL, a tool that strips __ keys, values fed to another system), `encode` REFUSES that row (InvalidBypass, exit 1, no output file is written) instead of patching the bytes with 0x40 — 0x40 is a valid EBCDIC space, so a patched record would look correct downstream.
+verify: 1 record(s) OK, byte-identical roundtrip
+WARNING: 1 group item(s) declare SYNC/SYNCHRONIZED but no basic item inside them is affected by it (DISPLAY / COMP-3 take no alignment; a REDEFINES view is aligned by the source): R.G. No offset changes; the declaration has no effect on this layout.
+verify: 1 record(s) OK, byte-identical roundtrip
+cannot read copybook 'help'
+cannot read copybook '-h'
+cannot read copybook 'help'
+encoded 1 record(s), 3 bytes -> _r20_bigodo.out
+warning: this layout has 1 hole segment(s), 2 byte(s) at [2,4): no field in the copybook covers these bytes. They survive only through the bypass keys (__tail_hex / __filler_hex / __record_bytes) carrying them out of decode, so keep those keys. If they are gone (hand-written JSONL, a tool that strips __ keys, values fed to another system), `encode` REFUSES that row (InvalidBypass, exit 1, no output file is written) instead of patching the bytes with 0x40 — 0x40 is a valid EBCDIC space, so a patched record would look correct downstream.
+encoded 1 record(s), 6 bytes -> _cb27_rt.dat
+decimal roundtrip class: cases=432 skipped=0 failures=0
+{"package":"NekoYume517/copybook/cmd/copybook","filename":"doc_test_count_lock_wbtest.mbt","index":"0","test_name":"docs: DEMO 与 PLAN 里每一处测试条数都等于源码树真实条数","message":"cmd/copybook/doc_test_count_lock_wbtest.mbt:174:5-174:37@NekoYume517/copybook FAILED: `false` is not true"}
+Total tests: 1566, passed: 1565, failed: 1.
+
+[stderr]

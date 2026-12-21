@@ -1,0 +1,6 @@
+[stdout]
+{"version":1,"status":"failure","error":"failed to load `/work/m5/moon.mod`: `exclude` is no longer supported in module manifests; use `.gitignore` or `.moonignore` to control packaged files. `.moonignore` overrides `.gitignore` in the same directory.","root":null,"modules":[],"edges":[],"logs":[]}
+
+[stderr]
+
+{"version":1,"status":"failure","error":"failed to load `/work/m5/moon.mod`: `exclude` is no longer supported in module manifests; use `.gitignore` or `.moonignore` to control packaged files. `.moonignore` overrides `.gitignore` in the same directory.","root":null,"modules":[],"edges":[],"logs":[]}

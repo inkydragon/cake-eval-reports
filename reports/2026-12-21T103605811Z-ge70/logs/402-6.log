@@ -1,0 +1,11 @@
+[stdout]
+
+[stderr]
+Error: failed to run script bobzhang/zip/tar embedded_test4_empty_embedded_test.mbt (prebuild): /moon/bin/moon tool exec --shell 'node tar/tar_embed.js --input ./tar/test4_empty.tar --name test4_empty_tar --output ./tar/embedded_test4_empty_embedded_test.mbt'
+Error: failed to run script bobzhang/zip/tar embedded_test3_binary_embedded_test.mbt (prebuild): /moon/bin/moon tool exec --shell 'node tar/tar_embed.js --input ./tar/test3_binary.tar --name test3_binary_tar --output ./tar/embedded_test3_binary_embedded_test.mbt'
+Error: failed to run script bobzhang/zip/tar embedded_test1_simple_embedded_test.mbt (prebuild): /moon/bin/moon tool exec --shell 'node tar/tar_embed.js --input ./tar/test1_simple.tar --name test1_simple_tar --output ./tar/embedded_test1_simple_embedded_test.mbt'
+Error: failed to run script bobzhang/zip/tar embedded_test2_multiple_embedded_test.mbt (prebuild): /moon/bin/moon tool exec --shell 'node tar/tar_embed.js --input ./tar/test2_multiple.tar --name test2_multiple_tar --output ./tar/embedded_test2_multiple_embedded_test.mbt'
+/bin/sh: 1: node: not found
+/bin/sh: 1: node: not found
+/bin/sh: 1: node: not found
+/bin/sh: 1: node: not found

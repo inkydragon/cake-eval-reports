@@ -1,0 +1,8 @@
+[stdout]
+
+[stderr]
+Warning: Legacy stdin JSON for prebuild script `build.mbtx` in module `moonbit-community/proton` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': moonbit-community/proton ([native]), moonbit-community/proton/command ([native]), moonbit-community/proton/core ([native]), moonbit-community/proton/extension ([native]), moonbit-community/proton/internal/bridge_admission_test ([native]), moonbit-community/proton/internal/cef_process ([native]), moonbit-community/proton/internal/locale ([native]), moonbit-community/proton/internal/logging ([native]), moonbit-community/proton/internal/native ([native]), moonbit-community/proton/internal/native/cef_loader ([native]), moonbit-community/proton/internal/native/ffi ([native]), moonbit-community/proton/internal/native/ffi/tests/browser_lifecycle ([native]), moonbit-community/proton/internal/native/ffi/tests/browser_session ([native]), moonbit-community/proton/internal/native/ffi/tests/profile_storage ([native]), moonbit-community/proton/internal/native/ffi/tests/system_preferences ([native]), moonbit-community/proton/internal/native/ffi/tests/window_geometry ([native]), moonbit-community/proton/internal/native/ffi_mac ([native]), moonbit-community/proton/internal/native/ffi_mac/tests/button_position ([native]), moonbit-community/proton/internal/native/ffi_mac/tests/runtime_alert ([native]), moonbit-community/proton/ipc ([native]), moonbit-community/proton/manifest ([native]), moonbit-community/proton/types ([native]), moonbit-community/proton/updater ([native])

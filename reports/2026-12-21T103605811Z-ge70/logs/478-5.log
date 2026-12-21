@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Package 'thy1016/anthropos-gateway' does not support target backend 'wasm-gc'. Supported backends: [native, wasm]

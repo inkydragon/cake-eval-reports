@@ -1,0 +1,39 @@
+[stdout]
+error /work/m0/sdk/providers/deepseek.mbt:215:20-215:37 Value post_stream not found in package `http`.
+error /work/m0/sdk/providers/deepseek.mbt:221:19-221:24 Type String has no method write.
+warning /work/m0/sdk/providers/deepseek.mbt:224:22-224:44 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/sdk/providers/deepseek.mbt:224:34-224:42 Type String has no method read_all.
+error /work/m0/sdk/providers/deepseek.mbt:231:7-231:32 Type Unit does not implement trait @moonbitlang/core/async/io.BinaryReader: no `impl` is defined
+error /work/m0/sdk/tools/bash_tool/bash.mbt:7:45-7:60 The value identifier local_bash_exec is unbound.
+warning /work/m6/time/duration.mbt:336:36-336:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m6/time/duration.mbt:336:43-336:48 Warning (deprecated): Use Compare::le instead
+warning /work/m6/time/duration.mbt:336:50-336:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m6/time/duration.mbt:336:66-336:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m6/time/period.mbt:260:34-260:39 Warning (deprecated): Use Compare::lt instead
+warning /work/m6/time/period.mbt:260:41-260:46 Warning (deprecated): Use Compare::le instead
+warning /work/m6/time/period.mbt:260:48-260:53 Warning (deprecated): Use Compare::ge instead
+warning /work/m6/time/period.mbt:260:64-260:69 Warning (deprecated): Use Compare::gt instead
+warning /work/m6/time/plain_date.mbt:624:37-624:42 Warning (deprecated): Use Compare::lt instead
+warning /work/m6/time/plain_date.mbt:624:44-624:49 Warning (deprecated): Use Compare::le instead
+warning /work/m6/time/plain_date.mbt:624:51-624:56 Warning (deprecated): Use Compare::ge instead
+warning /work/m6/time/plain_date.mbt:624:67-624:72 Warning (deprecated): Use Compare::gt instead
+warning /work/m6/time/plain_date_time.mbt:448:41-448:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m6/time/plain_date_time.mbt:448:48-448:53 Warning (deprecated): Use Compare::le instead
+warning /work/m6/time/plain_date_time.mbt:448:55-448:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m6/time/plain_date_time.mbt:448:71-448:76 Warning (deprecated): Use Compare::gt instead
+warning /work/m6/time/plain_time.mbt:456:37-456:42 Warning (deprecated): Use Compare::lt instead
+warning /work/m6/time/plain_time.mbt:456:44-456:49 Warning (deprecated): Use Compare::le instead
+warning /work/m6/time/plain_time.mbt:456:51-456:56 Warning (deprecated): Use Compare::ge instead
+warning /work/m6/time/plain_time.mbt:456:67-456:72 Warning (deprecated): Use Compare::gt instead
+warning /work/m6/time/zone_offset.mbt:188:38-188:43 Warning (deprecated): Use Compare::lt instead
+warning /work/m6/time/zone_offset.mbt:188:45-188:50 Warning (deprecated): Use Compare::le instead
+warning /work/m6/time/zone_offset.mbt:188:52-188:57 Warning (deprecated): Use Compare::ge instead
+warning /work/m6/time/zone_offset.mbt:188:68-188:73 Warning (deprecated): Use Compare::gt instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+Failed with 25 warnings, 5 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project

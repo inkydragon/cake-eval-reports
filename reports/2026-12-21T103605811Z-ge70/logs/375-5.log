@@ -1,0 +1,23 @@
+[stdout]
+warning /work/m0/moon.pkg:22:3-22:7 Package manifest `/work/m0/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m9/native/moon.pkg:6:3-6:7 Package manifest `/work/m9/native/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m10/web/moon.pkg:9:3-9:7 Package manifest `/work/m10/web/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m10/wechat/moon.pkg:9:3-9:7 Package manifest `/work/m10/wechat/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m8/backend/android/moon.pkg:26:3-26:7 Package manifest `/work/m8/backend/android/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m8/backend/linux/moon.pkg:39:3-39:7 Package manifest `/work/m8/backend/linux/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+
+[stderr]
+Warning: Legacy stdin JSON for prebuild script `build.mbtx` in module `wzzc-dev/moui_skia_renderer` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Warning: Legacy stdin JSON for prebuild script `build.js` in module `wzzc-dev/window` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Warning: Legacy stdin JSON for prebuild script `build.mbtx` in module `wzzc-dev/moui` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Warning: Legacy stdin JSON for prebuild script `build.mbtx` in module `wzzc-dev/moui_skia` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: Duplicate import of package `moonbitlang/x/fs` in `test-import`.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Package 'wzzc-dev/moui_skia_renderer' does not support target backend 'wasm-gc'. Supported backends: [native]

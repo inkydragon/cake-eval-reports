@@ -1,0 +1,9 @@
+[stdout]
+warning /work/m2/moon.pkg:9:3-9:7 Package manifest `/work/m2/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m1/atomics/moon.pkg:12:3-12:10 `is-main: false` is deprecated; remove it.
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Package 'mizchi/js_deno' does not support target backend 'wasm-gc'. Supported backends: [js]

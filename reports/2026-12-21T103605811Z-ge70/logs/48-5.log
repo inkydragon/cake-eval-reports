@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': moonbit-community/rabbita ([js, native, wasm]), moonbit-community/rabbita/clipboard ([js, native, wasm]), moonbit-community/rabbita/cmd ([js, native, wasm]), moonbit-community/rabbita/common ([js, native, wasm]), moonbit-community/rabbita/dialog ([js, native, wasm]), moonbit-community/rabbita/dom ([js, native, wasm]), moonbit-community/rabbita/html ([js, native, wasm]), moonbit-community/rabbita/html/canvas ([js, native, wasm]), moonbit-community/rabbita/http ([js, native, wasm]), moonbit-community/rabbita/internal/any ([js, native, wasm]), moonbit-community/rabbita/internal/duplix ([js, native, wasm]), moonbit-community/rabbita/internal/key ([js, native, wasm]), moonbit-community/rabbita/internal/runtime ([js, native, wasm]), moonbit-community/rabbita/internal/slotmap ([js, native, wasm]), moonbit-community/rabbita/internal/vdom ([js, native, wasm]), moonbit-community/rabbita/js ([js, native, wasm]), moonbit-community/rabbita/nav ([js, native, wasm]), moonbit-community/rabbita/server ([native, wasm]), moonbit-community/rabbita/sub ([js, native, wasm]), moonbit-community/rabbita/svg ([js, native, wasm]), moonbit-community/rabbita/url ([js, native, wasm]), moonbit-community/rabbita/variant ([js, native, wasm]), moonbit-community/rabbita/websocket ([js, native, wasm])

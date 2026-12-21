@@ -1,0 +1,9 @@
+[stdout]
+warning /work/m4/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m4/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': openlepus/moonsh ([llvm, native, wasm]), openlepus/moonsh/console ([llvm, native, wasm]), openlepus/moonsh/jsonl ([llvm, native, wasm])

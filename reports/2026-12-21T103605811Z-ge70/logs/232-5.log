@@ -1,0 +1,11 @@
+[stdout]
+warning /work/m2/moon.pkg:9:3-9:7 Package manifest `/work/m2/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m1/atomics/moon.pkg:12:3-12:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/indexeddb/moon.pkg:16:3-16:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/canvas/moon.pkg:12:3-12:10 `is-main: false` is deprecated; remove it.
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': mizchi/js_browser/canvas ([js]), mizchi/js_browser/dom ([js]), mizchi/js_browser/history ([js]), mizchi/js_browser/indexeddb ([js]), mizchi/js_browser/location ([js]), mizchi/js_browser/navigation ([js]), mizchi/js_browser/navigator ([js]), mizchi/js_browser/observer ([js]), mizchi/js_browser/serviceworker ([js]), mizchi/js_browser/storage ([js]), mizchi/js_browser/test_utils ([js])

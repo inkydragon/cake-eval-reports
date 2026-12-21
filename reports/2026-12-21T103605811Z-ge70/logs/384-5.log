@@ -1,0 +1,53 @@
+[stdout]
+error /work/m0/src/transport/transport.mbt:21:15-21:35 The type StdioClientTransport is undefined.
+error /work/m0/src/transport/transport.mbt:23:14-23:33 The type HttpClientTransport is undefined.
+warning /work/m1/lib/base64.mbt:59:27-59:36 Warning (deprecated): Use capacity= instead
+warning /work/m1/lib/crypto.mbt:102:27-102:36 Warning (deprecated): Use capacity= instead
+warning /work/m1/lib/ecdsa.mbt:83:3-83:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ecdsa.mbt:87:3-87:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ecdsa.mbt:91:3-91:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ecdsa.mbt:96:3-96:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ecdsa.mbt:100:3-100:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ecdsa.mbt:108:3-108:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ecdsa.mbt:112:3-112:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ecdsa.mbt:118:3-118:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ecdsa.mbt:122:3-122:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ed25519.mbt:10:29-10:56 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ed25519.mbt:16:29-16:56 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ed448.mbt:14:32-14:59 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ed448.mbt:23:32-23:59 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ed448.mbt:29:33-29:60 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/ed448.mbt:35:33-35:60 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/hotp.mbt:29:27-29:36 Warning (deprecated): Use capacity= instead
+warning /work/m1/lib/hpke.mbt:280:3-280:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/hpke.mbt:284:3-284:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/hpke.mbt:288:3-288:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/hpke.mbt:293:3-293:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/hpke.mbt:297:3-297:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/hpke.mbt:321:3-321:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/hpke.mbt:325:3-325:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/hpke.mbt:329:3-329:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/hpke.mbt:334:3-334:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/hpke.mbt:338:3-338:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/sm2.mbt:10:3-10:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/sm2.mbt:11:3-11:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/sm2.mbt:12:3-12:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/sm2.mbt:14:3-14:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/lib/sm2.mbt:15:3-15:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m8/internal/ast/compile.mbt:30:10-30:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/internal/parse/parse.mbt:86:10-86:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/internal/parse/parse.mbt:96:10-96:17 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/internal/parse/parse.mbt:117:10-117:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/internal/parse/parse.mbt:128:10-128:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/internal/parse/parse.mbt:368:38-368:41 Warning (deprecated): Use `insert` instead
+warning /work/m8/internal/parse/parse.mbt:411:34-411:37 Warning (deprecated): Use `insert` instead
+warning /work/m8/internal/vm/impl.mbt:51:10-51:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/top.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/top.mbt:76:10-76:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Failed with 43 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project

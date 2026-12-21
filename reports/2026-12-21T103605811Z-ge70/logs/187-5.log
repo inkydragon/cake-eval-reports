@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': moonbit-community/rui ([js, native, wasm]), moonbit-community/rui/internal/checkbox_view ([js, native, wasm]), moonbit-community/rui/markdown ([js, native, wasm])

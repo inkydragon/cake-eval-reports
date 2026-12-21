@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': cli/core/archivefs ([wasm]), cli/core/args ([wasm]), cli/core/basenc ([wasm]), cli/core/blocksize ([wasm]), cli/core/bytere ([wasm]), cli/core/bytesearch ([wasm]), cli/core/checksum ([wasm]), cli/core/checksum/cli ([wasm]), cli/core/cli ([wasm]), cli/core/compare ([wasm]), cli/core/dir ([native, wasm]), cli/core/dump ([wasm]), cli/core/epoch ([wasm]), cli/core/filemode ([wasm]), cli/core/filevercmp ([wasm]), cli/core/fsops ([wasm]), cli/core/fswalk ([wasm]), cli/core/gzipops ([native, wasm]), cli/core/gzipops/cli ([wasm]), cli/core/mountinfo ([wasm]), cli/core/netops ([wasm]), cli/core/numfmt ([wasm]), cli/core/pathresolve ([wasm]), cli/core/platform ([native, wasm]), cli/core/process ([wasm]), cli/core/procfs ([wasm]), cli/core/quoting ([wasm]), cli/core/shell ([wasm]), cli/core/stream ([wasm]), cli/core/tempio ([wasm]), cli/core/terminal ([wasm]), cli/core/textwidth ([wasm]), cli/core/time_zone ([wasm]), cli/core/zip_glob ([wasm])

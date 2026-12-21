@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Package 'mldong/moon-file-storage-recorder-file/file' does not support target backend 'wasm-gc'. Supported backends: [native, wasm]

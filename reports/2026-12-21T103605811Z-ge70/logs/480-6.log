@@ -1,0 +1,26 @@
+[stdout]
+error /work/m0/app/concurrency_test.mbt:29:5-29:21 Function with error can only be used inside a function with error types in its signature. Please fix the return type of this function.
+error /work/m0/app/concurrency_test.mbt:511:3-511:19 The error type is mismatched:
+    wanted: @mldong/moon-token-store/port.TokenError
+    has   : Error.
+error /work/m0/app/grant_lifecycle_test.mbt:49:5-49:21 Function with error can only be used inside a function with error types in its signature. Please fix the return type of this function.
+error /work/m0/app/grants_test.mbt:373:3-373:19 The error type is mismatched:
+    wanted: @mldong/moon-token-store/port.TokenError
+    has   : Error.
+error /work/m0/app/grants_test.mbt:386:3-386:19 The error type is mismatched:
+    wanted: @mldong/moon-token-store/port.TokenError
+    has   : Error.
+error /work/m0/app/grants_test.mbt:399:3-399:19 The error type is mismatched:
+    wanted: @mldong/moon-token-store/port.TokenError
+    has   : Error.
+warning /work/m2/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]

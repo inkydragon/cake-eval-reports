@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': justjavac/fus ([native]), justjavac/fus/api ([native]), justjavac/fus/build ([native]), justjavac/fus/check ([native]), justjavac/fus/cli ([native]), justjavac/fus/config ([native]), justjavac/fus/content ([native]), justjavac/fus/core ([native]), justjavac/fus/engine ([native]), justjavac/fus/formats ([native]), justjavac/fus/highlight ([native]), justjavac/fus/i18n ([native]), justjavac/fus/markdown ([native]), justjavac/fus/serve ([native]), justjavac/fus/tests ([native]), justjavac/fus/theme ([native])

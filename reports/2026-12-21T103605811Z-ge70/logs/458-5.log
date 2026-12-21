@@ -1,0 +1,16 @@
+[stdout]
+warning /work/m2/cmd/wasm/moon.pkg:16:3-16:7 Package manifest `/work/m2/cmd/wasm/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+
+[stderr]
+Warning: Unknown configuration key `name` in `/work/m7/moon.pkg`.
+Warning: `link.wasm.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: Unknown configuration key `description` in `/work/m2/text_metrics/moon.pkg`.
+Warning: Unknown configuration key `keywords` in `/work/m2/text_metrics/moon.pkg`.
+Warning: Unknown configuration key `license` in `/work/m2/text_metrics/moon.pkg`.
+Warning: Unknown configuration key `name` in `/work/m2/text_metrics/moon.pkg`.
+Warning: Unknown configuration key `readme` in `/work/m2/text_metrics/moon.pkg`.
+Warning: Unknown configuration key `repository` in `/work/m2/text_metrics/moon.pkg`.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': moonbitlang/openseek_connectors ([native]), moonbitlang/openseek_connectors/types ([js, native, wasm])

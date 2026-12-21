@@ -1,0 +1,8 @@
+[stdout]
+warning /work/m1/moon.pkg:9:3-9:7 Package manifest `/work/m1/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Package 'mizchi/js_convert' does not support target backend 'wasm-gc'. Supported backends: [js]

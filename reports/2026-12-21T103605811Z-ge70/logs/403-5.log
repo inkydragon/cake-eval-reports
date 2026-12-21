@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': mldong/moon-oss/auth ([js, native, wasm]), mldong/moon-oss/config ([js, native, wasm]), mldong/moon-oss/error ([js, native, wasm]), mldong/moon-oss/examples/hello ([native, wasm]), mldong/moon-oss/image ([native, wasm]), mldong/moon-oss/oss ([native, wasm])

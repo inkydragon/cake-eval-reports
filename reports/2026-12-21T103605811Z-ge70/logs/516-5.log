@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': moonbit-community/proton_cli ([native, wasm]), moonbit-community/proton_cli/build_cmd ([native, wasm]), moonbit-community/proton_cli/cef ([native, wasm]), moonbit-community/proton_cli/dev ([native, wasm]), moonbit-community/proton_cli/doctor ([native, wasm]), moonbit-community/proton_cli/fsutil ([native, wasm]), moonbit-community/proton_cli/new ([native, wasm]), moonbit-community/proton_cli/output ([native, wasm]), moonbit-community/proton_cli/package ([native, wasm]), moonbit-community/proton_cli/project ([native, wasm])

@@ -1,0 +1,8 @@
+[stdout]
+warning /work/m0/interpreter.mbt:183:10-183:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lexer.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/record_reference_test.mbt:2508:7-2508:8 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/record_reference_test.mbt:2515:7-2515:8 Lexing error: U+2029 PARAGRAPH SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.

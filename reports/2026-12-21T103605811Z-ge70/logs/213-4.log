@@ -1,0 +1,6 @@
+[stdout]
+{"version":1,"status":"failure","error":"`moon.mod.json` at '/work/m1' is no longer supported. Run `moon fmt` to migrate to `moon.mod`.","root":null,"modules":[],"edges":[],"logs":[]}
+
+[stderr]
+
+{"version":1,"status":"failure","error":"`moon.mod.json` at '/work/m1' is no longer supported. Run `moon fmt` to migrate to `moon.mod`.","root":null,"modules":[],"edges":[],"logs":[]}

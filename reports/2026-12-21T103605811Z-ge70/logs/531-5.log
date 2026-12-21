@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': moonbitlang/office ([native, wasm]), moonbitlang/office/internal/input_contract ([js, native, wasm]), moonbitlang/office/internal/pdf_commands ([native, wasm])

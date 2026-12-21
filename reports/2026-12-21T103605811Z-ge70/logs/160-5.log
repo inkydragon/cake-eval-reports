@@ -1,0 +1,9 @@
+[stdout]
+warning /work/m2/moon.pkg:9:3-9:7 Package manifest `/work/m2/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m1/atomics/moon.pkg:12:3-12:10 `is-main: false` is deprecated; remove it.
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': mizchi/js_web/blob ([js]), mizchi/js_web/console ([js]), mizchi/js_web/crypto ([js]), mizchi/js_web/encoding ([js]), mizchi/js_web/event ([js]), mizchi/js_web/file ([js]), mizchi/js_web/http ([js]), mizchi/js_web/message ([js]), mizchi/js_web/nn ([js]), mizchi/js_web/performance ([js]), mizchi/js_web/streams ([js]), mizchi/js_web/trusted_types ([js]), mizchi/js_web/url ([js]), mizchi/js_web/webassembly ([js]), mizchi/js_web/webgpu ([js]), mizchi/js_web/websocket ([js]), mizchi/js_web/worker ([js])

@@ -1,0 +1,8 @@
+[stdout]
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': moonbit-community/pty ([native, wasm]), moonbit-community/pty/internal/handle ([native]), moonbit-community/pty/internal/sidecar ([native, wasm])

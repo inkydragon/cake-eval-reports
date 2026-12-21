@@ -1,0 +1,100 @@
+[stdout]
+warning :0:0-0:0 Warning (unresolved_type_variable): The type of this expression is Iter[_/0], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/src/core/component.mbt:559:23-559:46 The value identifier profile_runtime_exports is unbound.
+warning /work/m0/src/core/component.mbt:583:43-583:53 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/src/core/component.mbt:583:43-583:58 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:585:15-585:30 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:591:36-591:55 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:594:43-594:58 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:596:39-596:54 This expression has type _/0, which is a unknown type and not a struct.
+warning /work/m0/src/core/component.mbt:604:43-604:53 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/src/core/component.mbt:604:43-604:58 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:606:15-606:30 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:613:28-613:43 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:617:22-617:38 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:618:25-618:44 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:619:27-619:48 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:621:17-621:36 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:631:61-631:76 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:646:28-646:43 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:650:22-650:38 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:651:25-651:44 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:652:27-652:48 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:657:37-657:52 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:661:57-661:72 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:676:24-676:39 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:680:18-680:34 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:681:21-681:40 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:682:23-682:44 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:687:33-687:48 This expression has type _/0, which is a unknown type and not a struct.
+warning /work/m0/src/core/component.mbt:692:40-692:50 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/src/core/component.mbt:692:40-692:62 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:696:20-696:42 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:704:31-704:48 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:705:29-705:46 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:708:14-708:31 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/core/component.mbt:711:29-711:51 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/deps/deps.mbt:257:3-257:27 The value identifier js_set_process_exit_code is unbound.
+error /work/m0/src/deps/deps.mbt:258:3-258:24 The value identifier js_force_process_exit is unbound.
+error /work/m0/src/deps/deps.mbt:294:19-294:44 The value identifier js_sanitize_dep_sync_name is unbound.
+error /work/m0/src/deps/deps.mbt:323:13-323:36 The value identifier js_sync_wkg_package_cli is unbound.
+error /work/m0/src/deps/deps.mbt:334:13-334:44 The value identifier js_sync_wkg_package_to_file_cli is unbound.
+warning /work/m0/src/deps/deps.mbt:534:1-534:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/deps/deps.mbt:543:16-543:19 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/deps/deps.mbt:544:5-544:26 The type/trait @oci_client.OciClient is not found.
+warning /work/m0/src/deps/deps.mbt:562:16-562:19 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/deps/deps.mbt:586:19-586:22 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/deps/deps.mbt:622:20-622:45 The value identifier js_verify_wkg_package_cli is unbound.
+warning /work/m0/src/deps/deps.mbt:661:25-661:28 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/deps/deps.mbt:661:29-661:65 Value fetch_registry_config not found in package `oci_discovery`.
+warning /work/m2/src/auth/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'mizchi/oci_wasm/types'
+warning /work/m2/src/auth/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'mizchi/oci_wasm/ffi'
+warning /work/m2/src/discovery/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'mizchi/oci_wasm/types'
+warning /work/m2/src/discovery/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'mizchi/oci_wasm/ffi'
+warning /work/m2/src/ffi/response.mbt:2:12-2:20 Warning (struct_never_constructed): The struct Response is never constructed
+warning /work/m2/src/oci/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'mizchi/oci_wasm/types'
+warning /work/m2/src/oci/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'mizchi/oci_wasm/ffi'
+warning /work/m2/src/oci/moon.pkg:4:3-4:25 Warning (unused_package): Unused package 'mizchi/oci_wasm/auth'
+warning /work/m2/src/oci/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m2/src/types/types.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/types/types.mbt:13:19-13:23 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/src/types/types.mbt:14:21-14:25 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/src/types/types.mbt:30:10-30:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/types/types.mbt:37:27-37:31 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/src/types/types.mbt:38:21-38:25 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/src/types/types.mbt:54:10-54:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/types/types.mbt:60:10-60:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/types/types.mbt:67:10-67:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/types/types.mbt:75:10-75:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/types/types.mbt:83:10-83:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/types/types.mbt:92:10-92:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/types/types.mbt:100:10-100:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/types/types.mbt:108:10-108:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/types/validate.mbt:69:20-69:24 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/src/types/validate.mbt:70:19-70:23 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/src/types/validate.mbt:145:26-145:30 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/src/types/validate.mbt:150:27-150:31 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/src/types/validate.mbt:153:23-153:27 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/src/types/validate.mbt:169:29-169:33 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/src/types/validate.mbt:172:41-172:45 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/src/http/http.mbt:378:41-378:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m4/src/http/http.mbt:378:48-378:53 Warning (deprecated): Use Compare::le instead
+warning /work/m4/src/http/http.mbt:378:55-378:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m4/src/http/http.mbt:378:71-378:76 Warning (deprecated): Use Compare::gt instead
+warning /work/m4/src/socket/socket.mbt:155:32-155:37 Warning (deprecated): Use Compare::lt instead
+warning /work/m4/src/socket/socket.mbt:155:39-155:44 Warning (deprecated): Use Compare::le instead
+warning /work/m4/src/socket/socket.mbt:155:46-155:51 Warning (deprecated): Use Compare::ge instead
+warning /work/m4/src/socket/socket.mbt:155:62-155:67 Warning (deprecated): Use Compare::gt instead
+warning /work/m5/src/http/deprecated_alltarget.mbt:29:3-29:8 Warning (deprecated): Use Compare::lt instead
+warning /work/m5/src/http/deprecated_alltarget.mbt:30:3-30:8 Warning (deprecated): Use Compare::le instead
+warning /work/m5/src/http/deprecated_alltarget.mbt:31:3-31:8 Warning (deprecated): Use Compare::ge instead
+warning /work/m5/src/http/deprecated_alltarget.mbt:33:3-33:8 Warning (deprecated): Use Compare::gt instead
+warning /work/m5/src/js_async/unimplemented.mbt:38:1-38:60 Warning (invalid_attribute): `#internal` is unsupported on individual `impl` methods. Add a dedicated `impl Trait for Type` declaration to mark the whole `impl` relation as `#internal`.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Failed with 52 warnings, 39 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project

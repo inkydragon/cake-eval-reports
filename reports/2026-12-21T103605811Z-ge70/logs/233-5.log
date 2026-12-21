@@ -1,0 +1,10 @@
+[stdout]
+warning /work/m2/moon.pkg:9:3-9:7 Package manifest `/work/m2/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m1/atomics/moon.pkg:12:3-12:10 `is-main: false` is deprecated; remove it.
+
+[stderr]
+Warning: Package `mizchi/js_node/v8` in module `mizchi/js_node` has the same import path as a major-version module. Consider renaming package `v8` to avoid ambiguity.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': mizchi/js_node ([js]), mizchi/js_node/assert ([js]), mizchi/js_node/assert_strict ([js]), mizchi/js_node/async_hooks ([js]), mizchi/js_node/buffer ([js]), mizchi/js_node/child_process ([js]), mizchi/js_node/dns ([js]), mizchi/js_node/events ([js]), mizchi/js_node/fs ([js]), mizchi/js_node/fs_promises ([js]), mizchi/js_node/http ([js]), mizchi/js_node/http2 ([js]), mizchi/js_node/https ([js]), mizchi/js_node/inspector ([js]), mizchi/js_node/module ([js]), mizchi/js_node/net ([js]), mizchi/js_node/os ([js]), mizchi/js_node/path ([js]), mizchi/js_node/process ([js]), mizchi/js_node/readline ([js]), mizchi/js_node/readline_promises ([js]), mizchi/js_node/sqlite ([js]), mizchi/js_node/stream ([js]), mizchi/js_node/stream_promises ([js]), mizchi/js_node/test ([js]), mizchi/js_node/tls ([js]), mizchi/js_node/tty ([js]), mizchi/js_node/url ([js]), mizchi/js_node/util ([js]), mizchi/js_node/v8 ([js]), mizchi/js_node/vm ([js]), mizchi/js_node/wasi ([js]), mizchi/js_node/worker_threads ([js]), mizchi/js_node/zlib ([js])

@@ -1,0 +1,8 @@
+[stdout]
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Package 'moonbitlang/jsonl' does not support target backend 'wasm-gc'. Supported backends: [native, wasm]

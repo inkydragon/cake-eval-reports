@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': moonbit-community/proton_cefsetup ([native, wasm]), moonbit-community/proton_cefsetup/store ([native, wasm])

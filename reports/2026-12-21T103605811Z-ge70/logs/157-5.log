@@ -1,0 +1,9 @@
+[stdout]
+warning /work/m1/moon.pkg:9:3-9:7 Package manifest `/work/m1/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/atomics/moon.pkg:12:3-12:10 `is-main: false` is deprecated; remove it.
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': mizchi/js_builtin/array ([js]), mizchi/js_builtin/arraybuffer ([js]), mizchi/js_builtin/atomics ([js]), mizchi/js_builtin/bigint ([js]), mizchi/js_builtin/collection ([js]), mizchi/js_builtin/date ([js]), mizchi/js_builtin/disposable ([js]), mizchi/js_builtin/error ([js]), mizchi/js_builtin/function ([js]), mizchi/js_builtin/global ([js]), mizchi/js_builtin/iterator ([js]), mizchi/js_builtin/json ([js]), mizchi/js_builtin/math ([js]), mizchi/js_builtin/object ([js]), mizchi/js_builtin/proxy ([js]), mizchi/js_builtin/reflect ([js]), mizchi/js_builtin/regexp ([js]), mizchi/js_builtin/string ([js]), mizchi/js_builtin/symbol ([js]), mizchi/js_builtin/weak ([js])

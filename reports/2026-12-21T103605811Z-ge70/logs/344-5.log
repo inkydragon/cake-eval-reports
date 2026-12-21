@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': moonbit-community/warren ([native, wasm]), moonbit-community/warren/devhub ([native, wasm]), moonbit-community/warren/log ([native, wasm]), moonbit-community/warren/path ([native, wasm]), moonbit-community/warren/vfs ([native, wasm])

@@ -1,0 +1,8 @@
+[stdout]
+
+[stderr]
+Warning: Unknown configuration key `bin_name` in `/work/m0/moon.pkg`.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': moonbit-community/skills ([native, wasm]), moonbit-community/skills/skills ([native, wasm])

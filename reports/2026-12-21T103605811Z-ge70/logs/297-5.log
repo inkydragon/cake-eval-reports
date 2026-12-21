@@ -1,0 +1,7 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    Selected package(s) do not support target backend 'wasm-gc': Milky2018/wasmoon_jit ([native]), Milky2018/wasmoon_jit/artifact ([native]), Milky2018/wasmoon_jit/artifact/installer ([native]), Milky2018/wasmoon_jit/artifact/loader ([native]), Milky2018/wasmoon_jit/artifact/test_support ([native]), Milky2018/wasmoon_jit/native ([native]), Milky2018/wasmoon_jit/native/bridge ([native]), Milky2018/wasmoon_jit/native/callable ([native]), Milky2018/wasmoon_jit/native/dwarf ([native]), Milky2018/wasmoon_jit/native/exec_memory ([native]), Milky2018/wasmoon_jit/native/execution ([native]), Milky2018/wasmoon_jit/native/ffi ([native]), Milky2018/wasmoon_jit/native/global_cell ([native]), Milky2018/wasmoon_jit/native/layout ([native]), Milky2018/wasmoon_jit/native/platform ([native]), Milky2018/wasmoon_jit/native_test_support ([native]), Milky2018/wasmoon_jit/perf ([native]), Milky2018/wasmoon_jit/wasm_milkir ([native]), Milky2018/wasmoon_jit/wasm_milkir/effects ([native]), Milky2018/wasmoon_jit/wasm_milkir/frontend ([native]), Milky2018/wasmoon_jit/wasm_milkir/frontend/embedding ([native]), Milky2018/wasmoon_jit/wasm_milkir/frontend/translator ([native]), Milky2018/wasmoon_jit/wasm_milkir/native ([native]), Milky2018/wasmoon_jit/wasm_milkir/optimize ([native])

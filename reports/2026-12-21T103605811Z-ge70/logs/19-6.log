@@ -1,0 +1,18 @@
+[stdout]
+warning /work/m1/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m1/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/tables.mbt:11:38-11:40 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tables.mbt:19435:1-19435:2 Warning (text_segment_excceed): Text segment is about to exceed the line limit. Consider mark `///|` above the the top-level structures to splitting it into multiple segments.
+error /work/m0/unicodewidth_test.mbt:525:7-525:9 Parse error, unexpected token string, you may expect regex.
+error /work/m0/unicodewidth_test.mbt:526:8-526:11 Parse error, unexpected token string, you may expect regex.
+error /work/m0/unicodewidth_test.mbt:526:13-526:14 Parse error, unexpected token `_`, you may expect regex match binding.
+error /work/m0/unicodewidth_test.mbt:526:13-526:14 Unknown regex match binding ''. Only `before` and `after` are supported.
+error /work/m0/unicodewidth_test.mbt:527:9-527:13 Parse error, unexpected token string, you may expect regex.
+error /work/m0/unicodewidth_test.mbt:527:22-527:33 Parse error, unexpected token string, you may expect `)`.
+warning /work/m0/unicodewidth_test.mbt:535:37-535:41 Warning (deprecated): Use radix= instead
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/internal/ffi/byte_array_wasm.mbt:58:13-58:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/dir_wasm.mbt:34:13-34:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/string_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+
+[stderr]
