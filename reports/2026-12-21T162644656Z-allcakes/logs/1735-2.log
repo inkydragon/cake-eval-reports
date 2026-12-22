@@ -1,0 +1,40 @@
+[stdout]
+warning /work/m0/web/core/moon.pkg:12:3-12:7 Package manifest `/work/m0/web/core/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/examples/dicom-json/moon.pkg:8:3-8:7 Package manifest `/work/m0/examples/dicom-json/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+error /work/m0/api/dicom_json/codec_test.mbt:222:51-222:58 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+warning /work/m0/api/quality/quality.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/quality/quality.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/query/query.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/query/query.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/query/query.mbt:126:10-126:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/byteio/writer.mbt:33:15-33:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/conformance/ct_profile.mbt:3:42-3:46 Warning (deprecated): Use radix= instead
+warning /work/m0/src/conformance/profile.mbt:4:42-4:46 Warning (deprecated): Use radix= instead
+warning /work/m0/src/deid/action.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/deid/audit.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/deid/audit.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/deid/audit.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/dictionary/sensitive_tags.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/identity/context.mbt:47:15-47:42 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/src/model/dataset.mbt:4:10-4:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/model/element.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/model/error.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/model/tag.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/model/value.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/model/vr.mbt:37:10-37:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/parser/file_meta.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/policy/policy.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/rulebook/rulebook.mbt:50:10-50:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/validator/issue.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/validator/issue.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/validator/issue.mbt:31:10-31:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/bytes-2-str.mbt:10:20-10:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/bytes-2-str.mbt:40:20-40:29 Warning (deprecated): Use capacity= instead
+warning /work/m2/sha256.mbt:82:23-82:32 Warning (deprecated): Use capacity= instead
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] 001-Elsa/medseal/api/dicom_json@BlackboxTest@BuildCore:0
+

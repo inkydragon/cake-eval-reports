@@ -1,0 +1,51 @@
+[stdout]
+warning /work/m0/calendar.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/solar_track/main.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/illumination.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/solar_config.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sun_times.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sun_times.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sun_times.mbt:26:10-26:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/tools/oracle/main.mbt:4:28-4:35 Type Double has no method to_json.
+error /work/m0/tools/oracle/main.mbt:5:30-5:37 Type Double? has no method to_json.
+error /work/m0/tools/oracle/main.mbt:53:22-53:29 Type Double has no method to_json.
+error /work/m0/tools/oracle/main.mbt:54:23-54:30 Type Double has no method to_json.
+error /work/m0/tools/oracle/main.mbt:55:22-55:29 Type Double has no method to_json.
+error /work/m0/tools/oracle/main.mbt:56:23-56:30 Type Double has no method to_json.
+error /work/m0/tools/oracle/main.mbt:57:23-57:30 Type Double has no method to_json.
+error /work/m0/tools/oracle/main.mbt:58:32-58:39 Type Double has no method to_json.
+error /work/m0/tools/oracle/main.mbt:59:23-59:30 Type Double has no method to_json.
+error /work/m0/tools/oracle/main.mbt:60:20-60:27 Type Double has no method to_json.
+error /work/m0/tools/oracle/main.mbt:61:20-61:27 Type Double has no method to_json.
+error /work/m0/tools/oracle/main.mbt:62:21-62:28 Type Bool has no method to_json.
+error /work/m0/tools/oracle/main.mbt:63:35-63:42 Type Double has no method to_json.
+error /work/m0/tools/oracle/main.mbt:64:30-64:37 Type Double has no method to_json.
+error /work/m0/tools/oracle/main.mbt:65:33-65:40 Type Int has no method to_json.
+error /work/m0/tools/oracle/main.mbt:73:43-73:50 Type Int has no method to_json.
+error /work/m0/tools/oracle/main.mbt:82:24-82:31 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+warning /work/m0/tools/oracle/moon.pkg:3:3-3:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+error /work/m0/tools/truth/main.mbt:4:28-4:35 Type Double has no method to_json.
+error /work/m0/tools/truth/main.mbt:5:30-5:37 Type Double? has no method to_json.
+error /work/m0/tools/truth/main.mbt:20:18-20:25 Type Double has no method to_json.
+error /work/m0/tools/truth/main.mbt:21:19-21:26 Type Double has no method to_json.
+error /work/m0/tools/truth/main.mbt:22:18-22:25 Type Double has no method to_json.
+error /work/m0/tools/truth/main.mbt:23:19-23:26 Type Double has no method to_json.
+error /work/m0/tools/truth/main.mbt:24:19-24:26 Type Double has no method to_json.
+error /work/m0/tools/truth/main.mbt:25:19-25:26 Type Double has no method to_json.
+error /work/m0/tools/truth/main.mbt:26:31-26:38 Type Double has no method to_json.
+error /work/m0/tools/truth/main.mbt:34:17-34:24 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+warning /work/m0/tools/truth/moon.pkg:3:3-3:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/types.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:39:10-39:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:70:10-70:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] Zh666-lab/moonsuncalc/tools/oracle@Source@BuildCore:0
+[build failed] Zh666-lab/moonsuncalc/tools/truth@Source@BuildCore:0
+Failed with 13 warnings, 27 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

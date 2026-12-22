@@ -1,0 +1,33 @@
+[stdout]
+warning /work/m0/input.mbt:4:10-4:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/input.mbt:4:10-4:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/input.mbt:64:37-64:39 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/input.mbt:78:18-78:20 Warning (deprecated_syntax): This `fn` may raise error but is not annotated with `raise`, this kind of effect inference is deprecated, use arrow function `(..) => ...` instead or add explicit `raise` annotation.
+warning /work/m0/input.mbt:99:4-99:9 Warning (unused_value): Unused function 'truth'
+warning /work/m0/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/moon.pkg:4:3-4:26 Warning (unused_package): Unused package 'moonbitlang/core/math'
+error /work/m0/snapshot.mbt:5:11-5:16 Type @gmlewis/sha256.Digest has no method write.
+  (hint: did you mean `@gmlewis/sha256.HashFunc::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/snapshot.mbt:7:9-7:18 Type @gmlewis/sha256.Digest has no method check_sum.
+  (hint: did you mean `@gmlewis/sha256.HashFunc::check_sum`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/snapshot.mbt:32:8-32:17 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/snapshot.mbt:36:8-36:17 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/snapshot.mbt:110:62-110:71 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/snapshot.mbt:141:46-141:55 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/snapshot.mbt:324:42-324:44 Warning (deprecated_syntax): This `fn` may raise error but is not annotated with `raise`, this kind of effect inference is deprecated, use arrow function `(..) => ...` instead or add explicit `raise` annotation.
+warning /work/m0/value.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/value.mbt:42:4-42:15 Warning (unused_value): Unused function 'parse_value'
+warning /work/m1/bytes-2-str.mbt:10:20-10:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/bytes-2-str.mbt:40:20-40:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/moon.pkg:2:3-2:28 Warning (unused_package): Unused package 'moonbitlang/core/buffer'
+warning /work/m2/moon.pkg:3:3-3:28 Warning (unused_package): Unused package 'moonbitlang/core/buffer'
+warning /work/m2/sha256.mbt:82:23-82:32 Warning (deprecated): Use capacity= instead
+
+[stderr]
+[build failed] yyqdbngt/moon_snapvault@Source@BuildCore:0
+Failed with 19 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

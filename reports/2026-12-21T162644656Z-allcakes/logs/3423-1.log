@@ -1,0 +1,24 @@
+[stdout]
+warning /work/m0/src/ast.mbt:214:31-214:47 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/src/ast.mbt:223:31-223:47 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/src/ast.mbt:224:33-224:49 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/src/ast.mbt:465:27-465:43 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/src/ast.mbt:466:29-466:45 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/src/diag.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/diag.mbt:28:10-28:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/lex.mbt:117:17-117:68 Cannot create values of the read-only type: @moonbitlang/core/lexbuf.StringScanner.
+warning /work/m0/src/lexer.mbt:242:3-242:19 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/src/materialize.mbt:913:31-913:47 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/src/materialize.mbt:914:33-914:49 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/src/token.mbt:40:10-40:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: Unknown configuration key `langs` in `/work/m0/moon.mod`.
+Warning: Unknown configuration key `desc` in `/work/m0/moon.mod`.
+[build failed] heyq02/openui@Source@BuildCore:0
+Failed with 11 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,13 @@
+[stdout]
+warning /work/m0/cmd/main/moon.pkg:6:3-6:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/ast.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/ast.mbt:7:14-7:26 Cannot use `@debug`: package debug is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/debug`.
+
+[stderr]
+Warning: Both moon.mod.json and moon.mod exist at module root '/work/m0', using the new format moon.mod. Please remove the deprecated moon.mod.json.
+Warning: Both moon.pkg.json and moon.pkg exist at package root '/work/m0', using the new format moon.pkg. Please remove the deprecated moon.pkg.json.
+[build failed] caassien/jsonpath@Source@BuildCore:0
+[build failed] caassien/jsonpath@InlineTest@BuildCore:0
+[build failed] caassien/jsonpath@WhiteboxTest@BuildCore:0
+

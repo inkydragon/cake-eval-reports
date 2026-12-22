@@ -1,0 +1,33 @@
+[stdout]
+error /work/m0/internal/compression/checksum/adler32.mbt:18:5-18:11 Type Adler32 has no method update.
+  (hint: did you mean `Hasher::update`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/compression/checksum/adler32.mbt:19:5-19:13 Type Adler32 has no method checksum.
+  (hint: did you mean `Hasher::checksum`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/compression/checksum/crc32.mbt:48:5-48:11 Type CRC32 has no method update.
+  (hint: did you mean `Hasher::update`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/compression/checksum/crc32.mbt:49:5-49:13 Type CRC32 has no method checksum.
+  (hint: did you mean `Hasher::checksum`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/compression/checksum/xxh32.mbt:52:5-52:11 Type XXH32 has no method update.
+  (hint: did you mean `Hasher::update`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/compression/checksum/xxh32.mbt:53:5-53:13 Type XXH32 has no method checksum.
+  (hint: did you mean `Hasher::checksum`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/compression/flate/inflater.mbt:321:57-321:66 Type CompressError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/compression/flate/inflater.mbt:409:57-409:66 Type CompressError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/compression/flate/inflater.mbt:412:57-412:66 Type CompressError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/compression/flate/types.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/compression/flate/types.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/compression/flate/types.mbt:36:10-36:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/compression/flate/types.mbt:55:10-55:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] BigSaltyMan/moonsize/internal/compression/checksum@Source@BuildCore:0
+[build failed] BigSaltyMan/moonsize/internal/compression/flate@Source@BuildCore:0
+Failed with 4 warnings, 9 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

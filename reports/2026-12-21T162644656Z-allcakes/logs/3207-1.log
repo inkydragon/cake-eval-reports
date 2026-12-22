@@ -1,0 +1,22 @@
+[stdout]
+warning /work/m0/MoonEmbed.mbt:57:46-57:51 Warning (unused_error_type): The error type of this function is never used.
+error /work/m0/MoonEmbed.mbt:58:3-58:20 Value from_str not found in package `strconv`.
+warning /work/m0/MoonEmbed.mbt:62:41-62:46 Warning (unused_error_type): The error type of this function is never used.
+error /work/m0/MoonEmbed.mbt:63:3-63:20 Value from_str not found in package `strconv`.
+warning /work/m0/MoonEmbed.mbt:309:47-309:51 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/array'
+warning /work/m0/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/bytes'
+warning /work/m0/moon.pkg:4:3-4:28 Warning (unused_package): Unused package 'moonbitlang/core/double'
+warning /work/m0/moon.pkg:5:3-5:27 Warning (unused_package): Unused package 'moonbitlang/core/float'
+warning /work/m0/moon.pkg:6:3-6:25 Warning (unused_package): Unused package 'moonbitlang/core/int'
+warning /work/m0/moon.pkg:8:3-8:28 Warning (unused_package): Unused package 'moonbitlang/core/string'
+warning /work/m0/text_pipeline.mbt:69:45-69:49 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+
+[stderr]
+[build failed] wskwsk68/MoonEmbed@Source@BuildCore:0
+Failed with 10 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,77 @@
+[stdout]
+warning /work/m0/src/alignof/moon.pkg:2:3-2:24 Warning (unused_package): Unused package 'tonyfettes/c/stddef'
+warning /work/m0/src/alignof/moon.pkg:3:3-3:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/array/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/array/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'tonyfettes/c/stddef'
+warning /work/m0/src/array/moon.pkg:4:3-4:24 Warning (unused_package): Unused package 'tonyfettes/c/sizeof'
+warning /work/m0/src/array/moon.pkg:5:3-5:19 Warning (unused_package): Unused package 'tonyfettes/nat'
+warning /work/m0/src/array/moon.pkg:6:3-6:25 Warning (unused_package): Unused package 'tonyfettes/c/alignof'
+warning /work/m0/src/atomic/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/atomic/moon.pkg:6:3-6:24 Warning (unused_package): Unused package 'tonyfettes/c/memory'
+warning /work/m0/src/atomic/moon.pkg:7:3-7:22 Warning (unused_package): Unused package 'tonyfettes/c/thrd'
+warning /work/m0/src/atomic/moon.pkg:8:3-8:25 Warning (unused_package): Unused package 'tonyfettes/c/feature'
+warning /work/m0/src/atomic/moon.pkg:9:3-9:24 Warning (unused_package): Unused package 'tonyfettes/c/sizeof'
+warning /work/m0/src/errno/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/errno/moon.pkg:3:3-3:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m0/src/errno/moon.pkg:3:36-3:50 Warning (unused_package): Unused package alias 'encoding/utf8'
+warning /work/m0/src/math/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/float'
+warning /work/m0/src/math/moon.pkg:3:3-3:28 Warning (unused_package): Unused package 'moonbitlang/core/double'
+warning /work/m0/src/memory/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/memory/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'tonyfettes/c/stddef'
+warning /work/m0/src/memory/moon.pkg:7:3-7:24 Warning (unused_package): Unused package 'tonyfettes/c/sizeof'
+warning /work/m0/src/moon.pkg:2:3-2:22 Warning (unused_package): Unused package 'tonyfettes/c/exit'
+warning /work/m0/src/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'tonyfettes/c/memory'
+warning /work/m0/src/moon.pkg:4:3-4:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/moon.pkg:5:3-5:24 Warning (unused_package): Unused package 'tonyfettes/c/stdlib'
+warning /work/m0/src/moon.pkg:6:3-6:24 Warning (unused_package): Unused package 'tonyfettes/c/string'
+warning /work/m0/src/moon.pkg:7:3-7:24 Warning (unused_package): Unused package 'tonyfettes/c/stddef'
+warning /work/m0/src/moon.pkg:8:3-8:22 Warning (unused_package): Unused package 'tonyfettes/c/rand'
+warning /work/m0/src/pointer/moon.pkg:2:3-2:24 Warning (unused_package): Unused package 'tonyfettes/c/sizeof'
+warning /work/m0/src/pointer/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'tonyfettes/c/stddef'
+warning /work/m0/src/pointer/moon.pkg:7:3-7:24 Warning (unused_package): Unused package 'tonyfettes/c/memory'
+warning /work/m0/src/pointer/moon.pkg:8:3-8:24 Warning (unused_package): Unused package 'tonyfettes/c/sizeof'
+warning /work/m0/src/setjmp/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/setjmp/moon.pkg:6:3-6:24 Warning (unused_package): Unused package 'tonyfettes/c/signal'
+warning /work/m0/src/signal/moon.pkg:2:3-2:23 Warning (unused_package): Unused package 'tonyfettes/c/errno'
+warning /work/m0/src/sizeof/moon.pkg:2:3-2:24 Warning (unused_package): Unused package 'tonyfettes/c/stddef'
+warning /work/m0/src/stddef/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/src/stddef/moon.pkg:3:3-3:28 Warning (unused_package): Unused package 'moonbitlang/core/string'
+warning /work/m0/src/stddef/moon.pkg:7:3-7:28 Warning (unused_package): Unused package 'moonbitlang/core/uint64'
+error /work/m0/src/stdio/fputs_test.mbt:18:14-18:26 Value fopen not found in package `stdio`.
+error /work/m0/src/stdio/fputs_test.mbt:20:11-20:23 Value fputs not found in package `stdio`.
+error /work/m0/src/stdio/fputs_test.mbt:22:3-22:16 Value fflush not found in package `stdio`.
+error /work/m0/src/stdio/fputs_test.mbt:23:3-23:16 Value fclose not found in package `stdio`.
+error /work/m0/src/stdio/fputs_test.mbt:24:14-24:26 Value fopen not found in package `stdio`.
+error /work/m0/src/stdio/fputs_test.mbt:25:11-25:23 Value fread not found in package `stdio`.
+error /work/m0/src/stdio/fputs_test.mbt:25:30-25:42 Value Byte not found in package `sizeof`.
+error /work/m0/src/stdio/fputs_test.mbt:30:3-30:16 Value fclose not found in package `stdio`.
+error /work/m0/src/stdio/fputs_test.mbt:31:3-31:16 Value remove not found in package `stdio`.
+warning /work/m0/src/stdio/moon.pkg:2:3-2:23 Warning (unused_package): Unused package 'tonyfettes/c/errno'
+warning /work/m0/src/stdio/moon.pkg:3:3-3:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/stdio/moon.pkg:4:3-4:24 Warning (unused_package): Unused package 'tonyfettes/c/string'
+warning /work/m0/src/stdio/moon.pkg:5:3-5:24 Warning (unused_package): Unused package 'tonyfettes/c/stddef'
+warning /work/m0/src/stdio/moon.pkg:9:3-9:24 Warning (unused_package): Unused package 'tonyfettes/c/memory'
+warning /work/m0/src/stdlib/moon.pkg:2:3-2:22 Warning (unused_package): Unused package 'tonyfettes/c/exit'
+warning /work/m0/src/stdlib/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'tonyfettes/c/memory'
+warning /work/m0/src/stdlib/moon.pkg:4:3-4:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/stdlib/moon.pkg:5:3-5:24 Warning (unused_package): Unused package 'tonyfettes/c/string'
+warning /work/m0/src/string/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/string/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'tonyfettes/c/stddef'
+warning /work/m0/src/string/moon.pkg:7:3-7:24 Warning (unused_package): Unused package 'tonyfettes/c/memory'
+warning /work/m0/src/string/moon.pkg:8:3-8:24 Warning (unused_package): Unused package 'tonyfettes/c/sizeof'
+warning /work/m0/src/struct/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/struct/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'tonyfettes/c/sizeof'
+warning /work/m0/src/struct/moon.pkg:4:3-4:24 Warning (unused_package): Unused package 'tonyfettes/c/stddef'
+warning /work/m0/src/struct/moon.pkg:5:3-5:25 Warning (unused_package): Unused package 'tonyfettes/c/alignof'
+warning /work/m0/src/struct/moon.pkg:6:3-6:23 Warning (unused_package): Unused package 'tonyfettes/c/array'
+warning /work/m0/src/struct/moon.pkg:10:3-10:24 Warning (unused_package): Unused package 'tonyfettes/c/memory'
+warning /work/m0/src/struct/moon.pkg:11:3-11:19 Warning (unused_package): Unused package 'tonyfettes/nat'
+warning /work/m0/src/thrd/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/thrd/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'tonyfettes/c/sizeof'
+warning /work/m0/src/thrd/moon.pkg:4:3-4:24 Warning (unused_package): Unused package 'tonyfettes/c/stddef'
+warning /work/m0/src/time/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'tonyfettes/c/pointer'
+warning /work/m0/src/time/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'tonyfettes/c/string'
+
+[stderr]
+[build failed] tonyfettes/c/stdio@BlackboxTest@BuildCore:0
+

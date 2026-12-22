@@ -1,0 +1,30 @@
+[stdout]
+warning /work/m0/gen_cli.mbt:452:5-452:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/gen_cli.mbt:459:16-459:26 Value exists not found in package `fs`.
+warning /work/m0/gen_cli.mbt:459:16-459:32 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/gen_cli.mbt:461:5-461:18 Value read_text not found in package `fs`.
+warning /work/m0/gen_cli.mbt:461:5-461:24 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/gen_cli.mbt:471:7-471:21 Value write_text not found in package `fs`.
+warning /work/m0/gen_cli.mbt:471:7-471:43 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/ndk_probe.mbt:449:5-449:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/ndk_probe.mbt:454:18-454:28 Value exists not found in package `fs`.
+warning /work/m0/ndk_probe.mbt:454:18-454:41 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/ndk_probe.mbt:459:23-459:34 Value readdir not found in package `fs`.
+warning /work/m0/ndk_probe.mbt:459:23-459:58 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/ndk_probe.mbt:477:18-477:28 Value exists not found in package `fs`.
+warning /work/m0/ndk_probe.mbt:477:18-477:34 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/ndk_probe.mbt:481:23-481:33 Value exists not found in package `fs`.
+warning /work/m0/ndk_probe.mbt:481:23-481:45 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/ndk_probe.mbt:483:20-483:33 Value read_text not found in package `fs`.
+warning /work/m0/ndk_probe.mbt:483:20-483:45 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/ndk_probe.mbt:487:26-487:36 Value exists not found in package `fs`.
+warning /work/m0/ndk_probe.mbt:487:26-487:46 Warning (unused_try): The body of this try expression never raises any error.
+
+[stderr]
+[build failed] hnlyxiaobing/moon_abi@Source@BuildCore:0
+Failed with 11 warnings, 9 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,7 @@
+[stdout]
+{"package":"bobzhang/dateutil/tz","filename":"tzlocal_env_test.mbt","index":"8","test_name":"test_tzlocal_local_time_trim_colon","message":"tz/tzlocal_env_test.mbt:142:40-142:75@bobzhang/dateutil FAILED: `false` is not true"}
+{"package":"bobzhang/dateutil/tz","filename":"gettz_fs_test.mbt","index":"9","test_name":"gettz name forms","message":"tz/gettz_fs_test.mbt:148:10-148:37@bobzhang/dateutil FAILED: expected ValueError"}
+Total tests: 1000, passed: 998, failed: 2.
+
+[stderr]
+

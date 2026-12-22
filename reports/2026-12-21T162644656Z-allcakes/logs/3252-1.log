@@ -1,0 +1,27 @@
+[stdout]
+warning /work/m0/src/benchmark/moon.pkg:8:3-8:10 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/src/context/moon.pkg:6:3-6:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/evaluator/moon.pkg:9:3-9:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/value/moon.pkg:2:3-2:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/engine/moon.pkg:10:3-10:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/parser/moon.pkg:6:3-6:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/lexer/moon.pkg:2:3-2:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/main/moon.pkg:8:3-8:10 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/src/filters/moon.pkg:6:3-6:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/lexer/lexer.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lexer/token.mbt:30:10-30:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/lexer/token.mbt:34:8-34:14 Type Token has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/value/value.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/value/value.mbt:14:8-14:14 Type Value has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+
+[stderr]
+[build failed] Zjyyer/moontera/src/value@Source@BuildCore:0
+[build failed] Zjyyer/moontera/src/lexer@Source@BuildCore:0
+Failed with 3 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

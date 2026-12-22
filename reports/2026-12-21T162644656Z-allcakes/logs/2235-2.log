@@ -1,0 +1,41 @@
+[stdout]
+warning /work/m0/moon.pkg:6:3-6:7 Package manifest `/work/m0/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/core/error.mbt:5:3-5:19 Warning (unused_constructor): Variant 'InvalidSignature' is never constructed
+warning /work/m0/core/error.mbt:7:3-7:21 Warning (unused_constructor): Variant 'UnsupportedVersion' is never constructed
+warning /work/m0/core/error.mbt:9:3-9:18 Warning (unused_constructor): Variant 'UnknownClassPid' is never constructed
+warning /work/m0/core/error.mbt:11:3-11:21 Warning (unused_constructor): Variant 'UnknownEntityClass' is never constructed
+warning /work/m0/core/error.mbt:13:3-13:16 Warning (unused_constructor): Variant 'UnexpectedEof' is never constructed
+warning /work/m0/core/error.mbt:15:3-15:10 Warning (unused_constructor): Variant 'IoError' is never constructed
+warning /work/m0/core/error.mbt:17:3-17:8 Warning (unused_constructor): Variant 'Other' is never constructed
+warning /work/m0/core/types.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:58:10-58:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:72:10-72:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:84:10-84:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:101:10-101:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:116:10-116:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:140:10-140:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:152:10-152:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:164:10-164:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:179:10-179:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:192:10-192:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:206:10-206:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:225:10-225:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:242:10-242:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:255:10-255:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:264:10-264:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:281:10-281:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:291:10-291:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:318:10-318:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types.mbt:9:3-9:13 Warning (unused_constructor): Variant 'InputEmpty' is never constructed
+warning /work/m1/types.mbt:11:3-11:13 Warning (unused_constructor): Variant 'OutputFull' is never constructed
+warning /work/m1/types.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types.mbt:31:12-31:24 Warning (struct_never_constructed): The struct DecodeResult is never constructed
+{"package":"f4ah6o/jww_parser/core","filename":"core_test.mbt","index":"2","test_name":"serialize signature","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"core/core_test.mbt\",\"start_line\":45,\"start_column\":3,\"end_line\":45,\"end_column\":40}, \"args_loc\": [{\"filename\":\"core/core_test.mbt\",\"start_line\":45,\"start_column\":11,\"end_line\":45,\"end_column\":19}, {\"filename\":\"core/core_test.mbt\",\"start_line\":45,\"start_column\":29,\"end_line\":45,\"end_column\":39}, null, null], \"expect\": \"b'\\\\x4A'\", \"actual\": \"74\", \"expect_base64\": \"YgAAACcAAABcAAAAeAAAADQAAABBAAAAJwAAAA==\", \"actual_base64\": \"NwAAADQAAAA=\"}"}
+{"package":"f4ah6o/jww_parser/core","filename":"core_test.mbt","index":"6","test_name":"Show formatting remains compatible","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"core/core_test.mbt\",\"start_line\":141,\"start_column\":3,\"end_line\":144,\"end_column\":4}, \"args_loc\": [{\"filename\":\"core/core_test.mbt\",\"start_line\":142,\"start_column\":5,\"end_line\":142,\"end_column\":25}, {\"filename\":\"core/core_test.mbt\",\"start_line\":143,\"start_column\":13,\"end_line\":143,\"end_column\":54}, null, null], \"expect\": \"{r: b'\\\\x00', g: b'\\\\xC0', b: b'\\\\xC0'}\", \"actual\": \"{r: 0, g: 192, b: 192}\", \"expect_base64\": \"ewAAAHIAAAA6AAAAIAAAAGIAAAAnAAAAXAAAAHgAAAAwAAAAMAAAACcAAAAsAAAAIAAAAGcAAAA6AAAAIAAAAGIAAAAnAAAAXAAAAHgAAABDAAAAMAAAACcAAAAsAAAAIAAAAGIAAAA6AAAAIAAAAGIAAAAnAAAAXAAAAHgAAABDAAAAMAAAACcAAAB9AAAA\", \"actual_base64\": \"ewAAAHIAAAA6AAAAIAAAADAAAAAsAAAAIAAAAGcAAAA6AAAAIAAAADEAAAA5AAAAMgAAACwAAAAgAAAAYgAAADoAAAAgAAAAMQAAADkAAAAyAAAAfQAAAA==\"}"}
+Total tests: 16, passed: 14, failed: 2.
+
+[stderr]
+Warning: Unknown configuration key `link.js.use-js-builtin-string` in `/work/m0/moon.pkg`.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+

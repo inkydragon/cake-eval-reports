@@ -1,0 +1,32 @@
+[stdout]
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/gammazeta","filename":"gammazeta_test.mbt","index":"11","test_name":"panic mpf_factorial negative","message":"ValueError(\"mpf_factorial: n must be non-negative\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/gammazeta","filename":"gammazeta_test.mbt","index":"12","test_name":"panic mpf_zeta_int pole","message":"ValueError(\"mpf_zeta_int: n must be > 1\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/gammazeta","filename":"gammazeta_test.mbt","index":"13","test_name":"panic mpf_gamma pole","message":"PoleError(\"mpf_gamma: pole at non-positive integer\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/gammazeta","filename":"gammazeta_test.mbt","index":"14","test_name":"panic unsupported branches in gammazeta subset","message":"PoleError(\"mpf_psi0: poles at non-positive integers\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/libelefun","filename":"libelefun_test.mbt","index":"6","test_name":"panic mpf_ln non-positive","message":"DomainError(\"mpf_ln: non-positive input\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/libelefun","filename":"libelefun_test.mbt","index":"7","test_name":"panic mpf_log1p below -1","message":"DomainError(\"mpf_log1p: x must be >= -1\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/libelefun","filename":"libelefun_test.mbt","index":"12","test_name":"panic inverse domain","message":"DomainError(\"mpf_asin: |x| must be <= 1\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/libhyper","filename":"libhyper_test.mbt","index":"9","test_name":"panic mpf_agm negative input","message":"ComplexResult(\"agm of a negative number\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/libhyper","filename":"libhyper_test.mbt","index":"10","test_name":"panic mpf_ci negative input","message":"ComplexResult(\"\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/libhyper","filename":"libhyper_test.mbt","index":"11","test_name":"panic mpf_ellipk invalid m","message":"ComplexResult(\"square root of a negative number\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/libmpi","filename":"libmpi_test.mbt","index":"1","test_name":"panic mpi_lt overlapping intervals","message":"UnorderedError(\"mpi_lt: overlapping intervals are unordered\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/libmpi","filename":"libmpi_test.mbt","index":"2","test_name":"panic mpi_le overlapping intervals","message":"UnorderedError(\"mpi_le: overlapping intervals are unordered\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/libmpi","filename":"libmpi_test.mbt","index":"10","test_name":"panic mpi_to_str_opts unknown mode","message":"UnsupportedError(\"mpi_to_str_opts: unknown mode\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpc","filename":"mpc_test.mbt","index":"12","test_name":"panic mpc_log zero","message":"PoleError(\"mpc_log: logarithm singular at zero\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"mpf_test.mbt","index":"14","test_name":"panic mpf_mod by zero","message":"DivisionByZero(\"mpf_mod: modulo by zero\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"mpf_test.mbt","index":"17","test_name":"panic mpf_pow_int zero negative exponent","message":"DivisionByZero(\"mpf_div: division by zero\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"mpf_test.mbt","index":"18","test_name":"panic mpf_sqrt negative finite","message":"DomainError(\"mpf_sqrt: square root of a negative number\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"mpf_test.mbt","index":"19","test_name":"panic mpf_sqrt negative inf","message":"DomainError(\"mpf_sqrt: square root of a negative number\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"mpf_test.mbt","index":"20","test_name":"panic mpf_div by zero","message":"DivisionByZero(\"mpf_div: division by zero\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"mpf_test.mbt","index":"21","test_name":"panic mpf_div inf by zero","message":"DivisionByZero(\"mpf_div: division by zero\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"mpf_test.mbt","index":"23","test_name":"panic mpf_frexp non-finite","message":"DomainError(\"mpf_frexp: non-finite input\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"convert_str_test.mbt","index":"13","test_name":"panic from_str invalid","message":"ParseError(\"from_str: missing exponent digits\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"convert_str_test.mbt","index":"14","test_name":"panic format_mpf invalid type","message":"FormatError(\"format_mpf: supported types are f, e, g, %, a and b\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"convert_str_test.mbt","index":"15","test_name":"panic format_mpf invalid precision forms","message":"FormatError(\"format_mpf: invalid precision\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"convert_str_test.mbt","index":"16","test_name":"panic format_mpf unsupported trailer","message":"FormatError(\"format_mpf: unsupported format spec\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"convert_str_test.mbt","index":"17","test_name":"panic format_mpf dot without precision","message":"FormatError(\"format_mpf: invalid precision\")"}
+{"package":"001-Elsa/moonlimit/internal/moon_floating/libmp/mpf","filename":"convert_str_test.mbt","index":"18","test_name":"panic format_mpf separator without precision digits","message":"FormatError(\"format_mpf: invalid precision\")"}
+Total tests: 297, passed: 270, failed: 27.
+
+[stderr]
+

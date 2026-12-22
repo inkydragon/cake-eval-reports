@@ -1,0 +1,38 @@
+[stdout]
+warning /work/m0/src/codec/bitstream.mbt:121:31-121:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/codec/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/test'
+warning /work/m0/src/codec/wire.mbt:109:31-109:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/filter/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/test'
+warning /work/m0/src/frame/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/test'
+warning /work/m0/src/log/csv.mbt:6:31-6:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/log/csv.mbt:91:35-91:44 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/log/csv.mbt:115:33-115:42 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/log/csv.mbt:125:31-125:40 Warning (deprecated): Use capacity= instead
+error /work/m0/src/log/json.mbt:25:42-25:49 Type Bool has no method to_json.
+error /work/m0/src/log/json.mbt:27:25-27:32 Type Bool has no method to_json.
+error /work/m0/src/log/json.mbt:28:36-28:43 Type Bool has no method to_json.
+error /work/m0/src/log/json.mbt:29:42-29:49 Type Bool has no method to_json.
+warning /work/m0/src/log/moon.pkg:3:3-3:26 Warning (unused_package): Unused package 'moonbitlang/core/test'
+warning /work/m0/src/signal/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/test'
+warning /work/m0/src/signal/signal.mbt:173:16-173:35 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m0/src/signal/signal.mbt:181:24-181:43 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m0/src/signal/signal.mbt:183:20-183:39 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m0/src/signal/signal.mbt:212:17-212:36 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m0/src/signal/signal.mbt:223:20-223:39 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m0/src/signal/signal.mbt:245:16-245:35 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m0/src/signal/signal.mbt:246:24-246:43 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m0/src/signal/signal.mbt:247:8-247:23 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/src/signal/signal.mbt:247:40-247:55 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/src/signal/signal.mbt:285:7-285:22 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/src/signal/signal.mbt:324:36-324:55 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m0/src/signal/signal.mbt:325:7-325:26 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m0/src/sim/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/test'
+
+[stderr]
+[build failed] fuyun-2026/moonbit-canbus/src/log@Source@BuildCore:0
+Failed with 24 warnings, 4 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

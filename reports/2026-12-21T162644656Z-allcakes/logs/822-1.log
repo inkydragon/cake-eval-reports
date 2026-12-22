@@ -1,0 +1,25 @@
+[stdout]
+warning /work/m0/src/invocation/moon.pkg:4:3-4:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m0/src/runtime/types.mbt:11:11-11:22 Warning (unused_type_declaration): Unused type 'NativeValue'
+warning /work/m0/src/runtime/types.mbt:14:11-14:21 Warning (unused_type_declaration): Unused type 'NativeArgs'
+warning /work/m0/src/runtime/types.mbt:18:12-18:19 Warning (struct_never_constructed): The struct Session is never constructed
+warning /work/m0/src/runtime/types.mbt:24:12-24:22 Warning (struct_never_constructed): The struct JavaObject is never constructed
+warning /work/m0/src/runtime/types.mbt:29:12-29:21 Warning (struct_never_constructed): The struct JavaClass is never constructed
+warning /work/m0/src/runtime/types.mbt:34:12-34:22 Warning (struct_never_constructed): The struct JavaMethod is never constructed
+warning /work/m0/src/runtime/types.mbt:39:12-39:27 Warning (struct_never_constructed): The struct JavaConstructor is never constructed
+warning /work/m0/src/runtime/types.mbt:44:12-44:21 Warning (struct_never_constructed): The struct JavaField is never constructed
+warning /work/m0/src/runtime/types.mbt:49:12-49:24 Warning (struct_never_constructed): The struct JavaCallback is never constructed
+error /work/m0/src/webview/runtime.mbt:163:23-163:40 The value identifier native_set_bounds is unbound.
+error /work/m0/src/webview/runtime.mbt:174:5-174:19 The value identifier native_command is unbound.
+error /work/m0/src/webview/runtime.mbt:189:49-189:66 The value identifier native_last_error is unbound.
+error /work/m0/src/webview/runtime.mbt:190:48-190:65 The value identifier native_last_error is unbound.
+
+[stderr]
+Warning: `link.native.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] Nanaloveyuki/ajni/webview@Source@BuildCore:0
+Failed with 10 warnings, 4 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

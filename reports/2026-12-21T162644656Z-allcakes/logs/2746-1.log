@@ -1,0 +1,110 @@
+[stdout]
+warning /work/m0/canon/canon.mbt:31:12-31:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/canon/canon.mbt:46:12-46:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/canon/canon.mbt:212:12-212:30 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/cmd/main/main.mbt:124:35-124:44 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/cmd/main/main.mbt:134:12-134:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/cmd/main/main.mbt:173:12-173:30 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/cmd/main/main.mbt:271:32-271:41 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/cmd/main/main.mbt:291:32-291:41 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/cmd/main/main.mbt:297:32-297:41 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/core/types.mbt:54:10-54:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:67:10-67:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:94:10-94:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:116:10-116:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:151:10-151:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:167:10-167:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/types.mbt:181:10-181:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cost/cost.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cost/cost.mbt:116:10-116:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cost/cost.mbt:169:10-169:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cost/cost.mbt:237:12-237:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/cost/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/drift/drift.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/drift/drift.mbt:35:10-35:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/drift/drift.mbt:46:10-46:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/benchmarks/main.mbt:184:14-184:32 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/examples/benchmarks/moon.pkg:8:3-8:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/examples/format_lock/main.mbt:194:35-194:45 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+error /work/m0/examples/format_lock/main.mbt:326:15-326:24 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/examples/format_lock/moon.pkg:7:3-7:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+error /work/m0/examples/offline_demo/main.mbt:94:51-94:60 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/examples/offline_demo/main.mbt:100:41-100:50 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/examples/offline_demo/moon.pkg:3:3-3:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+error /work/m0/examples/openai_protocol/main.mbt:48:41-48:50 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/examples/openai_protocol/main.mbt:66:39-66:48 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/examples/openai_protocol/main.mbt:99:39-99:48 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/examples/openai_protocol/main.mbt:105:41-105:50 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/examples/openai_protocol/moon.pkg:7:3-7:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+error /work/m0/examples/rate_limit_retry/main.mbt:79:28-79:37 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/examples/rate_limit_retry/main.mbt:108:41-108:50 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/examples/rate_limit_retry/main.mbt:126:36-126:45 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/examples/rate_limit_retry/main.mbt:145:39-145:48 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/examples/rate_limit_retry/main.mbt:152:36-152:45 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/examples/rate_limit_retry/main.mbt:172:39-172:48 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/examples/rate_limit_retry/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/examples/streaming_demo/main.mbt:28:12-28:30 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/examples/streaming_demo/main.mbt:63:41-63:50 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/examples/streaming_demo/main.mbt:89:39-89:48 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/examples/streaming_demo/main.mbt:116:39-116:48 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/examples/streaming_demo/main.mbt:125:41-125:50 Type @weopqrst/mooncassette/core.CassetteError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/examples/streaming_demo/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/maintain/merge.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/maintain/merge.mbt:32:10-32:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/maintain/migrate.mbt:43:10-43:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/maintain/stats.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/maintain/stats.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/maintain/stats.mbt:42:10-42:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/maintain/trim.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/maintain/trim.mbt:141:16-141:34 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/matcher/diagnose.mbt:30:10-30:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/matcher/diagnose.mbt:45:10-45:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/matcher/diagnose.mbt:155:12-155:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/matcher/index.mbt:31:10-31:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/matcher/matcher.mbt:32:10-32:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/matcher/matcher.mbt:70:10-70:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/providers/http.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/providers/http.mbt:55:10-55:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/recorder/recorder.mbt:27:10-27:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/recorder/recorder.mbt:38:10-38:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sanitize/sanitize.mbt:25:10-25:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sanitize/sanitize.mbt:189:13-189:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/sanitize/sanitize.mbt:240:12-240:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/stream/sse.mbt:96:12-96:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/stream/sse.mbt:150:12-150:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] weopqrst/mooncassette/examples/format_lock@Source@BuildCore:0
+[build failed] weopqrst/mooncassette/cmd/main@Source@BuildCore:0
+[build failed] weopqrst/mooncassette/examples/offline_demo@Source@BuildCore:0
+[build failed] weopqrst/mooncassette/examples/streaming_demo@Source@BuildCore:0
+[build failed] weopqrst/mooncassette/examples/openai_protocol@Source@BuildCore:0
+[build failed] weopqrst/mooncassette/examples/rate_limit_retry@Source@BuildCore:0
+Failed with 53 warnings, 21 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

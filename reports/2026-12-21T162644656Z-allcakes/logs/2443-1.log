@@ -1,0 +1,29 @@
+[stdout]
+error /work/m0/command.mbt:43:25-43:32 Type Array[CastMember] has no method to_json.
+warning /work/m0/dialogue.mbt:41:10-41:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dialogue.mbt:53:10-53:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dialogue.mbt:125:10-125:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/export.mbt:40:26-40:33 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/export.mbt:41:27-41:34 Type Array[Scene] has no method to_json.
+error /work/m0/export.mbt:42:23-42:30 Type Array[CastMember] has no method to_json.
+error /work/m0/export.mbt:43:25-43:32 Type Array[Turn] has no method to_json.
+error /work/m0/export.mbt:44:30-44:37 Type Array[Diagnostic] has no method to_json.
+error /work/m0/export.mbt:47:18-47:25 Type String has no method to_json.
+error /work/m0/export.mbt:52:23-52:30 Type Array[Element] has no method to_json.
+warning /work/m0/inline.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/limits.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/scenes.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/source.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:36:10-36:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:44:10-44:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] 2200732518gjy/moonfountain@Source@BuildCore:0
+Failed with 11 warnings, 8 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

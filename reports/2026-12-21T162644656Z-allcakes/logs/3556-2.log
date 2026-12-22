@@ -1,0 +1,181 @@
+[stdout]
+warning /work/m0/aggregate/aggregate_test.mbt:22:16-22:37 Warning (test_unqualified_package): `summarize_by_platform` is implicitly imported in test. Use `@aggregate.summarize_by_platform` instead.
+warning /work/m0/aggregate/aggregate_test.mbt:38:13-38:34 Warning (test_unqualified_package): `summarize_by_variable` is implicitly imported in test. Use `@aggregate.summarize_by_variable` instead.
+warning /work/m0/aggregate/aggregate_test.mbt:39:16-39:37 Warning (test_unqualified_package): `summarize_by_variable` is implicitly imported in test. Use `@aggregate.summarize_by_variable` instead.
+warning /work/m0/aggregate/types.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/anomaly/anomaly_test.mbt:3:16-3:29 Warning (test_unqualified_package): `detect_spikes` is implicitly imported in test. Use `@anomaly.detect_spikes` instead.
+warning /work/m0/anomaly/anomaly_test.mbt:14:13-14:26 Warning (test_unqualified_package): `detect_spikes` is implicitly imported in test. Use `@anomaly.detect_spikes` instead.
+warning /work/m0/anomaly/anomaly_test.mbt:16:5-16:18 Warning (test_unqualified_package): `detect_spikes` is implicitly imported in test. Use `@anomaly.detect_spikes` instead.
+warning /work/m0/calibration/calibration_test.mbt:3:21-3:27 Warning (test_unqualified_package): `Linear` is implicitly imported in test. Use `@calibration.Linear` instead.
+warning /work/m0/calibration/calibration_test.mbt:16:15-16:24 Warning (test_unqualified_package): `Piecewise` is implicitly imported in test. Use `@calibration.Piecewise` instead.
+warning /work/m0/calibration/calibration_test.mbt:17:5-17:12 Warning (test_unqualified_package): `Segment` is implicitly imported in test. Use `@calibration.Segment` instead.
+warning /work/m0/calibration/calibration_test.mbt:18:5-18:12 Warning (test_unqualified_package): `Segment` is implicitly imported in test. Use `@calibration.Segment` instead.
+warning /work/m0/calibration/calibration_test.mbt:26:13-26:23 Warning (test_unqualified_package): `fit_linear` is implicitly imported in test. Use `@calibration.fit_linear` instead.
+warning /work/m0/calibration/types.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/calibration/types.mbt:45:10-45:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/calibration/types.mbt:70:10-70:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/calibration/types.mbt:112:10-112:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dataset/dataset_test.mbt:23:17-23:24 Warning (test_unqualified_package): `Dataset` is implicitly imported in test. Use `@dataset.Dataset` instead.
+warning /work/m0/dataset/dataset_test.mbt:36:17-36:24 Warning (test_unqualified_package): `Dataset` is implicitly imported in test. Use `@dataset.Dataset` instead.
+warning /work/m0/dataset/dataset_test.mbt:47:15-47:24 Warning (test_unqualified_package): `TimeIndex` is implicitly imported in test. Use `@dataset.TimeIndex` instead.
+warning /work/m0/dataset/export_test.mbt:3:17-3:24 Warning (test_unqualified_package): `Dataset` is implicitly imported in test. Use `@dataset.Dataset` instead.
+warning /work/m0/dataset/index.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/geo/geo_test.mbt:3:15-3:25 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geo_test.mbt:4:16-4:26 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geo_test.mbt:5:16-5:26 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geo_test.mbt:10:18-10:28 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geo_test.mbt:11:23-11:33 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geo_test.mbt:12:15-12:30 Warning (test_unqualified_package): `distance_meters` is implicitly imported in test. Use `@geo.distance_meters` instead.
+warning /work/m0/geo/geo_test.mbt:14:6-14:21 Warning (test_unqualified_package): `distance_meters` is implicitly imported in test. Use `@geo.distance_meters` instead.
+warning /work/m0/geo/geo_test.mbt:14:32-14:42 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geo_test.mbt:15:5-15:20 Warning (test_unqualified_package): `distance_meters` is implicitly imported in test. Use `@geo.distance_meters` instead.
+warning /work/m0/geo/geo_test.mbt:15:21-15:31 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geo_test.mbt:22:15-22:20 Warning (test_unqualified_package): `Track` is implicitly imported in test. Use `@geo.Track` instead.
+warning /work/m0/geo/geo_test.mbt:23:5-23:10 Warning (test_unqualified_package): `Point` is implicitly imported in test. Use `@geo.Point` instead.
+warning /work/m0/geo/geo_test.mbt:24:5-24:10 Warning (test_unqualified_package): `Point` is implicitly imported in test. Use `@geo.Point` instead.
+warning /work/m0/geo/geo_test.mbt:25:5-25:10 Warning (test_unqualified_package): `Point` is implicitly imported in test. Use `@geo.Point` instead.
+warning /work/m0/geo/geo_test.mbt:34:13-34:24 Warning (test_unqualified_package): `BoundingBox` is implicitly imported in test. Use `@geo.BoundingBox` instead.
+warning /work/m0/geo/geo_test.mbt:35:5-35:15 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geo_test.mbt:36:5-36:15 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geo_test.mbt:38:28-38:38 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geo_test.mbt:39:29-39:39 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geo_test.mbt:44:15-44:20 Warning (test_unqualified_package): `Track` is implicitly imported in test. Use `@geo.Track` instead.
+warning /work/m0/geo/geo_test.mbt:45:5-45:10 Warning (test_unqualified_package): `Point` is implicitly imported in test. Use `@geo.Point` instead.
+warning /work/m0/geo/geo_test.mbt:46:5-46:10 Warning (test_unqualified_package): `Point` is implicitly imported in test. Use `@geo.Point` instead.
+warning /work/m0/geo/geofence.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/geo/geofence_test.mbt:3:15-3:23 Warning (test_unqualified_package): `Geofence` is implicitly imported in test. Use `@geo.Geofence` instead.
+warning /work/m0/geo/geofence_test.mbt:3:32-3:42 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geofence_test.mbt:4:30-4:40 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geofence_test.mbt:5:31-5:41 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geofence_test.mbt:10:15-10:23 Warning (test_unqualified_package): `Geofence` is implicitly imported in test. Use `@geo.Geofence` instead.
+warning /work/m0/geo/geofence_test.mbt:11:5-11:15 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geofence_test.mbt:12:5-12:15 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geofence_test.mbt:13:5-13:15 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geofence_test.mbt:14:5-14:15 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geofence_test.mbt:16:30-16:40 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/geofence_test.mbt:17:31-17:41 Warning (test_unqualified_package): `Coordinate` is implicitly imported in test. Use `@geo.Coordinate` instead.
+warning /work/m0/geo/track.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/geo/track_summary.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/geo/types.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/geo/types.mbt:36:10-36:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/geo/types.mbt:63:10-63:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ingest/decode.mbt:3:3-3:40 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/ingest/decode.mbt:3:8-3:25 Value from_str not found in package `strconv`.
+warning /work/m0/ingest/decode.mbt:10:3-10:40 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/ingest/decode.mbt:10:8-10:25 Value from_str not found in package `strconv`.
+warning /work/m0/ingest/types.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ingest/types.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ingest/types.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/plan/plan_test.mbt:3:14-3:27 Warning (test_unqualified_package): `ExecutionPlan` is implicitly imported in test. Use `@plan.ExecutionPlan` instead.
+warning /work/m0/plan/plan_test.mbt:4:5-4:9 Warning (test_unqualified_package): `Step` is implicitly imported in test. Use `@plan.Step` instead.
+warning /work/m0/plan/plan_test.mbt:5:5-5:9 Warning (test_unqualified_package): `Step` is implicitly imported in test. Use `@plan.Step` instead.
+warning /work/m0/plan/plan_test.mbt:6:5-6:9 Warning (test_unqualified_package): `Step` is implicitly imported in test. Use `@plan.Step` instead.
+warning /work/m0/plan/plan_test.mbt:15:14-15:27 Warning (test_unqualified_package): `ExecutionPlan` is implicitly imported in test. Use `@plan.ExecutionPlan` instead.
+warning /work/m0/plan/types.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/plan/types.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/profile/limits.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/profile/limits_test.mbt:3:16-3:27 Warning (test_unqualified_package): `LimitPolicy` is implicitly imported in test. Use `@profile.LimitPolicy` instead.
+warning /work/m0/profile/limits_test.mbt:3:33-3:44 Warning (test_unqualified_package): `temperature` is implicitly imported in test. Use `@profile.temperature` instead.
+warning /work/m0/profile/profile_test.mbt:3:17-3:28 Warning (test_unqualified_package): `temperature` is implicitly imported in test. Use `@profile.temperature` instead.
+warning /work/m0/profile/profile_test.mbt:11:13-11:19 Warning (test_unqualified_package): `lookup` is implicitly imported in test. Use `@profile.lookup` instead.
+warning /work/m0/profile/profile_test.mbt:12:13-12:19 Warning (test_unqualified_package): `lookup` is implicitly imported in test. Use `@profile.lookup` instead.
+warning /work/m0/profile/profile_test.mbt:14:11-14:17 Warning (test_unqualified_package): `lookup` is implicitly imported in test. Use `@profile.lookup` instead.
+warning /work/m0/profile/profile_test.mbt:23:13-23:32 Warning (test_unqualified_package): `convert_temperature` is implicitly imported in test. Use `@profile.convert_temperature` instead.
+warning /work/m0/profile/profile_test.mbt:24:13-24:32 Warning (test_unqualified_package): `convert_temperature` is implicitly imported in test. Use `@profile.convert_temperature` instead.
+warning /work/m0/profile/profile_test.mbt:25:13-25:29 Warning (test_unqualified_package): `convert_pressure` is implicitly imported in test. Use `@profile.convert_pressure` instead.
+warning /work/m0/profile/profile_test.mbt:26:13-26:29 Warning (test_unqualified_package): `convert_pressure` is implicitly imported in test. Use `@profile.convert_pressure` instead.
+warning /work/m0/profile/profile_test.mbt:31:17-31:25 Warning (test_unqualified_package): `salinity` is implicitly imported in test. Use `@profile.salinity` instead.
+warning /work/m0/profile/profile_test.mbt:32:13-32:21 Warning (test_unqualified_package): `validate` is implicitly imported in test. Use `@profile.validate` instead.
+warning /work/m0/profile/profile_test.mbt:33:13-33:21 Warning (test_unqualified_package): `validate` is implicitly imported in test. Use `@profile.validate` instead.
+warning /work/m0/profile/profile_test.mbt:34:13-34:21 Warning (test_unqualified_package): `validate` is implicitly imported in test. Use `@profile.validate` instead.
+warning /work/m0/profile/profile_test.mbt:39:15-39:28 Warning (test_unqualified_package): `catalog_names` is implicitly imported in test. Use `@profile.catalog_names` instead.
+warning /work/m0/profile/profile_test.mbt:47:16-47:31 Warning (test_unqualified_package): `validate_values` is implicitly imported in test. Use `@profile.validate_values` instead.
+warning /work/m0/profile/profile_test.mbt:48:5-48:16 Warning (test_unqualified_package): `temperature` is implicitly imported in test. Use `@profile.temperature` instead.
+warning /work/m0/profile/profile_test.mbt:59:18-59:26 Warning (test_unqualified_package): `Registry` is implicitly imported in test. Use `@profile.Registry` instead.
+warning /work/m0/profile/registry.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/profile/types.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/profile/types.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/profile/types.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/profile/types.mbt:41:10-41:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/profile/types.mbt:66:10-66:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/profile/validation.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/qc_test.mbt:2:56-2:67 Warning (test_unqualified_package): `Observation` is implicitly imported in test. Use `@moonbit-ocean-qc.Observation` instead.
+warning /work/m0/qc_test.mbt:18:7-18:17 Warning (test_unqualified_package): `RuleConfig` is implicitly imported in test. Use `@moonbit-ocean-qc.RuleConfig` instead.
+warning /work/m0/qc_test.mbt:23:16-23:23 Warning (test_unqualified_package): `inspect` is implicitly imported in test. Use `@moonbit-ocean-qc.inspect` instead.
+warning /work/m0/qc_test.mbt:40:7-40:17 Warning (test_unqualified_package): `RuleConfig` is implicitly imported in test. Use `@moonbit-ocean-qc.RuleConfig` instead.
+warning /work/m0/qc_test.mbt:46:16-46:23 Warning (test_unqualified_package): `inspect` is implicitly imported in test. Use `@moonbit-ocean-qc.inspect` instead.
+warning /work/m0/qc_test.mbt:55:15-55:28 Warning (test_unqualified_package): `render_report` is implicitly imported in test. Use `@moonbit-ocean-qc.render_report` instead.
+warning /work/m0/quality/metrics.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/quality/quality_test.mbt:28:16-28:30 Warning (test_unqualified_package): `count_findings` is implicitly imported in test. Use `@quality.count_findings` instead.
+warning /work/m0/quality/quality_test.mbt:30:15-30:28 Warning (test_unqualified_package): `quality_index` is implicitly imported in test. Use `@quality.quality_index` instead.
+warning /work/m0/quality/quality_test.mbt:31:13-31:21 Warning (test_unqualified_package): `decision` is implicitly imported in test. Use `@quality.decision` instead.
+warning /work/m0/quality/quality_test.mbt:37:13-37:26 Warning (test_unqualified_package): `quality_index` is implicitly imported in test. Use `@quality.quality_index` instead.
+warning /work/m0/quality/quality_test.mbt:38:13-38:21 Warning (test_unqualified_package): `decision` is implicitly imported in test. Use `@quality.decision` instead.
+warning /work/m0/quality/quality_test.mbt:39:13-39:28 Warning (test_unqualified_package): `filter_findings` is implicitly imported in test. Use `@quality.filter_findings` instead.
+warning /work/m0/quality/quality_test.mbt:45:13-45:28 Warning (test_unqualified_package): `severity_counts` is implicitly imported in test. Use `@quality.severity_counts` instead.
+warning /work/m0/quality/quality_test.mbt:46:13-46:28 Warning (test_unqualified_package): `flag_counts_map` is implicitly imported in test. Use `@quality.flag_counts_map` instead.
+warning /work/m0/quality/quality_test.mbt:51:16-51:31 Warning (test_unqualified_package): `ThresholdPolicy` is implicitly imported in test. Use `@quality.ThresholdPolicy` instead.
+warning /work/m0/quality/thresholds.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/quality/thresholds.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/report/report_test.mbt:4:14-4:26 Warning (test_unqualified_package): `summary_text` is implicitly imported in test. Use `@report.summary_text` instead.
+warning /work/m0/report/report_test.mbt:12:14-12:26 Warning (test_unqualified_package): `findings_csv` is implicitly imported in test. Use `@report.findings_csv` instead.
+warning /work/m0/report/report_test.mbt:19:18-19:34 Warning (test_unqualified_package): `markdown_summary` is implicitly imported in test. Use `@report.markdown_summary` instead.
+warning /work/m0/ruleset/diagnostics.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ruleset/diagnostics_test.mbt:3:21-3:29 Warning (test_unqualified_package): `diagnose` is implicitly imported in test. Use `@ruleset.diagnose` instead.
+warning /work/m0/ruleset/diagnostics_test.mbt:4:5-4:9 Warning (test_unqualified_package): `Rule` is implicitly imported in test. Use `@ruleset.Rule` instead.
+warning /work/m0/ruleset/diagnostics_test.mbt:5:5-5:9 Warning (test_unqualified_package): `Rule` is implicitly imported in test. Use `@ruleset.Rule` instead.
+warning /work/m0/ruleset/diagnostics_test.mbt:6:5-6:9 Warning (test_unqualified_package): `Rule` is implicitly imported in test. Use `@ruleset.Rule` instead.
+warning /work/m0/ruleset/diagnostics_test.mbt:7:5-7:9 Warning (test_unqualified_package): `Rule` is implicitly imported in test. Use `@ruleset.Rule` instead.
+warning /work/m0/ruleset/ruleset_test.mbt:17:13-17:20 Warning (test_unqualified_package): `RuleSet` is implicitly imported in test. Use `@ruleset.RuleSet` instead.
+warning /work/m0/ruleset/ruleset_test.mbt:18:5-18:9 Warning (test_unqualified_package): `Rule` is implicitly imported in test. Use `@ruleset.Rule` instead.
+warning /work/m0/ruleset/ruleset_test.mbt:19:5-19:9 Warning (test_unqualified_package): `Rule` is implicitly imported in test. Use `@ruleset.Rule` instead.
+warning /work/m0/ruleset/ruleset_test.mbt:20:5-20:9 Warning (test_unqualified_package): `Rule` is implicitly imported in test. Use `@ruleset.Rule` instead.
+warning /work/m0/ruleset/ruleset_test.mbt:34:13-34:20 Warning (test_unqualified_package): `RuleSet` is implicitly imported in test. Use `@ruleset.RuleSet` instead.
+warning /work/m0/ruleset/ruleset_test.mbt:35:5-35:9 Warning (test_unqualified_package): `Rule` is implicitly imported in test. Use `@ruleset.Rule` instead.
+warning /work/m0/ruleset/ruleset_test.mbt:36:5-36:9 Warning (test_unqualified_package): `Rule` is implicitly imported in test. Use `@ruleset.Rule` instead.
+warning /work/m0/ruleset/ruleset_test.mbt:37:5-37:9 Warning (test_unqualified_package): `Rule` is implicitly imported in test. Use `@ruleset.Rule` instead.
+warning /work/m0/ruleset/ruleset_test.mbt:37:20-37:28 Warning (test_unqualified_package): `RuleKind` is implicitly imported in test. Use `@ruleset.RuleKind` instead.
+warning /work/m0/ruleset/ruleset_test.mbt:45:13-45:20 Warning (test_unqualified_package): `RuleSet` is implicitly imported in test. Use `@ruleset.RuleSet` instead.
+warning /work/m0/ruleset/types.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ruleset/types.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ruleset/types.mbt:105:10-105:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ruleset/types.mbt:111:10-111:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/stats/stats_test.mbt:3:16-3:24 Warning (test_unqualified_package): `describe` is implicitly imported in test. Use `@stats.describe` instead.
+warning /work/m0/stats/stats_test.mbt:9:13-9:21 Warning (test_unqualified_package): `describe` is implicitly imported in test. Use `@stats.describe` instead.
+warning /work/m0/stats/stats_test.mbt:14:14-14:25 Warning (test_unqualified_package): `accumulator` is implicitly imported in test. Use `@stats.accumulator` instead.
+warning /work/m0/stats/stats_test.mbt:15:15-15:26 Warning (test_unqualified_package): `accumulator` is implicitly imported in test. Use `@stats.accumulator` instead.
+warning /work/m0/stats/stats_test.mbt:16:16-16:21 Warning (test_unqualified_package): `merge` is implicitly imported in test. Use `@stats.merge` instead.
+warning /work/m0/stats/stats_test.mbt:17:13-17:19 Warning (test_unqualified_package): `finish` is implicitly imported in test. Use `@stats.finish` instead.
+warning /work/m0/stats/stats_test.mbt:18:13-18:19 Warning (test_unqualified_package): `finish` is implicitly imported in test. Use `@stats.finish` instead.
+warning /work/m0/stats/stats_test.mbt:23:19-23:28 Warning (test_unqualified_package): `histogram` is implicitly imported in test. Use `@stats.histogram` instead.
+warning /work/m0/stats/stats_test.mbt:30:13-30:21 Warning (test_unqualified_package): `quantile` is implicitly imported in test. Use `@stats.quantile` instead.
+warning /work/m0/stats/stats_test.mbt:31:13-31:21 Warning (test_unqualified_package): `quantile` is implicitly imported in test. Use `@stats.quantile` instead.
+warning /work/m0/stats/stats_test.mbt:32:13-32:21 Warning (test_unqualified_package): `quantile` is implicitly imported in test. Use `@stats.quantile` instead.
+warning /work/m0/stats/stats_test.mbt:34:11-34:19 Warning (test_unqualified_package): `quantile` is implicitly imported in test. Use `@stats.quantile` instead.
+warning /work/m0/stats/stats_test.mbt:43:13-43:24 Warning (test_unqualified_package): `moving_mean` is implicitly imported in test. Use `@stats.moving_mean` instead.
+warning /work/m0/stats/stats_test.mbt:44:13-44:27 Warning (test_unqualified_package): `moving_minimum` is implicitly imported in test. Use `@stats.moving_minimum` instead.
+warning /work/m0/stats/stats_test.mbt:46:5-46:16 Warning (test_unqualified_package): `correlation` is implicitly imported in test. Use `@stats.correlation` instead.
+warning /work/m0/stats/types.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/stats/types.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/stats/types.mbt:28:10-28:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/stream/stream_test.mbt:17:19-17:28 Warning (test_unqualified_package): `Processor` is implicitly imported in test. Use `@stream.Processor` instead.
+warning /work/m0/stream/stream_test.mbt:28:19-28:28 Warning (test_unqualified_package): `Processor` is implicitly imported in test. Use `@stream.Processor` instead.
+warning /work/m0/stream/stream_test.mbt:36:17-36:34 Warning (test_unqualified_package): `partition_windows` is implicitly imported in test. Use `@stream.partition_windows` instead.
+warning /work/m0/stream/window.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/timeseries/series.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/timeseries/timeseries_test.mbt:22:16-22:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@timeseries.Series` instead.
+warning /work/m0/timeseries/timeseries_test.mbt:31:13-31:30 Warning (test_unqualified_package): `interpolate_value` is implicitly imported in test. Use `@timeseries.interpolate_value` instead.
+warning /work/m0/timeseries/timeseries_test.mbt:32:13-32:30 Warning (test_unqualified_package): `interpolate_value` is implicitly imported in test. Use `@timeseries.interpolate_value` instead.
+warning /work/m0/types.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:38:10-38:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:61:10-61:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:73:10-73:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:86:10-86:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:111:10-111:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] lwq443/moonbit-ocean-qc/ingest@Source@BuildCore:0
+[build failed] lwq443/moonbit-ocean-qc/ingest@InlineTest@BuildCore:0
+

@@ -1,0 +1,55 @@
+[stdout]
+warning /work/m0/name.mbt:26:19-26:30 Warning (deprecated): Use `strip_suffix` instead
+warning /work/m0/records/rdata.mbt:106:54-106:65 Warning (deprecated): Use `strip_prefix` instead
+warning /work/m0/records/rdata.mbt:111:49-111:60 Warning (deprecated): Use `strip_prefix` instead
+warning /work/m0/transport/server.mbt:5:5-5:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/transport/server.mbt:10:14-10:26 The type/trait @socket.Addr is not found.
+error /work/m0/transport/server.mbt:11:16-11:33 Value UdpServer not found in package `socket`.
+warning /work/m0/transport/server.mbt:49:5-49:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/transport/server.mbt:54:14-54:26 The type/trait @socket.Addr is not found.
+error /work/m0/transport/server.mbt:55:16-55:33 Value TcpServer not found in package `socket`.
+warning /work/m0/transport/server.mbt:60:10-60:21 Warning (unresolved_type_variable): The type of this expression is (async (Unit, _/0) -> Unit) -> Unit, which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/transport/server.mbt:60:10-60:21 Warning (unresolved_type_variable): The type of this expression is (async (_/0, _/1) -> Unit) -> Unit, which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/transport/server.mbt:60:22-60:27 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/transport/server.mbt:62:18-62:22 Type _/0 has no method read.
+error /work/m0/transport/server.mbt:66:30-66:42 Type _/0 has no method read_exactly.
+error /work/m0/transport/server.mbt:74:26-74:36 Type _/0 has no method write_once.
+warning /work/m0/transport/server.mbt:100:5-100:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/transport/server.mbt:105:21-105:33 The type/trait @socket.Addr is not found.
+error /work/m0/transport/server.mbt:106:16-106:33 Value UdpClient not found in package `socket`.
+warning /work/m0/transport/server.mbt:149:5-149:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/transport/server.mbt:154:21-154:33 The type/trait @socket.Addr is not found.
+error /work/m0/transport/server.mbt:155:14-155:25 The type/trait @socket.Tcp is not found.
+warning /work/m0/types.mbt:15:10-15:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:73:10-73:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:129:10-129:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:170:10-170:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:197:10-197:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:207:10-207:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:228:10-228:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:253:10-253:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/zone/parser.mbt:288:43-288:54 Warning (deprecated): Use `strip_prefix` instead
+warning /work/m0/zone/zone.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/zone/zone.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/zone/zone.mbt:62:45-62:56 Warning (deprecated): Use `strip_prefix` instead
+warning /work/m1/src/aqueue/aqueue.mbt:279:40-279:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:171:23-171:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:195:21-195:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/io/pipe.mbt:141:32-141:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/task.mbt:26:35-26:40 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] wjcoomk/moondns/transport@Source@BuildCore:0
+Failed with 33 warnings, 11 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

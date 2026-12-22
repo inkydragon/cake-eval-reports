@@ -1,0 +1,96 @@
+[stdout]
+warning /work/m1/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m1/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/api_types.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/capabilities.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/capabilities.mbt:42:52-42:57 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/capabilities.mbt:66:18-66:25 Type Array[String] has no method to_json.
+error /work/m0/codex_json.mbt:5:10-5:17 Type String has no method to_json.
+error /work/m0/codex_json.mbt:15:10-15:17 Type String has no method to_json.
+error /work/m0/codex_json.mbt:25:10-25:17 Type String has no method to_json.
+error /work/m0/codex_json.mbt:52:5-52:12 Type String has no method to_json.
+error /work/m0/codex_json.mbt:73:5-73:12 Type String has no method to_json.
+error /work/m0/codex_json.mbt:125:47-125:54 Type CodexClientInfo has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/codex_types.mbt:4:46-4:51 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/codex_types.mbt:7:44-7:49 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/codex_types.mbt:10:44-10:49 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/codex_types.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/codex_types.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/codex_types.mbt:35:10-35:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/codex_types.mbt:43:10-43:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/codex_types.mbt:61:10-61:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/codex_types.mbt:69:10-69:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/device_flow.mbt:198:39-198:46 Type DeviceTokenError has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/fs_json.mbt:93:22-93:29 Type FileStat has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/fs_json.mbt:109:10-109:17 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/message_json.mbt:84:49-84:56 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/message_json.mbt:159:52-159:59 Type CapabilitySet has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/message_json.mbt:195:52-195:59 Type CapabilitySet has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/message_json.mbt:202:52-202:59 Type CapabilitySet has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/message_json.mbt:209:52-209:59 Type CapabilitySet has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/message_json.mbt:223:52-223:59 Type CapabilitySet has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/message_json.mbt:475:30-475:37 Type Bool has no method to_json.
+error /work/m0/message_json.mbt:504:30-504:37 Type Bool has no method to_json.
+error /work/m0/message_json.mbt:507:34-507:41 Type Bool has no method to_json.
+error /work/m0/message_json.mbt:510:38-510:45 Type Array[RunStyle] has no method to_json.
+error /work/m0/message_json.mbt:512:34-512:41 Type Array[Line] has no method to_json.
+error /work/m0/message_json.mbt:514:32-514:39 Type Cursor has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/message_json.mbt:584:27-584:34 Type Bool has no method to_json.
+error /work/m0/message_json.mbt:770:21-770:28 Type SysMessage has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/message_json.mbt:771:20-771:27 Type FsMessage has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/message_json.mbt:772:21-772:28 Type IdeMessage has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/message_json.mbt:773:22-773:29 Type TermMessage has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/render_state.mbt:16:10-16:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/render_state.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/render_state.mbt:36:10-36:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/render_state.mbt:78:10-78:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/render_state.mbt:88:10-88:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/render_state.mbt:216:10-216:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/render_state.mbt:231:10-231:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/render_state.mbt:246:28-246:35 Type Int has no method to_json.
+error /work/m0/render_state.mbt:282:19-282:26 Type Int has no method to_json.
+error /work/m0/render_state.mbt:283:21-283:28 Type Int has no method to_json.
+error /work/m0/render_state.mbt:287:22-287:29 Type Int has no method to_json.
+error /work/m0/render_state.mbt:318:17-318:24 Type Int has no method to_json.
+error /work/m0/render_state.mbt:318:46-318:53 Type Array[Run] has no method to_json.
+error /work/m0/render_state.mbt:359:17-359:24 Type Int has no method to_json.
+error /work/m0/render_state.mbt:360:17-360:24 Type Int has no method to_json.
+error /work/m0/render_state.mbt:364:31-364:38 Type Bool has no method to_json.
+warning /work/m0/types.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:43:10-43:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:297:10-297:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:306:10-306:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:315:10-315:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:364:10-364:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:372:10-372:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:435:10-435:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/user_info.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/user_status.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/user_status.mbt:28:20-28:27 Type String has no method to_json.
+warning /work/m1/uuid/uuid.mbt:50:10-50:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/uuid/uuid.mbt:103:20-103:30 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/uuid/uuid.mbt:110:20-110:30 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/uuid/variant.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/uuid/variant.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] tonyfettes/tun-poc-proto@Source@BuildCore:0
+Failed with 34 warnings, 37 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,117 @@
+[stdout]
+warning /work/m0/dot/fs/parser.mbt:6:1-6:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/dot/fs/parser.mbt:7:15-7:18 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/dot/fs/parser.mbt:7:19-7:38 Value read_file not found in package `async_fs`.
+warning /work/m0/dot/fs/parser.mbt:20:24-20:33 Warning (deprecated): Use capacity= instead
+warning /work/m1/attrs/spec.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/cgraph/attr_value.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/cgraph/spec.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/cgraph/spec.mbt:24:10-24:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/cgraph/spec.mbt:44:10-44:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/cgraph/spec.mbt:57:10-57:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/dot/lexer.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/dot/spec.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/dot/spec.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/geom/spec.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/geom/spec.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/geom/spec.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/geom/spec.mbt:51:10-51:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/geom/spec.mbt:64:10-64:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/geom/spec.mbt:79:10-79:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/dot/edge_semantics/edge_semantics.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/dot/edge_semantics/edge_semantics.mbt:222:32-222:36 Warning (deprecated): Use radix= instead
+warning /work/m1/layout/dot/label_layout/html_layout/html_layout.mbt:17:68-17:76 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m1/layout/dot/label_layout/record_layout/parser.mbt:22:64-22:72 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m1/layout/dot/label_layout/record_layout/record_layout.mbt:31:70-31:78 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m1/layout/dot/label_layout/record_layout/record_layout.mbt:161:41-161:57 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/label_metrics/html_metrics.mbt:10:75-10:83 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m1/layout/dot/layout_prep/layout_prep.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/dot/network_simplex/network_simplex.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/dot/node_geometry/node_geometry.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/dot/node_geometry/node_geometry.mbt:507:15-507:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/node_geometry/node_geometry.mbt:524:15-524:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/node_geometry/node_geometry.mbt:564:9-564:25 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/node_geometry/node_geometry.mbt:586:9-586:25 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/mincross/remincross/remincross_pass.mbt:880:16-880:32 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/mincross/remincross/remincross_pass.mbt:881:18-881:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:272:18-272:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:273:23-273:39 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:274:24-274:40 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:284:23-284:39 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:291:15-291:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:303:23-303:39 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/ordering/vnode_order/vnode_order.mbt:304:28-304:44 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/positioning/output_maps/pipeline.mbt:181:18-181:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/positioning/output_maps/pipeline.mbt:187:15-187:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/positioning/x_constraints/constraint_graph_builder.mbt:742:22-742:38 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/positioning/x_flat_labels/flat_label_vnodes.mbt:324:23-324:39 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/positioning/x_flat_labels/flat_label_vnodes.mbt:407:14-407:30 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/rankdir/rankdir.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/dot/routing/curve_mode/guide_points.mbt:157:24-157:40 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/curve_mode/guide_points.mbt:163:33-163:49 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/edge_spline/shape_clip.mbt:615:19-615:35 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/execution/prepass.mbt:127:32-127:48 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/execution/prepass.mbt:129:18-129:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/execution/recover_plan.mbt:64:10-64:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/dot/routing/precompute/parallel_offsets.mbt:375:27-375:43 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/precompute/parallel_offsets.mbt:377:25-377:41 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/self_edge/route_build.mbt:138:15-138:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/self_edge/route_build.mbt:215:15-215:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/routing/self_edge/route_build.mbt:318:15-318:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/layout/dot/spec.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/dot/spec.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/html/spec.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/html/spec.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/html/spec.mbt:41:10-41:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/html/spec.mbt:55:10-55:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/html/spec.mbt:83:10-83:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/html/spec.mbt:96:10-96:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/html/spec.mbt:122:10-122:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/html/spec.mbt:136:10-136:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/html/spec.mbt:150:10-150:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/html/spec.mbt:166:10-166:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/html/spec.mbt:182:10-182:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/layout/html/spec.mbt:198:10-198:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/render/spec.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/render/spec.mbt:24:10-24:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/render/spec.mbt:37:10-37:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/render/spec.mbt:51:10-51:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/render/spec.mbt:67:10-67:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/render/spec.mbt:80:10-80:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/render/spec.mbt:104:10-104:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/render/svg/spec.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/render/svg/svg.mbt:725:14-725:30 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/svg/svg.mbt:727:18-727:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/svg/svg.mbt:3732:41-3732:57 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/spec.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/render/xdot/xdot.mbt:830:14-830:30 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:833:26-833:42 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:924:14-924:30 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:927:26-927:42 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:3202:41-3202:57 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:5879:20-5879:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/render/xdot/xdot.mbt:5921:15-5921:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/render/xdot/xdot.mbt:5947:13-5947:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/render/xdot/xdot.mbt:6022:14-6022:30 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/render/xdot/xdot.mbt:6025:26-6025:42 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m2/src/aqueue/aqueue.mbt:279:40-279:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/internal/coroutine/coroutine.mbt:171:23-171:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:195:21-195:24 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/io/pipe.mbt:141:32-141:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/task.mbt:26:35-26:40 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] moonbit-community/graphviz-cli/dot/fs@Source@BuildCore:0
+Failed with 105 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

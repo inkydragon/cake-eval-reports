@@ -1,0 +1,20 @@
+[stdout]
+warning /work/m0/cmd/internal/cli/check.mbt:21:1-21:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cmd/internal/cli/check.mbt:25:14-25:26 The type @fs.FileKind is undefined.
+error /work/m0/cmd/internal/cli/check.mbt:30:14-30:22 Value kind not found in package `fs`.
+warning /work/m0/cmd/internal/cli/check.mbt:30:14-30:49 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/cmd/internal/cli/check.mbt:31:5-31:22 Value OsError not found in package `os_error`.
+error /work/m0/cmd/internal/cli/check.mbt:31:39-31:56 Value OsError not found in package `os_error`.
+error /work/m0/cmd/internal/cli/check.mbt:64:16-64:29 Value read_text not found in package `fs`.
+warning /work/m0/cmd/internal/cli/check.mbt:64:16-64:39 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/cmd/internal/cli/cli.mbt:30:1-30:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cmd/internal/cli/cli.mbt:31:16-31:29 Value read_text not found in package `fs`.
+
+[stderr]
+[build failed] LING71671/compdb/cmd/internal/cli@Source@BuildCore:0
+Failed with 4 warnings, 6 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,97 @@
+[stdout]
+warning /work/m0/examples/advanced_report/moon.pkg:6:3-6:10 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/examples/basic_bar/moon.pkg:10:3-10:10 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/examples/basic_line/moon.pkg:10:3-10:10 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/examples/benchmark_summary/moon.pkg:12:3-12:10 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/src/moon.pkg:2:3-2:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/data/moon.pkg:6:3-6:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/layout/moon.pkg:2:3-2:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/stats/moon.pkg:6:3-6:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/examples/advanced_report/report/report_test.mbt:3:16-3:28 Warning (test_unqualified_package): `build_report` is implicitly imported in test. Use `@report.build_report` instead.
+warning /work/m0/src/backend/canvas_test.mbt:3:17-3:30 Warning (test_unqualified_package): `CanvasBackend` is implicitly imported in test. Use `@backend.CanvasBackend` instead.
+error /work/m0/src/backend/canvas_test.mbt:4:11-4:20 Type @dgmxjj/moonplot/src/backend.CanvasBackend has no method draw_line.
+  (hint: did you mean `@dgmxjj/moonplot/src/backend.Backend::draw_line`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/backend/canvas_test.mbt:5:11-5:20 Type @dgmxjj/moonplot/src/backend.CanvasBackend has no method draw_text.
+  (hint: did you mean `@dgmxjj/moonplot/src/backend.Backend::draw_text`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/backend/canvas_test.mbt:9:5-9:9 Warning (test_unqualified_package): `Font` is implicitly imported in test. Use `@backend.Font` instead.
+warning /work/m0/src/backend/canvas_test.mbt:11:5-11:14 Warning (test_unqualified_package): `TextAlign` is implicitly imported in test. Use `@backend.TextAlign` instead.
+warning /work/m0/src/backend/canvas_test.mbt:12:5-12:17 Warning (test_unqualified_package): `TextBaseline` is implicitly imported in test. Use `@backend.TextBaseline` instead.
+warning /work/m0/src/backend/canvas_test.mbt:21:17-21:30 Warning (test_unqualified_package): `CanvasBackend` is implicitly imported in test. Use `@backend.CanvasBackend` instead.
+error /work/m0/src/backend/canvas_test.mbt:22:11-22:23 Type @dgmxjj/moonplot/src/backend.CanvasBackend has no method draw_polygon.
+  (hint: did you mean `@dgmxjj/moonplot/src/backend.Backend::draw_polygon`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/backend/canvas_test.mbt:22:11-22:23 Warning (unresolved_type_variable): The type of this expression is (Array[_/0], @dgmxjj/moonplot/src/color.Color, Bool) -> Unit, which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/src/backend/canvas_test.mbt:28:17-28:30 Warning (test_unqualified_package): `CanvasBackend` is implicitly imported in test. Use `@backend.CanvasBackend` instead.
+error /work/m0/src/backend/canvas_test.mbt:29:11-29:20 Type @dgmxjj/moonplot/src/backend.CanvasBackend has no method draw_rect.
+  (hint: did you mean `@dgmxjj/moonplot/src/backend.Backend::draw_rect`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/backend/svg_test.mbt:3:17-3:27 Warning (test_unqualified_package): `SVGBackend` is implicitly imported in test. Use `@backend.SVGBackend` instead.
+error /work/m0/src/backend/svg_test.mbt:4:11-4:20 Type @dgmxjj/moonplot/src/backend.SVGBackend has no method draw_text.
+  (hint: did you mean `@dgmxjj/moonplot/src/backend.Backend::draw_text`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/backend/svg_test.mbt:8:5-8:9 Warning (test_unqualified_package): `Font` is implicitly imported in test. Use `@backend.Font` instead.
+warning /work/m0/src/backend/svg_test.mbt:10:5-10:14 Warning (test_unqualified_package): `TextAlign` is implicitly imported in test. Use `@backend.TextAlign` instead.
+warning /work/m0/src/backend/svg_test.mbt:11:5-11:17 Warning (test_unqualified_package): `TextBaseline` is implicitly imported in test. Use `@backend.TextBaseline` instead.
+warning /work/m0/src/backend/svg_test.mbt:20:17-20:27 Warning (test_unqualified_package): `SVGBackend` is implicitly imported in test. Use `@backend.SVGBackend` instead.
+error /work/m0/src/backend/svg_test.mbt:21:11-21:22 Type @dgmxjj/moonplot/src/backend.SVGBackend has no method draw_circle.
+  (hint: did you mean `@dgmxjj/moonplot/src/backend.Backend::draw_circle`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/backend/svg_test.mbt:22:11-22:20 Type @dgmxjj/moonplot/src/backend.SVGBackend has no method draw_rect.
+  (hint: did you mean `@dgmxjj/moonplot/src/backend.Backend::draw_rect`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/color/color_test.mbt:12:16-12:23 Warning (test_unqualified_package): `palette` is implicitly imported in test. Use `@color.palette` instead.
+warning /work/m0/src/color/color_test.mbt:17:13-17:20 Warning (test_unqualified_package): `palette` is implicitly imported in test. Use `@color.palette` instead.
+warning /work/m0/src/color/color_test.mbt:18:18-18:26 Warning (test_unqualified_package): `gradient` is implicitly imported in test. Use `@color.gradient` instead.
+warning /work/m0/src/color/color_test.mbt:18:27-18:30 Warning (test_unqualified_package): `red` is implicitly imported in test. Use `@color.red` instead.
+warning /work/m0/src/color/color_test.mbt:18:32-18:36 Warning (test_unqualified_package): `blue` is implicitly imported in test. Use `@color.blue` instead.
+warning /work/m0/src/color/color_test.mbt:26:21-26:24 Warning (test_unqualified_package): `red` is implicitly imported in test. Use `@color.red` instead.
+warning /work/m0/src/data/csv_test.mbt:4:9-4:17 Warning (test_unqualified_package): `CsvTable` is implicitly imported in test. Use `@data.CsvTable` instead.
+warning /work/m0/src/data/csv_test.mbt:19:9-19:17 Warning (test_unqualified_package): `CsvTable` is implicitly imported in test. Use `@data.CsvTable` instead.
+warning /work/m0/src/data/csv_test.mbt:21:9-21:17 Warning (test_unqualified_package): `CsvError` is implicitly imported in test. Use `@data.CsvError` instead.
+warning /work/m0/src/data/csv_test.mbt:28:9-28:17 Warning (test_unqualified_package): `CsvTable` is implicitly imported in test. Use `@data.CsvTable` instead.
+warning /work/m0/src/data/csv_test.mbt:32:9-32:17 Warning (test_unqualified_package): `CsvTable` is implicitly imported in test. Use `@data.CsvTable` instead.
+warning /work/m0/src/data/csv_test.mbt:34:9-34:17 Warning (test_unqualified_package): `CsvError` is implicitly imported in test. Use `@data.CsvError` instead.
+warning /work/m0/src/data/csv_test.mbt:41:15-41:23 Warning (test_unqualified_package): `CsvTable` is implicitly imported in test. Use `@data.CsvTable` instead.
+warning /work/m0/src/data/csv_test.mbt:49:9-49:17 Warning (test_unqualified_package): `CsvTable` is implicitly imported in test. Use `@data.CsvTable` instead.
+warning /work/m0/src/data/csv_test.mbt:51:9-51:17 Warning (test_unqualified_package): `CsvError` is implicitly imported in test. Use `@data.CsvError` instead.
+warning /work/m0/src/data/csv_test.mbt:58:15-58:23 Warning (test_unqualified_package): `CsvTable` is implicitly imported in test. Use `@data.CsvTable` instead.
+warning /work/m0/src/data/group_test.mbt:3:15-3:23 Warning (test_unqualified_package): `CsvTable` is implicitly imported in test. Use `@data.CsvTable` instead.
+warning /work/m0/src/data/group_test.mbt:19:15-19:23 Warning (test_unqualified_package): `CsvTable` is implicitly imported in test. Use `@data.CsvTable` instead.
+warning /work/m0/src/data/group_test.mbt:22:9-22:17 Warning (test_unqualified_package): `CsvError` is implicitly imported in test. Use `@data.CsvError` instead.
+warning /work/m0/src/data/group_test.mbt:27:9-27:17 Warning (test_unqualified_package): `CsvError` is implicitly imported in test. Use `@data.CsvError` instead.
+warning /work/m0/src/data/pivot_test.mbt:18:15-18:23 Warning (test_unqualified_package): `CsvTable` is implicitly imported in test. Use `@data.CsvTable` instead.
+warning /work/m0/src/data/pivot_test.mbt:26:9-26:17 Warning (test_unqualified_package): `CsvError` is implicitly imported in test. Use `@data.CsvError` instead.
+warning /work/m0/src/data/profile.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/data/profile_test.mbt:9:42-9:52 Warning (test_unqualified_package): `ColumnKind` is implicitly imported in test. Use `@data.ColumnKind` instead.
+warning /work/m0/src/data/profile_test.mbt:11:42-11:52 Warning (test_unqualified_package): `ColumnKind` is implicitly imported in test. Use `@data.ColumnKind` instead.
+warning /work/m0/src/data/profile_test.mbt:21:15-21:23 Warning (test_unqualified_package): `CsvTable` is implicitly imported in test. Use `@data.CsvTable` instead.
+warning /work/m0/src/data/profile_test.mbt:25:42-25:52 Warning (test_unqualified_package): `ColumnKind` is implicitly imported in test. Use `@data.ColumnKind` instead.
+warning /work/m0/src/data/profile_test.mbt:27:42-27:52 Warning (test_unqualified_package): `ColumnKind` is implicitly imported in test. Use `@data.ColumnKind` instead.
+warning /work/m0/src/data/profile_test.mbt:28:42-28:52 Warning (test_unqualified_package): `ColumnKind` is implicitly imported in test. Use `@data.ColumnKind` instead.
+warning /work/m0/src/data/profile_test.mbt:34:15-34:23 Warning (test_unqualified_package): `CsvTable` is implicitly imported in test. Use `@data.CsvTable` instead.
+warning /work/m0/src/layout/dashboard_test.mbt:3:19-3:28 Warning (test_unqualified_package): `Dashboard` is implicitly imported in test. Use `@layout.Dashboard` instead.
+warning /work/m0/src/layout/dashboard_test.mbt:16:19-16:28 Warning (test_unqualified_package): `Dashboard` is implicitly imported in test. Use `@layout.Dashboard` instead.
+warning /work/m0/src/layout/grid_test.mbt:3:14-3:23 Warning (test_unqualified_package): `PanelGrid` is implicitly imported in test. Use `@layout.PanelGrid` instead.
+warning /work/m0/src/layout/grid_test.mbt:18:14-18:23 Warning (test_unqualified_package): `PanelGrid` is implicitly imported in test. Use `@layout.PanelGrid` instead.
+warning /work/m0/src/layout/grid_test.mbt:29:13-29:22 Warning (test_unqualified_package): `PanelGrid` is implicitly imported in test. Use `@layout.PanelGrid` instead.
+warning /work/m0/src/layout/grid_test.mbt:30:13-30:22 Warning (test_unqualified_package): `PanelGrid` is implicitly imported in test. Use `@layout.PanelGrid` instead.
+warning /work/m0/src/layout/grid_test.mbt:31:13-31:22 Warning (test_unqualified_package): `PanelGrid` is implicitly imported in test. Use `@layout.PanelGrid` instead.
+warning /work/m0/src/layout/legend_test.mbt:3:16-3:28 Warning (test_unqualified_package): `LegendLayout` is implicitly imported in test. Use `@layout.LegendLayout` instead.
+warning /work/m0/src/layout/legend_test.mbt:4:15-4:25 Warning (test_unqualified_package): `LegendFlow` is implicitly imported in test. Use `@layout.LegendFlow` instead.
+warning /work/m0/src/layout/legend_test.mbt:24:16-24:28 Warning (test_unqualified_package): `LegendLayout` is implicitly imported in test. Use `@layout.LegendLayout` instead.
+warning /work/m0/src/stats/diagnostics_test.mbt:3:16-3:29 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+warning /work/m0/src/stats/diagnostics_test.mbt:14:18-14:31 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+warning /work/m0/src/stats/diagnostics_test.mbt:18:13-18:26 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+warning /work/m0/src/stats/regression_test.mbt:3:15-3:31 Warning (test_unqualified_package): `LinearRegression` is implicitly imported in test. Use `@stats.LinearRegression` instead.
+warning /work/m0/src/stats/regression_test.mbt:14:15-14:31 Warning (test_unqualified_package): `LinearRegression` is implicitly imported in test. Use `@stats.LinearRegression` instead.
+warning /work/m0/src/stats/regression_test.mbt:18:20-18:36 Warning (test_unqualified_package): `LinearRegression` is implicitly imported in test. Use `@stats.LinearRegression` instead.
+warning /work/m0/src/stats/regression_test.mbt:22:15-22:31 Warning (test_unqualified_package): `LinearRegression` is implicitly imported in test. Use `@stats.LinearRegression` instead.
+warning /work/m0/src/stats/regression_test.mbt:30:16-30:29 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+warning /work/m0/src/stats/stats_test.mbt:15:16-15:29 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+warning /work/m0/src/stats/stats_test.mbt:38:24-38:37 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+warning /work/m0/src/stats/stats_test.mbt:42:24-42:37 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+warning /work/m0/src/stats/stats_test.mbt:49:17-49:30 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+warning /work/m0/src/stats/stats_test.mbt:58:16-58:29 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+warning /work/m0/src/stats/stats_test.mbt:74:18-74:31 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+warning /work/m0/src/stats/stats_test.mbt:83:16-83:29 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+warning /work/m0/src/stats/stats_test.mbt:96:16-96:29 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+warning /work/m0/src/stats/stats_test.mbt:107:16-107:29 Warning (test_unqualified_package): `NumericSeries` is implicitly imported in test. Use `@stats.NumericSeries` instead.
+
+[stderr]
+[build failed] dgmxjj/moonplot/src/backend@BlackboxTest@BuildCore:0
+

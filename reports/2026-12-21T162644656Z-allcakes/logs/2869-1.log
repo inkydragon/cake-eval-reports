@@ -1,0 +1,36 @@
+[stdout]
+warning /work/m0/src/cron/moon.pkg:2:3-2:10 `is-main: false` is deprecated; remove it.
+error /work/m0/src/cli/main.mbt:138:33-138:42 Type @cxh04/cron_mbt/src/cron.CronError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/cli/main.mbt:148:37-148:46 Type @cxh04/cron_mbt/src/cron.CronError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/cli/main.mbt:150:33-150:42 Type @cxh04/cron_mbt/src/cron.CronError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/cli/main.mbt:159:33-159:42 Type @cxh04/cron_mbt/src/cron.CronError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/cli/main.mbt:170:37-170:46 Type @cxh04/cron_mbt/src/cron.CronError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/cli/main.mbt:172:33-172:42 Type @cxh04/cron_mbt/src/cron.CronError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/cli/main.mbt:179:37-179:46 Type @cxh04/cron_mbt/src/cron.CronError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/cli/main.mbt:181:33-181:42 Type @cxh04/cron_mbt/src/cron.CronError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/cli/main.mbt:204:33-204:42 Type @cxh04/cron_mbt/src/cron.CronError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/cron/ast.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cron/cron.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cron/history.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cron/lexer.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cron/schedule.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cron/scheduler.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: Unknown configuration key `deps` in `/work/m0/src/cli/moon.pkg`.
+[build failed] cxh04/cron_mbt/src/cli@Source@BuildCore:0
+Failed with 6 warnings, 9 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

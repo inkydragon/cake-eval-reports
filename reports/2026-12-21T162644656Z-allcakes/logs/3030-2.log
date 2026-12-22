@@ -1,0 +1,20 @@
+[stdout]
+error /work/m0/dom_sanitizer_test.mbt:89:30-89:31 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/dom_sanitizer_test.mbt:97:30-97:31 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+warning /work/m0/policy.mbt:81:10-81:13 Warning (deprecated): Use `insert` instead
+warning /work/m0/policy.mbt:88:10-88:13 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/dom.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/dom.mbt:64:10-64:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/dom.mbt:79:10-79:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:37:10-37:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:45:10-45:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:52:10-52:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:163:10-163:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:171:10-171:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:243:10-243:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:250:10-250:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:258:10-258:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] moonbit-community/dom_sanitizer@BlackboxTest@BuildCore:0
+

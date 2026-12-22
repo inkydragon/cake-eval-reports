@@ -1,0 +1,14 @@
+[stdout]
+error /work/m0/visualize/visualize.mbt:12:16-12:26 Type @hzc-666-ai/moonpathfinding/graph.Grid has no method node_count.
+  (hint: did you mean `@hzc-666-ai/moonpathfinding/graph.Graph::node_count`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/visualize/visualize.mbt:50:16-50:26 Type @hzc-666-ai/moonpathfinding/graph.Grid has no method node_count.
+  (hint: did you mean `@hzc-666-ai/moonpathfinding/graph.Graph::node_count`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+
+[stderr]
+[build failed] hzc-666-ai/moonpathfinding/visualize@Source@BuildCore:0
+Failed with 0 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

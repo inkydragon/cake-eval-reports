@@ -1,0 +1,57 @@
+[stdout]
+warning /work/m0/analytics.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analytics.mbt:58:10-58:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analytics.mbt:80:10-80:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/analytics.mbt:94:8-94:15 Type AuditSummary has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/analytics.mbt:114:10-114:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/analytics.mbt:118:8-118:15 Type PlanDelta has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/analytics.mbt:136:10-136:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/analytics.mbt:140:8-140:15 Type AdequacyProfile has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/domain.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:43:10-43:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:73:10-73:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:96:10-96:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:208:10-208:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:286:10-286:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:447:10-447:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:488:10-488:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:553:10-553:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:658:10-658:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:679:10-679:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:719:10-719:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:767:10-767:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:794:10-794:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/domain.mbt:822:10-822:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/domain.mbt:891:8-891:15 Type PlanResult has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/domain.mbt:896:8-896:15 Type PlanningInput has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/optimizer.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/optimizer.mbt:40:10-40:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/optimizer.mbt:615:10-615:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/optimizer.mbt:1111:10-1111:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/simulation.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/simulation.mbt:214:10-214:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/simulation.mbt:287:10-287:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/simulation.mbt:316:10-316:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/simulation.mbt:337:10-337:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/simulation.mbt:396:10-396:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/simulation.mbt:409:8-409:15 Type SimulationSummary has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/simulation.mbt:576:10-576:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/validation.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/validation.mbt:67:10-67:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/validation.mbt:87:10-87:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/validation.mbt:142:10-142:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] sujy123456/voltweave@Source@BuildCore:0
+Failed with 35 warnings, 6 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

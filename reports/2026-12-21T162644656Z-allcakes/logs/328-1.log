@@ -1,0 +1,53 @@
+[stdout]
+warning /work/m0/auth/oauth2/oauth2.mbt:68:5-68:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/auth/oauth2/oauth2.mbt:94:26-94:36 Value post not found in package `http`.
+warning /work/m0/auth/oauth2/oauth2.mbt:94:26-97:5 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/auth/oauth2/oauth2.mbt:101:14-101:25 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/auth/oauth2/oauth2.mbt:163:28-163:37 Value get not found in package `http`.
+warning /work/m0/auth/oauth2/oauth2.mbt:163:28-166:7 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/auth/oauth2/oauth2.mbt:170:16-170:27 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m2/src/http/deprecated_alltarget.mbt:29:3-29:8 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/src/http/deprecated_alltarget.mbt:30:3-30:8 Warning (deprecated): Use Compare::le instead
+warning /work/m2/src/http/deprecated_alltarget.mbt:31:3-31:8 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/src/http/deprecated_alltarget.mbt:33:3-33:8 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/js_async/unimplemented.mbt:38:1-38:60 Warning (invalid_attribute): `#internal` is unsupported on individual `impl` methods. Add a dedicated `impl Trait for Type` declaration to mark the whole `impl` relation as `#internal`.
+warning /work/m2/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/timer.mbt:109:17-109:20 Warning (deprecated): Use `insert` instead
+warning /work/m4/crypto/unused.mbt:23:48-23:65 Warning (deprecated): use `@simd.i32x4_const` instead
+warning /work/m4/time/duration.mbt:336:36-336:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m4/time/duration.mbt:336:43-336:48 Warning (deprecated): Use Compare::le instead
+warning /work/m4/time/duration.mbt:336:50-336:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m4/time/duration.mbt:336:66-336:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m4/time/period.mbt:260:34-260:39 Warning (deprecated): Use Compare::lt instead
+warning /work/m4/time/period.mbt:260:41-260:46 Warning (deprecated): Use Compare::le instead
+warning /work/m4/time/period.mbt:260:48-260:53 Warning (deprecated): Use Compare::ge instead
+warning /work/m4/time/period.mbt:260:64-260:69 Warning (deprecated): Use Compare::gt instead
+warning /work/m4/time/plain_date.mbt:624:37-624:42 Warning (deprecated): Use Compare::lt instead
+warning /work/m4/time/plain_date.mbt:624:44-624:49 Warning (deprecated): Use Compare::le instead
+warning /work/m4/time/plain_date.mbt:624:51-624:56 Warning (deprecated): Use Compare::ge instead
+warning /work/m4/time/plain_date.mbt:624:67-624:72 Warning (deprecated): Use Compare::gt instead
+warning /work/m4/time/plain_date_time.mbt:448:41-448:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m4/time/plain_date_time.mbt:448:48-448:53 Warning (deprecated): Use Compare::le instead
+warning /work/m4/time/plain_date_time.mbt:448:55-448:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m4/time/plain_date_time.mbt:448:71-448:76 Warning (deprecated): Use Compare::gt instead
+warning /work/m4/time/plain_time.mbt:456:37-456:42 Warning (deprecated): Use Compare::lt instead
+warning /work/m4/time/plain_time.mbt:456:44-456:49 Warning (deprecated): Use Compare::le instead
+warning /work/m4/time/plain_time.mbt:456:51-456:56 Warning (deprecated): Use Compare::ge instead
+warning /work/m4/time/plain_time.mbt:456:67-456:72 Warning (deprecated): Use Compare::gt instead
+warning /work/m4/time/zone_offset.mbt:188:38-188:43 Warning (deprecated): Use Compare::lt instead
+warning /work/m4/time/zone_offset.mbt:188:45-188:50 Warning (deprecated): Use Compare::le instead
+warning /work/m4/time/zone_offset.mbt:188:52-188:57 Warning (deprecated): Use Compare::ge instead
+warning /work/m4/time/zone_offset.mbt:188:68-188:73 Warning (deprecated): Use Compare::gt instead
+
+[stderr]
+Warning: Package `moonbitstack/moonbase/internal` depends on experimental package `moonbitlang/core/simd`. Set `options("allow-experimental-packages": ["moonbitlang/core/simd"])` in the importing package's moon.pkg to acknowledge this dependency.
+[build failed] KKKIIO/moondark/auth/oauth2@Source@BuildCore:0
+Failed with 40 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

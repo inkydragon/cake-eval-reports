@@ -1,0 +1,33 @@
+[stdout]
+error /work/m0/cmd/main/main.mbt:4:3-4:24 Value run_async_main not found in package `async`.
+error /work/m0/cmd/main/main.mbt:14:31-14:44 Value read_file not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:15:30-15:43 Value read_file not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:28:29-28:42 Value read_file not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:47:29-47:42 Value read_file not found in package `fs`.
+error /work/m0/cmd/verify/main.mbt:4:3-4:24 Value run_async_main not found in package `async`.
+error /work/m0/cmd/verify/main.mbt:9:27-9:40 Value read_file not found in package `fs`.
+warning /work/m0/model.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/model.mbt:94:10-94:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/parser.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/aqueue/aqueue.mbt:279:40-279:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:171:23-171:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:195:21-195:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/io/pipe.mbt:141:32-141:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/task.mbt:26:35-26:40 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] clhhhhhh/moon-hprof/cmd/main@Source@BuildCore:0
+[build failed] clhhhhhh/moon-hprof/cmd/verify@Source@BuildCore:0
+Failed with 14 warnings, 7 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

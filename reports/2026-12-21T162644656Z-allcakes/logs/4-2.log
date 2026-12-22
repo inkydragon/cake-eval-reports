@@ -1,0 +1,36 @@
+[stdout]
+warning /work/m0/fmt/internal/comment/token_table.mbt:102:31-102:36 Warning (deprecated): Use Compare::lt instead
+warning /work/m0/fmt/internal/comment/token_table.mbt:102:38-102:43 Warning (deprecated): Use Compare::le instead
+warning /work/m0/fmt/internal/comment/token_table.mbt:102:45-102:50 Warning (deprecated): Use Compare::ge instead
+warning /work/m0/fmt/internal/comment/token_table.mbt:102:61-102:66 Warning (deprecated): Use Compare::gt instead
+warning /work/m1/requirement.mbt:43:39-43:44 Warning (deprecated): Use Compare::lt instead
+warning /work/m1/requirement.mbt:43:46-43:51 Warning (deprecated): Use Compare::le instead
+warning /work/m1/requirement.mbt:43:53-43:58 Warning (deprecated): Use Compare::ge instead
+warning /work/m1/requirement.mbt:43:69-43:74 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/basic/loc.mbt:161:35-161:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/basic/loc.mbt:161:42-161:47 Warning (deprecated): Use Compare::le instead
+warning /work/m2/basic/loc.mbt:161:49-161:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/basic/loc.mbt:161:65-161:70 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/basic/loc.mbt:181:36-181:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/basic/loc.mbt:181:43-181:48 Warning (deprecated): Use Compare::le instead
+warning /work/m2/basic/loc.mbt:181:50-181:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/basic/loc.mbt:181:66-181:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/basic/loc.mbt:211:36-211:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/basic/loc.mbt:211:43-211:48 Warning (deprecated): Use Compare::le instead
+warning /work/m2/basic/loc.mbt:211:50-211:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/basic/loc.mbt:211:66-211:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/tokens/tokens.mbt:437:46-437:51 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/tokens/tokens.mbt:437:53-437:58 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/tokens/tokens.mbt:437:60-437:65 Warning (deprecated): Use Compare::le instead
+warning /work/m2/tokens/tokens.mbt:437:67-437:72 Warning (deprecated): Use Compare::lt instead
+{"package":"moonbitlang/parser/fmt/internal/format","filename":"upstream_syntax_format_wbtest.mbt","index":"0","test_name":"selected upstream syntax formats and reparses without fallback","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonbitlang/parser/untyped_cst","filename":"ast_equiv_test.mbt","index":"2","test_name":"representative snapshots are AST equivalent","message":"untyped_cst/ast_equiv_test.mbt:170:10-170:49@moonbitlang/parser FAILED: failed to read snapshot parse_test_toplevel_test.mbt"}
+{"package":"moonbitlang/parser/untyped_cst","filename":"ast_equiv_test.mbt","index":"3","test_name":"modern grammar snapshots are AST equivalent","message":"untyped_cst/ast_equiv_test.mbt:170:10-170:49@moonbitlang/parser FAILED: failed to read snapshot pipeline_test_errdefer.mbt"}
+{"package":"moonbitlang/parser/untyped_cst","filename":"ast_equiv_test.mbt","index":"7","test_name":"reverse pipe snapshot matches handrolled parser","message":"untyped_cst/ast_equiv_test.mbt:170:10-170:49@moonbitlang/parser FAILED: failed to read snapshot parse_test_reverse_pipe.mbt"}
+{"package":"moonbitlang/parser/untyped_cst","filename":"ast_equiv_test.mbt","index":"49","test_name":"formerly crashing CST snapshots are handrolled equivalent","message":"untyped_cst/ast_equiv_test.mbt:1121:12-1121:49@moonbitlang/parser FAILED: failed to read test/sync_test/__snapshot__/parse_test_lexmatch_regex_literals.mbt"}
+{"package":"moonbitlang/parser/untyped_cst","filename":"ast_equiv_test.mbt","index":"50","test_name":"handrolled/CST equivalence across all parser snapshots","message":"untyped_cst/ast_equiv_test.mbt:1131:10-1131:39@moonbitlang/parser FAILED: failed to read test/sync_test/__snapshot__"}
+{"package":"moonbitlang/parser/untyped_cst","filename":"ast_equiv_test.mbt","index":"51","test_name":"semantic CST migration regression snapshots","message":"untyped_cst/ast_equiv_test.mbt:170:10-170:49@moonbitlang/parser FAILED: failed to read snapshot parse_test_uminus.mbt"}
+Total tests: 517, passed: 510, failed: 7.
+
+[stderr]
+

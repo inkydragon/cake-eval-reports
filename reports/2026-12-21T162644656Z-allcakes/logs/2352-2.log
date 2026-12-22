@@ -1,0 +1,78 @@
+[stdout]
+warning /work/m0/benchmarks/main.mbt:50:10-50:22 Warning (deprecated): Use `abort` from the prelude instead of `@abort.abort`
+warning /work/m0/benchmarks/main.mbt:63:12-63:24 Warning (deprecated): Use `abort` from the prelude instead of `@abort.abort`
+warning /work/m0/benchmarks/main.mbt:70:14-70:26 Warning (deprecated): Use `abort` from the prelude instead of `@abort.abort`
+warning /work/m0/cli/main.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/cli/main_wbtest.mbt:6:3-6:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/cli/main_wbtest.mbt:14:3-14:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/cli/main_wbtest.mbt:22:3-22:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/cli/main_wbtest.mbt:30:3-30:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/cli/main_wbtest.mbt:40:3-40:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/cli/main_wbtest.mbt:41:3-41:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/cli/main_wbtest.mbt:49:3-49:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/cli/main_wbtest.mbt:55:3-55:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/cli/main_wbtest.mbt:61:3-61:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+warning /work/m0/moonmatch.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonmatch.mbt:30:10-30:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonmatch.mbt:69:10-69:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonmatch.mbt:156:10-156:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonmatch.mbt:171:10-171:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonmatch_cert.mbt:26:10-26:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonmatch_cert.mbt:48:10-48:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonmatch_cert.mbt:71:10-71:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonmatch_hr.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonmatch_hr.mbt:37:10-37:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonmatch_ttc.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonmatch_ttc.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/moonmatch_wbtest.mbt:8:3-8:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:12:3-12:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:16:3-16:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:20:3-20:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:24:3-24:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:32:3-32:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:33:3-33:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:37:3-37:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:45:3-45:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:49:3-49:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:53:3-53:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:57:3-57:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:65:3-65:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:69:3-69:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:73:3-73:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:81:3-81:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:85:3-85:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:89:3-89:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/moonmatch_wbtest.mbt:93:3-93:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+
+[stderr]
+[build failed] shencangsheng513/moonmatch@WhiteboxTest@BuildCore:0
+[build failed] shencangsheng513/moonmatch/cli@WhiteboxTest@BuildCore:0
+

@@ -1,0 +1,409 @@
+[stdout]
+warning /work/m0/analysis.mbt:91:11-91:14 Warning (deprecated): Use `insert` instead
+warning /work/m0/analysis.mbt:380:37-380:45 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/analysis.mbt:438:60-438:68 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/analysis.mbt:467:11-467:14 Warning (deprecated): Use `insert` instead
+warning /work/m0/analysis.mbt:479:17-479:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/analysis.mbt:591:42-591:50 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/analysis.mbt:603:30-603:33 Warning (deprecated): Use `insert` instead
+warning /work/m0/analysis.mbt:606:19-606:22 Warning (deprecated): Use `insert` instead
+warning /work/m0/analysis_wbtest.mbt:315:19-315:24 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/api_gate.mbt:14:6-14:33 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:49:6-49:39 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:225:6-225:31 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:248:6-248:33 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:263:6-263:42 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:365:43-365:78 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:463:6-463:32 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:643:34-643:74 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:898:6-898:33 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:915:6-915:32 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:966:6-966:42 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:1015:6-1015:33 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:1042:6-1042:32 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:1075:6-1075:53 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:1151:6-1151:42 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:1218:6-1218:42 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:1326:6-1326:42 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:1358:6-1358:42 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:1404:6-1404:50 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:1495:6-1495:42 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:1579:6-1579:71 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/api_gate.mbt:1904:6-1904:41 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/baseline.mbt:44:24-44:32 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/baseline.mbt:49:16-49:25 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/baseline.mbt:50:25-50:28 Warning (deprecated): Use `insert` instead
+warning /work/m0/baseline.mbt:102:16-102:19 Warning (deprecated): Use `insert` instead
+warning /work/m0/baseline_v2.mbt:34:6-34:37 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/baseline_v2.mbt:45:43-45:74 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/baseline_v2.mbt:97:6-97:73 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/baseline_v2.mbt:307:5-307:23 Warning (alert_visibility): Type `ParseError` will be changed to abstract.
+warning /work/m0/baseline_v2.mbt:352:10-352:13 Warning (deprecated): Use `insert` instead
+warning /work/m0/cache.mbt:389:12-389:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/cache.mbt:426:24-426:33 Warning (deprecated): This function is deprecated.
+warning /work/m0/cache.mbt:436:28-436:36 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/cache.mbt:440:31-440:40 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/cache.mbt:448:33-448:42 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/cache.mbt:452:31-452:40 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/cache.mbt:456:33-456:42 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/cache.mbt:460:36-460:43 Warning (deprecated): Suggestion: `if json is True { Some(true) } else if json is False { Some(false) } else { None }`
+warning /work/m0/cache.mbt:464:37-464:45 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/cache.mbt:470:34-470:42 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/cache.mbt:474:11-474:16 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/cache.mbt:474:33-474:42 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/cache.mbt:478:36-478:45 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/cache.mbt:482:20-482:25 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/cache.mbt:492:28-492:36 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/cache.mbt:496:37-496:45 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/cache.mbt:502:15-502:24 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/cache.mbt:510:21-510:30 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/cache.mbt:515:31-515:40 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/cache.mbt:519:33-519:42 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/cache.mbt:531:16-531:25 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/cache.mbt:563:25-563:34 Warning (deprecated): This function is deprecated.
+warning /work/m0/cache.mbt:569:15-569:24 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/cache.mbt:580:15-580:24 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/cache.mbt:590:36-590:45 Warning (deprecated): This function is deprecated.
+warning /work/m0/cache.mbt:596:27-596:36 Warning (deprecated): This function is deprecated.
+warning /work/m0/cache.mbt:602:17-602:26 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/cache.mbt:610:17-610:25 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/cache.mbt:628:15-628:24 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/cache.mbt:637:18-637:27 Warning (deprecated): This function is deprecated.
+warning /work/m0/cache.mbt:654:16-654:25 Warning (deprecated): This function is deprecated.
+warning /work/m0/cache.mbt:674:24-674:33 Warning (deprecated): This function is deprecated.
+warning /work/m0/cache.mbt:699:26-699:35 Warning (deprecated): This function is deprecated.
+warning /work/m0/cache.mbt:721:17-721:26 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/cache.mbt:729:17-729:26 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/cache.mbt:748:18-748:27 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/comment.mbt:33:3-33:17 Warning (deprecated): Use `Int::unsafe_to_char` instead, and use `Int::to_char` for safe conversion
+warning /work/m0/comment.mbt:87:6-87:13 Warning (missing_priv): The type 'JsState' does not occur in public signature of current package, consider marking it as `priv`.
+warning /work/m0/comment.mbt:99:13-99:19 Warning (unused_type_declaration): Unused type 'Resume'
+warning /work/m0/comment.mbt:106:3-106:7 Warning (unused_constructor): Variant 'Each' is unused
+warning /work/m0/comment.mbt:107:3-107:7 Warning (unused_constructor): Variant 'Skip' is unused
+warning /work/m0/comment.mbt:337:3-337:17 Warning (deprecated): Use `Int::unsafe_to_char` instead, and use `Int::to_char` for safe conversion
+warning /work/m0/config.mbt:40:38-40:69 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:41:31-41:48 Warning (deprecated): 
+warning /work/m0/config.mbt:44:24-44:33 Warning (deprecated): This function is deprecated.
+warning /work/m0/config.mbt:71:34-71:42 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/config.mbt:114:6-114:50 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:120:28-120:37 Warning (deprecated): This function is deprecated.
+warning /work/m0/config.mbt:135:30-135:39 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/config.mbt:169:15-169:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:179:15-179:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:189:21-189:24 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:206:6-206:37 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:245:6-245:37 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:246:31-246:48 Warning (deprecated): 
+warning /work/m0/config.mbt:249:24-249:33 Warning (deprecated): This function is deprecated.
+warning /work/m0/config.mbt:292:17-292:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:327:34-327:42 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/config.mbt:369:12-369:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:375:12-375:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:383:15-383:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:389:15-389:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:397:15-397:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:403:15-403:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:415:18-415:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:422:18-422:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:459:9-459:12 Warning (deprecated): Use `insert` instead
+warning /work/m0/config.mbt:475:24-475:33 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/config.mbt:510:29-510:54 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:511:22-511:31 Warning (deprecated): This function is deprecated.
+warning /work/m0/config.mbt:594:6-594:42 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:599:27-599:35 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/config.mbt:617:34-617:63 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:618:22-618:31 Warning (deprecated): This function is deprecated.
+warning /work/m0/config.mbt:678:35-678:65 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:679:22-679:31 Warning (deprecated): This function is deprecated.
+warning /work/m0/config.mbt:702:26-702:35 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/config.mbt:712:26-712:35 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/config.mbt:724:33-724:40 Warning (deprecated): Suggestion: `if json is True { Some(true) } else if json is False { Some(false) } else { None }`
+warning /work/m0/config.mbt:735:14-735:21 Warning (deprecated): Suggestion: `if json is True { Some(true) } else if json is False { Some(false) } else { None }`
+warning /work/m0/config.mbt:754:6-754:48 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:759:27-759:35 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/config.mbt:777:40-777:75 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:778:22-778:31 Warning (deprecated): This function is deprecated.
+warning /work/m0/config.mbt:830:41-830:77 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:831:22-831:31 Warning (deprecated): This function is deprecated.
+warning /work/m0/config.mbt:844:27-844:36 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/config.mbt:856:14-856:21 Warning (deprecated): Suggestion: `if json is True { Some(true) } else if json is False { Some(false) } else { None }`
+warning /work/m0/config.mbt:888:35-888:65 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:889:22-889:31 Warning (deprecated): This function is deprecated.
+warning /work/m0/config.mbt:980:6-980:43 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:985:25-985:33 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/config.mbt:1001:47-1001:72 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config.mbt:1037:10-1037:13 Warning (deprecated): Use !expr instead
+warning /work/m0/config.mbt:1044:10-1044:13 Warning (deprecated): Use !expr instead
+warning /work/m0/config.mbt:1051:10-1051:13 Warning (deprecated): Use !expr instead
+warning /work/m0/config.mbt:1068:18-1068:27 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/config.mbt:1083:15-1083:22 Warning (deprecated): Suggestion: `if json is True { Some(true) } else if json is False { Some(false) } else { None }`
+warning /work/m0/config.mbt:1092:4-1092:17 Warning (unused_value): Unused function 'get_str_array'
+warning /work/m0/config.mbt:1097:21-1097:29 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/config.mbt:1103:16-1103:25 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/config.mbt:1123:21-1123:29 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/config.mbt:1129:16-1129:25 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/config_validation.mbt:21:48-21:77 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config_validation.mbt:25:19-25:28 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/config_validation.mbt:36:6-36:40 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config_validation.mbt:60:6-60:32 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/config_validation.mbt:61:23-61:32 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/disable.mbt:29:46-29:54 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/disable.mbt:30:47-30:55 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/disable.mbt:42:13-42:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/disable.mbt:45:13-45:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/disable.mbt:65:28-65:31 Warning (deprecated): Use `insert` instead
+warning /work/m0/disable.mbt:93:9-93:12 Warning (deprecated): Use `insert` instead
+warning /work/m0/disable.mbt:98:13-98:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/disable.mbt:115:18-115:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/engine.mbt:80:6-80:31 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/engine.mbt:95:6-95:31 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/engine.mbt:278:12-278:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/engine.mbt:839:20-839:23 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_config.mbt:125:13-125:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_config.mbt:183:5-183:22 Warning (deprecated): 
+warning /work/m0/impact_dependencies.mbt:605:10-605:13 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:865:24-865:27 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:948:13-948:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:978:19-978:22 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:985:18-985:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:1032:14-1032:17 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:1033:17-1033:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:1051:13-1051:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:1054:13-1054:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:1359:15-1359:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:1908:21-1908:24 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:1966:19-1966:22 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:1996:19-1996:22 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:2020:21-2020:24 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:2074:10-2074:13 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:2240:23-2240:26 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:2298:23-2298:26 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:2326:19-2326:22 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:2343:21-2343:24 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:2369:21-2369:24 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:2393:23-2393:26 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:2574:13-2574:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:2578:13-2578:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:2633:19-2633:22 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_dependencies.mbt:2642:17-2642:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_moonbit.mbt:39:34-39:51 Warning (deprecated): 
+warning /work/m0/impact_moonbit.mbt:220:16-220:19 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_moonbit.mbt:259:36-259:53 Warning (deprecated): 
+warning /work/m0/impact_moonbit.mbt:287:12-287:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_moonbit.mbt:328:38-328:55 Warning (deprecated): 
+warning /work/m0/impact_moonbit.mbt:486:26-486:29 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_moonbit.mbt:502:31-502:34 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_moonbit.mbt:519:19-519:22 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_moonbit.mbt:531:41-531:44 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_moonbit.mbt:706:17-706:22 Warning (unused_error_type): The error type of this function is never used.
+warning /work/m0/impact_moonbit.mbt:730:7-730:14 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:731:8-731:15 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:731:49-731:56 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:732:22-732:29 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:739:7-739:14 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:740:19-740:26 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:742:35-742:42 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:745:19-745:26 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:747:35-747:42 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:758:19-758:22 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_moonbit.mbt:760:21-760:24 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_moonbit.mbt:796:9-796:16 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:798:29-798:36 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:802:44-802:51 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:802:63-802:70 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:803:45-803:52 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:812:7-812:14 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:813:32-813:39 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:816:19-816:26 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:820:23-820:30 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:838:35-838:42 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:851:20-851:27 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:860:30-860:37 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit.mbt:867:18-867:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_moonbit.mbt:922:32-922:38 Warning (deprecated): Use `count` instead
+warning /work/m0/impact_moonbit_wbtest.mbt:185:30-185:37 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_wbtest.mbt:185:42-185:49 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_wbtest.mbt:185:56-185:63 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_wbtest.mbt:189:32-189:39 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_wbtest.mbt:189:44-189:51 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_wbtest.mbt:189:58-189:65 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_workspace.mbt:95:9-95:15 Warning (reserved_keyword): The word `member` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_workspace.mbt:97:9-97:15 Warning (reserved_keyword): The word `member` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_workspace.mbt:98:17-98:23 Warning (reserved_keyword): The word `member` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_workspace.mbt:101:31-101:37 Warning (reserved_keyword): The word `member` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_workspace.mbt:154:13-154:19 Warning (reserved_keyword): The word `member` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_workspace.mbt:156:13-156:19 Warning (reserved_keyword): The word `member` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_workspace.mbt:157:21-157:27 Warning (reserved_keyword): The word `member` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_workspace.mbt:160:25-160:31 Warning (reserved_keyword): The word `member` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_moonbit_workspace.mbt:193:15-193:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_moonbit_workspace.mbt:340:10-340:13 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_native.mbt:113:12-113:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_native.mbt:181:7-181:14 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_native.mbt:184:19-184:26 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_native.mbt:184:66-184:73 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_plan.mbt:346:12-346:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_plan.mbt:377:12-377:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_plan.mbt:397:14-397:17 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_plan.mbt:442:18-442:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_plan.mbt:526:17-526:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_plan.mbt:606:18-606:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/impact_plan_wbtest.mbt:317:7-317:13 Warning (reserved_keyword): The word `unsafe` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_plan_wbtest.mbt:321:33-321:39 Warning (reserved_keyword): The word `unsafe` is reserved for possible future use. Please consider using another name.
+warning /work/m0/impact_report.mbt:88:7-88:16 Warning (unused_value): Unused variable 'unit_word'
+warning /work/m0/impact_types.mbt:36:9-36:14 Warning (unused_value): Unused trait implementation
+warning /work/m0/lex.mbt:76:11-76:15 Warning (unused_value): Unused variable 'word'
+warning /work/m0/lex.mbt:416:3-416:17 Warning (deprecated): Use `Int::unsafe_to_char` instead, and use `Int::to_char` for safe conversion
+warning /work/m0/matcher.mbt:66:42-66:49 Warning (deprecated): use `x is Some(_)` instead
+warning /work/m0/matcher.mbt:69:17-69:20 Warning (deprecated): Use !expr instead
+warning /work/m0/matcher.mbt:96:17-96:20 Warning (deprecated): Use !expr instead
+warning /work/m0/matcher.mbt:250:24-250:31 Warning (deprecated): use `x is Some(_)` instead
+warning /work/m0/moon.pkg:8:3-8:22 Warning (unused_package): Unused package 'moonbitlang/x/sys'
+warning /work/m0/moonbit_calls.mbt:2:9-2:14 Warning (unused_value): Unused trait implementation
+warning /work/m0/moonbit_calls.mbt:78:17-78:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/moonbit_lang.mbt:14:16-14:18 Warning (unused_value): Unused trait implementation
+warning /work/m0/moonbit_lang.mbt:33:9-33:14 Warning (unused_value): Unused trait implementation
+warning /work/m0/moonbit_lang.mbt:69:4-69:17 Warning (unused_value): Unused function 'moonbit_strip'
+warning /work/m0/moonbit_lex.mbt:4:9-4:14 Warning (unused_value): Unused trait implementation
+warning /work/m0/moonbit_lex.mbt:9:3-9:12 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:15:9-15:14 Warning (unused_value): Unused trait implementation
+warning /work/m0/moonbit_lex.mbt:30:7-30:16 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:61:9-61:18 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:63:11-63:20 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:79:9-79:18 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:81:11-81:20 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:101:5-101:14 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:108:7-108:16 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:109:7-109:16 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:117:9-117:18 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:127:7-127:16 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:128:7-128:16 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:134:11-134:20 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:135:11-135:20 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:143:11-143:20 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:144:11-144:20 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:149:11-149:20 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:162:7-162:16 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:199:5-199:14 Warning (reserved_keyword): The word `protected` is reserved for possible future use. Please consider using another name.
+warning /work/m0/moonbit_lex.mbt:274:13-274:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/package_policy.mbt:38:6-38:51 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/package_policy.mbt:62:6-62:39 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/package_policy.mbt:86:3-86:9 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:87:3-87:10 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:95:3-95:8 Warning (reserved_keyword): The word `alias` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:112:5-112:23 Warning (alert_visibility): Type `ParseError` will be changed to abstract.
+warning /work/m0/package_policy.mbt:200:12-200:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/package_policy.mbt:329:9-329:12 Warning (deprecated): Use `insert` instead
+warning /work/m0/package_policy.mbt:444:7-444:13 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:445:31-445:37 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:467:7-467:14 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:467:32-467:38 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:467:51-467:57 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:468:5-468:11 Warning (reserved_keyword): The word `module` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:468:13-468:20 Warning (reserved_keyword): The word `package` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:487:31-487:36 Warning (reserved_keyword): The word `alias` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:489:12-489:17 Warning (reserved_keyword): The word `alias` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:581:16-581:19 Warning (deprecated): Use `insert` instead
+warning /work/m0/package_policy.mbt:597:18-597:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/package_policy.mbt:623:9-623:14 Warning (reserved_keyword): The word `alias` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:624:36-624:41 Warning (reserved_keyword): The word `alias` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:636:54-636:59 Warning (reserved_keyword): The word `alias` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:638:20-638:23 Warning (deprecated): Use `insert` instead
+warning /work/m0/package_policy.mbt:639:38-639:43 Warning (reserved_keyword): The word `alias` is reserved for possible future use. Please consider using another name.
+warning /work/m0/package_policy.mbt:709:16-709:19 Warning (deprecated): Use `insert` instead
+warning /work/m0/parse.mbt:37:3-37:8 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/parse.mbt:345:20-345:25 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/parse.mbt:368:20-368:25 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/parse.mbt:419:20-419:25 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/parse.mbt:534:21-534:26 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/parse.mbt:660:23-660:28 Warning (reserved_keyword): The word `local` is reserved for possible future use. Please consider using another name.
+warning /work/m0/parse_wbtest.mbt:6:4-6:11 Warning (unused_value): Unused function 'sources'
+warning /work/m0/presets.mbt:1217:48-1217:79 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/presets.mbt:1228:18-1228:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/presets.mbt:1234:18-1234:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/presets.mbt:1240:18-1240:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/presets_wbtest.mbt:243:15-243:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/project_context.mbt:50:13-50:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/report.mbt:29:38-29:46 Warning (deprecated): Use `Map([], capacity=...)` instead
+warning /work/m0/report_github.mbt:50:13-50:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/report_github.mbt:65:13-65:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/report_sarif.mbt:26:34-26:38 Warning (unused_value): Unused variable 'scan'
+warning /work/m0/report_sarif.mbt:41:12-41:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/report_wbtest.mbt:55:19-55:24 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:56:18-56:23 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:56:41-56:50 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/report_wbtest.mbt:57:18-57:23 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:57:41-57:50 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/report_wbtest.mbt:58:18-58:23 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:58:51-58:60 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:59:18-59:23 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:59:50-59:59 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:60:18-60:23 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:60:50-60:59 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:61:18-61:23 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:61:49-61:58 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:62:18-62:23 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:62:55-62:64 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:64:10-64:15 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:64:48-64:57 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:73:6-73:11 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:75:6-75:11 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:77:6-77:14 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/report_wbtest.mbt:81:16-81:21 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:81:39-81:48 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/report_wbtest.mbt:85:16-85:21 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:85:41-85:50 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/report_wbtest.mbt:93:23-93:28 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:93:50-93:58 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/report_wbtest.mbt:96:17-96:22 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:96:43-96:52 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/report_wbtest.mbt:100:17-100:22 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:100:44-100:53 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/report_wbtest.mbt:104:17-104:22 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:104:40-104:49 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/report_wbtest.mbt:107:25-107:30 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:107:48-107:57 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:108:25-108:30 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:108:50-108:59 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:109:26-109:31 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:109:56-109:64 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/report_wbtest.mbt:112:20-112:25 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:112:43-112:52 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/report_wbtest.mbt:120:21-120:26 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:121:20-121:25 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:121:47-121:56 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:122:20-122:25 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:122:45-122:54 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:123:20-123:25 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:123:47-123:56 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:153:26-153:31 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:153:53-153:61 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/report_wbtest.mbt:155:13-155:18 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:155:39-155:48 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/report_wbtest.mbt:158:21-158:26 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:158:44-158:53 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/report_wbtest.mbt:255:19-255:24 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:256:18-256:23 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:256:47-256:55 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/report_wbtest.mbt:258:10-258:15 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:258:48-258:57 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:262:10-262:15 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:262:47-262:56 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:266:18-266:23 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:266:41-266:50 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/report_wbtest.mbt:267:18-267:23 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:267:44-267:53 Warning (deprecated): Suggestion: `if json is Number(n) { Some(n) } else { None }`
+warning /work/m0/report_wbtest.mbt:287:23-287:28 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:287:50-287:58 Warning (deprecated): Suggestion: `if json is Array(array) { Some(array) } else { None }`
+warning /work/m0/report_wbtest.mbt:288:6-288:11 Warning (deprecated): Suggestion: `if json is Object(obj) { obj.get(key) } else { None }`
+warning /work/m0/report_wbtest.mbt:290:18-290:27 Warning (deprecated): Suggestion: `if json is String(s) { Some(s) } else { None }`
+warning /work/m0/scan.mbt:90:12-90:15 Warning (deprecated): Use `insert` instead
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+{"package":"ximo-156/moonlint","filename":"scan_wbtest.mbt","index":"11","test_name":"lint_files: missing file is a failure, not a successful read","message":"ximo-156/moonlint.NativeError.NativeError"}
+{"package":"ximo-156/moonlint","filename":"scan_wbtest.mbt","index":"12","test_name":"lint_files: empty file list yields empty result","message":"ximo-156/moonlint.NativeError.NativeError"}
+{"package":"ximo-156/moonlint","filename":"engine_wbtest.mbt","index":"11","test_name":"lint_tree on real directory","message":"engine_wbtest.mbt:225:3-225:31@ximo-156/moonlint FAILED: `false` is not true"}
+{"package":"ximo-156/moonlint","filename":"engine_wbtest.mbt","index":"13","test_name":"lint_selected counts files removed by the global scope","message":"ximo-156/moonlint.NativeError.NativeError"}
+{"package":"ximo-156/moonlint","filename":"engine_wbtest.mbt","index":"14","test_name":"lint_selected records why a file was skipped","message":"ximo-156/moonlint.NativeError.NativeError"}
+Total tests: 590, passed: 585, failed: 5.
+
+[stderr]
+

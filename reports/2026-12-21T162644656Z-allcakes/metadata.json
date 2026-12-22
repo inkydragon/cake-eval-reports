@@ -1,0 +1,48 @@
+{
+  "format": 3,
+  "detail_chunks": 16,
+  "context": "4461 个真实模块",
+  "headline": "1568 个真实模块评测失败。已统计 2392 个模块，365069 通过、1130 失败、178 跳过、1300 不支持。另有 2069 个模块缺少测试计数。",
+  "id": "2026-12-21T162644656Z-allcakes",
+  "name": "allcakes",
+  "started_ms": "1797870404656",
+  "elapsed_ms": 32656344,
+  "cake_eval_version": "0.3.0-dev",
+  "generator_version": "0.3.0",
+  "toolchain": "moon 0.1.20261207 (454d7df 2026-12-07)\nmoonc v1.0.0-rc2+ca74ebe6d (2026-12-04)\nmoonrun 0.1.20261207 (454d7df 2026-12-07)",
+  "backend": "wasm-gc",
+  "source": "community",
+  "complete": true,
+  "limits": {
+    "timeout_ms": 300000,
+    "disk_bytes": 536870912
+  },
+  "total": 4461,
+  "real": 4461,
+  "real_passed": 2164,
+  "synthetic": 0,
+  "issues": 2124,
+  "counts": {
+    "passed": 2164,
+    "failed": 1568,
+    "no_tests": 173,
+    "unsupported_backend": 548,
+    "resources": 8
+  },
+  "logs": {
+    "mode": "failed",
+    "stages": [
+      "install",
+      "build",
+      "test"
+    ],
+    "excluded_reasons": [
+      "unsupported_manifest",
+      "unsupported_backend"
+    ],
+    "max_mib": 2,
+    "files": 436,
+    "bytes": 6103957,
+    "omitted": 12118
+  }
+}

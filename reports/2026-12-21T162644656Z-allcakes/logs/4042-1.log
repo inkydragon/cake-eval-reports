@@ -1,0 +1,37 @@
+[stdout]
+warning /work/m0/conditions.mbt:9:43-9:47 Warning (deprecated): `size` is deprecated, use `length` instead
+warning /work/m0/conditions.mbt:47:35-47:37 Warning (deprecated_syntax): This `fn` may raise error but is not annotated with `raise`, this kind of effect inference is deprecated, use arrow function `(..) => ...` instead or add explicit `raise` annotation.
+warning /work/m0/conditions.mbt:52:35-52:37 Warning (deprecated_syntax): This `fn` may raise error but is not annotated with `raise`, this kind of effect inference is deprecated, use arrow function `(..) => ...` instead or add explicit `raise` annotation.
+warning /work/m0/conditions.mbt:68:15-68:17 Warning (deprecated_syntax): This `fn` may raise error but is not annotated with `raise`, this kind of effect inference is deprecated, use arrow function `(..) => ...` instead or add explicit `raise` annotation.
+warning /work/m0/csv.mbt:92:34-92:36 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/csv.mbt:105:39-105:41 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/input.mbt:4:10-4:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/input.mbt:4:10-4:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/input.mbt:55:4-55:16 Warning (unused_value): Unused function 'optional_num'
+warning /work/m0/input.mbt:64:37-64:39 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/input.mbt:78:18-78:20 Warning (deprecated_syntax): This `fn` may raise error but is not annotated with `raise`, this kind of effect inference is deprecated, use arrow function `(..) => ...` instead or add explicit `raise` annotation.
+warning /work/m0/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/moon.pkg:4:3-4:26 Warning (unused_package): Unused package 'moonbitlang/core/math'
+error /work/m0/pipeline.mbt:52:37-52:46 Type InputError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/pipeline.mbt:68:36-68:38 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/transform.mbt:17:36-17:45 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/transform.mbt:42:37-42:39 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/transform.mbt:56:18-56:27 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/transform.mbt:145:36-145:38 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/transform.mbt:183:35-183:37 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/transform.mbt:189:38-189:40 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/transform.mbt:191:40-191:42 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/transform.mbt:192:37-192:39 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/transform.mbt:243:44-243:46 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/transform.mbt:252:15-252:17 Warning (deprecated_syntax): This `fn` may raise error but is not annotated with `raise`, this kind of effect inference is deprecated, use arrow function `(..) => ...` instead or add explicit `raise` annotation.
+warning /work/m0/value.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] btlqql/moon_databridge@Source@BuildCore:0
+Failed with 25 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

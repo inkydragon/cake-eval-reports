@@ -1,0 +1,17 @@
+[stdout]
+warning /work/m0/analysis.mbt:53:44-53:48 Warning (deprecated): Use radix= instead
+warning /work/m0/analysis_compare.mbt:142:42-142:46 Warning (deprecated): Use radix= instead
+warning /work/m0/analysis_compare.mbt:148:42-148:46 Warning (deprecated): Use radix= instead
+warning /work/m0/analysis_compare.mbt:252:6-252:33 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/analysis_compare.mbt:253:5-253:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/analysis_compare.mbt:255:13-255:40 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/analysis_compare.mbt:256:5-256:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/json_input.mbt:9:5-9:22 Warning (deprecated): 
+warning /work/m0/json_input.mbt:13:5-13:35 Warning (alert_visibility): Type `ParseError` will be changed to abstract.
+warning /work/m0/json_input.mbt:94:32-94:36 Warning (deprecated): Use radix= instead
+warning /work/m0/types.mbt:194:10-194:13 Warning (deprecated): Use `insert` instead
+{"package":"jhshuai/moonplanwatch","filename":"planwatch_test.mbt","index":"33","test_name":"depth and node boundaries","message":"planwatch_test.mbt:870:3-870:29@jhshuai/moonplanwatch FAILED: `false` is not true"}
+Total tests: 37, passed: 36, failed: 1.
+
+[stderr]
+

@@ -1,0 +1,67 @@
+[stdout]
+warning /work/m0/analytics.mbt:12:15-12:25 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/analytics.mbt:13:10-13:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analytics.mbt:13:10-13:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/analytics.mbt:143:10-143:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analytics.mbt:143:10-143:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/analytics.mbt:160:27-160:37 Warning (unused_value): Unused variable 'comparison'
+warning /work/m0/analytics.mbt:210:13-210:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/benchmark.mbt:8:11-8:22 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/benchmark.mbt:10:10-10:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/benchmark.mbt:26:10-26:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/benchmark.mbt:26:10-26:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/benchmark.mbt:43:15-43:21 Warning (deprecated): Use `reinterpret_as_int` instead
+warning /work/m0/benchmark.mbt:65:13-65:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/benchmark.mbt:68:31-68:39 Warning (deprecated): Check `@encoding/utf8.encode`
+warning /work/m0/benchmark.mbt:115:121-115:129 Warning (deprecated): Check `@encoding/utf8.encode`
+warning /work/m0/benchmark.mbt:131:199-131:207 Warning (deprecated): Check `@encoding/utf8.encode`
+warning /work/m0/benchmark.mbt:168:13-168:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/benchmark.mbt:184:26-184:32 Warning (unused_value): Unused variable 'result'
+warning /work/m0/chunker.mbt:9:16-9:26 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/chunker.mbt:44:42-44:43 Warning (ambiguous_precedence): Operator `|` and `^` are ambiguous, add parenthesis to disambiguate.
+warning /work/m0/digest.mbt:69:13-69:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/digest.mbt:82:22-82:30 Warning (deprecated): Check `@encoding/utf8.encode`
+warning /work/m0/inventory.mbt:10:10-10:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/inventory.mbt:30:228-30:236 Warning (deprecated): Check `@encoding/utf8.encode`
+warning /work/m0/inventory.mbt:33:28-33:34 Warning (unused_value): Unused variable 'report'
+warning /work/m0/manifest.mbt:56:13-56:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/manifest.mbt:80:3-80:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/manifest.mbt:81:8-81:26 Value parse_int not found in package `strconv`.
+warning /work/m0/manifest.mbt:121:48-121:57 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/manifest.mbt:123:46-123:55 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/manifest.mbt:125:58-125:67 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/manifest.mbt:129:25-129:33 Warning (unused_value): Unused variable 'manifest'
+warning /work/m0/types.mbt:7:10-7:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:7:10-7:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/types.mbt:26:10-26:21 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/types.mbt:27:10-27:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:27:10-27:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/types.mbt:64:10-64:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:64:10-64:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/types.mbt:111:10-111:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:111:10-111:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/types.mbt:125:12-125:27 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/types.mbt:128:10-128:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:128:10-128:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/types.mbt:154:10-154:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:154:10-154:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/types.mbt:157:16-157:29 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/types.mbt:161:10-161:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:161:10-161:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/types.mbt:169:7-169:19 Warning (missing_pattern_arguments): The argument(s) digest of constructor Reuse are omitted (To ignore them, add ".." to the end of argument list).
+warning /work/m0/types.mbt:170:7-170:20 Warning (missing_pattern_arguments): The argument(s) digest,source_index of constructor Upload are omitted (To ignore them, add ".." to the end of argument list).
+warning /work/m0/types.mbt:171:7-171:13 Warning (missing_pattern_payload): The argument(s) digest of the constructor 'Remove' are omitted in the pattern.
+warning /work/m0/types.mbt:189:10-189:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:189:10-189:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/verify.mbt:7:14-7:27 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/verify.mbt:8:10-8:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/verify.mbt:8:10-8:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+
+[stderr]
+[build failed] xgzh1111/moonchunk@Source@BuildCore:0
+Failed with 56 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

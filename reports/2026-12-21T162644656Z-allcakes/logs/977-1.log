@@ -1,0 +1,49 @@
+[stdout]
+error /work/m0/cmd/scrut-testbin/main.mbt:74:7-74:20 Value stdout not found in package `stdio`.
+error /work/m0/cmd/scrut-testbin/main.mbt:78:7-78:20 Value stdout not found in package `stdio`.
+error /work/m0/cmd/scrut-testbin/main.mbt:82:7-82:20 Value stderr not found in package `stdio`.
+error /work/m0/cmd/scrut-testbin/main.mbt:86:7-86:20 Value stdout not found in package `stdio`.
+error /work/m0/cmd/scrut-testbin/main.mbt:86:27-86:39 Value stdin not found in package `stdio`.
+error /work/m0/cmd/scrut-testbin/main.mbt:92:9-92:22 Value stdout not found in package `stdio`.
+error /work/m0/cmd/scrut-testbin/main.mbt:97:7-97:20 Value stdout not found in package `stdio`.
+error /work/m0/cmd/scrut-testbin/main.mbt:97:27-97:39 Value realpath not found in package `fs`.
+error /work/m0/cmd/scrut-testbin/main.mbt:102:20-102:31 Value readdir not found in package `fs`.
+error /work/m0/cmd/scrut-testbin/main.mbt:103:9-103:22 Value stdout not found in package `stdio`.
+error /work/m0/cmd/scrut-testbin/main.mbt:113:7-113:20 Value stderr not found in package `stdio`.
+error /work/m0/exec/run.mbt:15:3-15:18 Value platform not found in package `async`.
+warning /work/m0/exec/run.mbt:76:1-76:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/exec/run.mbt:100:9-100:19 Value exists not found in package `fs`.
+error /work/m0/exec/run.mbt:103:8-103:16 Value kind not found in package `fs`.
+error /work/m0/exec/run.mbt:106:26-106:41 Value can_execute not found in package `fs`.
+error /work/m0/exec/run.mbt:235:22-235:47 Value write_to_process not found in package `process`.
+warning /work/m0/exec/run.mbt:235:22-235:49 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/exec/run.mbt:238:24-238:50 Value read_from_process not found in package `process`.
+warning /work/m0/exec/run.mbt:238:24-238:52 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/exec/run.mbt:244:18-244:44 Value read_from_process not found in package `process`.
+warning /work/m0/exec/run.mbt:244:18-244:46 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/exec/run.mbt:252:19-252:33 Value spawn not found in package `process`.
+warning /work/m0/exec/run.mbt:252:19-263:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/exec/run.mbt:262:22-262:42 Value hard_cancel not found in package `process`.
+warning /work/m0/exec/run.mbt:273:9-273:25 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/exec/run.mbt:372:16-372:19 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/exec/run.mbt:373:24-373:49 Value write_to_process not found in package `process`.
+error /work/m0/exec/run.mbt:375:15-375:40 Value redirect_to_file not found in package `process`.
+error /work/m0/exec/run.mbt:376:15-376:40 Value redirect_to_file not found in package `process`.
+error /work/m0/exec/run.mbt:380:11-380:32 Value spawn_orphan not found in package `process`.
+error /work/m0/exec/run.mbt:393:36-393:56 Value hard_cancel not found in package `process`.
+error /work/m0/exec/run.mbt:395:13-395:37 Value graceful_cancel not found in package `process`.
+error /work/m0/exec/run.mbt:397:13-397:37 Value graceful_cancel not found in package `process`.
+error /work/m0/exec/run.mbt:398:16-398:40 Value graceful_cancel not found in package `process`.
+error /work/m0/exec/run.mbt:401:11-401:25 Value spawn not found in package `process`.
+error /work/m0/exec/session.mbt:29:22-29:32 Value exists not found in package `fs`.
+warning /work/m0/exec/session.mbt:29:22-29:38 Warning (unused_try): The body of this try expression never raises any error.
+
+[stderr]
+[build failed] bobzhang/scrut/cmd/scrut-testbin@Source@BuildCore:0
+[build failed] bobzhang/scrut/exec@Source@BuildCore:0
+Failed with 8 warnings, 30 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

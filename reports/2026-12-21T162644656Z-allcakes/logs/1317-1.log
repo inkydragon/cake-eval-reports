@@ -1,0 +1,199 @@
+[stdout]
+warning /work/m1/status.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m10/internal/regex_engine/symbol_map/symbol_map.mbt:32:12-32:15 Warning (deprecated): Use `insert` instead
+warning /work/m10/internal/regex_engine/symbol_map/symbol_map.mbt:34:14-34:17 Warning (deprecated): Use `insert` instead
+warning /work/m10/internal/regex_parser/parser.mbt:347:23-347:26 Warning (deprecated): Use `insert` instead
+warning /work/m10/internal/shared_types/rechar_set/rechar_set.mbt:323:3-323:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m2/zip.mbt:67:10-67:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/zip.mbt:391:8-391:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m2/zip.mbt:422:7-422:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m2/zip.mbt:423:7-423:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m2/zip.mbt:465:7-465:18 Warning (deprecated): Use `write_bytesview` instead
+error /work/m24/src/parser/file.mbt:324:54-324:63 Type @moonrockz/smithy-syntax/ast.ShapeId has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m24/src/parser/file.mbt:356:56-356:65 Type @moonrockz/smithy-syntax/ast.ShapeId has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m24/src/parser/file.mbt:461:32-461:39 Type @moonrockz/smithy-syntax/span.Offset has no method compare.
+  (hint: did you mean `Compare::compare`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m24/src/parser/file.mbt:475:45-475:54 Type @moonrockz/smithy-syntax/ast.ShapeId has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m24/src/parser/values.mbt:120:25-120:44 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m24/src/parser/values.mbt:150:13-150:32 Warning (deprecated): Use `@string.parse_bigint` instead
+error /work/m24/src/report/render.mbt:189:26-189:33 Type @moonrockz/smithy-syntax/span.Line has no method compare.
+  (hint: did you mean `Compare::compare`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m4/codec/base64/base64.mbt:190:10-190:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/crypto/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/v128'
+warning /work/m4/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+warning /work/m4/decimal/decimal.mbt:51:10-51:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/decimal/decimal.mbt:142:12-142:16 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:144:11-144:15 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:146:11-146:15 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:155:19-155:23 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:155:41-155:45 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:156:20-156:24 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:176:5-176:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m4/decimal/decimal.mbt:187:5-187:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m4/decimal/decimal.mbt:315:17-315:21 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:317:17-317:21 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:325:37-325:41 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:328:40-328:44 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:339:36-339:40 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:342:39-342:43 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:375:74-375:78 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m4/decimal/decimal.mbt:806:35-806:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m4/decimal/decimal.mbt:806:42-806:47 Warning (deprecated): Use Compare::le instead
+warning /work/m4/decimal/decimal.mbt:806:49-806:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m4/decimal/decimal.mbt:806:65-806:70 Warning (deprecated): Use Compare::gt instead
+warning /work/m4/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/path/path.mbt:26:37-26:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/path/posix/path.mbt:17:37-17:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/path/posix/unix_path.mbt:22:10-22:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/path/posix/unix_path.mbt:30:10-30:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/path/win32/path.mbt:17:37-17:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/path/win32/win_path.mbt:28:10-28:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/path/win32/win_path.mbt:87:10-87:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/resources.mbt:108:10-108:13 Warning (deprecated): Use `insert` instead
+warning /work/m5/resources.mbt:112:13-112:16 Warning (deprecated): Use `insert` instead
+warning /work/m5/resources.mbt:239:10-239:13 Warning (deprecated): Use `insert` instead
+warning /work/m5/tar.mbt:191:12-191:15 Warning (deprecated): Use `insert` instead
+warning /work/m5/tar.mbt:199:17-199:20 Warning (deprecated): Use `insert` instead
+warning /work/m5/tar.mbt:201:17-201:20 Warning (deprecated): Use `insert` instead
+warning /work/m5/zip.mbt:233:10-233:13 Warning (deprecated): Use `insert` instead
+warning /work/m7/pkgs/binary/type_descriptor.mbt:30:10-30:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/decimal.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/decimal.mbt:229:48-229:52 Warning (deprecated): Use radix= instead
+warning /work/m7/pkgs/ion/fold.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/fuel.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/fuel.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/fuel.mbt:43:10-43:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/fuel.mbt:57:10-57:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/ion_type.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/symbol.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/symbol.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/timestamp.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/timestamp.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/timestamp.mbt:42:10-42:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/value.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/value.mbt:34:10-34:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/value.mbt:41:10-41:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/walker.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/ion/walker.mbt:153:3-153:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m7/pkgs/text/cst.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/text/cst.mbt:27:10-27:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/text/cst.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/text/encoding.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/text/event.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/text/reader.mbt:800:44-800:48 Warning (deprecated): Use radix= instead
+warning /work/m7/pkgs/text/reader.mbt:822:44-822:48 Warning (deprecated): Use radix= instead
+warning /work/m7/pkgs/text/token.mbt:53:10-53:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/pkgs/text/token.mbt:61:10-61:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/functions.mbt:417:15-417:34 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m8/numbers.mbt:60:18-60:37 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m8/numbers.mbt:83:21-83:40 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m8/numbers.mbt:126:25-126:44 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m8/numbers.mbt:129:25-129:44 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m8/numbers.mbt:161:19-161:38 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m9/components.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/domain/types.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/domain/types.mbt:55:10-55:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/domain/types.mbt:81:10-81:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/domain/types.mbt:115:10-115:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/number.mbt:62:5-62:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m9/json/parser.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/parser.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/parser.mbt:51:10-51:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/parser.mbt:204:10-204:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/source.mbt:15:10-15:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/source.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/source.mbt:113:10-113:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/source.mbt:132:10-132:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/source.mbt:165:10-165:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/types.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/types.mbt:40:10-40:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/types.mbt:46:10-46:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/types.mbt:74:10-74:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/types.mbt:119:10-119:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/types.mbt:148:10-148:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/types.mbt:163:10-163:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/types.mbt:168:10-168:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/json/types.mbt:215:11-215:14 Warning (deprecated): Use `insert` instead
+warning /work/m9/normative.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/normative.mbt:94:20-94:33 Warning (deprecated): Use `insert_and_check` instead
+warning /work/m9/objects.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/objects.mbt:116:10-116:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/objects.mbt:164:10-164:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/objects.mbt:207:10-207:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/objects.mbt:258:10-258:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/objects.mbt:306:10-306:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/objects.mbt:368:10-368:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/objects.mbt:419:10-419:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/objects.mbt:467:10-467:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/objects.mbt:527:10-527:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/objects.mbt:593:10-593:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reader.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reference/reference.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reference/reference.mbt:207:10-207:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reference/reference.mbt:217:10-217:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reference/resolution.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reference/resolution.mbt:46:10-46:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reference/resolution.mbt:75:10-75:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reference/resolution.mbt:219:18-219:31 Warning (deprecated): Use `insert_and_check` instead
+warning /work/m9/reference/resources.mbt:132:10-132:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reference/schema_index.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reference/uri_types.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reference/uri_types.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reference/uri_types.mbt:32:10-32:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/reference/uri_types.mbt:97:10-97:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/decode.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/decode.mbt:108:10-108:13 Warning (deprecated): Use `insert` instead
+warning /work/m9/schema/model.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/model.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/model.mbt:56:10-56:13 Warning (deprecated): Use `insert` instead
+warning /work/m9/schema/model.mbt:83:10-83:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/model.mbt:120:10-120:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/model.mbt:154:10-154:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/model.mbt:160:10-160:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/model.mbt:210:10-210:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/model.mbt:351:10-351:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/model.mbt:357:10-357:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/model.mbt:377:10-377:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/pattern.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/pattern.mbt:31:10-31:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/pattern.mbt:417:30-417:33 Warning (deprecated): Use `insert` instead
+warning /work/m9/schema/schema.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/schema.mbt:60:10-60:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/schema/validation.mbt:333:37-333:50 Warning (deprecated): Use `insert_and_check` instead
+warning /work/m9/types.mbt:4:10-4:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/types.mbt:38:10-38:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/types.mbt:63:10-63:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/types.mbt:86:10-86:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/types.mbt:112:10-112:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/types.mbt:119:10-119:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/types.mbt:128:10-128:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/types.mbt:167:10-167:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/types.mbt:194:10-194:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/validation.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/validation.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/validation.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/validation.mbt:28:10-28:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/validation.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/validation.mbt:75:10-75:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/validation.mbt:141:10-141:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/validation.mbt:192:10-192:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/validation.mbt:228:10-228:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m9/validation.mbt:390:14-390:27 Warning (deprecated): Use `insert_and_check` instead
+warning /work/m9/validation.mbt:475:20-475:33 Warning (deprecated): Use `insert_and_check` instead
+warning /work/m9/validation.mbt:559:20-559:33 Warning (deprecated): Use `insert_and_check` instead
+warning /work/m9/validation.mbt:726:16-726:29 Warning (deprecated): Use `insert_and_check` instead
+warning /work/m9/validation.mbt:915:14-915:27 Warning (deprecated): Use `insert_and_check` instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] moonrockz/smithy-syntax/report@Source@BuildCore:0
+[build failed] moonrockz/smithy-syntax/parser@Source@BuildCore:0
+Failed with 177 warnings, 5 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,390 @@
+[stdout]
+warning /work/m3/src/examples/browser/moon.pkg:22:3-22:7 Package manifest `/work/m3/src/examples/browser/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m4/src/examples/browser/moon.pkg:6:3-6:7 Package manifest `/work/m4/src/examples/browser/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m15/src/examples/inspector/moon.pkg:15:3-15:7 Package manifest `/work/m15/src/examples/inspector/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m17/src/examples/web/moon.pkg:10:3-10:7 Package manifest `/work/m17/src/examples/web/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m8/src/examples/browser/moon.pkg:9:3-9:7 Package manifest `/work/m8/src/examples/browser/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m16/src/examples/browser/moon.pkg:10:3-10:7 Package manifest `/work/m16/src/examples/browser/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m7/src/examples/browser/moon.pkg:17:3-17:7 Package manifest `/work/m7/src/examples/browser/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m18/src/examples/browser/moon.pkg:13:3-13:7 Package manifest `/work/m18/src/examples/browser/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/adapter/adapter.mbt:4:5-4:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/adapter/adapter.mbt:9:20-9:35 The type/trait @moonfetch.Body is not found.
+error /work/m0/adapter/adapter.mbt:10:13-10:28 The type/trait @moonfetch.Body is not found.
+warning /work/m0/adapter/adapter.mbt:12:18-12:21 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/adapter/adapter.mbt:15:9-15:23 Value get not found in package `moonfetch`.
+error /work/m0/adapter/adapter.mbt:22:9-22:24 Value post not found in package `moonfetch`.
+error /work/m0/adapter/adapter.mbt:30:9-30:25 Value patch not found in package `moonfetch`.
+warning /work/m1/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/http/case_insensitive_string.mbt:18:54-18:60 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/http/deprecated_alltarget.mbt:29:3-29:8 Warning (deprecated): Use Compare::lt instead
+warning /work/m1/src/http/deprecated_alltarget.mbt:30:3-30:8 Warning (deprecated): Use Compare::le instead
+warning /work/m1/src/http/deprecated_alltarget.mbt:31:3-31:8 Warning (deprecated): Use Compare::ge instead
+warning /work/m1/src/http/deprecated_alltarget.mbt:33:3-33:8 Warning (deprecated): Use Compare::gt instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/gzip_internal/metadata.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/io/reader.mbt:36:39-36:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/js_async/unimplemented.mbt:38:1-38:60 Warning (invalid_attribute): `#internal` is unsupported on individual `impl` methods. Add a dedicated `impl Trait for Type` declaration to mark the whole `impl` relation as `#internal`.
+warning /work/m1/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+warning /work/m12/src/conn/client.mbt:857:15-857:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/drive.mbt:357:16-357:27 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/drive.mbt:361:16-361:27 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/endpoint.mbt:176:8-176:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/endpoint.mbt:177:8-177:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/params.mbt:136:9-136:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/params.mbt:137:9-137:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/params.mbt:138:9-138:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/reset.mbt:34:7-34:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/reset.mbt:35:7-35:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/retry.mbt:41:8-41:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/retry.mbt:43:8-43:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/retry.mbt:48:7-48:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/retry.mbt:49:7-49:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/seal.mbt:148:7-148:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/conn/seal.mbt:149:7-149:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/crypto/crypto.mbt:446:7-446:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/crypto/crypto.mbt:447:7-447:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/crypto/crypto.mbt:527:10-527:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/crypto/crypto.mbt:528:10-528:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:114:7-114:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:115:7-115:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:116:7-116:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:117:7-117:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:120:9-120:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:121:9-121:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:134:17-134:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:136:11-136:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:137:11-137:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:138:11-138:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:139:11-139:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:145:11-145:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:146:11-146:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:147:11-147:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:148:11-148:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:149:11-149:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:154:11-154:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:155:11-155:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:156:11-156:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:159:11-159:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:163:11-163:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:165:11-165:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:166:11-166:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:167:11-167:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:170:11-170:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:171:11-171:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:172:11-172:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:173:11-173:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:176:11-176:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:177:11-177:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:178:11-178:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:181:11-181:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:182:11-182:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:183:11-183:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:186:11-186:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:187:11-187:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:190:11-190:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:191:11-191:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:192:11-192:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:195:11-195:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:196:11-196:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:199:11-199:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:200:11-200:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:203:11-203:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:204:11-204:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:205:11-205:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:208:11-208:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:209:11-209:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:212:11-212:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:213:11-213:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:214:11-214:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:216:11-216:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:217:11-217:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:220:11-220:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:221:11-221:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:224:11-224:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:225:11-225:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:228:11-228:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:229:11-229:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:231:26-231:37 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:233:11-233:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:234:11-234:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:247:11-247:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:248:11-248:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:250:11-250:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:251:11-251:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:252:11-252:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:255:11-255:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:256:11-256:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:257:11-257:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:260:11-260:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:263:11-263:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:264:11-264:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:273:11-273:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:274:11-274:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:275:11-275:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:276:11-276:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:278:11-278:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:279:11-279:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:282:11-282:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:283:11-283:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:284:11-284:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:287:11-287:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:288:11-288:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:291:11-291:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:292:11-292:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:295:11-295:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:296:11-296:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:297:11-297:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:302:15-302:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:303:15-303:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:304:15-304:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:307:15-307:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:308:15-308:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:311:11-311:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/frame/frame.mbt:312:11-312:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:56:7-56:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:58:7-58:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:160:7-160:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:162:7-162:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:164:9-164:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:165:9-165:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:167:7-167:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:168:7-168:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:213:7-213:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:214:7-214:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:215:7-215:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:253:7-253:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:255:7-255:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:523:7-523:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:558:7-558:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:559:7-559:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:601:9-601:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/packet/packet.mbt:647:7-647:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/stream/stream.mbt:604:9-604:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/stream/stream.mbt:639:14-639:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/stream/stream.mbt:640:14-640:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m12/src/stream/stream.mbt:701:14-701:17 Warning (deprecated): Use `insert` instead
+warning /work/m12/src/stream/stream.mbt:1101:19-1101:22 Warning (deprecated): Use `insert` instead
+warning /work/m14/src/ext/ext.mbt:345:11-345:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:350:7-350:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:405:7-405:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:426:7-426:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:486:11-486:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:491:7-491:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:546:11-546:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:551:7-551:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:632:9-632:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:636:7-636:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:723:11-723:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:728:7-728:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:829:10-829:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:839:7-839:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:843:10-843:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/ext/ext.mbt:847:7-847:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/hs/hs.mbt:546:10-546:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/keys/keys.mbt:63:11-63:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/keys/keys.mbt:64:11-64:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/keys/keys.mbt:130:8-130:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/keys/premaster.mbt:33:9-33:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/keys/prf.mbt:21:11-21:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/keys/prf.mbt:23:9-23:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:158:8-158:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:160:8-160:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:163:10-163:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:170:8-170:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:171:8-171:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:265:8-265:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:267:8-267:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:270:8-270:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:322:10-322:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:330:7-330:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:369:7-369:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:370:7-370:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:424:7-424:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:447:10-447:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:451:7-451:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:621:11-621:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:628:13-628:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:632:7-632:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:696:7-696:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:698:7-698:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:699:7-699:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:785:10-785:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:790:12-790:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/msg/msg.mbt:799:7-799:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:94:7-94:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:119:11-119:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:154:7-154:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:155:7-155:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:220:9-220:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:225:11-225:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:227:9-227:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:234:12-234:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:236:14-236:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:238:12-238:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:239:9-239:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:244:10-244:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:249:9-249:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:250:9-250:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:252:7-252:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:317:10-317:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:348:10-348:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/protect12.mbt:386:7-386:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/record.mbt:449:7-449:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/record/record.mbt:450:7-450:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/client.mbt:340:23-340:34 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/client12.mbt:170:14-170:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/client12.mbt:171:14-171:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/client12.mbt:172:14-172:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/client12.mbt:315:17-315:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/conn.mbt:505:17-505:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/conn.mbt:614:19-614:30 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/conn.mbt:616:19-616:30 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/conn.mbt:641:15-641:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/conn.mbt:666:30-666:41 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/conn.mbt:668:21-668:32 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/conn.mbt:784:24-784:35 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/conn.mbt:926:18-926:29 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/resume.mbt:65:12-65:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/resume.mbt:66:12-66:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/resume.mbt:209:17-209:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/resume.mbt:213:10-213:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/resume12.mbt:131:10-131:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server.mbt:282:14-282:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server.mbt:295:16-295:27 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server.mbt:341:16-341:27 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server.mbt:352:16-352:27 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server.mbt:364:14-364:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server12.mbt:255:10-255:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server12.mbt:256:10-256:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server12.mbt:267:16-267:27 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server12.mbt:275:12-275:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server12.mbt:288:12-288:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server12.mbt:292:10-292:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server12.mbt:316:10-316:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server12.mbt:317:10-317:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/server12.mbt:318:10-318:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/session.mbt:258:8-258:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/session.mbt:267:7-267:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/session.mbt:268:7-268:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/sig.mbt:205:7-205:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m14/src/tls/sig.mbt:206:7-206:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m16/src/url.mbt:209:20-209:29 Warning (deprecated): Use capacity= instead
+warning /work/m4/src/pbe/des.mbt:292:9-292:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m4/src/pbe/des.mbt:326:9-326:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m4/src/pbe/kdf.mbt:211:8-211:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m4/src/pbe/kdf.mbt:212:8-212:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m4/src/pbe/kdf.mbt:223:9-223:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m4/src/pbe/pbe.mbt:640:11-640:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m4/src/x509/sig.mbt:161:7-161:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m4/src/x509/sig.mbt:162:7-162:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m5/src/asn1/asn1.mbt:38:7-38:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m5/src/asn1/asn1.mbt:39:7-39:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m5/src/asn1/asn1.mbt:58:9-58:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m5/src/asn1/asn1.mbt:98:7-98:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m5/src/asn1/asn1.mbt:113:9-113:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m5/src/asn1/asn1.mbt:123:9-123:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m5/src/internal/ec/ec.mbt:26:3-26:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m5/src/sign/ed25519/ed25519.mbt:173:3-173:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m5/src/sign/ed25519/ed25519.mbt:186:18-186:37 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m5/src/sign/ed25519/ed25519.mbt:194:3-194:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m5/src/sign/ed25519/ed25519.mbt:228:5-228:24 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m5/src/sign/ed25519/ed25519.mbt:234:5-234:24 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m6/src/date.mbt:55:41-55:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m6/src/date.mbt:55:48-55:53 Warning (deprecated): Use Compare::le instead
+warning /work/m6/src/date.mbt:55:55-55:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m6/src/date.mbt:55:62-55:67 Warning (deprecated): Use Compare::gt instead
+warning /work/m6/src/date.mbt:78:41-78:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m6/src/date.mbt:78:48-78:53 Warning (deprecated): Use Compare::le instead
+warning /work/m6/src/date.mbt:78:55-78:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m6/src/date.mbt:78:62-78:67 Warning (deprecated): Use Compare::gt instead
+warning /work/m6/src/date.mbt:299:41-299:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m6/src/date.mbt:299:48-299:53 Warning (deprecated): Use Compare::le instead
+warning /work/m6/src/date.mbt:299:55-299:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m6/src/date.mbt:299:62-299:67 Warning (deprecated): Use Compare::gt instead
+warning /work/m8/src/hpack/hpack.mbt:138:9-138:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/hpack/hpack.mbt:139:9-139:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/hpack/hpack.mbt:143:9-143:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/hpack/hpack.mbt:144:9-144:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/hpack/hpack.mbt:327:7-327:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/hpack/hpack.mbt:517:11-517:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/hpack/hpack.mbt:520:13-520:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/hpack/hpack.mbt:523:13-523:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/hpack/hpack.mbt:525:11-525:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http1/conn.mbt:177:20-177:29 Warning (deprecated): Use capacity= instead
+warning /work/m8/src/http1/write.mbt:283:9-283:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http1/write.mbt:286:9-286:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http2/conn.mbt:213:14-213:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http2/conn.mbt:229:20-229:29 Warning (deprecated): Use capacity= instead
+warning /work/m8/src/http2/conn.mbt:311:12-311:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http2/http2.mbt:388:7-388:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http2/http2.mbt:415:12-415:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http2/http2.mbt:446:12-446:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http2/http2.mbt:481:12-481:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http2/http2.mbt:491:12-491:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http2/receive.mbt:61:11-61:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http2/receive.mbt:163:9-163:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http2/send.mbt:327:9-327:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http2/send.mbt:330:7-330:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/frame.mbt:80:7-80:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/frame.mbt:81:7-81:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/frame.mbt:82:7-82:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/frame.mbt:90:7-90:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/frame.mbt:91:7-91:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/frame.mbt:101:9-101:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/frame.mbt:102:9-102:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/frame.mbt:285:7-285:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/frame.mbt:286:7-286:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/message.mbt:17:7-17:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/message.mbt:19:9-19:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/message.mbt:42:27-42:38 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/stream.mbt:36:11-36:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/stream.mbt:37:11-37:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/stream.mbt:95:7-95:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/http3/stream.mbt:96:7-96:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:265:7-265:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:267:9-267:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:269:9-269:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:487:7-487:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:490:7-490:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:542:13-542:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:548:17-548:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:549:17-549:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:554:17-554:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:555:17-555:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:800:17-800:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:813:11-813:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:817:17-817:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:819:17-819:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:823:17-823:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:824:17-824:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:876:11-876:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:883:11-883:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:888:11-888:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m8/src/qpack/qpack.mbt:889:11-889:22 Warning (deprecated): Use `write_bytesview` instead
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] hua1104/moon-resend/adapter@Source@BuildCore:0
+Failed with 356 warnings, 5 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

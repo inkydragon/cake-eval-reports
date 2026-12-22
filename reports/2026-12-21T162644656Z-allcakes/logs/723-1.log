@@ -1,0 +1,169 @@
+[stdout]
+warning /work/m3/sqlite/moon.pkg:27:3-27:7 Package manifest `/work/m3/sqlite/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m3/rhop/moon.pkg:29:3-29:7 Package manifest `/work/m3/rhop/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m3/rhop_task/moon.pkg:15:3-15:7 Package manifest `/work/m3/rhop_task/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m3/test-suit/rhop/moon.pkg:15:3-15:7 Package manifest `/work/m3/test-suit/rhop/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m3/test-suit/rhop_js/moon.pkg:18:3-18:7 Package manifest `/work/m3/test-suit/rhop_js/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m3/test-suit/rhop_business/moon.pkg:21:3-21:7 Package manifest `/work/m3/test-suit/rhop_business/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m3/test-suit/rhop_native_gcm/moon.pkg:15:3-15:7 Package manifest `/work/m3/test-suit/rhop_native_gcm/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m3/test-suit/rhop_clipboard/moon.pkg:11:3-11:7 Package manifest `/work/m3/test-suit/rhop_clipboard/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m3/test-suit/rhop_task/moon.pkg:22:3-22:7 Package manifest `/work/m3/test-suit/rhop_task/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m3/test-suit/rhop_interact/moon.pkg:9:3-9:7 Package manifest `/work/m3/test-suit/rhop_interact/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m3/test-suit/rhop_vectors/moon.pkg:9:3-9:7 Package manifest `/work/m3/test-suit/rhop_vectors/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m3/test-suit/sqlite_native/moon.pkg:15:3-15:7 Package manifest `/work/m3/test-suit/sqlite_native/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+error /work/m0/action/action.mbt:720:11-720:27 The value identifier trash_file_typed is unbound.
+warning /work/m3/monitor/fs_native.mbt:259:1-259:16 Warning (unused_attribute): The attribute is unused because 'owned' is duplicated.
+warning /work/m3/monitor/fs_native.mbt:271:1-271:14 Warning (unused_attribute): The attribute is unused because 'borrow' is duplicated.
+warning /work/m3/monitor/fs_native.mbt:288:4-288:19 Warning (unused_value): Unused function 'error_from_code'
+warning /work/m3/monitor/moon.pkg:2:3-2:24 Warning (unused_package): Unused package 'vicTop-cw/RX-MBT/rx'
+warning /work/m3/monitor/moon.pkg:4:3-4:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m3/monitor/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m3/rhop/actions.mbt:92:12-92:15 Warning (deprecated): Use `insert` instead
+warning /work/m3/rhop/actions.mbt:98:12-98:15 Warning (deprecated): Use `insert` instead
+warning /work/m3/rhop/actions.mbt:499:10-499:13 Warning (deprecated): Use `insert` instead
+warning /work/m3/rhop/actions.mbt:739:4-739:19 Warning (unused_value): Unused function 'act_payload_int'
+warning /work/m3/rhop/cipher.mbt:29:57-29:61 Warning (unused_value): Unused variable 'self'
+warning /work/m3/rhop/cipher.mbt:34:56-34:60 Warning (unused_value): Unused variable 'self'
+warning /work/m3/rhop/cipher.mbt:39:56-39:60 Warning (unused_value): Unused variable 'self'
+warning /work/m3/rhop/clipboard.mbt:128:4-128:21 Warning (unused_value): Unused function 'split_exec_result'
+warning /work/m3/rhop/crypto.mbt:268:23-268:26 Warning (unused_value): Unused variable 'key'
+warning /work/m3/rhop/crypto.mbt:268:37-268:42 Warning (unused_value): Unused variable 'plain'
+warning /work/m3/rhop/crypto.mbt:277:23-277:26 Warning (unused_value): Unused variable 'key'
+warning /work/m3/rhop/crypto.mbt:277:37-277:39 Warning (unused_value): Unused variable 'ct'
+warning /work/m3/rhop/digest.mbt:59:27-59:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/rhop/json_canonical.mbt:275:27-275:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/rhop/json_canonical.mbt:293:27-293:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/rhop/mirror.mbt:1945:4-1945:21 Warning (unused_value): Unused function 'rhop_ffi_db_error'
+warning /work/m3/rhop/mirror.mbt:1986:4-1986:18 Warning (unused_value): Unused function 'rhop_ffi_fs_ok'
+warning /work/m3/rhop/mirror.mbt:2078:4-2078:26 Warning (unused_value): Unused function 'rhop_ffi_temp_data_dir'
+warning /work/m3/rhop/moon.pkg:4:3-4:28 Warning (unused_package): Unused package 'vicTop-cw/RX-MBT/sqlite'
+warning /work/m3/rhop/moon.pkg:4:29-4:36 Warning (unused_package): Unused package alias 'sqlite'
+warning /work/m3/rhop/moon.pkg:12:3-12:27 Warning (unused_package): Unused package 'moonbitlang/core/async'
+warning /work/m3/rhop/moon.pkg:13:3-13:28 Warning (unused_package): Unused package 'moonbitlang/core/random'
+warning /work/m3/rhop/online.mbt:75:52-75:56 Warning (unused_value): Unused variable 'self'
+warning /work/m3/rhop/online.mbt:82:55-82:59 Warning (unused_value): Unused variable 'self'
+warning /work/m3/rhop/online.mbt:200:18-200:24 Warning (unused_value): Unused variable 'remote'
+warning /work/m3/rhop/online.mbt:200:35-200:45 Warning (unused_value): Unused variable 'timeout_ms'
+warning /work/m3/rhop/online.mbt:217:14-217:18 Warning (unused_value): Unused variable 'host'
+warning /work/m3/rhop/online.mbt:217:29-217:33 Warning (unused_value): Unused variable 'port'
+warning /work/m3/rhop/online.mbt:217:43-217:53 Warning (unused_value): Unused variable 'timeout_ms'
+warning /work/m3/rhop/relay.mbt:217:18-217:22 Warning (unused_value): Unused variable 'path'
+warning /work/m3/rhop/relay.mbt:351:16-351:25 Warning (unused_value): Unused variable 'spec_json'
+warning /work/m3/rhop/relay.mbt:365:15-365:17 Warning (unused_value): Unused variable 'id'
+warning /work/m3/rhop/relay.mbt:379:16-379:18 Warning (unused_value): Unused variable 'id'
+warning /work/m3/rhop/relay.mbt:410:20-410:26 Warning (unused_value): Unused variable 'prefix'
+warning /work/m3/rhop/rhop_fs_native.mbt:210:1-210:17 Warning (unused_attribute): The attribute is unused because 'borrow' is duplicated.
+warning /work/m3/rhop/rhop_fs_native.mbt:221:1-221:18 Warning (unused_attribute): The attribute is unused because 'borrow' is duplicated.
+warning /work/m3/rhop/rhop_fs_native.mbt:222:1-222:14 Warning (unused_attribute): The attribute is unused because 'borrow' is duplicated.
+warning /work/m3/rhop/rhop_fs_native.mbt:244:4-244:19 Warning (unused_value): Unused function 'error_from_code'
+warning /work/m3/rhop/rhop_fs_types.mbt:17:12-17:20 Warning (struct_never_constructed): The struct FileStat is never constructed
+warning /work/m3/rhop/signer.mbt:60:3-60:7 Warning (unused_value): Unused variable 'self'
+warning /work/m3/rhop/transport_base.mbt:160:57-160:61 Warning (unused_value): Unused variable 'self'
+warning /work/m3/rhop/transport_endpoint.mbt:77:54-77:58 Warning (unused_value): Unused variable 'self'
+warning /work/m3/rhop/transport_endpoint.mbt:209:56-209:60 Warning (unused_value): Unused variable 'self'
+warning /work/m3/rhop/transport_endpoint.mbt:345:53-345:57 Warning (unused_value): Unused variable 'self'
+warning /work/m3/rhop/transport_endpoint.mbt:619:16-619:24 Warning (unused_value): Unused variable 'req_json'
+warning /work/m3/rhop/transport_endpoint.mbt:619:35-619:45 Warning (unused_value): Unused variable 'timeout_ms'
+warning /work/m3/rhop/transport_local.mbt:263:18-263:19 Warning (unused_value): Unused variable 'p'
+warning /work/m3/rhop/transport_local.mbt:281:18-281:19 Warning (unused_value): Unused variable 'p'
+warning /work/m3/rhop/transport_local.mbt:281:30-281:37 Warning (unused_value): Unused variable 'content'
+warning /work/m3/rhop/transport_local.mbt:297:14-297:18 Warning (unused_value): Unused variable 'from'
+warning /work/m3/rhop/transport_local.mbt:297:29-297:31 Warning (unused_value): Unused variable 'to'
+warning /work/m3/rhop/watch.mbt:201:23-201:26 Warning (deprecated): Use `insert` instead
+warning /work/m3/rhop/watch.mbt:232:3-232:7 Warning (unused_value): Unused variable 'path'
+warning /work/m3/rhop/watch.mbt:323:16-323:19 Warning (deprecated): Use `insert` instead
+warning /work/m3/rhop/watch.mbt:361:16-361:19 Warning (unused_value): Unused variable 'dir'
+warning /work/m3/rhop/watch.mbt:381:19-381:20 Warning (unused_value): Unused variable 'p'
+warning /work/m3/rhop_task/moon.pkg:8:3-8:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m3/rhop_task/moon.pkg:9:3-9:27 Warning (unused_package): Unused package 'moonbitlang/core/bytes'
+warning /work/m3/rhop_task/moon.pkg:10:3-10:28 Warning (unused_package): Unused package 'vicTop-cw/RX-MBT/sqlite'
+warning /work/m3/rhop_task/moon.pkg:10:29-10:36 Warning (unused_package): Unused package alias 'sqlite'
+warning /work/m3/rhop_task/task_config.mbt:953:21-953:25 Warning (unused_value): Unused variable 'path'
+warning /work/m3/rhop_task/task_heartbeat.mbt:596:15-596:26 Warning (unused_value): Unused variable 'interval_ms'
+warning /work/m3/rhop_task/task_heartbeat.mbt:596:36-596:38 Warning (unused_value): Unused variable 'cb'
+warning /work/m3/rhop_task/task_heartbeat.mbt:610:15-610:17 Warning (unused_value): Unused variable 'id'
+warning /work/m3/rhop_task/task_models.mbt:834:4-834:19 Warning (unused_value): Unused function 'json_to_opt_str'
+warning /work/m3/rhop_task/task_secrets.mbt:376:3-376:7 Warning (unused_value): Unused variable 'self'
+warning /work/m3/rhop_task/task_secrets.mbt:848:19-848:23 Warning (unused_value): Unused variable 'path'
+warning /work/m3/rhop_task/task_store.mbt:1439:16-1439:18 Warning (unused_value): Unused variable 'id'
+warning /work/m3/rhop_task/task_store.mbt:1439:28-1439:31 Warning (unused_value): Unused variable 'sql'
+warning /work/m3/rhop_task/task_store.mbt:1498:15-1498:17 Warning (unused_value): Unused variable 'id'
+warning /work/m3/rhop_task/task_store.mbt:1498:27-1498:30 Warning (unused_value): Unused variable 'sql'
+warning /work/m3/rhop_task/task_store.mbt:1498:41-1498:52 Warning (unused_value): Unused variable 'params_json'
+warning /work/m3/rhop_task/task_store.mbt:1551:15-1551:17 Warning (unused_value): Unused variable 'id'
+warning /work/m3/rhop_task/task_store.mbt:1551:27-1551:30 Warning (unused_value): Unused variable 'sql'
+warning /work/m3/rhop_task/task_store.mbt:1551:41-1551:52 Warning (unused_value): Unused variable 'params_json'
+warning /work/m3/rhop_task/task_store.mbt:1610:15-1610:17 Warning (unused_value): Unused variable 'id'
+warning /work/m3/rhop_task/task_store.mbt:1610:27-1610:30 Warning (unused_value): Unused variable 'sql'
+warning /work/m3/rhop_task/task_store.mbt:1610:41-1610:52 Warning (unused_value): Unused variable 'params_json'
+warning /work/m3/rhop_task/task_store.mbt:1639:17-1639:19 Warning (unused_value): Unused variable 'id'
+warning /work/m3/rx/itor.mbt:100:3-100:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_aggregation.mbt:266:26-266:42 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m3/rx/ops_aggregation.mbt:307:26-307:42 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m3/rx/ops_aggregation.mbt:548:25-548:41 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m3/rx/ops_aggregation.mbt:554:22-554:38 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m3/rx/ops_aggregation.mbt:586:25-586:41 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m3/rx/ops_aggregation.mbt:592:23-592:39 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m3/rx/ops_aggregation.mbt:626:22-626:38 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m3/rx/ops_aggregation.mbt:651:33-651:36 Warning (deprecated): Use `insert` instead
+warning /work/m3/rx/ops_aggregation.mbt:801:24-801:40 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m3/rx/ops_aggregation.mbt:962:24-962:40 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m3/rx/ops_aggregation.mbt:1129:33-1129:36 Warning (deprecated): Use `insert` instead
+warning /work/m3/rx/ops_error.mbt:192:36-192:51 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m3/rx/ops_filter.mbt:503:33-503:46 Warning (deprecated): Use `insert_and_check` instead
+warning /work/m3/rx/ops_filter.mbt:530:17-530:30 Warning (deprecated): Use `insert_and_check` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:34:5-34:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:46:20-46:29 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:55:5-55:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:73:5-73:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:95:5-95:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:110:5-110:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:134:5-134:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:156:5-156:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:175:5-175:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:200:5-200:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:232:5-232:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:257:5-257:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:287:5-287:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:320:5-320:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:355:5-355:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:823:5-823:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:841:5-841:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:871:5-871:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:877:20-877:23 Warning (deprecated): Use `insert` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:898:5-898:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1037:5-1037:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1100:5-1100:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1263:5-1263:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1306:5-1306:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1350:5-1350:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1512:5-1512:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1545:5-1545:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1576:5-1576:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1677:5-1677:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1722:5-1722:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1887:5-1887:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1946:5-1946:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:1968:5-1968:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:2095:5-2095:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:2121:5-2121:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:2167:5-2167:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:2220:5-2220:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:2243:5-2243:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:2290:5-2290:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:2316:5-2316:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:2368:5-2368:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:2404:5-2404:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:2468:5-2468:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/ops_itor_haskell.mbt:2507:5-2507:14 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m3/rx/trigger.mbt:242:23-242:26 Warning (deprecated): Use `insert` instead
+warning /work/m3/sqlite/moon.pkg:17:3-17:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+
+[stderr]
+[build failed] vicTop-cw/mcp-watcher/action@Source@BuildCore:0
+Failed with 146 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

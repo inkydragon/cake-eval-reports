@@ -1,0 +1,45 @@
+[stdout]
+warning /work/m0/cmd/main/moon.pkg:7:3-7:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m1/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m1/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/cache.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cache.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cache.mbt:42:10-42:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/explain.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/explain.mbt:64:17-64:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/explain.mbt:135:17-135:35 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/glob.mbt:66:34-66:41 Type @moonbitlang/x/fs.IOError has no method to_repr.
+  (hint: did you mean `@moonbitlang/core/debug.Debug::to_repr`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/index.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lexer.mbt:10:22-10:40 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/bench'
+warning /work/m0/path_utils.mbt:7:17-7:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pattern_info.mbt:34:25-34:43 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pipeline.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pipeline.mbt:34:10-34:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/query.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/query.mbt:78:10-78:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/rules.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/rules.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/rules.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/traversal.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:37:10-37:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:52:10-52:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/workload.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/workload.mbt:27:10-27:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/workload.mbt:40:10-40:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/internal/ffi/byte_array_wasm.mbt:58:13-58:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/dir_wasm.mbt:34:13-34:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/string_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+
+[stderr]
+[build failed] Lxxbv/glob@Source@BuildCore:0
+Failed with 30 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

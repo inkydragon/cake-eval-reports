@@ -1,0 +1,22 @@
+[stdout]
+warning /work/m0/cmd/main/moon.pkg:7:3-7:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/ast.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:34:10-34:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:40:10-40:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:46:10-46:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/eval.mbt:370:22-370:29 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+warning /work/m0/moon.pkg:3:3-3:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/moon.pkg:4:3-4:29 Warning (unused_package): Unused package 'moonbitlang/core/strconv'
+warning /work/m0/parser.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/parser.mbt:549:14-549:21 Type String has no method to_json.
+error /work/m0/parser.mbt:605:11-605:18 Type Double has no method to_json.
+
+[stderr]
+[build failed] ppyj663/moon-jsonpath@Source@BuildCore:0
+Failed with 8 warnings, 3 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

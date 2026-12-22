@@ -1,0 +1,33 @@
+[stdout]
+warning /work/m0/src/context.mbt:3:17-3:24 Warning (struct_never_constructed): The struct Context is never constructed
+warning /work/m0/src/context.mbt:9:8-9:16 Warning (unused_field): Field 'platform' is never read
+error /work/m0/src/context.mbt:9:19-9:34 The type PlatformContext is undefined.
+warning /work/m0/src/context.mbt:19:12-19:23 Warning (unused_field): Field 'cached_body' is never read
+warning /work/m0/src/context.mbt:27:12-27:18 Warning (unused_field): Field 'status' is never read
+error /work/m0/src/context.mbt:29:12-29:25 Error Warning (unused_mut): The mutability of field 'response_sent' is never used, try remove `mut`.
+warning /work/m0/src/context.mbt:126:5-126:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/context.mbt:127:19-127:23 Type Context has no method body.
+warning /work/m0/src/context.mbt:286:4-286:17 Warning (unused_value): Unused function 'merge_headers'
+warning /work/m0/src/mars.mbt:37:3-37:11 Warning (unused_constructor): Variant 'NotFound' is never read
+warning /work/m0/src/mars.mbt:38:3-38:13 Warning (unused_constructor): Variant 'Dispatched' is never read
+warning /work/m0/src/mars.mbt:168:18-168:36 Warning (unused_value): Unused function 'match_and_dispatch'
+warning /work/m0/src/mars.mbt:184:4-184:28 Warning (unused_value): Unused function 'dispatch_fallback_status'
+warning /work/m1/src/http/http.mbt:378:41-378:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m1/src/http/http.mbt:378:48-378:53 Warning (deprecated): Use Compare::le instead
+warning /work/m1/src/http/http.mbt:378:55-378:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m1/src/http/http.mbt:378:71-378:76 Warning (deprecated): Use Compare::gt instead
+warning /work/m1/src/socket/socket.mbt:155:32-155:37 Warning (deprecated): Use Compare::lt instead
+warning /work/m1/src/socket/socket.mbt:155:39-155:44 Warning (deprecated): Use Compare::le instead
+warning /work/m1/src/socket/socket.mbt:155:46-155:51 Warning (deprecated): Use Compare::ge instead
+warning /work/m1/src/socket/socket.mbt:155:62-155:67 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/crypto/unused.mbt:23:48-23:65 Warning (deprecated): use `@simd.i32x4_const` instead
+warning /work/m3/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+
+[stderr]
+[build failed] mizchi/mars@Source@BuildCore:0
+Failed with 20 warnings, 3 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

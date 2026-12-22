@@ -1,0 +1,259 @@
+[stdout]
+warning /work/m0/src/ast/decode.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:39:10-39:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:48:10-48:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:69:10-69:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:77:10-77:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:84:10-84:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:93:10-93:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:100:10-100:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:109:10-109:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:116:10-116:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:124:10-124:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:135:10-135:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:144:10-144:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:152:10-152:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:159:10-159:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:168:10-168:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:177:10-177:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:184:10-184:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:196:10-196:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:207:10-207:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:227:10-227:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:234:10-234:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:242:10-242:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:250:10-250:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:284:10-284:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:291:10-291:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:298:10-298:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:305:10-305:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:312:10-312:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:319:10-319:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/ast/types.mbt:326:10-326:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cst/types.mbt:15:10-15:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cst/types.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cst/types.mbt:45:10-45:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cst/types.mbt:55:10-55:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cst/types.mbt:65:10-65:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cst/types.mbt:74:10-74:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cst/types.mbt:149:10-149:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/dialect/dialect.mbt:38:10-38:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/dialect/dialect.mbt:70:10-70:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/dialect/dialect.mbt:77:10-77:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lawkit/commented.mbt:8:42-8:47 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lawkit/commented.mbt:101:43-101:47 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+error /work/m0/src/lawkit/commented.mbt:130:25-130:45 Type ElmModule has no method arbitrary.
+  (hint: did you mean `@moonbitlang/core/quickcheck.Arbitrary::arbitrary`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/lawkit/commented.mbt:135:6-135:9 Warning (unresolved_type_variable): The type of this expression is ((_/0) -> _/1) -> _/2, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/src/lawkit/commented.mbt:135:17-135:25 Type _/0 has no method to_owned.
+warning /work/m0/src/lawkit/commented.mbt:195:8-195:12 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/lawkit/commented.mbt:198:8-198:12 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/lawkit/doc_attributes.mbt:9:46-9:51 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lawkit/doc_text.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lawkit/elm_ast.mbt:13:42-13:47 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lawkit/elm_header.mbt:12:42-12:47 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lawkit/elm_module.mbt:15:42-15:47 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lawkit/elm_text.mbt:11:47-11:52 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lawkit/int_literal.mbt:10:43-10:48 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lawkit/nesting.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lawkit/nesting.mbt:26:10-26:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lawkit/positions.mbt:28:12-28:16 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/lawkit/positions.mbt:177:50-177:55 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lawkit/reports.mbt:11:22-11:26 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/lawkit/reports.mbt:13:20-13:24 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/lawkit/reports.mbt:30:14-30:18 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/lawkit/reports.mbt:46:12-46:16 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/lawkit/spaced.mbt:13:39-13:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/markdown/markdown.mbt:724:7-724:11 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/parser/literals.mbt:246:35-246:39 Warning (deprecated): Use radix= instead
+warning /work/m0/src/parser/types.mbt:39:10-39:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/parser/types.mbt:47:10-47:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/parser/types.mbt:110:10-110:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/parser/types.mbt:118:10-118:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/printer/comment_print.mbt:37:19-37:23 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/comment_print.mbt:39:18-39:22 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/context.mbt:88:10-88:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/printer/doc_code.mbt:22:20-22:24 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/doc_code.mbt:331:23-331:27 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/doc_code.mbt:370:14-370:17 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/printer/errors.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/printer/errors.mbt:58:10-58:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/printer/errors.mbt:66:10-66:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/printer/format.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/printer/literals.mbt:201:21-201:25 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/literals.mbt:202:10-202:14 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/literals.mbt:219:12-219:16 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/literals.mbt:224:12-224:16 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/literals.mbt:250:10-250:14 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/literals.mbt:282:20-282:24 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/literals.mbt:283:42-283:46 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/normalize.mbt:389:13-389:17 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/normalize.mbt:403:30-403:34 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/normalize.mbt:411:19-411:23 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/normalize.mbt:413:21-413:25 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/normalize.mbt:425:21-425:25 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/normalize.mbt:466:9-466:13 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/normalize.mbt:479:12-479:16 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/normalize.mbt:484:21-484:25 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/normalize.mbt:527:17-527:21 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/printer/normalize.mbt:560:10-560:14 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/scanner/lexer.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/lexer.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/report.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/report.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:40:10-40:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:49:10-49:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:58:10-58:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:115:10-115:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:124:10-124:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:133:10-133:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:142:10-142:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:152:10-152:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:162:10-162:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:184:10-184:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:219:10-219:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:370:10-370:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:381:10-381:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/scanner/types.mbt:388:10-388:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/syntax/events.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/syntax/events.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/syntax/events.mbt:49:10-49:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/syntax/events.mbt:163:3-163:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/syntax/path.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/syntax/path.mbt:46:10-46:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/syntax/tree.mbt:52:10-52:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/syntax/walk.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/casefold.mbt:3:31-3:40 Warning (deprecated): Use capacity= instead
+warning /work/m2/unicode/categories.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/alias.mbt:29:48-29:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/alias.mbt:47:51-47:56 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:115:10-115:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:147:10-147:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:158:10-158:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:213:14-213:17 Warning (deprecated): Use `insert` instead
+warning /work/m3/src/cmark/block.mbt:253:10-253:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:264:10-264:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:276:10-276:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:305:10-305:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:316:10-316:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:345:51-345:56 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:359:10-359:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:414:10-414:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:440:10-440:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:461:10-461:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:494:10-494:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:534:10-534:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:546:10-546:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:568:10-568:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:576:55-576:60 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:584:58-584:63 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block.mbt:599:43-599:48 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/src/cmark/block.mbt:599:50-599:55 Warning (deprecated): Use Compare::le instead
+warning /work/m3/src/cmark/block.mbt:599:57-599:62 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/src/cmark/block.mbt:599:73-599:78 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/src/cmark/block_struct.mbt:140:10-140:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block_struct.mbt:149:10-149:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block_struct.mbt:155:10-155:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block_struct.mbt:161:10-161:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block_struct.mbt:170:10-170:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block_struct.mbt:178:10-178:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block_struct.mbt:184:10-184:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block_struct.mbt:190:10-190:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block_struct.mbt:196:10-196:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block_struct.mbt:211:10-211:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block_struct.mbt:220:10-220:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block_struct.mbt:229:10-229:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/block_struct.mbt:1684:10-1684:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/closer.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/closer.mbt:19:56-19:61 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/doc.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/error.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/folder.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline.mbt:171:40-171:49 Warning (deprecated): Use capacity= instead
+warning /work/m3/src/cmark/inline.mbt:229:10-229:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline.mbt:252:10-252:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline.mbt:277:10-277:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline.mbt:287:43-287:48 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/src/cmark/inline.mbt:287:50-287:55 Warning (deprecated): Use Compare::le instead
+warning /work/m3/src/cmark/inline.mbt:287:57-287:62 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/src/cmark/inline.mbt:287:73-287:78 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/src/cmark/inline.mbt:309:10-309:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline.mbt:380:17-380:20 Warning (deprecated): Use `insert` instead
+warning /work/m3/src/cmark/inline.mbt:411:10-411:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline.mbt:435:10-435:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline.mbt:454:10-454:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline.mbt:475:10-475:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline.mbt:539:21-539:25 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m3/src/cmark/inline.mbt:543:21-543:25 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m3/src/cmark/inline.mbt:559:50-559:52 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline.mbt:582:52-582:54 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline.mbt:598:10-598:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline_struct.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline_struct.mbt:30:10-30:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline_struct.mbt:37:10-37:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline_struct.mbt:49:10-49:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline_struct.mbt:57:10-57:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline_struct.mbt:63:10-63:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline_struct.mbt:71:10-71:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline_struct.mbt:78:10-78:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline_struct.mbt:86:10-86:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/inline_struct.mbt:221:18-221:22 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m3/src/cmark/inline_struct.mbt:729:11-729:15 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m3/src/cmark/label.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/label.mbt:59:10-59:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/link_definition.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/link_definition.mbt:43:10-43:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/mapper.mbt:33:10-33:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/node.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark/parser.mbt:51:24-51:33 Warning (deprecated): Use capacity= instead
+warning /work/m3/src/cmark/seq.mbt:2:32-2:34 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark_base/leaf_blocks.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark_base/leaf_blocks.mbt:28:10-28:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark_base/leaf_blocks.mbt:72:10-72:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark_base/leaf_blocks.mbt:280:10-280:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark_base/leaf_blocks.mbt:450:31-450:40 Warning (deprecated): Use capacity= instead
+warning /work/m3/src/cmark_base/meta.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark_base/raw_html.mbt:279:22-279:26 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m3/src/cmark_base/raw_html.mbt:293:18-293:22 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m3/src/cmark_base/text_loc.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark_base/text_loc.mbt:18:35-18:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/src/cmark_base/text_loc.mbt:18:42-18:47 Warning (deprecated): Use Compare::le instead
+warning /work/m3/src/cmark_base/text_loc.mbt:18:49-18:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/src/cmark_base/text_loc.mbt:18:65-18:70 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/src/cmark_base/text_loc.mbt:124:3-124:8 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark_base/text_loc.mbt:144:35-144:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/src/cmark_base/text_loc.mbt:144:42-144:47 Warning (deprecated): Use Compare::le instead
+warning /work/m3/src/cmark_base/text_loc.mbt:144:49-144:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/src/cmark_base/text_loc.mbt:144:65-144:70 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/src/cmark_base/text_loc.mbt:164:10-164:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark_base/text_loc.mbt:179:36-179:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/src/cmark_base/text_loc.mbt:179:43-179:48 Warning (deprecated): Use Compare::le instead
+warning /work/m3/src/cmark_base/text_loc.mbt:179:50-179:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/src/cmark_base/text_loc.mbt:179:66-179:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/src/cmark_base/text_loc.mbt:186:10-186:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/cmark_base/text_loc.mbt:201:32-201:37 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/src/cmark_base/text_loc.mbt:201:39-201:44 Warning (deprecated): Use Compare::le instead
+warning /work/m3/src/cmark_base/text_loc.mbt:201:46-201:51 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/src/cmark_base/text_loc.mbt:201:62-201:67 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/src/cmark_base/text_loc.mbt:210:10-210:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/data/case_mapping.mbt:2463:37-2463:41 Warning (deprecated): Use `exact_view` instead
+warning /work/m4/data/case_mapping.mbt:2481:37-2481:41 Warning (deprecated): Use `exact_view` instead
+warning /work/m4/data/case_mapping.mbt:2499:37-2499:41 Warning (deprecated): Use `exact_view` instead
+warning /work/m4/data/decomposition.mbt:2413:33-2413:37 Warning (deprecated): Use `exact_view` instead
+warning /work/m4/data/decomposition.mbt:2437:33-2437:37 Warning (deprecated): Use `exact_view` instead
+warning /work/m4/general_category.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/general_category.mbt:68:10-68:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] moonrockz/krueger/lawkit@Source@BuildCore:0
+Failed with 245 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

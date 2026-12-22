@@ -1,0 +1,208 @@
+[stdout]
+error /work/m0/README.mbt.md:15:28-15:32 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/README.mbt.md:15:35-15:43 Type Result[Int, Unit] does not implement trait @Yoorkin/any.Anyable: no `impl` is defined
+warning /work/m0/README.mbt.md:15:35-15:43 Warning (unresolved_type_variable): The type of this expression is (@Yoorkin/any.Any, SourceLoc) -> Result[Int, _/0] raise, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/README.mbt.md:47:7-47:11 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/README.mbt.md:62:12-62:17 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/any.mbt:9:13-9:20 Warning (deprecated_syntax): The syntax `extenum E { ... }` for declaring an extensible enum with constructors is deprecated. Use a separate declaration `pub extenum E` and extension `extenum E += { ... }` instead.
+warning /work/m0/any.mbt:44:10-44:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/any_test.mbt:26:5-26:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/any_test.mbt:32:5-32:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/any_test.mbt:41:14-41:30 Warning (deprecated): Use @list.List([...]) instead
+warning /work/m0/impls.mbt:73:13-73:26 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:85:13-85:26 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:97:13-97:27 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:109:13-109:25 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:121:13-121:27 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:133:13-133:27 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:145:13-145:26 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:157:13-157:27 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:169:13-169:31 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:181:13-181:26 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:193:13-193:30 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:205:13-205:29 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:217:13-217:28 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:229:13-229:31 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:241:13-241:28 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:253:13-253:28 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:265:13-265:33 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:277:13-277:30 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:289:13-289:32 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:301:13-301:31 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:313:13-313:32 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:325:13-325:26 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:337:13-337:33 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:349:13-349:30 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:361:13-361:27 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:373:13-373:27 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:385:13-385:35 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:397:13-397:36 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:409:13-409:32 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:421:13-421:35 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:433:13-433:34 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:445:13-445:36 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:457:13-457:29 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:469:13-469:35 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:481:13-481:33 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:493:13-493:33 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:505:13-505:30 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:518:13-518:29 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:519:7-519:23 Warning (deprecated): Use @list.List([...]) instead
+warning /work/m0/impls.mbt:531:13-531:30 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:544:13-544:30 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:561:13-561:32 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:576:13-576:32 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:589:13-589:28 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:606:13-606:34 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:621:13-621:34 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:634:13-634:38 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:651:13-651:37 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:652:7-652:32 Warning (deprecated): Use @immut/hashmap.HashMap([...]) instead
+warning /work/m0/impls.mbt:666:13-666:37 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:667:7-667:32 Warning (deprecated): Use @immut/hashset.HashSet([...]) instead
+warning /work/m0/impls.mbt:681:13-681:43 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:694:13-694:39 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:695:7-695:35 Warning (deprecated): Use @immut/sorted_set.SortedSet([...]) instead
+warning /work/m0/impls.mbt:707:13-707:36 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:719:13-719:32 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:731:13-731:25 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:747:13-747:28 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:760:13-760:24 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:761:7-761:15 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/impls.mbt:772:13-772:38 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:784:13-784:32 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:796:13-796:25 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:809:13-809:29 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:828:13-828:39 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:830:10-830:38 Warning (deprecated): Use @immut/sorted_map.SortedMap([...]) instead
+warning /work/m0/impls.mbt:841:13-841:24 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/impls.mbt:853:13-853:25 Warning (guard_inexhaustive): This `guard` pattern is not exhaustive and will panic when it does not match. Missing cases:
+_
+To fix: add an `else { ... }` clause after the condition to handle those cases, or write `guard!` if the panic is intended.
+warning /work/m0/moon.pkg:6:3-6:27 Warning (unused_package): Unused package 'moonbitlang/core/bytes'
+
+[stderr]
+[build failed] Yoorkin/any@BlackboxTest@BuildCore:0
+

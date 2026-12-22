@@ -1,0 +1,9 @@
+[stdout]
+warning /work/m0/protocol.mbt:370:5-370:22 Warning (deprecated): 
+warning /work/m0/protocol.mbt:415:5-415:22 Warning (deprecated): 
+{"package":"haol-05/moon-octagon","filename":"oracle_wbtest.mbt","index":"4","test_name":"JSON literal precision nesting batch limits and item isolation","message":"oracle_wbtest.mbt:218:3-218:66@haol-05/moon-octagon FAILED: `false` is not true"}
+Total tests: 68, passed: 67, failed: 1.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+

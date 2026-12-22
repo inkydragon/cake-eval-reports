@@ -1,0 +1,89 @@
+[stdout]
+warning /work/m0/arrays.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/completion.mbt:15:10-15:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ensembles.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/expressions.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/numbers.mbt:41:45-41:50 Warning (deprecated): Use radix= instead
+warning /work/m0/objects.mbt:74:10-74:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/runtime.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/scan.mbt:216:63-216:68 Warning (deprecated): Use radix= instead
+error /work/m0/switch_oracle_test.mbt:9429:80-9429:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:9433:87-9433:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:9805:80-9805:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:9806:14-9806:15 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:9809:87-9809:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:9810:14-9810:15 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:10181:80-10181:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:10182:14-10182:15 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:10185:87-10185:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:10186:14-10186:15 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:10557:80-10557:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:10561:87-10561:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:10937:80-10937:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:10941:87-10941:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:11313:80-11313:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:11314:14-11314:15 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:11317:87-11317:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:11318:14-11318:15 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:11689:80-11689:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:11693:87-11693:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:12069:80-12069:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:12073:87-12073:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:12445:80-12445:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:12449:87-12449:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:12821:80-12821:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:12825:87-12825:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:13201:80-13201:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:13205:87-13205:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:13577:80-13577:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:13581:87-13581:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:13953:80-13953:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:13957:87-13957:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:14329:80-14329:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:14333:87-14333:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:14709:80-14709:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:14713:87-14713:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:15085:80-15085:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:15086:14-15086:15 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:15089:87-15089:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:15090:14-15090:15 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:15461:80-15461:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:15465:87-15465:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:15917:80-15917:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:15922:87-15922:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:16309:80-16309:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:16313:87-16313:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:16685:80-16685:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:16689:87-16689:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:17065:80-17065:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:17069:87-17069:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:17441:80-17441:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:17445:87-17445:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:17817:80-17817:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:17821:87-17821:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:18193:80-18193:81 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/switch_oracle_test.mbt:18197:87-18197:88 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+warning /work/m0/syntax.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/syntax.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/syntax.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/unicode_oracle_test.mbt:20815:35-20815:36 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/unicode_oracle_test.mbt:20815:37-20815:38 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/unicode_oracle_test.mbt:20822:39-20822:40 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/unicode_oracle_test.mbt:20822:41-20822:42 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/unicode_oracle_test.mbt:20822:65-20822:66 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/unicode_oracle_test.mbt:20829:40-20829:41 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/unicode_oracle_test.mbt:20829:42-20829:43 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+error /work/m0/unicode_oracle_test.mbt:20829:65-20829:66 Lexing error: U+2028 LINE SEPARATOR is not allowed: a MoonBit line ends only with `\n` or `\r\n`. Inside a string literal, write it as an escape instead.
+warning /work/m0/values.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/values.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/variables.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/variables.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/variables.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/variables.mbt:30:10-30:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/variables.mbt:37:10-37:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/variables.mbt:56:10-56:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] yesuifengliu01/tcl@BlackboxTest@BuildCore:0
+

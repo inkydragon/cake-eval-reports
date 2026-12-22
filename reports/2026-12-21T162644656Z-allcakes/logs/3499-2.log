@@ -1,0 +1,82 @@
+[stdout]
+warning /work/m0/cmd/bridge/moon.pkg:8:3-8:7 Package manifest `/work/m0/cmd/bridge/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/board.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/board.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/board.mbt:28:10-28:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/board.mbt:34:10-34:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/board.mbt:154:13-154:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/board_test.mbt:3:16-3:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/board_test.mbt:16:16-16:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/board_test.mbt:21:16-21:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/board_test.mbt:28:9-28:20 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/board_test.mbt:34:16-34:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/boundaries_test.mbt:4:9-4:20 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/boundaries_test.mbt:10:16-10:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/boundaries_test.mbt:19:15-19:23 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@moonpeg.Position` instead.
+warning /work/m0/boundaries_test.mbt:20:14-20:18 Warning (test_unqualified_package): `Goal` is implicitly imported in test. Use `@moonpeg.Goal` instead.
+warning /work/m0/boundaries_test.mbt:40:11-40:19 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@moonpeg.Position` instead.
+warning /work/m0/components_test.mbt:7:11-7:15 Warning (test_unqualified_package): `Goal` is implicitly imported in test. Use `@moonpeg.Goal` instead.
+warning /work/m0/components_test.mbt:13:16-13:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/components_test.mbt:15:16-15:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/components_test.mbt:23:16-23:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/components_test.mbt:25:13-25:21 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@moonpeg.Position` instead.
+warning /work/m0/generate.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/generate_test.mbt:3:16-3:30 Warning (test_unqualified_package): `triangle_board` is implicitly imported in test. Use `@moonpeg.triangle_board` instead.
+warning /work/m0/generate_test.mbt:5:13-5:21 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@moonpeg.Position` instead.
+warning /work/m0/goals_test.mbt:7:11-7:19 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@moonpeg.Position` instead.
+warning /work/m0/goals_test.mbt:14:16-14:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/goals_test.mbt:15:25-15:33 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@moonpeg.Position` instead.
+warning /work/m0/hints_test.mbt:22:16-22:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/hints_test.mbt:24:16-24:30 Warning (test_unqualified_package): `triangle_board` is implicitly imported in test. Use `@moonpeg.triangle_board` instead.
+warning /work/m0/invariant_test.mbt:18:16-18:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/invariant_test.mbt:20:16-20:30 Warning (test_unqualified_package): `triangle_board` is implicitly imported in test. Use `@moonpeg.triangle_board` instead.
+warning /work/m0/invariant_test.mbt:26:16-26:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/memo_test.mbt:18:16-18:30 Warning (test_unqualified_package): `triangle_board` is implicitly imported in test. Use `@moonpeg.triangle_board` instead.
+warning /work/m0/moves_test.mbt:24:16-24:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/moves_test.mbt:30:16-30:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/presets.mbt:36:13-36:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/presets_test.mbt:3:16-3:29 Warning (test_unqualified_package): `english_board` is implicitly imported in test. Use `@moonpeg.english_board` instead.
+warning /work/m0/presets_test.mbt:13:16-13:30 Warning (test_unqualified_package): `triangle_board` is implicitly imported in test. Use `@moonpeg.triangle_board` instead.
+warning /work/m0/presets_test.mbt:27:9-27:23 Warning (test_unqualified_package): `triangle_board` is implicitly imported in test. Use `@moonpeg.triangle_board` instead.
+error /work/m0/protocol/protocol.mbt:51:4-51:11 Type Array[Array[Array[Int]]] has no method to_json.
+error /work/m0/protocol/protocol.mbt:57:27-57:34 Type Int has no method to_json.
+error /work/m0/protocol/protocol.mbt:58:33-58:40 Type Int has no method to_json.
+error /work/m0/protocol/protocol.mbt:62:35-62:42 Type String has no method to_json.
+error /work/m0/protocol/protocol.mbt:63:31-63:38 Type Array[Int] has no method to_json.
+error /work/m0/protocol/protocol.mbt:66:51-66:58 Type String has no method to_json.
+error /work/m0/protocol/protocol.mbt:67:49-67:56 Type String has no method to_json.
+error /work/m0/protocol/protocol.mbt:118:39-118:46 Type Int has no method to_json.
+error /work/m0/protocol/protocol.mbt:119:10-119:17 Type Array[Map[String, @moonbitlang/core/json.Json]] has no method to_json.
+error /work/m0/protocol/protocol.mbt:125:27-125:34 Type Int has no method to_json.
+error /work/m0/protocol/protocol.mbt:126:31-126:38 Type Int has no method to_json.
+error /work/m0/protocol/protocol.mbt:127:45-127:52 Type Array[Int] has no method to_json.
+error /work/m0/protocol/protocol.mbt:128:61-128:68 Type Array[Array[Int]] has no method to_json.
+error /work/m0/protocol/protocol.mbt:129:38-129:45 Type Array[Array[Int]] has no method to_json.
+error /work/m0/protocol/protocol.mbt:130:53-130:60 Type Array[String] has no method to_json.
+error /work/m0/protocol/protocol.mbt:131:48-131:55 Type Bool has no method to_json.
+error /work/m0/protocol/protocol.mbt:132:42-132:49 Type Bool has no method to_json.
+error /work/m0/protocol/protocol.mbt:148:65-148:72 Type Bool has no method to_json.
+error /work/m0/protocol/protocol.mbt:149:48-149:55 Type Array[String] has no method to_json.
+error /work/m0/protocol/protocol.mbt:169:44-169:51 Type String has no method to_json.
+error /work/m0/protocol/protocol.mbt:170:42-170:49 Type String has no method to_json.
+error /work/m0/protocol/protocol.mbt:171:37-171:44 Type Array[Int] has no method to_json.
+error /work/m0/protocol/protocol.mbt:173:50-173:57 Type Bool has no method to_json.
+error /work/m0/protocol/protocol.mbt:195:66-195:73 Type String has no method to_json.
+error /work/m0/protocol/protocol.mbt:197:63-197:70 Type String has no method to_json.
+error /work/m0/protocol/protocol.mbt:202:63-202:70 Type Int has no method to_json.
+error /work/m0/protocol/protocol.mbt:204:55-204:62 Type Int has no method to_json.
+warning /work/m0/reverse_test.mbt:20:16-20:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/solver.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/solver.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/solver_test.mbt:30:16-30:30 Warning (test_unqualified_package): `triangle_board` is implicitly imported in test. Use `@moonpeg.triangle_board` instead.
+warning /work/m0/symmetry_test.mbt:6:16-6:27 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+warning /work/m0/symmetry_test.mbt:18:13-18:21 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@moonpeg.Position` instead.
+warning /work/m0/symmetry_test.mbt:32:16-32:30 Warning (test_unqualified_package): `triangle_board` is implicitly imported in test. Use `@moonpeg.triangle_board` instead.
+warning /work/m0/transcript.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/transcript_test.mbt:7:23-7:34 Warning (test_unqualified_package): `parse_board` is implicitly imported in test. Use `@moonpeg.parse_board` instead.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] kekeshuo/moonpeg/protocol@Source@BuildCore:0
+[build failed] kekeshuo/moonpeg/protocol@InlineTest@BuildCore:0
+

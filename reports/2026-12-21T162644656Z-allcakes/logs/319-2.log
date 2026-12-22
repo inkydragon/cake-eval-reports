@@ -1,0 +1,20 @@
+[stdout]
+{"package":"moonbit-community/elk/alg/graphviz/dot","filename":"graphviz_dot_runtime_test.mbt","index":"1","test_name":"panic GraphvizDotActivator rejects unknown grammar","message":"moonbit-community/elk/alg/graphviz/dot.GraphvizDotActivatorException.IllegalArgumentException"}
+{"package":"moonbit-community/elk/alg/graphviz/layouter","filename":"graphviz_tool_test.mbt","index":"0","test_name":"panic GraphvizTool rejects invalid command","message":"moonbit-community/elk/alg/graphviz/layouter.GraphvizException.GraphvizException"}
+{"package":"moonbit-community/elk/alg/graphviz/layouter","filename":"graphviz_tool_test.mbt","index":"3","test_name":"panic GraphvizTool cleanup error raises GraphvizException message","message":"moonbit-community/elk/alg/graphviz/layouter.GraphvizException.GraphvizException"}
+{"package":"moonbit-community/elk/alg/layered/phases/routing","filename":"loops_self_loop_type_test.mbt","index":"2","test_name":"panic self loop type rejects undefined side","message":"moonbit-community/elk/alg/layered/runtime.SelfLoopTypeException.IllegalArgumentException"}
+{"package":"moonbit-community/elk/alg/libavoid","filename":"foundation_test.mbt","index":"5","test_name":"panic Libavoid server output parser reports ERROR blocks","message":"moonbit-community/elk/alg/libavoid.LibavoidServerOutputException.LibavoidServerOutputException"}
+{"package":"moonbit-community/elk/core","filename":"alg_spacing_configuration_test.mbt","index":"2","test_name":"panic SpacingConfiguration testSpacingWithNegativeFactor","message":"moonbit-community/elk/core.ElkSpacingsException.ElkSpacingsException"}
+{"package":"moonbit-community/elk/core","filename":"alg_spacing_configuration_test.mbt","index":"3","test_name":"panic SpacingConfiguration testSpacingWithNegativeValue","message":"moonbit-community/elk/core.ElkSpacingsException.ElkSpacingsException"}
+{"package":"moonbit-community/elk/core","filename":"alg_spacing_configuration_test.mbt","index":"9","test_name":"panic SpacingConfiguration testSpacingWithFactorInvalidBaseOption","message":"moonbit-community/elk/core.ElkSpacingsException.ElkSpacingsException"}
+{"package":"moonbit-community/elk/core","filename":"alg_spacing_configuration_test.mbt","index":"10","test_name":"panic SpacingConfiguration testSpacingWithFactorInvalidAspectRatio","message":"moonbit-community/elk/core.ElkSpacingsException.ElkSpacingsException"}
+{"package":"moonbit-community/elk/core","filename":"alg_spacing_configuration_test.mbt","index":"11","test_name":"panic SpacingConfiguration testSpacingWithValueInvalidBaseOption","message":"moonbit-community/elk/core.ElkSpacingsException.ElkSpacingsException"}
+{"package":"moonbit-community/elk/core","filename":"alg_spacing_configuration_test.mbt","index":"12","test_name":"panic SpacingConfiguration testSpacingWithValueInvalidAspectRatio","message":"moonbit-community/elk/core.ElkSpacingsException.ElkSpacingsException"}
+{"package":"moonbit-community/elk/graph","filename":"elk_graph_util_test.mbt","index":"1","test_name":"panic ElkGraphUtil connectableShapeToNode with none","message":"NullPointerException(\"connectableShape cannot be null\")"}
+{"package":"moonbit-community/elk/graph","filename":"elk_graph_util_test.mbt","index":"3","test_name":"panic ElkGraphUtil connectableShapeToPort with none","message":"NullPointerException(\"connectableShape cannot be null\")"}
+{"package":"moonbit-community/elk/graph","filename":"elk_graph_util_test.mbt","index":"10","test_name":"panic ElkGraphUtil findBestEdgeContainment with unconnected edge","message":"IllegalArgumentException(\"The edge must have at least one source or target.\")"}
+{"package":"moonbit-community/elk/graph","filename":"elk_graph_util_test.mbt","index":"11","test_name":"panic ElkGraphUtil findBestEdgeContainment with none","message":"NullPointerException(\"edge cannot be null\")"}
+Total tests: 1674, passed: 1656, failed: 15, skipped: 3.
+
+[stderr]
+

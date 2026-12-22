@@ -1,0 +1,6 @@
+[stdout]
+{"version":1,"status":"failure","error":"Failed to read registry dependency `BigOrangeQWQ/wit-wasi-io@0.2.6` for module `cake-eval/probe`: invalid registry metadata response for BigOrangeQWQ/wit-wasi-io: data did not match any variant of untagged enum SourceDependencyInfo at line 1 column 142","root":null,"modules":[],"edges":[],"logs":[]}
+
+[stderr]
+
+{"version":1,"status":"failure","error":"Failed to read registry dependency `BigOrangeQWQ/wit-wasi-io@0.2.6` for module `cake-eval/probe`: invalid registry metadata response for BigOrangeQWQ/wit-wasi-io: data did not match any variant of untagged enum SourceDependencyInfo at line 1 column 142","root":null,"modules":[],"edges":[],"logs":[]}

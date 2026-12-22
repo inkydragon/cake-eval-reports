@@ -1,0 +1,17 @@
+[stdout]
+warning /work/m0/src/txt.mbt:57:5-57:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/txt.mbt:58:15-58:28 Value read_text not found in package `fs`.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:109:17-109:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+[build failed] angela/txt2srt/src@Source@BuildCore:0
+Failed with 6 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,24 @@
+[stdout]
+warning /work/m0/bridge/moon.pkg:6:3-6:7 Package manifest `/work/m0/bridge/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+error /work/m0/engine/claims.mbt:58:22-58:29 Type Double has no method to_json.
+error /work/m0/engine/trace.mbt:58:32-58:39 Type Array[String] has no method to_json.
+error /work/m0/engine/trace.mbt:64:30-64:37 Type Array[String] has no method to_json.
+error /work/m0/engine/trace.mbt:69:24-69:31 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+warning /work/m0/engine/types.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine/types.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine/types.mbt:58:10-58:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine/types.mbt:81:10-81:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/engine/types.mbt:180:18-180:25 Type Double has no method to_json.
+error /work/m0/engine/types.mbt:188:29-188:36 Type Array[Int] has no method to_json.
+error /work/m0/engine/types.mbt:189:47-189:54 Type Array[Int] has no method to_json.
+error /work/m0/engine/types.mbt:190:27-190:34 Type Array[Double] has no method to_json.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] FidollarinLA/retrace/engine@Source@BuildCore:0
+Failed with 4 warnings, 8 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

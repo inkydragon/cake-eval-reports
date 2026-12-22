@@ -1,0 +1,57 @@
+[stdout]
+warning /work/m0/ast.mbt:16:10-16:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:31:10-31:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:42:10-42:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:52:10-52:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:65:10-65:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:95:10-95:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:103:10-103:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:112:10-112:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:124:10-124:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:132:10-132:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:139:10-139:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:146:10-146:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast.mbt:159:10-159:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine.mbt:95:13-95:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/engine.mbt:187:18-187:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/engine.mbt:189:20-189:23 Warning (deprecated): Use `insert` instead
+warning /work/m0/engine.mbt:286:24-286:27 Warning (deprecated): Use `insert` instead
+warning /work/m0/engine.mbt:291:24-291:27 Warning (deprecated): Use `insert` instead
+warning /work/m0/engine.mbt:429:22-429:25 Warning (deprecated): Use `insert` instead
+warning /work/m0/engine.mbt:905:14-905:17 Warning (deprecated): Use `insert` instead
+warning /work/m0/engine.mbt:939:17-939:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/engine.mbt:1087:14-1087:17 Warning (deprecated): Use `insert` instead
+warning /work/m0/engine.mbt:1100:11-1100:14 Warning (deprecated): Use `insert` instead
+warning /work/m0/lexer.mbt:48:10-48:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lexer.mbt:55:10-55:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lexer.mbt:246:29-246:47 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/moon.pkg:5:3-5:29 Warning (unused_package): Unused package 'moonbitlang/core/strconv'
+warning /work/m0/render.mbt:8:11-8:29 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/render.mbt:24:11-24:29 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/render.mbt:56:11-56:29 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/render.mbt:72:19-72:28 Type Value has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/stratify.mbt:59:17-59:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/stratify.mbt:110:17-110:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/tuple.mbt:33:11-33:29 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/tuple.mbt:42:22-42:31 Type Value has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/tuple.mbt:115:15-115:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/tuple.mbt:119:24-119:27 Warning (deprecated): Use `insert` instead
+warning /work/m0/tuple.mbt:122:13-122:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/tuple.mbt:178:11-178:29 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/value.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/value.mbt:38:11-38:29 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/internal/ffi/byte_array_wasm.mbt:58:13-58:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/dir_wasm.mbt:34:13-34:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/string_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+
+[stderr]
+[build failed] haol-05/moondatalog@Source@BuildCore:0
+Failed with 43 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

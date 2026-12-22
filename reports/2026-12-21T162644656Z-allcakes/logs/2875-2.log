@@ -1,0 +1,6 @@
+[stdout]
+{"package":"darkmi/mooncaptcha/src/common","filename":"common_test.mbt","index":"14","test_name":"secure random primitives","message":"src/common/common_test.mbt:218:13-218:31@darkmi/mooncaptcha FAILED: `false` is not true"}
+Total tests: 88, passed: 87, failed: 1.
+
+[stderr]
+

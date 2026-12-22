@@ -1,0 +1,62 @@
+[stdout]
+warning /work/m0/analysis.mbt:12:10-12:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/binary.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dataset.mbt:7:10-7:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/quality.mbt:32:18-32:25 Type Int has no method to_json.
+error /work/m0/quality.mbt:40:25-40:32 Type Int has no method to_json.
+error /work/m0/quality.mbt:41:41-41:48 Type Int has no method to_json.
+error /work/m0/quality.mbt:42:41-42:48 Type Int has no method to_json.
+error /work/m0/quality.mbt:43:41-43:48 Type Int has no method to_json.
+error /work/m0/quality.mbt:44:41-44:48 Type Int has no method to_json.
+error /work/m0/quality.mbt:45:39-45:46 Type Int has no method to_json.
+error /work/m0/quality.mbt:46:31-46:38 Type Int has no method to_json.
+error /work/m0/quality.mbt:47:43-47:50 Type Int has no method to_json.
+error /work/m0/quality.mbt:48:29-48:36 Type Int has no method to_json.
+error /work/m0/quality.mbt:49:37-49:44 Type Double has no method to_json.
+error /work/m0/quality.mbt:50:33-50:40 Type Int has no method to_json.
+error /work/m0/quality.mbt:51:25-51:32 Type Array[String] has no method to_json.
+error /work/m0/quality.mbt:52:49-52:56 Type Int has no method to_json.
+error /work/m0/quality.mbt:54:57-54:64 Type Int has no method to_json.
+error /work/m0/quality.mbt:58:61-58:68 Type Int has no method to_json.
+error /work/m0/quality.mbt:101:27-101:34 Type Int has no method to_json.
+error /work/m0/quality.mbt:102:29-102:36 Type Int has no method to_json.
+error /work/m0/quality.mbt:103:45-103:52 Type Int has no method to_json.
+error /work/m0/quality.mbt:104:47-104:54 Type Int has no method to_json.
+error /work/m0/quality.mbt:105:43-105:50 Type Int has no method to_json.
+error /work/m0/quality.mbt:106:49-106:56 Type Int has no method to_json.
+error /work/m0/quality.mbt:107:57-107:64 Type Int has no method to_json.
+error /work/m0/quality.mbt:108:65-108:72 Type Int has no method to_json.
+error /work/m0/quality.mbt:109:61-109:68 Type Int has no method to_json.
+error /work/m0/quality.mbt:110:37-110:44 Type Int has no method to_json.
+error /work/m0/quality.mbt:111:51-111:58 Type Int has no method to_json.
+error /work/m0/quality.mbt:112:43-112:50 Type Int has no method to_json.
+error /work/m0/quality.mbt:113:45-113:52 Type Int has no method to_json.
+error /work/m0/quality.mbt:114:45-114:52 Type Int has no method to_json.
+error /work/m0/quality.mbt:115:45-115:52 Type Int has no method to_json.
+error /work/m0/quality.mbt:116:53-116:60 Type Double has no method to_json.
+error /work/m0/quality.mbt:117:53-117:60 Type Double has no method to_json.
+warning /work/m0/quality.mbt:135:10-135:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/quality.mbt:163:27-163:34 Type String has no method to_json.
+error /work/m0/quality.mbt:164:51-164:58 Type Array[String] has no method to_json.
+error /work/m0/quality.mbt:165:51-165:58 Type Int has no method to_json.
+error /work/m0/quality.mbt:166:31-166:38 Type Bool has no method to_json.
+error /work/m0/quality.mbt:167:43-167:50 Type Double has no method to_json.
+error /work/m0/quality.mbt:168:43-168:50 Type Double has no method to_json.
+error /work/m0/quality.mbt:169:47-169:54 Type Bool has no method to_json.
+error /work/m0/quality.mbt:171:20-171:27 Type String has no method to_json.
+error /work/m0/quality.mbt:175:27-175:34 Type Array[QualityGroup] has no method to_json.
+error /work/m0/quality.mbt:176:29-176:36 Type Array[TraceQuality] has no method to_json.
+error /work/m0/quality.mbt:177:37-177:44 Type Int has no method to_json.
+error /work/m0/quality.mbt:178:49-178:56 Type Bool has no method to_json.
+warning /work/m0/quality_moments.mbt:11:10-11:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/transform.mbt:49:10-49:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] chenglong-coding/segy@Source@BuildCore:0
+Failed with 6 warnings, 45 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,20 @@
+[stdout]
+warning /work/m0/cmd/moondhcp/main.mbt:5:1-5:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cmd/moondhcp/main.mbt:30:14-30:29 Value read_binary not found in package `fs`.
+warning /work/m0/cmd/moondhcpd/main.mbt:22:1-22:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cmd/moondhcpd/main.mbt:97:14-97:26 The type/trait @socket.Addr is not found.
+error /work/m0/cmd/moondhcpd/main.mbt:98:14-98:31 The type/trait @socket.UdpServer is not found.
+error /work/m0/cmd/moondhcpd/main.mbt:110:28-110:40 The type @socket.Addr is undefined.
+warning /work/m0/cmd/moondhcpd/main.mbt:110:51-110:54 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/cmd/moondhcpd/main.mbt:130:16-130:19 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/pcap/moon.pkg:2:3-2:29 Warning (unused_package): Unused package 'biefeng-cpu/moondhcp/src'
+
+[stderr]
+[build failed] biefeng-cpu/moondhcp/cmd/moondhcp@Source@BuildCore:0
+[build failed] biefeng-cpu/moondhcp/cmd/moondhcpd@Source@BuildCore:0
+Failed with 5 warnings, 4 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

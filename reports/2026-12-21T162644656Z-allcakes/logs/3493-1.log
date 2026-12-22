@@ -1,0 +1,27 @@
+[stdout]
+warning /work/m0/cmd/demo/moon.pkg:6:3-6:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/examples/junit/moon.pkg:6:3-6:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/examples/quickstart/moon.pkg:6:3-6:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/src/adapters.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/adapters.mbt:72:10-72:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/adapters.mbt:154:10-154:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/diff.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/evidence.mbt:31:10-31:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/evidence.mbt:73:10-73:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/evidence.mbt:81:10-81:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/evidence.mbt:171:8-171:15 Type EvidenceEntry has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/evidence.mbt:176:8-176:15 Type EvidenceBundle has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/src/policy.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/validate.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] Kai-Junhan/moonbit-evidence-bundle/src@Source@BuildCore:0
+Failed with 10 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

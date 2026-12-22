@@ -1,0 +1,40 @@
+[stdout]
+error /work/m0/src/arbitrary_test.mbt:216:15-216:22 Type @aurasuisui/indexmap.IndexMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/map.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/map.mbt:787:3-787:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/map.mbt:812:3-812:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/map.mbt:836:3-836:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+error /work/m0/src/map_test.mbt:1029:19-1029:23 Type @aurasuisui/indexmap.IndexMap[String, Int] has no method hash.
+  (hint: did you mean `Hash::hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/map_test.mbt:1029:31-1029:35 Type @aurasuisui/indexmap.IndexMap[String, Int] has no method hash.
+  (hint: did you mean `Hash::hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/map_test.mbt:1042:19-1042:23 Type @aurasuisui/indexmap.IndexMap[String, Int] has no method hash.
+  (hint: did you mean `Hash::hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/map_test.mbt:1042:31-1042:35 Type @aurasuisui/indexmap.IndexMap[String, Int] has no method hash.
+  (hint: did you mean `Hash::hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/map_test.mbt:1671:58-1671:96 Type @aurasuisui/indexmap.IndexMap has no method default.
+  (hint: did you mean `Default::default`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/map_test.mbt:1932:13-1932:20 Type @aurasuisui/indexmap.IndexMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/map_test.mbt:1948:13-1948:20 Type @aurasuisui/indexmap.IndexMap[Int, String] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/test'
+warning /work/m0/src/moon.pkg:4:3-4:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/src/moon.pkg:6:3-6:27 Warning (unused_package): Unused package 'moonbitlang/core/bench'
+error /work/m0/src/set_test.mbt:602:53-602:91 Type @aurasuisui/indexmap.IndexSet has no method default.
+  (hint: did you mean `Default::default`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/set_test.mbt:702:19-702:23 Type @aurasuisui/indexmap.IndexSet[Int] has no method hash.
+  (hint: did you mean `Hash::hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/set_test.mbt:702:31-702:35 Type @aurasuisui/indexmap.IndexSet[Int] has no method hash.
+  (hint: did you mean `Hash::hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/set_test.mbt:713:19-713:23 Type @aurasuisui/indexmap.IndexSet[Int] has no method hash.
+  (hint: did you mean `Hash::hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/set_test.mbt:713:31-713:35 Type @aurasuisui/indexmap.IndexSet[Int] has no method hash.
+  (hint: did you mean `Hash::hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/set_test.mbt:722:13-722:20 Type @aurasuisui/indexmap.IndexSet[String] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+
+[stderr]
+[build failed] aurasuisui/indexmap@BlackboxTest@BuildCore:0
+

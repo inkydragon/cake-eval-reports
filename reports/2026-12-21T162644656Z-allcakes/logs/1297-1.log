@@ -1,0 +1,79 @@
+[stdout]
+error /work/m0/client.mbt:12:11-12:27 The type @tls.TrustedRoot is undefined.
+error /work/m0/client.mbt:20:12-20:28 The type @tls.TrustedRoot is undefined.
+error /work/m0/client.mbt:20:31-20:47 The type/trait @tls.TrustedRoot is not found.
+error /work/m0/client.mbt:615:13-615:35 The error type is mismatched:
+    wanted: @gepheum/skir-client.RpcError
+    has   : Error.
+error /work/m0/client.mbt:1273:18-1273:30 The type/trait @socket.Addr is not found.
+warning /work/m0/client.mbt:1273:18-1273:68 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/client.mbt:1374:5-1374:29 The error type is mismatched:
+    wanted: @gepheum/skir-client.RpcError
+    has   : Error.
+error /work/m0/client.mbt:1444:13-1444:24 The type/trait @socket.Tcp is not found.
+warning /work/m0/client.mbt:1444:13-1444:79 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/client.mbt:1461:20-1461:28 The type/trait @tls.Tls is not found.
+warning /work/m0/client.mbt:1461:20-1466:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/client.mbt:1475:50-1475:58 Type &@moonbitlang/async/io.Reader does not implement trait @moonbitlang/async/io.Writer: no `impl` is defined
+error /work/m0/client.mbt:1476:16-1476:21 Type &@moonbitlang/async/io.Reader has no method close.
+error /work/m0/client.mbt:1479:45-1479:48 Type &@moonbitlang/async/io.Reader does not implement trait @moonbitlang/async/io.Writer: no `impl` is defined
+error /work/m0/client.mbt:1479:60-1479:65 Type &@moonbitlang/async/io.Reader has no method close.
+warning /work/m0/compression.mbt:65:10-65:26 Warning (alert_internal): this type is for internal use only
+warning /work/m0/compression.mbt:106:52-106:68 Warning (alert_internal): this type is for internal use only
+warning /work/m0/compression.mbt:106:52-106:73 Warning (alert_internal): this function is for internal use only
+warning /work/m0/h2.mbt:78:10-78:26 Warning (alert_internal): this type is for internal use only
+warning /work/m0/h2.mbt:83:41-83:57 Warning (alert_internal): this type is for internal use only
+warning /work/m0/h2.mbt:83:41-83:62 Warning (alert_internal): this function is for internal use only
+warning /work/m0/h2.mbt:186:9-186:14 Warning (unused_field): The 1st positional argument of constructor 'Reset' is unused.
+error /work/m0/server.mbt:6:22-6:39 The type @tls.X509FileType is undefined.
+error /work/m0/server.mbt:7:22-7:39 The type @tls.X509FileType is undefined.
+error /work/m0/server.mbt:15:23-15:40 The type @tls.X509FileType is undefined.
+error /work/m0/server.mbt:15:43-15:60 The type/trait @tls.X509FileType is not found.
+error /work/m0/server.mbt:16:23-16:40 The type @tls.X509FileType is undefined.
+error /work/m0/server.mbt:16:43-16:60 The type/trait @tls.X509FileType is not found.
+error /work/m0/server.mbt:231:25-231:42 The type @socket.TcpServer is undefined.
+warning /work/m0/server.mbt:684:5-684:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/server.mbt:690:14-690:26 The type/trait @socket.Addr is not found.
+error /work/m0/server.mbt:691:20-691:37 The type/trait @socket.TcpServer is not found.
+warning /work/m0/server.mbt:703:26-703:45 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/server.mbt:752:9-752:20 The type @socket.Tcp is undefined.
+error /work/m0/server.mbt:756:22-756:30 The type/trait @tls.Tls is not found.
+warning /work/m0/server.mbt:756:22-762:8 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/server.mbt:768:23-768:54 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/server.mbt:772:9-772:17 Type &@moonbitlang/async/io.Reader does not implement trait @moonbitlang/async/io.Writer: no `impl` is defined
+error /work/m0/server.mbt:773:24-773:29 Type &@moonbitlang/async/io.Reader has no method close.
+warning /work/m1/enum_adapter.mbt:83:9-83:34 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/enum_adapter.mbt:632:20-632:45 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/keyed_vector.mbt:35:29-35:54 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:36:18-36:43 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:240:18-240:43 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:326:18-326:43 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:744:18-744:43 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:795:18-795:43 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:851:18-851:43 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:902:18-902:43 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:943:18-943:43 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:1003:18-1003:43 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:1123:17-1123:42 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:1143:24-1143:49 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:1605:5-1605:30 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:1612:24-1612:49 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/serializers.mbt:1620:7-1620:32 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/struct_adapter.mbt:542:20-542:45 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/type_descriptor.mbt:123:13-123:38 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/type_descriptor.mbt:580:16-580:41 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m1/type_descriptor.mbt:658:26-658:51 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/timer.mbt:109:17-109:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+[build failed] gepheum/skir-rpc@Source@BuildCore:0
+Failed with 40 warnings, 25 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,120 @@
+[stdout]
+error /work/m0/header.mbt:104:36-104:45 Type @2515050242/cbor.CborError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/types.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:101:10-101:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/writer.mbt:80:10-80:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/writer.mbt:82:12-82:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/app_protocol.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/app_protocol.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/app_protocol.mbt:94:44-94:77 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/application_pipeline.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/application_pipeline.mbt:27:10-27:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/application_pipeline.mbt:34:10-34:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/application_pipeline.mbt:45:10-45:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/application_pipeline.mbt:150:19-150:37 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/application_store.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/application_store.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/application_store.mbt:36:10-36:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/cbor_query.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/cbor_query.mbt:20:16-20:34 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/decoder.mbt:172:17-172:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/decoder.mbt:273:33-273:44 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/decoder.mbt:286:17-286:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/diagnostic.mbt:4:17-4:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/document_observability.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/document_patch.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/document_patch.mbt:204:17-204:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/encoder.mbt:196:11-196:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/encoder.mbt:203:11-203:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/streaming_frames.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/streaming_frames.mbt:16:10-16:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/streaming_frames.mbt:54:10-54:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/streaming_frames.mbt:55:10-55:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/streaming_frames.mbt:99:10-99:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/streaming_frames.mbt:112:12-112:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/streaming_frames.mbt:124:10-124:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/types.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types.mbt:28:10-28:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types.mbt:94:63-97:2 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/types.mbt:102:58-102:81 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/types.mbt:111:59-114:2 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/types.mbt:128:60-131:2 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/types.mbt:145:60-148:2 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/types.mbt:156:59-159:2 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/types.mbt:167:60-170:2 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/validation.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/validation.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/validation.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/validation.mbt:138:19-138:37 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m2/lib/base64.mbt:59:27-59:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/lib/crypto.mbt:102:27-102:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/lib/ecdsa.mbt:83:3-83:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:87:3-87:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:91:3-91:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:96:3-96:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:100:3-100:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:108:3-108:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:112:3-112:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:118:3-118:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:122:3-122:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ed25519.mbt:10:29-10:56 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ed25519.mbt:16:29-16:56 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ed448.mbt:14:32-14:59 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ed448.mbt:23:32-23:59 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ed448.mbt:29:33-29:60 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ed448.mbt:35:33-35:60 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hotp.mbt:29:27-29:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/lib/hpke.mbt:280:3-280:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:284:3-284:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:288:3-288:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:293:3-293:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:297:3-297:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:321:3-321:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:325:3-325:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:329:3-329:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:334:3-334:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:338:3-338:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/sm2.mbt:10:3-10:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/sm2.mbt:11:3-11:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/sm2.mbt:12:3-12:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/sm2.mbt:14:3-14:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/sm2.mbt:15:3-15:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m3/cid.mbt:16:10-16:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/error.mbt:28:10-28:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/multiaddr.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/multiaddr.mbt:43:10-43:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/multiaddr.mbt:111:10-111:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/multiaddr.mbt:154:10-154:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/multiaddr.mbt:185:10-185:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/multiaddr.mbt:207:10-207:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/multiaddr.mbt:269:10-269:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/multiaddr.mbt:447:28-447:37 Warning (deprecated): Use capacity= instead
+warning /work/m3/multiaddr.mbt:771:27-771:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/multiaddr.mbt:825:27-825:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/multibase.mbt:15:10-15:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/multibase.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/multibase.mbt:189:27-189:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/multihash.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/multihash.mbt:155:10-155:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/registry.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/registry.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/registry.mbt:32:10-32:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/varint.mbt:5:31-5:40 Warning (deprecated): Use capacity= instead
+warning /work/m5/base16/base16.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/base32/base32.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/base64/base64.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/error.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/error.mbt:40:10-40:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m6/hash/sha2/sha2.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m6/spec/spec.mbt:100:10-100:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] CaptainK-65/moon-car@Source@BuildCore:0
+Failed with 107 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

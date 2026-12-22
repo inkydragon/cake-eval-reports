@@ -1,0 +1,6 @@
+[stdout]
+{"version":1,"status":"failure","error":"Failed to read registry dependency `dijdzv/websys@0.3.0` for module `cake-eval/probe`: invalid registry metadata response for dijdzv/websys: data did not match any variant of untagged enum SourceDependencyInfo at line 1 column 101","root":null,"modules":[],"edges":[],"logs":[]}
+
+[stderr]
+
+{"version":1,"status":"failure","error":"Failed to read registry dependency `dijdzv/websys@0.3.0` for module `cake-eval/probe`: invalid registry metadata response for dijdzv/websys: data did not match any variant of untagged enum SourceDependencyInfo at line 1 column 101","root":null,"modules":[],"edges":[],"logs":[]}

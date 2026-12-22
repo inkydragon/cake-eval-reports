@@ -1,0 +1,7 @@
+[stdout]
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+{"package":"aicongli-829/tokei/walk","filename":"walk_wbtest.mbt","index":"0","test_name":"walk honors three ignore sources independently","message":"walk/walk_wbtest.mbt:23:3-23:28@aicongli-829/tokei FAILED: `4 != 1`\ndiff:\n-4 +1"}
+Total tests: 47, passed: 46, failed: 1.
+
+[stderr]
+

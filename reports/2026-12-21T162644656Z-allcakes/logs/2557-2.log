@@ -1,0 +1,450 @@
+[stdout]
+warning /work/m0/api/builder.mbt:243:10-243:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/ecdh.mbt:224:15-224:25 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/ecdh.mbt:225:9-225:19 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/ecdh_wbtest.mbt:11:7-11:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/ecdh_wbtest.mbt:12:7-12:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/ecdh_wbtest.mbt:28:14-28:24 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/ecdh_wbtest.mbt:28:29-28:39 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/ecdh_wbtest.mbt:43:7-43:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/ecdh_wbtest.mbt:44:7-44:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/key.mbt:36:10-36:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/key.mbt:46:10-46:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/key.mbt:55:10-55:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/key.mbt:66:10-66:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/key_extend.mbt:77:22-77:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_extend.mbt:182:52-182:62 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_generate.mbt:28:15-28:25 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_generate.mbt:29:9-29:19 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_generate.mbt:59:15-59:25 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_generate.mbt:60:9-60:19 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_generate.mbt:97:15-97:25 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_generate.mbt:98:9-98:19 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_generate.mbt:207:15-207:25 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_generate.mbt:208:9-208:19 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_signing.mbt:266:5-266:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_signing.mbt:279:22-279:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_signing.mbt:312:22-312:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_signing.mbt:375:22-375:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_signing.mbt:382:7-382:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_signing.mbt:462:7-462:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/key_signing.mbt:469:22-469:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/keyring.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/lock.mbt:79:7-79:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/lock.mbt:120:17-120:27 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/lock.mbt:121:11-121:21 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/lock.mbt:168:15-168:25 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/lock.mbt:169:9-169:19 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/lock.mbt:250:42-250:52 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/password.mbt:182:44-182:54 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/password.mbt:513:9-513:19 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/password.mbt:603:44-603:54 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/pubkey.mbt:23:17-23:27 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/pubkey.mbt:37:22-37:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/pubkey.mbt:54:22-54:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/pubkey.mbt:57:25-57:35 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/pubkey.mbt:262:51-262:61 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/pubkey.mbt:265:46-265:56 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/revocation.mbt:25:10-25:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/revocation.mbt:106:22-106:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/revocation.mbt:113:7-113:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/revocation.mbt:157:22-157:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/revocation.mbt:164:7-164:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/revocation.mbt:261:52-261:62 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/security_wbtest.mbt:34:22-34:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/security_wbtest.mbt:36:11-36:21 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/security_wbtest.mbt:56:22-56:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/security_wbtest.mbt:75:22-75:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/security_wbtest.mbt:77:11-77:21 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/sessionkey.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/sessionkey.mbt:89:11-89:21 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/sign.mbt:206:5-206:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/sign.mbt:219:22-219:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/sign.mbt:450:10-450:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/api/sign.mbt:505:49-505:59 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/sign.mbt:608:7-608:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/sign.mbt:615:7-615:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/sign.mbt:620:7-620:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/sign_v6_test.mbt:140:22-140:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/subkey_binding_wbtest.mbt:76:22-76:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/subkey_binding_wbtest.mbt:78:11-78:21 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/user_id.mbt:122:22-122:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/user_id.mbt:129:7-129:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/v6_signing_subkey_test.mbt:101:28-101:38 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/x25519.mbt:60:5-60:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/x25519_wbtest.mbt:40:18-40:28 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/api/x25519_wbtest.mbt:91:13-91:23 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/armor/armor.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/armor/armor.mbt:72:10-72:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cipher/aead.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cipher/aead.mbt:176:20-176:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/cipher/aead.mbt:187:38-187:48 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/cipher/aead.mbt:188:9-188:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/aead.mbt:210:7-210:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/aead.mbt:217:7-217:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/cipher/aead.mbt:242:20-242:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/cipher/aead.mbt:259:38-259:48 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/cipher/aead.mbt:260:9-260:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/aead_wbtest.mbt:32:37-32:47 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/cipher/aead_wbtest.mbt:57:5-57:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/cipher/cipher.mbt:13:20-13:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/cipher/cipher.mbt:22:9-22:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/cipher.mbt:42:20-42:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/cipher/cipher.mbt:51:9-51:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/gcm.mbt:147:20-147:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/cipher/gcm.mbt:153:9-153:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/gcm.mbt:194:20-194:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/cipher/gcm.mbt:200:9-200:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/gcm_test.mbt:104:7-104:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/cipher/gcm_test.mbt:105:7-105:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/cipher/ocb.mbt:173:20-173:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/cipher/ocb.mbt:194:9-194:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/ocb.mbt:211:7-211:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/ocb.mbt:277:20-277:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/cipher/ocb.mbt:292:9-292:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/ocb.mbt:302:9-302:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/ocb_test.mbt:155:7-155:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/cipher/ocb_test.mbt:156:7-156:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/cipher/seipd.mbt:14:20-14:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/cipher/seipd.mbt:15:7-15:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/seipd.mbt:16:7-16:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/seipd.mbt:17:7-17:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/seipd.mbt:19:7-19:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/seipd_v2.mbt:101:20-101:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/cipher/seipd_v2.mbt:117:9-117:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/seipd_v2.mbt:128:7-128:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cipher/seipd_v2.mbt:157:20-157:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/cipher/seipd_v2.mbt:195:9-195:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/compress/compress.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/mail/build.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/mail/headers.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/mime/mediatype.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/mime/mime.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/mime/mime.mbt:159:10-159:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/mime/walk.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/mime/walk.mbt:316:10-316:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/mime/walk.mbt:325:10-325:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/buf.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/buf.mbt:115:10-115:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/buf.mbt:119:25-119:34 Warning (deprecated): Use capacity= instead
+warning /work/m0/packet/buf.mbt:148:12-148:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/packet/key.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/key.mbt:66:10-66:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/key.mbt:299:10-299:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/key.mbt:338:17-338:27 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/key.mbt:339:11-339:21 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/key.mbt:412:13-412:23 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/key.mbt:413:26-413:36 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/key_legacy_test.mbt:25:15-25:25 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/msg.mbt:27:10-27:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/msg.mbt:71:20-71:30 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/msg.mbt:73:25-73:35 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/msg.mbt:138:25-138:35 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/msg.mbt:202:10-202:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/msg.mbt:287:5-287:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/msg.mbt:346:10-346:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/msg.mbt:429:10-429:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/msg.mbt:517:10-517:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/msg.mbt:549:10-549:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/msg.mbt:579:11-579:21 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/packet_test.mbt:122:22-122:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/packet_test.mbt:124:11-124:21 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/packet_test.mbt:146:18-146:28 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/packet_test.mbt:149:21-149:31 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/packet_test.mbt:160:9-160:19 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/packet_test.mbt:166:28-166:38 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/sig.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/sig.mbt:157:10-157:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/sig.mbt:198:10-198:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/sig.mbt:369:5-369:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/sig.mbt:704:10-704:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/sig.mbt:738:20-738:30 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/sig.mbt:739:18-739:28 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/sig.mbt:740:25-740:35 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/sig_v6_test.mbt:36:29-36:39 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/packet/tag.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/packet/tag.mbt:81:10-81:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pki/curve25519_test.mbt:17:22-17:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/pki/curve25519_test.mbt:24:25-24:35 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/pki/ed25519.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pki/ed25519.mbt:62:10-62:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pki/pki_test.mbt:30:11-30:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/pki/pki_test.mbt:31:11-31:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/pki/pki_test.mbt:32:11-32:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/pki/pki_test.mbt:33:11-33:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/pki/pki_test.mbt:34:11-34:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/pki/rsa.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pki/rsa.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pki/x25519.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/primitives/argon2.mbt:721:5-721:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/primitives/argon2.mbt:722:5-722:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/primitives/blockcipher.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/primitives/hash.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/primitives/hkdf.mbt:48:19-48:29 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/s2k/s2k.mbt:16:10-16:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/s2k/s2k_test.mbt:150:5-150:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/inflate.mbt:28:10-28:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/lz77.mbt:41:10-41:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/status.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/status.mbt:30:10-30:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/zlib/zlib.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/zlib/zlib.mbt:47:7-47:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m2/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/internal/coroutine/coroutine.mbt:171:23-171:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:195:21-195:24 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+warning /work/m3/crypto/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/v128'
+warning /work/m3/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+warning /work/m3/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+CT-TEXT: cleartext cross-verify
+- dash line
+CT-STATUS-OK: true
+===CTS-START===
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA256
+
+moonbit cleartext
+- - dash here
+-----BEGIN PGP SIGNATURE-----
+Version: moonpgp 0.1.0
+
+wp8EAQEIAAkFAgAAAAACGwIACgkQxD837kUmggq1/QP7Bp7Hnkvg3WnLO/NGLRVe
+7HAZx62h4ECfmiLYNSxb9sjdxSO9LXAfrXUcO/mMPsFd3CbU824JpmSm0hqejwkw
+o0PuJ1Dhh4B5SYsN8StNGXVCmepKsggjT+ahtPiiHUScEit8pHL2kqNkM71rI90i
+tSwDLjZNX4xyBPUW+RfXJpk=
+=1V6e
+-----END PGP SIGNATURE-----
+
+===CTS-END===
+STRESS-ERR at 0: PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)
+{"package":"justinwongcn/moonpgp/api","filename":"v6_signing_subkey_test.mbt","index":"0","test_name":"v6 dual-subkey generation: shape, flags and v6 embedded binding","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"v6_signing_subkey_test.mbt","index":"1","test_name":"v6 dual-subkey key signs through its signing subkey","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"v6_signing_subkey_test.mbt","index":"2","test_name":"v6 dual-subkey key round-trips export and encryption","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"v6_pipeline_test.mbt","index":"0","test_name":"sign_and_encrypt pairs a v6 PKESK with a v2 SEIPD and round-trips","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"v6_pipeline_test.mbt","index":"1","test_name":"decrypt_and_verify consumes a v6 message the library produced","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"v6_message_test.mbt","index":"6","test_name":"v6 key generation round trips through armor and encryption","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"v6_message_test.mbt","index":"7","test_name":"a v6 inline signature carries a v6 One-Pass Signature packet","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"v6_message_test.mbt","index":"8","test_name":"v6 passphrase encryption round trips for every AEAD mode","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"v6_message_test.mbt","index":"9","test_name":"v6 passphrase encryption with Argon2 round trips","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"v6_message_test.mbt","index":"10","test_name":"the Argon2 memory policy is enforced before allocating","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"v6_message_test.mbt","index":"11","test_name":"the secret-key Argon2 memory policy is enforced","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"v6_message_test.mbt","index":"12","test_name":"v5 SKESK can use Argon2 and still round trips","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"v6_message_test.mbt","index":"13","test_name":"v6 keys advertise v2 SEIPD and their AEAD preferences","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"user_id_test.mbt","index":"0","test_name":"add_user_id: the key answers to two identities","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"user_id_test.mbt","index":"1","test_name":"set_primary_user_id: user_id() follows the flag","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"user_id_test.mbt","index":"2","test_name":"revoke_user_id: the identity is publicly invalid, verifiably","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"user_id_test.mbt","index":"3","test_name":"user id operations reject unknown names and empty ids","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"user_id_test.mbt","index":"4","test_name":"user id operations require an unlocked key","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"user_id_test.mbt","index":"5","test_name":"revoked user id survives a gpg-shaped re-import","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"user_id_test.mbt","index":"6","test_name":"v6 user id operations round-trip with the created stamps","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"user_id_test.mbt","index":"7","test_name":"re-certifying a revoked user id restores the identity","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"user_id_test.mbt","index":"8","test_name":"set_primary_user_id moves the flag and tolerates repetition","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign_v6_test.mbt","index":"5","test_name":"v6 keygen signs and verifies; key armor round-trips","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign_v6_test.mbt","index":"6","test_name":"v6 keys inline-sign with a v6 One-Pass Signature packet","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign_test.mbt","index":"0","test_name":"stress: repeated keygen with verification","message":"Error\n    at @justinwongcn/moonpgp/api_blackbox_test.__test_7369676e5f746573742e6d6274_0 /work/m0/api/sign_test.mbt:22 (wasm://wasm/0040749e:wasm-function[272]:0x11094)\n    at @justinwongcn/moonpgp/api_blackbox_test.__test_7369676e5f746573742e6d6274_0.dyncall (wasm://wasm/0040749e:wasm-function[40]:0x64bc)\n    at @justinwongcn/moonpgp/api_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/api/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/0040749e:wasm-function[162]:0x6d1b)\n    at impl @justinwongcn/moonpgp/api_blackbox_test.MoonBit_Test_Driver for @justinwongcn/moonpgp/api_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/api/__generated_driver_for_blackbox_test.mbt:728 (wasm://wasm/0040749e:wasm-function[160]:0x6ccd)\n    at @justinwongcn/moonpgp/api_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/api/__generated_driver_for_blackbox_test.mbt:906 (wasm://wasm/0040749e:wasm-function[152]:0x67ef)\n    at @justinwongcn/moonpgp/api_blackbox_test.moonbit_test_driver_internal_execute /work/m0/api/__generated_driver_for_blackbox_test.mbt:833 (wasm://wasm/0040749e:wasm-function[151]:0x6778)\n    at @justinwongcn/moonpgp/api_blackbox_test.moonbit_test_driver_internal_execute.wrapper /work/m0/api/__generated_driver_for_blackbox_test.mbt:851 (wasm://wasm/0040749e:wasm-function[150]:0x675a)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign_test.mbt","index":"1","test_name":"detached signature roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign_test.mbt","index":"2","test_name":"text mode signature canonicalizes newlines","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign_test.mbt","index":"3","test_name":"inline signature roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign_test.mbt","index":"4","test_name":"sign and encrypt, then decrypt and verify","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign_test.mbt","index":"5","test_name":"keyring lookup by key id","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign_test.mbt","index":"6","test_name":"builder: password encryption and decryption","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign_test.mbt","index":"7","test_name":"builder: public key path with signature verification","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign_test.mbt","index":"8","test_name":"builder: key generation","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign_test.mbt","index":"9","test_name":"detached signature with a fixed creation time is reproducible","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sign.mbt","index":"0","test_name":"detached signature round trip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sessionkey_test.mbt","index":"0","test_name":"session key round trip (bare SEIPD, out-of-band key)","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sessionkey_test.mbt","index":"1","test_name":"session-key encryption refuses a non-AES cipher","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sessionkey_test.mbt","index":"3","test_name":"recover the session key of a password-encrypted message","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sessionkey_test.mbt","index":"4","test_name":"recover the session key of a public-key-encrypted message","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"sessionkey_test.mbt","index":"5","test_name":"decrypt_to_session_key also opens a normal public-key message","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"security_fixes_test.mbt","index":"0","test_name":"S03: deeply nested uncompressed packets are rejected","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"security_fixes_test.mbt","index":"1","test_name":"S03: nested decompression draws from one cumulative budget","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"security_fixes_test.mbt","index":"2","test_name":"S04: a tampered RSA PKESK fails uniformly inside the SEIPD check","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"security_fixes_test.mbt","index":"3","test_name":"S13: a hidden-recipient PKESK (all-zero key id) still decrypts","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"security_fixes_test.mbt","index":"4","test_name":"S14: created is honored by the inline and cleartext entries","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"revocation_test.mbt","index":"0","test_name":"revoke_key flips every lifecycle gate and round-trips","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"revocation_test.mbt","index":"1","test_name":"revoke_subkey drops the subkey from selection but not from decryption","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"revocation_test.mbt","index":"2","test_name":"revoke_subkey with an unknown key id fails loudly","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"revocation_test.mbt","index":"3","test_name":"v6 key revocation round-trips","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"revocation_test.mbt","index":"4","test_name":"standalone revocation certificate generates, applies, and rejects misuse","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"revocation_test.mbt","index":"5","test_name":"revoke_subkey on a v6 key emits a v6 revocation and gates selection","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"revocation.mbt","index":"0","test_name":"a revocation certificate is armored","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"password_test.mbt","index":"0","test_name":"password encrypt/decrypt roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"password_test.mbt","index":"1","test_name":"wrong password fails","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"password_test.mbt","index":"2","test_name":"compressed content decrypts","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"password_test.mbt","index":"4","test_name":"password aead mode round-trip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"password.mbt","index":"0","test_name":"password encryption round trip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"lock.mbt","index":"0","test_name":"unlock raises the typed WrongPassphrase error","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_test.mbt","index":"0","test_name":"generate key with verifiable self-signatures","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_test.mbt","index":"1","test_name":"key export/import roundtrip via armor","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_test.mbt","index":"2","test_name":"lock and unlock with passphrase","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_test.mbt","index":"3","test_name":"public key encrypt / private key decrypt","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_test.mbt","index":"4","test_name":"decrypt fails with wrong key","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_test.mbt","index":"5","test_name":"two recipients can both decrypt","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_generate.mbt","index":"0","test_name":"generate an ed25519 key","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"0","test_name":"add_encryption_subkey: rotation keeps old mail readable","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"1","test_name":"add_encryption_subkey: v6 key gets a v6 X25519 subkey","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"2","test_name":"add_signing_subkey: binding carries a verifying cross-certification","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"3","test_name":"set_expiry: the key expires, then unexpires when cleared","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"4","test_name":"set_expiry: v6 direct-key signature is re-issued too","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"5","test_name":"set_subkey_expiry: encryption capability follows the subkey","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"6","test_name":"set_subkey_expiry: an unknown subkey id is an error","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"7","test_name":"KeyGenBuilder::expires stamps both self-signature and binding","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"8","test_name":"re-signing operations require an unlocked key","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"9","test_name":"set_expiry re-issues every user id certification with the created stamp","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"10","test_name":"set_expiry stamps the v6 direct-key signature too","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"11","test_name":"add_signing_subkey: v6 key gets a cross-certified native Ed25519 subkey","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"12","test_name":"set_subkey_expiry honors the created stamp","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"13","test_name":"extension operations refuse locked keys","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend_test.mbt","index":"14","test_name":"set_expiry rejects lifetimes beyond the 4-octet subpacket","message":"api/key_extend_test.mbt:260:7-260:63@justinwongcn/moonpgp FAILED: `false` is not true"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_extend.mbt","index":"0","test_name":"an expiry is visible through the lifecycle checks","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"key_codec.mbt","index":"0","test_name":"armor round trip preserves the fingerprint","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"ed25519_test.mbt","index":"0","test_name":"ed25519 key generation with verifiable self-signature","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"ed25519_test.mbt","index":"1","test_name":"ed25519 key armor roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"ed25519_test.mbt","index":"2","test_name":"ed25519 detached signature roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"ed25519_test.mbt","index":"3","test_name":"ed25519 inline and cleartext signing","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"ed25519_test.mbt","index":"4","test_name":"ed25519 primary with ecdh subkey encrypt/decrypt","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"ed25519_test.mbt","index":"5","test_name":"ed25519 sign and encrypt combined","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"compress_wire_test.mbt","index":"0","test_name":"compressed output round-trips through our own reader (zlib)","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"compress_wire_test.mbt","index":"1","test_name":"compressed output round-trips (zip) and the builder honors compress","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"compress_wire_test.mbt","index":"2","test_name":"compressed password-encrypted output round-trips","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"compress_wire_test.mbt","index":"4","test_name":"decrypt entry points enforce the decompression ceiling","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"cleartext_test.mbt","index":"0","test_name":"cleartext sign/verify roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"cleartext_test.mbt","index":"1","test_name":"cleartext dash-escaping","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"cleartext_test.mbt","index":"2","test_name":"cleartext trailing whitespace is trimmed before signing","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"cleartext_test.mbt","index":"3","test_name":"cleartext tampering is detected","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"cleartext_test.mbt","index":"4","test_name":"cleartext wrong verifier fails","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"cleartext_test.mbt","index":"5","test_name":"cleartext with missing trailing newline","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"bzip2_test.mbt","index":"0","test_name":"BZip2 output compression is rejected with an explicit error","message":"api/bzip2_test.mbt:22:7-22:37@justinwongcn/moonpgp FAILED: `false` is not true"}
+{"package":"justinwongcn/moonpgp/api","filename":"bzip2_test.mbt","index":"1","test_name":"an OpenPGP message compressed with BZip2 is readable","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"bzip2_test.mbt","index":"2","test_name":"corrupt BZip2 payload inside a message fails loudly","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"builder_test.mbt","index":"0","test_name":"encryption builder branches do not share mutable state","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"builder_test.mbt","index":"1","test_name":"builder: v6 password encryption and decryption","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"builder.mbt","index":"0","test_name":"builder chain seals a payload","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"argon2_test.mbt","index":"0","test_name":"argon2 SKESK passphrase round trip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"argon2_test.mbt","index":"1","test_name":"encrypt_with_password honors argon2 in the v4 SKESK shape","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"argon2_test.mbt","index":"2","test_name":"argon2 SKESK rejects the wrong passphrase","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"argon2_test.mbt","index":"3","test_name":"argon2 AEAD secret key lock/unlock round trip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"argon2_test.mbt","index":"4","test_name":"argon2 specifier is rejected with S2K usage 254/255","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"argon2_test.mbt","index":"7","test_name":"v6 usage-253 secret key writes the RFC 9580 parameter counts","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"x25519_wbtest.mbt","index":"0","test_name":"a v3 PKESK to a v6 X25519 key decrypts","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"x25519_wbtest.mbt","index":"1","test_name":"a v6 PKESK before a v1 SEIPD is discarded, not mis-decrypted","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"user_id_wbtest.mbt","index":"0","test_name":"a foreign-signed user id revocation is ignored","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"subkey_signing_wbtest.mbt","index":"0","test_name":"a cert-only primary signs through its signing subkey","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"subkey_signing_wbtest.mbt","index":"1","test_name":"a sign-capable primary keeps signing itself","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"subkey_signing_wbtest.mbt","index":"2","test_name":"cert-only primary without a signing subkey fails loudly","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"subkey_signing_wbtest.mbt","index":"3","test_name":"a revoked key refuses to sign","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"subkey_signing_wbtest.mbt","index":"4","test_name":"subkey-issued sign_and_encrypt round-trips with verification","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"subkey_binding_wbtest.mbt","index":"0","test_name":"N1: subkey without a binding signature is rejected on import","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"subkey_binding_wbtest.mbt","index":"1","test_name":"N2: multiple subkeys are kept, paired, and role-selected","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"subkey_binding_wbtest.mbt","index":"2","test_name":"N3: persona and casual self-certifications import","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"subkey_binding_wbtest.mbt","index":"3","test_name":"N4: two-password message decrypts with either passphrase","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"subkey_binding_wbtest.mbt","index":"4","test_name":"N5: builder multi-key decryption still consults the verifier","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"subkey_binding_wbtest.mbt","index":"5","test_name":"N7: subkey signature of an expired primary is Expired","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"subkey_binding_wbtest.mbt","index":"7","test_name":"N9: sign_and_encrypt honors file_name","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"security_wbtest.mbt","index":"0","test_name":"S01: an unknown critical subpacket fails document verification","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"security_wbtest.mbt","index":"1","test_name":"S01: a certification with an unknown critical subpacket does not verify","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"security_wbtest.mbt","index":"2","test_name":"S02: a signature from a self-revoked key reports KeyRevoked","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"security_wbtest.mbt","index":"3","test_name":"S02: an expired signature reports Expired","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"security_wbtest.mbt","index":"4","test_name":"S02: a signature from an expired primary key reports Expired","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"lock_wbtest.mbt","index":"0","test_name":"is_locked / is_aead_protected consider the encryption subkey","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"lifecycle_wbtest.mbt","index":"0","test_name":"a fresh key is alive and capable","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"lifecycle_wbtest.mbt","index":"1","test_name":"v4 Ed25519 and v6 keys are alive and capable","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"lifecycle_wbtest.mbt","index":"2","test_name":"a far-future timestamp expires nothing that has no lifetime","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"lifecycle_wbtest.mbt","index":"3","test_name":"tampered user id fails import (certification must verify)","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"lifecycle_wbtest.mbt","index":"4","test_name":"swapped subkey fails import (binding must verify)","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"lifecycle_wbtest.mbt","index":"5","test_name":"swapped v6 direct-key signature fails import","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"lifecycle_wbtest.mbt","index":"6","test_name":"keyring finds non-RSA encryption subkeys (previously is_rsa-gated)","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"lifecycle_wbtest.mbt","index":"7","test_name":"expired subkey binding drops the subkey from encryption selection","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"lifecycle_wbtest.mbt","index":"8","test_name":"a swapped certification fails import on a multi-uid key","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"lifecycle_wbtest.mbt","index":"9","test_name":"a generated key exposes one binding and stable accessors","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"legacy_lock_wbtest.mbt","index":"0","test_name":"unlock a secret key protected with CAST5 S2K","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"legacy_lock_wbtest.mbt","index":"1","test_name":"wrong passphrase on a CAST5-protected key fails","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"keyring_gate_wbtest.mbt","index":"0","test_name":"ring encryption lookup judges the matched subkey's own lifetime","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"keyring_gate_wbtest.mbt","index":"1","test_name":"ring verification lookup judges the primary certification's lifetime","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"keyring_gate_wbtest.mbt","index":"2","test_name":"ring selection refuses a revoked key outright","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"keyring_gate_wbtest.mbt","index":"3","test_name":"verification lookup judges the matched subkey, not its siblings","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"keyring_gate_wbtest.mbt","index":"4","test_name":"a signing subkey without cross-certification is refused","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"0","test_name":"private import skips a public-only bound subkey","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"1","test_name":"second certification of the same uid wins on import","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"2","test_name":"revocation signatures attach and survive re-export","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"3","test_name":"bare v6 key accessors fall back to the direct signature","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"4","test_name":"encryption_key picks the encryption subkey structurally","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"5","test_name":"unlock on an unlocked key is a no-op","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"6","test_name":"wrong passphrase reports no matching SKESK","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"7","test_name":"v6 password encryption round-trips","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"8","test_name":"literal walk handles ops and compressed chains","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"9","test_name":"verify_detached armor shape errors","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"10","test_name":"decrypt_and_verify without a verifier reports NoVerifier","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"11","test_name":"recover_session_key_with_key on a v6 message","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/api","filename":"api_branches_wbtest.mbt","index":"12","test_name":"private key decrypt opens a tag-20 aead container","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/cipher","filename":"cipher_test.mbt","index":"0","test_name":"cfb roundtrip with random iv","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/cipher","filename":"cipher_test.mbt","index":"1","test_name":"cfb first block under zero iv is P0 xor E(0)","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/cipher","filename":"cipher_test.mbt","index":"2","test_name":"cfb handles partial final block","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/cipher","filename":"cipher_test.mbt","index":"3","test_name":"seipd v1 known answer (openssl cross-check)","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/cipher","filename":"cipher_test.mbt","index":"4","test_name":"seipd v1 tampering is detected","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/cipher","filename":"cipher_test.mbt","index":"5","test_name":"seipd v1 wrong key fails quick check","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/cipher","filename":"cipher_test.mbt","index":"6","test_name":"resync cfb roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/cipher","filename":"cipher_test.mbt","index":"7","test_name":"resync cfb wrong key fails quick check","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/cipher","filename":"aead_test.mbt","index":"1","test_name":"aead multi-chunk and empty payloads round-trip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/cipher","filename":"aead_test.mbt","index":"2","test_name":"aead gcm round-trip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/cipher","filename":"aead_test.mbt","index":"3","test_name":"aead rejects tampering","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/interop","filename":"v6_aead_pref_test.mbt","index":"0","test_name":"our v6 keys write Preferred AEAD Ciphersuites as subpacket 39","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/interop","filename":"v6_aead_pref_test.mbt","index":"1","test_name":"a go-crypto v6 key's AES-128/OCB preference drives our encryption","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/interop","filename":"v6_aead_pref_test.mbt","index":"2","test_name":"multi-recipient v6 encryption intersects AEAD preferences","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/interop","filename":"pgp_mime_test.mbt","index":"1","test_name":"our pgp/mime signed output matches the gpg-verified shape","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/interop","filename":"lifecycle_test.mbt","index":"2","test_name":"encrypting to a revoked recipient is refused","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/interop","filename":"gpg_ecdh_test.mbt","index":"1","test_name":"our ECDH encrypt/decrypt roundtrip against gpg vectors","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/interop","filename":"gpg_dualsub_test.mbt","index":"3","test_name":"our encryption to the dual certificate picks the encryption subkey","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/interop","filename":"gpg_cross_test.mbt","index":"1","test_name":"encrypt to our key the way GnuPG decrypts it","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mail","filename":"rfc2047_test.mbt","index":"6","test_name":"build_encrypted_mail encodes a Chinese subject end-to-end","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mail","filename":"build_test.mbt","index":"0","test_name":"multipart/mixed: ascii body is 7bit, structure intact","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mail","filename":"build_test.mbt","index":"1","test_name":"multipart/mixed: non-ascii body switches to quoted-printable","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mail","filename":"build_test.mbt","index":"2","test_name":"multipart/mixed: attachments are base64 with disposition","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mail","filename":"build_test.mbt","index":"3","test_name":"signed entity: verifies and round-trips the exact bytes","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mail","filename":"build_test.mbt","index":"4","test_name":"encrypted mail: one-shot compose then decrypt_mime roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mail","filename":"build_test.mbt","index":"5","test_name":"encrypted mail: non-ascii subject is RFC 2047 encoded","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"mime_test.mbt","index":"0","test_name":"pgp/mime signed roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"mime_test.mbt","index":"1","test_name":"pgp/mime signed tampering detected","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"mime_test.mbt","index":"2","test_name":"pgp/mime signed roundtrip without trailing newline","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"mime_test.mbt","index":"3","test_name":"pgp/mime encrypted roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"mime_test.mbt","index":"4","test_name":"password-encrypted pgp/mime roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"decrypt_test.mbt","index":"0","test_name":"@mime.decrypt_mime: signed then encrypted roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"decrypt_test.mbt","index":"1","test_name":"@mime.decrypt_mime: tampered inner signature fails and still delivers","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"decrypt_test.mbt","index":"2","test_name":"@mime.decrypt_mime: unsigned payload with verifiers reports NotSigned","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"decrypt_test.mbt","index":"3","test_name":"@mime.decrypt_mime: no verifiers skips on_verified entirely","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"decrypt_test.mbt","index":"4","test_name":"@mime.decrypt_mime: password path verifies inner signature","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"decrypt_test.mbt","index":"5","test_name":"@mime.decrypt_mime: wrong key reports error, no delivery","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"decrypt_test.mbt","index":"6","test_name":"@mime.decrypt_mime: non-mime plaintext payload with verifiers is NotSigned","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"decrypt_test.mbt","index":"8","test_name":"@mime.decrypt_mime: password path with verifiers and unsigned payload is NotSigned","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"decrypt_test.mbt","index":"9","test_name":"@mime.decrypt_mime: proton shape (extra blank line) verifies ok","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"decrypt_test.mbt","index":"10","test_name":"@mime.decrypt_mime: embedded ok masks failed mime signature","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"decrypt_test.mbt","index":"11","test_name":"@mime.decrypt_mime: unknown issuer embedded with unsigned mime","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/mime","filename":"decrypt_test.mbt","index":"12","test_name":"@mime.decrypt_mime: headerless payload delivers empty body","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp","filename":"moonpgp_test.mbt","index":"0","test_name":"root facade: password encrypt/decrypt roundtrip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp","filename":"moonpgp_test.mbt","index":"1","test_name":"root facade: key generate / armor / reimport / methods","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp","filename":"moonpgp_test.mbt","index":"2","test_name":"root facade: builder chain and DecryptResult pattern match","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp","filename":"moonpgp_test.mbt","index":"3","test_name":"root facade: sign and verify through re-exported values","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp","filename":"README.mbt.md","index":"0","test_name":"a tiny round trip","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp","filename":"README.mbt.md","index":"1","test_name":"wrong passphrases are a typed error","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp","filename":"README.mbt.md","index":"2","test_name":"detached signatures and verification","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp","filename":"README.mbt.md","index":"3","test_name":"pgp/mime sign and verify","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/pki","filename":"pki_test.mbt","index":"1","test_name":"primality test","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/pki","filename":"pki_test.mbt","index":"5","test_name":"generated key roundtrip (2048-bit)","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/pki","filename":"curve25519_test.mbt","index":"5","test_name":"x25519 rejects low-order peer point","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/pki","filename":"bench_test.mbt","index":"0","test_name":"bench 2048 keygen","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/primitives","filename":"primitives_test.mbt","index":"4","test_name":"aes block roundtrip via trait object","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+{"package":"justinwongcn/moonpgp/primitives","filename":"primitives_test.mbt","index":"5","test_name":"random_bytes length and uniqueness","message":"PgpError(platform entropy source unavailable; refusing to generate key material with a deterministic fallback)"}
+Total tests: 515, passed: 279, failed: 218, skipped: 2, unsupported: 16.
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+

@@ -1,0 +1,9 @@
+[stdout]
+
+[stderr]
+Error: failed to run build for target WasmGC
+
+Caused by:
+    0: Failed to run n2 graph
+    1: moonbitlang/x/time@RunPrebuild_0:0: input /work/m5/time/testdata/Europe/Paris.tzif missing
+

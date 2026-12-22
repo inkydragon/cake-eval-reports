@@ -1,0 +1,26 @@
+[stdout]
+error /work/m0/cli.mbt:60:16-60:24 Value kind not found in package `fs`.
+warning /work/m0/cli.mbt:60:16-60:52 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/cli.mbt:61:12-61:24 The type/trait @fs.FileKind is not found.
+error /work/m0/cli.mbt:64:7-64:19 The type/trait @fs.FileKind is not found.
+error /work/m0/cli.mbt:65:7-65:19 The type/trait @fs.FileKind is not found.
+error /work/m0/cli.mbt:136:14-136:22 Value kind not found in package `fs`.
+warning /work/m0/cli.mbt:136:14-136:50 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/cli.mbt:137:10-137:22 The type/trait @fs.FileKind is not found.
+error /work/m0/cli.mbt:140:5-140:17 The type/trait @fs.FileKind is not found.
+error /work/m0/cli.mbt:144:5-144:17 The type/trait @fs.FileKind is not found.
+error /work/m0/cli.mbt:145:7-145:19 The type/trait @fs.FileKind is not found.
+error /work/m0/cli.mbt:146:7-146:19 The type/trait @fs.FileKind is not found.
+error /work/m0/cli.mbt:147:7-147:19 The type/trait @fs.FileKind is not found.
+error /work/m0/cli.mbt:148:7-148:19 The type/trait @fs.FileKind is not found.
+error /work/m0/cli.mbt:149:7-149:19 The type/trait @fs.FileKind is not found.
+
+[stderr]
+Warning: Package `moonbitstack/moonbase/internal` depends on experimental package `moonbitlang/core/simd`. Set `options("allow-experimental-packages": ["moonbitlang/core/simd"])` in the importing package's moon.pkg to acknowledge this dependency.
+[build failed] Pratricia/yamlkit@Source@BuildCore:0
+Failed with 2 warnings, 13 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

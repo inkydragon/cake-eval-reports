@@ -1,0 +1,111 @@
+[stdout]
+warning /work/m0/moon.pkg:17:3-17:7 Package manifest `/work/m0/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/c_abi/runtime/moon.pkg:14:3-14:7 Package manifest `/work/m0/c_abi/runtime/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/core/moon.pkg:3:3-3:7 Package manifest `/work/m0/core/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/server/moon.pkg:24:3-24:7 Package manifest `/work/m0/server/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/full/moon.pkg:16:3-16:7 Package manifest `/work/m0/full/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/server/plain/moon.pkg:11:3-11:7 Package manifest `/work/m0/server/plain/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/cmd/common/moon.pkg:25:3-25:7 Package manifest `/work/m0/cmd/common/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/tls/moon.pkg:120:3-120:7 Package manifest `/work/m0/tls/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/internal/native/moon.pkg:11:3-11:7 Package manifest `/work/m0/internal/native/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/core/cache.mbt:375:10-375:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/config.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/config.mbt:118:10-118:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/core.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/range.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/range.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/routing.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/routing.mbt:110:10-110:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/runtime_limits.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/security.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/security.mbt:506:10-506:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/framing/framing.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/framing/framing.mbt:214:38-214:42 Warning (deprecated): Use radix= instead
+error /work/m0/internal/native/native.mbt:6:1-6:72 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:17:1-17:94 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:20:1-20:86 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:23:1-23:86 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:26:1-26:80 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:29:1-29:68 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:41:1-41:81 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:44:1-44:69 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:47:1-47:86 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:50:1-50:57 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:53:1-53:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:56:1-65:26 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:68:1-68:57 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:71:1-71:60 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:74:1-74:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:77:1-77:49 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:80:1-80:54 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:83:1-83:56 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:86:1-86:65 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:89:1-89:56 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:92:1-92:68 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:95:1-95:88 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:98:1-98:69 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:101:1-101:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:104:1-104:59 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:107:1-107:68 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:110:1-110:68 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:113:1-113:68 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:116:1-116:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:119:1-126:29 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:129:1-129:85 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:132:1-132:73 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:135:1-135:81 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/internal/native/native.mbt:162:12-162:26 The type @pipe.PipeRead is undefined.
+error /work/m0/internal/native/native.mbt:163:12-163:27 The type @pipe.PipeWrite is undefined.
+error /work/m0/internal/native/native.mbt:182:26-182:36 Value pipe not found in package `pipe`.
+warning /work/m0/internal/native/native.mbt:254:18-254:21 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/internal/native/native.mbt:287:5-288:53 Warning (cancellable_defer): This `defer`/`errdefer` contain cancellable `async` code. If this block is triggered by cancellation, async operations inside it would be immediately cancelled as well. Consider protecting code inside `defer`/`errdefer` with `@async.protect_from_cancel`.
+warning /work/m0/tls/errors.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/tls/ffi.mbt:18:1-18:75 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:21:1-21:81 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:24:1-24:73 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:27:1-27:81 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:30:1-38:51 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:41:1-46:51 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:49:1-50:105 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:53:1-53:99 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:56:1-61:40 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:64:1-65:93 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:68:1-68:87 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:71:1-76:36 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:79:1-79:83 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:82:1-87:43 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:90:1-90:95 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:93:1-93:85 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:96:1-102:36 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:105:1-111:37 extern "C" is unsupported in wasm-gc backend.
+error /work/m0/tls/ffi.mbt:114:1-114:83 extern "C" is unsupported in wasm-gc backend.
+warning /work/m1/src/aqueue/aqueue.mbt:277:40-277:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/async.mbt:50:34-50:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:66:36-66:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:132:23-132:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:154:21-154:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/io/pipe.mbt:139:32-139:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/lazy_init.mbt:69:16-69:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'moonbitlang/core/set'
+warning /work/m1/src/task_group.mbt:93:17-93:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+Warning: Legacy stdin JSON for prebuild script `build.mbtx` in module `unmbt/http-server-mbt` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] unmbt/http-server-mbt/cmd/common@RunPrebuild_0:0
+[build failed] unmbt/http-server-mbt/internal/native@Source@BuildCore:0
+[build failed] unmbt/http-server-mbt/tls@Source@BuildCore:0
+Error: failed to run script unmbt/http-server-mbt/cmd/common generated_version.mbt (prebuild): /moon/bin/moon tool exec --shell 'moon run scripts/maintenance/gen_version.mbtx ./moon.mod ./cmd/common/generated_version.mbt'
+Warning: you may need to run `moon update` to update the registry
+Error: Failed to resolve the module dependency graph
+Caused by:
+    Failed to resolve registry dependency `moonbitlang/async` for module `moon/test`: module was not found in the registry
+Failed with 28 warnings, 55 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,12 @@
+[stdout]
+error /work/m0/cmd/main/main.mbt:136:26-136:35 The value identifier read_file is unbound.
+warning /work/m0/cmd/main/moon.pkg:4:3-4:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+
+[stderr]
+[build failed] pei0331/moon-accesslog/cmd/main@Source@BuildCore:0
+Failed with 1 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

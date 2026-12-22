@@ -1,0 +1,94 @@
+[stdout]
+error /work/m0/src/base/format.mbt:40:10-40:14 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/src/base/format.mbt:40:15-40:46 Function with error can only be used inside a function with error types in its signature. Please fix the return type of this function.
+error /work/m0/src/base/format.mbt:41:5-41:15 Constr Type Mismatch(constructor Ok)
+        has type : Result[_/0, _/1]
+        wanted   : String
+error /work/m0/src/base/format.mbt:42:5-42:13 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : String
+warning /work/m0/src/base/format.mbt:42:23-42:38 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/src/base/formatter.mbt:4:14-4:32 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/base/formatter.mbt:18:22-18:40 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/base/formatter.mbt:54:15-54:20 Warning (unused_value): Unused function 'reset'
+error /work/m0/src/base/formatter.mbt:83:21-83:41 Type FormatField has no method default.
+  (hint: did you mean `Default::default`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/base/formatter.mbt:87:12-87:21 Warning (deprecated_syntax): The syntax loop ... { ... } for functional loop is deprecated. Use rewrite this as a `for` loop with explicit loop binders (for example, `for state = init { ... }`), destructure composite state explicitly inside the loop body, and use an explicit `break` to return the final result. instead.
+error /work/m0/src/base/formatter.mbt:90:18-90:22 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/src/base/formatter.mbt:90:23-90:37 Cannot use @strconv: package strconv is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/strconv`.
+warning /work/m0/src/base/formatter.mbt:97:38-97:42 Warning (deprecated): `peek` is deprecated, use `next` instead
+warning /work/m0/src/base/formatter.mbt:109:16-109:20 Warning (deprecated): `peek` is deprecated, use `next` instead
+warning /work/m0/src/base/formatter.mbt:121:16-121:20 Warning (deprecated): `peek` is deprecated, use `next` instead
+error /work/m0/src/base/formatter.mbt:124:16-124:20 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/src/base/formatter.mbt:124:21-124:35 Cannot use @strconv: package strconv is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/strconv`.
+warning /work/m0/src/base/formatter.mbt:126:15-134:16 Warning (deprecated_syntax): The syntax `[ .. ]` for creating `Iter` literal is deprecated. Use `[| .. |]` instead.
+warning /work/m0/src/base/formatter.mbt:146:16-146:20 Warning (deprecated): `peek` is deprecated, use `next` instead
+error /work/m0/src/base/formatter.mbt:149:16-149:20 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/src/base/formatter.mbt:149:21-149:35 Cannot use @strconv: package strconv is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/strconv`.
+warning /work/m0/src/base/formatter.mbt:151:15-161:16 Warning (deprecated_syntax): The syntax `[ .. ]` for creating `Iter` literal is deprecated. Use `[| .. |]` instead.
+warning /work/m0/src/base/formatter.mbt:174:16-174:20 Warning (deprecated): `peek` is deprecated, use `next` instead
+error /work/m0/src/base/formatter.mbt:187:9-187:29 Type FormatField has no method default.
+  (hint: did you mean `Default::default`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/base/formatter.mbt:189:16-189:20 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/src/base/formatter.mbt:189:21-189:35 Cannot use @strconv: package strconv is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/strconv`.
+error /work/m0/src/base/formatter.mbt:192:13-192:33 Type FormatField has no method default.
+  (hint: did you mean `Default::default`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/base/formatter.mbt:195:32-195:41 Warning (deprecated): Use `str[:]` or `str[:].to_string()` instead
+error /work/m0/src/base/formatter.mbt:198:18-198:22 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/src/base/formatter.mbt:198:23-198:37 Cannot use @strconv: package strconv is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/strconv`.
+warning /work/m0/src/base/formatter.mbt:204:24-204:33 Warning (deprecated): Use `str[:]` or `str[:].to_string()` instead
+warning /work/m0/src/base/formatter_impl.mbt:112:31-112:34 Warning (deprecated): Use `@math.pow` instead
+warning /work/m0/src/base/formatter_impl.mbt:151:60-151:69 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/base/formatter_impl.mbt:197:60-197:69 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/base/formatter_impl.mbt:279:60-279:69 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/base/formatter_impl.mbt:287:35-287:44 Warning (deprecated): Use `str[:]` or `str[:].to_string()` instead
+error /work/m0/src/base/formatter_impl.mbt:322:25-322:31 Type @moonbitlang/core/bigint.BigInt has no method to_hex.
+warning /work/m0/src/base/formatter_impl.mbt:339:60-339:69 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/src/base/types.mbt:9:8-9:17 Warning (type_param_method): Method `to_string` for type parameter come from a super trait `Show`, calling this method via dot syntax is deprecated, use `Show::to_string` instead.
+warning /work/m0/src/base/types.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/base/types.mbt:24:10-24:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/base/types.mbt:24:17-24:21 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/base/types.mbt:31:10-31:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/base/types.mbt:34:29-34:38 Warning (unused_value): Unused trait implementation
+warning /work/m0/src/base/types.mbt:44:32-44:39 Warning (unused_value): Unused trait implementation
+error /work/m0/src/base/types.mbt:50:6-50:22 Cannot use `@strconv`: package strconv is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/strconv`.
+error /work/m0/src/base/types.mbt:55:10-55:55 raise can only be used inside a function with error types in its signature. Please fix the return type of this function.
+error /work/m0/src/base/types.mbt:55:16-55:37 Cannot use `@strconv`: package strconv is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/strconv`.
+warning /work/m0/src/base/types.mbt:68:10-68:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/base/types.mbt:71:35-71:44 Warning (unused_value): Unused trait implementation
+warning /work/m0/src/base/types.mbt:72:13-72:31 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/src/base/types.mbt:86:20-86:29 Type Align has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/base/utils.mbt:2:33-2:41 Cannot use @ref: package ref is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/ref`.
+warning /work/m0/src/base/utils.mbt:15:7-15:14 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/prettier/rope/types.mbt:11:10-11:17 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/prettier/rope/types.mbt:17:10-17:17 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/prettier/rope/types.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/prettier/rope/types.mbt:27:8-27:21 Type Leaf has no method default.
+  (hint: did you mean `Default::default`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/prettier/rope/types.mbt:50:38-50:47 Type Rope has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/prettier/rope/types.mbt:56:38-56:47 Type Rope has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/prettier/rope/types.mbt:65:26-65:35 Type Rope has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/prettier/rope/types.mbt:65:46-65:55 Type Rope has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+
+[stderr]
+[build failed] YumeXi/format/prettier/rope@Source@BuildCore:0
+[build failed] YumeXi/format/base@Source@BuildCore:0
+Failed with 34 warnings, 28 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

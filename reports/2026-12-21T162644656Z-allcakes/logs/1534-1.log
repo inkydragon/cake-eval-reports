@@ -1,0 +1,16 @@
+[stdout]
+error /work/m0/cmd/main/main.mbt:237:18-237:25 Type @1726914517-spec/moon_otp.OtpError has no method to_repr.
+  (hint: did you mean `@moonbitlang/core/debug.Debug::to_repr`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/digest.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/error.mbt:16:10-16:22 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moon.pkg:3:3-3:26 Warning (unused_package): Unused package 'moonbitlang/core/test'
+warning /work/m0/otpauth.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] 1726914517-spec/moon_otp/cmd/main@Source@BuildCore:0
+Failed with 4 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

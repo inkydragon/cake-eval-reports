@@ -1,0 +1,44 @@
+[stdout]
+warning /work/m0/file/store.mbt:72:1-72:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/file/store.mbt:85:14-85:26 The type @fs.SyncMode is undefined.
+error /work/m0/file/store.mbt:86:5-86:13 Value Data not found in package `fs`.
+error /work/m0/file/store.mbt:88:5-88:15 Value NoSync not found in package `fs`.
+warning /work/m0/file/store.mbt:90:3-90:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/file/store.mbt:91:5-91:19 Value write_file not found in package `fs`.
+error /work/m0/file/store.mbt:92:5-92:15 Value rename not found in package `fs`.
+warning /work/m0/file/store.mbt:100:1-100:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/file/store.mbt:101:3-101:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/file/store.mbt:102:5-102:15 Value remove not found in package `fs`.
+warning /work/m0/file/store.mbt:174:3-174:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/file/store.mbt:175:5-175:14 Value mkdir not found in package `fs`.
+warning /work/m0/file/store.mbt:180:21-180:24 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/file/store.mbt:181:6-181:19 Value read_file not found in package `fs`.
+warning /work/m0/file/store.mbt:187:5-187:8 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/file/store.mbt:188:7-188:21 Value write_file not found in package `fs`.
+warning /work/m0/file/store.mbt:206:1-206:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/file/store.mbt:207:15-207:18 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/file/store.mbt:208:5-208:16 Value readdir not found in package `fs`.
+warning /work/m0/file/store.mbt:218:7-218:10 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/file/store.mbt:219:9-219:19 Value remove not found in package `fs`.
+warning /work/m0/file/store.mbt:225:18-225:21 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/file/store.mbt:226:15-226:28 Value read_file not found in package `fs`.
+warning /work/m2/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/io/reader.mbt:36:39-36:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+[build failed] mldong/moon-token-store-file/file@Source@BuildCore:0
+Failed with 22 warnings, 12 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

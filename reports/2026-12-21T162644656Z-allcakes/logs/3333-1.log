@@ -1,0 +1,18 @@
+[stdout]
+warning /work/m1/document.mbt:53:13-53:31 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m1/logger.mbt:133:43-133:49 Type Document has no method pretty.
+  (hint: did you mean `Pretty::pretty`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m1/pretty.mbt:464:23-464:25 Warning (unused_trait_bound): This trait bound is unused.
+warning /work/m3/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/fs/fs_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m3/fs/fs_wasm.mbt:115:13-115:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m3/fs/fs_wasm.mbt:148:13-148:23 Warning (deprecated): Use `Array(capacity=...)` instead
+
+[stderr]
+[build failed] moonbit-community/prettyprinter@Source@BuildCore:0
+Failed with 6 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

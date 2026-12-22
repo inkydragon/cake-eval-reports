@@ -1,0 +1,14 @@
+[stdout]
+warning /work/m0/src/xml.mbt:297:10-297:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/xml.mbt:317:10-317:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/xml.mbt:332:10-332:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+(['1', '2', '3', '4', '5', '6'])
+Mismatched start and end tags
+{"package":"moonbit-community/XMLParser","filename":"xml_unit_test.mbt","index":"2","test_name":"xmlconf valid sa","message":"src/xml_unit_test.mbt:43:7-46:8@moonbit-community/XMLParser FAILED: Missing XML conformance test suite. Run scripts/init.sh or scripts/init.ps1. Error: IOError(\"Failed to read directory resource/xmlconf/xmltest/valid/sa: No such file or directory (os error 2)\")"}
+{"package":"moonbit-community/XMLParser","filename":"xml_parser.mbt","index":"2","test_name":"panic pname/invalid_name","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/xml_parser.mbt\",\"start_line\":261,\"start_column\":3,\"end_line\":261,\"end_column\":40}, \"args_loc\": [{\"filename\":\"src/xml_parser.mbt\",\"start_line\":261,\"start_column\":17,\"end_line\":261,\"end_column\":23}, {\"filename\":\"src/xml_parser.mbt\",\"start_line\":261,\"start_column\":33,\"end_line\":261,\"end_column\":39}, null, null], \"expect\": \"None\", \"actual\": \"Some((\\\"root\\\", %))\" }"}
+{"package":"moonbit-community/XMLParser","filename":"xml_parser.mbt","index":"8","test_name":"panic pattributes/invalid_format","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/xml_parser.mbt\",\"start_line\":444,\"start_column\":3,\"end_line\":444,\"end_column\":40}, \"args_loc\": [{\"filename\":\"src/xml_parser.mbt\",\"start_line\":444,\"start_column\":17,\"end_line\":444,\"end_column\":23}, {\"filename\":\"src/xml_parser.mbt\",\"start_line\":444,\"start_column\":33,\"end_line\":444,\"end_column\":39}, null, null], \"expect\": \"None\", \"actual\": \"Some(({}, name=value))\" }"}
+Total tests: 50, passed: 47, failed: 3.
+
+[stderr]
+

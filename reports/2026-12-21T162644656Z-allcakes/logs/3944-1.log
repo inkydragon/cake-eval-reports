@@ -1,0 +1,27 @@
+[stdout]
+warning /work/m0/analytics.mbt:175:12-175:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/cmd/main/main.mbt:53:12-53:30 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/cmd/main/main.mbt:76:43-76:52 Type @ywz1314/vector.IndexStats has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/cmd/main/main.mbt:99:44-99:53 Type @ywz1314/vector.VectorError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/cmd/main/main.mbt:115:45-115:54 Type @ywz1314/vector.IndexStats has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/cmd/main/main.mbt:130:49-130:58 Type @ywz1314/vector.VectorError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/cmd/main/main.mbt:147:45-147:54 Type @ywz1314/vector.IndexStats has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/cmd/main/main.mbt:157:40-157:49 Type @ywz1314/vector.VectorError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/cmd/main/main.mbt:184:36-184:45 Type @ywz1314/vector.VectorError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/vector.mbt:214:12-214:30 Warning (deprecated): Use `StringBuilder()` instead
+
+[stderr]
+[build failed] ywz1314/vector/cmd/main@Source@BuildCore:0
+Failed with 3 warnings, 7 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

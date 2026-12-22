@@ -1,0 +1,83 @@
+[stdout]
+error /work/m0/ros/introspection/schema.mbt:74:1-74:6 Error Warning (unused_async): This `async` annotation is useless.
+error /work/m0/ros/introspection/schema.mbt:89:8-89:18 Value exists not found in package `fs`.
+error /work/m0/ros/introspection/schema.mbt:90:20-90:33 Value read_text not found in package `fs`.
+error /work/m0/ros/introspection/schema.mbt:90:20-90:39 Error Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/rosbag/bag.mbt:55:14-55:22 Value open not found in package `fs`.
+error /work/m0/rosbag/bag.mbt:55:14-55:43 Error Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/rosbag/bag.mbt:70:14-70:22 Value kind not found in package `fs`.
+error /work/m0/rosbag/bag.mbt:70:14-70:28 Error Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/rosbag/bag.mbt:80:1-80:6 Error Warning (unused_async): This `async` annotation is useless.
+error /work/m0/rosbag/bag.mbt:84:23-84:36 Value read_text not found in package `fs`.
+error /work/m0/rosbag/bag.mbt:84:23-84:51 Error Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/rosbag/playback.mbt:81:16-81:24 Value open not found in package `fs`.
+error /work/m0/rosbag/playback.mbt:81:16-81:50 Error Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/transport/wire/ddsi.mbt:36:13-36:25 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/ddsi.mbt:39:5-39:9 The value identifier Ipv4 is unbound.
+error /work/m0/transport/wire/ddsi.mbt:40:5-40:9 The value identifier Ipv6 is unbound.
+error /work/m0/transport/wire/ddsi.mbt:49:11-49:13 Type Unit does not implement trait Shr: no `impl` is defined
+error /work/m0/transport/wire/ddsi.mbt:50:11-50:13 Type Unit does not implement trait Shr: no `impl` is defined
+error /work/m0/transport/wire/ddsi.mbt:51:11-51:13 Type Unit does not implement trait Shr: no `impl` is defined
+error /work/m0/transport/wire/ddsi.mbt:142:13-142:25 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/ddsi.mbt:156:13-156:25 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/ddsi.mbt:168:13-168:25 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/ddsi.mbt:182:13-182:25 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/ddsi.mbt:194:21-194:35 The type @socket.IpAddr is undefined.
+error /work/m0/transport/wire/ddsi.mbt:222:21-222:35 The type @socket.IpAddr is undefined.
+error /work/m0/transport/wire/reader.mbt:92:53-92:65 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reader.mbt:100:36-100:48 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reader.mbt:121:12-121:24 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reader.mbt:122:36-122:48 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_reader_session.mbt:10:29-10:41 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_reader_session.mbt:13:59-13:71 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_reader_session.mbt:78:12-78:24 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_reader_session.mbt:79:42-79:54 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_reader_session.mbt:80:46-80:58 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_reader_session.mbt:200:48-200:60 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_reader_session.mbt:212:48-212:60 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_reader_session.mbt:392:36-392:48 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_reader_session.mbt:401:36-401:48 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_reader_session.mbt:425:41-425:53 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_reader_session.mbt:545:29-545:41 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_writer.mbt:29:29-29:41 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_writer.mbt:500:39-500:51 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/reliable_writer.mbt:550:40-550:52 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/rtps_transport.mbt:6:17-6:29 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/rtps_transport.mbt:27:28-27:40 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/rtps_transport.mbt:41:29-41:41 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/udp.mbt:8:52-8:64 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/udp.mbt:9:8-9:22 The type/trait @socket.IpAddr is not found.
+error /work/m0/transport/wire/udp.mbt:18:17-18:34 The type @socket.UdpServer is undefined.
+error /work/m0/transport/wire/udp.mbt:26:5-26:10 Error Warning (unused_async): This `async` annotation is useless.
+error /work/m0/transport/wire/udp.mbt:26:31-26:43 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/udp.mbt:27:3-31:5 Error Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/transport/wire/udp.mbt:39:5-39:10 Error Warning (unused_async): This `async` annotation is useless.
+error /work/m0/transport/wire/udp.mbt:40:11-40:23 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/udp.mbt:41:21-41:35 The type @socket.IpAddr is undefined.
+error /work/m0/transport/wire/udp.mbt:43:3-47:5 Error Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/transport/wire/udp.mbt:44:13-44:30 The type/trait @socket.UdpServer is not found.
+error /work/m0/transport/wire/udp.mbt:56:20-56:34 The type @socket.IpAddr is undefined.
+error /work/m0/transport/wire/udp.mbt:58:3-58:6 Error Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/transport/wire/udp.mbt:69:39-69:51 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/udp.mbt:85:11-85:25 The type @socket.IpAddr is undefined.
+error /work/m0/transport/wire/udp.mbt:87:3-87:6 Error Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/transport/wire/udp.mbt:103:17-103:29 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/udp.mbt:107:3-107:6 Error Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/transport/wire/udp.mbt:117:5-117:10 Error Warning (unused_async): This `async` annotation is useless.
+error /work/m0/transport/wire/udp.mbt:117:50-117:62 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/udp.mbt:140:13-140:25 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/udp.mbt:163:19-163:31 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/udp.mbt:164:25-164:37 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/writer.mbt:8:29-8:41 The type @socket.Addr is undefined.
+error /work/m0/transport/wire/writer.mbt:33:17-33:29 The type @socket.Addr is undefined.
+
+[stderr]
+[build failed] OJII3/ros2-mbt/rosbag@Source@BuildCore:0
+[build failed] OJII3/ros2-mbt/ros/introspection@Source@BuildCore:0
+[build failed] OJII3/ros2-mbt/transport/wire@Source@BuildCore:0
+Failed with 0 warnings, 71 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

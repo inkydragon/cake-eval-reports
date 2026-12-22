@@ -1,0 +1,14 @@
+[stdout]
+warning /work/m0/cmd/main/main.mbt:42:1-42:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cmd/main/main.mbt:46:7-46:17 Value exists not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:50:4-50:19 Value read_binary not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:630:1-630:6 Cannot use `async fn main`: package moonbitlang/async is not imported.
+
+[stderr]
+[build failed] hnlyxiaobing/dex/cmd/main@Source@BuildCore:0
+Failed with 1 warnings, 3 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

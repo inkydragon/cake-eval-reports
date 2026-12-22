@@ -1,0 +1,34 @@
+[stdout]
+warning /work/m0/src/geo/2d/type/coord.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/geo/2d/type/geometry.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/geo/2d/type/geometry.mbt:28:10-28:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/geo/2d/type/geometry.mbt:186:26-186:34 Type LineString has no method is_empty.
+  (hint: did you mean `IsEmpty::is_empty`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/geo/2d/type/geometry.mbt:187:26-187:34 Type MultiPoint has no method is_empty.
+  (hint: did you mean `IsEmpty::is_empty`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/geo/2d/type/geometry.mbt:189:32-189:40 Type LineString has no method is_empty.
+  (hint: did you mean `IsEmpty::is_empty`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/geo/2d/type/geometry.mbt:191:53-191:61 Type LineString has no method is_empty.
+  (hint: did you mean `IsEmpty::is_empty`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/geo/2d/type/line.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/geo/2d/type/line_string.mbt:15:10-15:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/geo/2d/type/line_string.mbt:113:3-113:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/geo/2d/type/line_string.mbt:155:3-155:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+error /work/m0/src/geo/2d/type/line_string.mbt:176:40-176:49 Type LineString has no method is_closed.
+  (hint: did you mean `IsClosed::is_closed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/geo/2d/type/multi_point.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/geo/2d/type/multi_polygon.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/geo/2d/type/polygon.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/geo/2d/type/polygon.mbt:81:17-81:25 Type LineString has no method is_empty.
+  (hint: did you mean `IsEmpty::is_empty`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/geo/2d/type/rect.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/geo/2d/type/triangle.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] totto2727/geo-mbt/geo/2d/type@Source@BuildCore:0
+Failed with 12 warnings, 6 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

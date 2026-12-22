@@ -1,0 +1,40 @@
+[stdout]
+error /work/m0/json_api.mbt:95:62-95:69 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:123:47-123:54 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:134:27-134:34 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:142:56-142:63 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:146:28-146:35 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:149:22-149:29 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:151:26-151:33 Type Int has no method to_json.
+error /work/m0/json_api.mbt:152:28-152:35 Type Int has no method to_json.
+error /work/m0/json_api.mbt:153:28-153:35 Type Array[Int] has no method to_json.
+error /work/m0/json_api.mbt:154:51-154:58 Type Int has no method to_json.
+error /work/m0/json_api.mbt:191:25-191:32 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:209:18-209:25 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:212:8-212:15 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:226:26-226:33 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:229:20-229:27 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:234:51-234:58 Type Array[Int] has no method to_json.
+error /work/m0/json_api.mbt:235:53-235:60 Type Int has no method to_json.
+error /work/m0/json_api.mbt:236:55-236:62 Type Int has no method to_json.
+error /work/m0/json_api.mbt:238:14-238:21 Type Map[String, @moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/json_api.mbt:250:21-250:28 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:254:24-254:31 Type Bool has no method to_json.
+error /work/m0/json_api.mbt:254:64-254:71 Type String has no method to_json.
+warning /work/m0/pattern_model.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/rule_model.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/solver.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/solver.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/solver.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tiled_model.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tiled_model.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] xiefei-coding/wfc@Source@BuildCore:0
+Failed with 7 warnings, 22 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

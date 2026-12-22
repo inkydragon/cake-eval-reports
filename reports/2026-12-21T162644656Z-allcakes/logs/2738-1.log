@@ -1,0 +1,91 @@
+[stdout]
+error /work/m0/diag/catalog.mbt:13:10-13:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diag/error_code_gen.mbt:129:10-129:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/diag/error_code_gen.mbt:141:37-141:42 Warning (deprecated): Use Compare::lt instead
+warning /work/m0/diag/error_code_gen.mbt:141:44-141:49 Warning (deprecated): Use Compare::le instead
+warning /work/m0/diag/error_code_gen.mbt:141:51-141:56 Warning (deprecated): Use Compare::ge instead
+warning /work/m0/diag/error_code_gen.mbt:141:67-141:72 Warning (deprecated): Use Compare::gt instead
+error /work/m0/diag/types.mbt:7:10-7:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/diag/types.mbt:10:36-10:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m0/diag/types.mbt:10:43-10:48 Warning (deprecated): Use Compare::le instead
+warning /work/m0/diag/types.mbt:10:50-10:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m0/diag/types.mbt:10:66-10:71 Warning (deprecated): Use Compare::gt instead
+error /work/m0/diag/types.mbt:60:10-60:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/diag/types.mbt:63:38-63:43 Warning (deprecated): Use Compare::lt instead
+warning /work/m0/diag/types.mbt:63:45-63:50 Warning (deprecated): Use Compare::le instead
+warning /work/m0/diag/types.mbt:63:52-63:57 Warning (deprecated): Use Compare::ge instead
+warning /work/m0/diag/types.mbt:63:68-63:73 Warning (deprecated): Use Compare::gt instead
+warning /work/m0/diagnostics/graph.mbt:67:19-67:22 Warning (deprecated): Use `insert` instead
+warning /work/m0/diagnostics/graph.mbt:104:11-104:14 Warning (deprecated): Use `insert` instead
+error /work/m0/diagnostics/types.mbt:15:10-15:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diagnostics/types.mbt:27:10-27:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diagnostics/types.mbt:43:10-43:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diagnostics/types.mbt:59:10-59:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diagnostics/types.mbt:72:10-72:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diagnostics/types.mbt:87:10-87:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diagnostics/types.mbt:101:10-101:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diagnostics/types.mbt:117:10-117:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diagnostics/types.mbt:129:10-129:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diagnostics/types.mbt:145:10-145:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diagnostics/types.mbt:161:10-161:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diagnostics/types.mbt:173:10-173:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/diagnostics/types.mbt:185:10-185:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/schema.mbt:60:10-60:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/schema.mbt:158:10-158:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/schema.mbt:226:10-226:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol/schema.mbt:229:40-229:45 Warning (deprecated): Use Compare::lt instead
+warning /work/m0/protocol/schema.mbt:229:47-229:52 Warning (deprecated): Use Compare::le instead
+warning /work/m0/protocol/schema.mbt:229:54-229:59 Warning (deprecated): Use Compare::ge instead
+warning /work/m0/protocol/schema.mbt:229:70-229:75 Warning (deprecated): Use Compare::gt instead
+error /work/m0/protocol/stream.mbt:25:10-25:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/stream.mbt:35:10-35:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/stream.mbt:49:10-49:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/stream.mbt:63:10-63:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/stream.mbt:73:10-73:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/stream.mbt:83:10-83:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/stream.mbt:95:10-95:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/stream.mbt:122:10-122:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/stream.mbt:165:10-165:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/stream.mbt:186:10-186:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:18:10-18:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:43:10-43:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:68:10-68:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:80:10-80:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:94:10-94:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol/types.mbt:97:41-97:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m0/protocol/types.mbt:97:48-97:53 Warning (deprecated): Use Compare::le instead
+warning /work/m0/protocol/types.mbt:97:55-97:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m0/protocol/types.mbt:97:71-97:76 Warning (deprecated): Use Compare::gt instead
+error /work/m0/protocol/types.mbt:126:10-126:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:138:10-138:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:152:10-152:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:166:10-166:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:176:10-176:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:219:10-219:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:231:10-231:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:242:10-242:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:252:10-252:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:264:10-264:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:281:10-281:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:292:10-292:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/types.mbt:304:10-304:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol/vocabulary.mbt:31:10-31:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/source/pos.mbt:17:10-17:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/source/source_loc.mbt:26:10-26:15 Error Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/source/source_loc.mbt:29:37-29:42 Warning (deprecated): Use Compare::lt instead
+warning /work/m0/source/source_loc.mbt:29:44-29:49 Warning (deprecated): Use Compare::le instead
+warning /work/m0/source/source_loc.mbt:29:51-29:56 Warning (deprecated): Use Compare::ge instead
+warning /work/m0/source/source_loc.mbt:29:67-29:72 Warning (deprecated): Use Compare::gt instead
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] vitro/engine/source@Source@BuildCore:0
+[build failed] vitro/engine/protocol@Source@BuildCore:0
+[build failed] vitro/engine/diagnostics@Source@BuildCore:0
+[build failed] vitro/engine/diag@Source@BuildCore:0
+Failed with 26 warnings, 51 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

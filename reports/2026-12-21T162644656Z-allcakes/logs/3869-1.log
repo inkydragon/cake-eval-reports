@@ -1,0 +1,28 @@
+[stdout]
+error /work/m0/src/input.mbt:248:24-248:31 Type String has no method to_json.
+error /work/m0/src/report.mbt:6:28-6:35 Type String has no method to_json.
+error /work/m0/src/report.mbt:7:31-7:38 Type String has no method to_json.
+error /work/m0/src/report.mbt:8:22-8:29 Type String has no method to_json.
+error /work/m0/src/report.mbt:11:26-11:33 Type String has no method to_json.
+error /work/m0/src/report.mbt:16:22-16:29 Type String has no method to_json.
+error /work/m0/src/report.mbt:17:30-17:37 Type String has no method to_json.
+error /work/m0/src/report.mbt:18:22-18:29 Type String has no method to_json.
+error /work/m0/src/report.mbt:19:31-19:38 Type String has no method to_json.
+error /work/m0/src/report.mbt:20:22-20:29 Type String has no method to_json.
+error /work/m0/src/report.mbt:22:26-22:33 Type String has no method to_json.
+error /work/m0/src/report.mbt:27:26-27:33 Type String has no method to_json.
+error /work/m0/src/report.mbt:29:27-29:34 Type String has no method to_json.
+error /work/m0/src/report.mbt:30:35-30:42 Type Int has no method to_json.
+warning /work/m0/src/types.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/types.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/types.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/types.mbt:37:10-37:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] WeiR-h/moonapi_check@Source@BuildCore:0
+Failed with 4 warnings, 14 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

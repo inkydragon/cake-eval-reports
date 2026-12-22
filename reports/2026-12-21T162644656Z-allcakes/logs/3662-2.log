@@ -1,0 +1,11 @@
+[stdout]
+warning /work/m0/cmd/main/moon.pkg:6:3-6:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/examine.mbt:12:9-12:13 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examine.mbt:12:9-12:13 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+error /work/m0/examine.mbt:28:17-28:18 Parse error, unexpected `fn f[T]`, you may expect `fn[T] f`.
+
+[stderr]
+[build failed] NiHao124538/examine@Source@BuildCore:0
+[build failed] NiHao124538/examine@InlineTest@BuildCore:0
+[build failed] NiHao124538/examine@WhiteboxTest@BuildCore:0
+

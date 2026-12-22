@@ -1,0 +1,95 @@
+[stdout]
+warning /work/m1/lexer.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/lexer.mbt:36:14-36:18 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m1/lexer.mbt:227:27-227:31 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/lib/base64.mbt:59:27-59:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/lib/crypto.mbt:102:27-102:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/lib/ecdsa.mbt:83:3-83:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:87:3-87:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:91:3-91:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:96:3-96:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:100:3-100:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:108:3-108:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:112:3-112:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:118:3-118:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ecdsa.mbt:122:3-122:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ed25519.mbt:10:29-10:56 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ed25519.mbt:16:29-16:56 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ed448.mbt:14:32-14:59 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ed448.mbt:23:32-23:59 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ed448.mbt:29:33-29:60 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/ed448.mbt:35:33-35:60 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hotp.mbt:29:27-29:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/lib/hpke.mbt:280:3-280:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:284:3-284:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:288:3-288:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:293:3-293:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:297:3-297:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:321:3-321:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:325:3-325:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:329:3-329:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:334:3-334:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/hpke.mbt:338:3-338:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/sm2.mbt:10:3-10:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/sm2.mbt:11:3-11:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/sm2.mbt:12:3-12:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/sm2.mbt:14:3-14:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/lib/sm2.mbt:15:3-15:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m3/datetime/datetime.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/internal/tokenize/token.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/internal/tokenize/token.mbt:47:10-47:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/toml.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/toml_utils.mbt:50:10-50:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/internal/coroutine/coroutine.mbt:171:23-171:26 Warning (deprecated): Use `insert` instead
+warning /work/m4/src/internal/coroutine/coroutine.mbt:195:21-195:24 Warning (deprecated): Use `insert` instead
+warning /work/m4/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m4/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m4/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+error /work/m5/channel/dist_ctl.mbt:43:10-43:21 The type @socket.Tcp is undefined.
+error /work/m5/channel/dist_ctl.mbt:107:10-107:21 The type @socket.Tcp is undefined.
+error /work/m5/channel/dist_hs.mbt:21:10-21:21 The type @socket.Tcp is undefined.
+error /work/m5/channel/dist_hs.mbt:74:10-74:21 The type @socket.Tcp is undefined.
+warning /work/m5/channel/tcp.mbt:40:5-40:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m5/channel/tcp.mbt:40:32-40:43 The type @socket.Tcp is undefined.
+warning /work/m5/channel/tcp.mbt:41:14-41:34 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m5/channel/tcp.mbt:48:3-48:23 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m5/channel/tcp.mbt:58:5-58:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m5/channel/tcp.mbt:59:10-59:21 The type @socket.Tcp is undefined.
+warning /work/m5/channel/tcp.mbt:73:3-73:38 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m5/channel/tcp.mbt:81:5-81:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m5/channel/tcp.mbt:81:34-81:45 The type @socket.Tcp is undefined.
+warning /work/m5/channel/tcp.mbt:82:14-82:34 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m5/channel/tcp.mbt:85:29-85:31 Type Unit does not implement trait Shl: no `impl` is defined
+error /work/m5/channel/tcp.mbt:85:35-85:36 Type Unit does not implement trait BitOr: no `impl` is defined
+warning /work/m5/channel/tcp.mbt:89:3-89:23 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m5/channel/tcp.mbt:96:5-96:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m5/channel/tcp.mbt:97:10-97:21 The type @socket.Tcp is undefined.
+warning /work/m5/channel/tcp.mbt:112:3-112:38 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m5/epmd_adapter/epmd_adapter.mbt:9:10-9:21 The type @socket.Tcp is undefined.
+warning /work/m5/epmd_adapter/epmd_adapter.mbt:14:5-14:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m5/epmd_adapter/epmd_adapter.mbt:15:14-15:25 The type/trait @socket.Tcp is not found.
+error /work/m5/epmd_adapter/epmd_adapter.mbt:21:28-21:39 The type @socket.Tcp is undefined.
+warning /work/m5/epmd_adapter/epmd_adapter.mbt:27:5-27:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m5/epmd_adapter/epmd_adapter.mbt:31:3-31:25 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m5/epmd_adapter/epmd_adapter.mbt:39:5-39:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m5/epmd_adapter/epmd_adapter.mbt:43:26-43:47 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m5/epmd_adapter/epmd_adapter.mbt:60:5-60:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m5/epmd_adapter/epmd_adapter.mbt:64:3-64:28 Warning (unused_try): The body of this try expression never raises any error.
+
+[stderr]
+Warning: Unknown configuration key `name` in `/work/m1/moon.pkg`.
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] thy1016/moonbit-beam-dist/epmd_adapter@Source@BuildCore:0
+[build failed] thy1016/moonbit-beam-dist/channel@Source@BuildCore:0
+Failed with 69 warnings, 13 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

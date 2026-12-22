@@ -1,0 +1,40 @@
+[stdout]
+warning /work/m0/src/moon.pkg:6:3-6:12 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/admission.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/can_text.mbt:85:34-85:51 Value from_str not found in package `strconv`.
+warning /work/m0/src/can_text.mbt:85:34-85:62 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/can_text.mbt:160:28-160:45 Value from_str not found in package `strconv`.
+warning /work/m0/src/can_text.mbt:160:28-160:56 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/canopen.mbt:28:10-28:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/dbc.mbt:96:3-96:20 Value from_str not found in package `strconv`.
+warning /work/m0/src/dbc.mbt:96:3-96:27 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/dbc.mbt:103:22-103:39 Value from_str not found in package `strconv`.
+warning /work/m0/src/dbc.mbt:103:22-103:46 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/dbc_extended.mbt:223:3-223:20 Value from_str not found in package `strconv`.
+warning /work/m0/src/dbc_extended.mbt:223:3-223:27 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/dbc_extended.mbt:230:3-230:20 Value from_str not found in package `strconv`.
+warning /work/m0/src/dbc_extended.mbt:230:3-230:27 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/dbc_extended.mbt:237:3-237:20 Value from_str not found in package `strconv`.
+warning /work/m0/src/dbc_extended.mbt:237:3-237:27 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/dbc_runtime.mbt:27:10-27:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/diagnostic_session.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/frame.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/frame_validation.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/isotp_engine.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/j1939_stack.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/simulation.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/trace_export.mbt:346:30-346:47 Value from_str not found in package `strconv`.
+warning /work/m0/src/trace_export.mbt:346:30-346:57 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/trace_tools.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/trace_tools.mbt:83:34-83:51 Value from_str not found in package `strconv`.
+warning /work/m0/src/trace_tools.mbt:83:34-83:62 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/wire_codec.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] myc1234567/moonbit-canbus@Source@BuildCore:0
+Failed with 20 warnings, 9 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

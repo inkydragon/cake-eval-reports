@@ -1,0 +1,33 @@
+[stdout]
+warning /work/m1/src/spec.mbt:35:10-35:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:42:10-42:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:54:10-54:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:61:10-61:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:69:10-69:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:156:10-156:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:167:10-167:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:177:10-177:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:186:10-186:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:201:10-201:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:208:10-208:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:275:10-275:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:62:10-62:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:72:10-72:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] moonbitlang/typst/doc/fonts@RunPrebuild_0:0
+[build failed] moonbitlang/typst/typst_assets/fonts@RunPrebuild_0:0
+Error: failed to run script moonbitlang/typst/doc/fonts fonts_gen.c, fonts_wasm_gen.mbt (prebuild): /moon/bin/moon tool exec --shell '/work/m0/typst_assets/fonts/gen-fonts --prefix=doc_font ./doc/fonts/fonts_gen.c ./doc/fonts/fonts_wasm_gen.mbt ./typst_assets/fonts/gen-fonts ./typst_assets/fonts/gen-fonts.ps1 ./doc/fonts/files/IBMPlexSans-Regular.ttf ./doc/fonts/files/IBMPlexSans-Italic.ttf ./doc/fonts/files/IBMPlexSans-Bold.ttf ./doc/fonts/files/IBMPlexSans-BoldItalic.ttf ./doc/fonts/files/IBMPlexSans-Medium.ttf'
+Error: failed to run script moonbitlang/typst/typst_assets/fonts fonts_gen.c, fonts_wasm_gen.mbt (prebuild): /moon/bin/moon tool exec --shell '/work/m0/typst_assets/fonts/gen-fonts ./typst_assets/fonts/fonts_gen.c ./typst_assets/fonts/fonts_wasm_gen.mbt ./typst_assets/fonts/gen-fonts ./typst_assets/fonts/gen-fonts.ps1 ./typst_assets/fonts/files/LibertinusSerif-Regular.otf ./typst_assets/fonts/files/LibertinusSerif-Bold.otf ./typst_assets/fonts/files/LibertinusSerif-Italic.otf ./typst_assets/fonts/files/LibertinusSerif-BoldItalic.otf ./typst_assets/fonts/files/LibertinusSerif-Semibold.otf ./typst_assets/fonts/files/LibertinusSerif-SemiboldItalic.otf ./typst_assets/fonts/files/NewCMMath-Bold.otf ./typst_assets/fonts/files/NewCMMath-Book.otf ./typst_assets/fonts/files/NewCMMath-Regular.otf ./typst_assets/fonts/files/NewCM10-Regular.otf ./typst_assets/fonts/files/NewCM10-Bold.otf ./typst_assets/fonts/files/NewCM10-Italic.otf ./typst_assets/fonts/files/NewCM10-BoldItalic.otf ./typst_assets/fonts/files/DejaVuSansMono-Bold.ttf ./typst_assets/fonts/files/DejaVuSansMono-BoldOblique.ttf ./typst_assets/fonts/files/DejaVuSansMono-Oblique.ttf ./typst_assets/fonts/files/DejaVuSansMono.ttf'
+/work/m0/typst_assets/fonts/gen-fonts: 115: awk: not found
+gen-fonts: hex dump of ./doc/fonts/files/IBMPlexSans-Regular.ttf has the wrong length
+/work/m0/typst_assets/fonts/gen-fonts: 115: awk: not found
+gen-fonts: hex dump of ./typst_assets/fonts/files/LibertinusSerif-Regular.otf has the wrong length
+Failed with 16 warnings, 0 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

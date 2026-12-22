@@ -1,0 +1,21 @@
+[stdout]
+warning /work/m0/moon.pkg:4:3-4:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/snowflake.mbt:42:10-42:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/snowflake.mbt:70:12-70:24 Warning (deprecated): Use `Hash::hash_combine` instead
+error /work/m0/snowflake.mbt:81:24-81:31 Type String has no method to_json.
+warning /work/m0/snowflake.mbt:130:52-130:56 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/snowflake.mbt:130:60-130:64 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/snowflake.mbt:136:37-136:41 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/snowflake.mbt:201:38-201:42 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/snowflake.mbt:206:53-206:57 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/snowflake.mbt:212:51-212:55 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/snowflake.mbt:412:30-412:35 Warning (deprecated): Use radix= instead
+
+[stderr]
+[build failed] RabitLogic/snowflake@Source@BuildCore:0
+Failed with 10 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

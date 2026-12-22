@@ -1,0 +1,41 @@
+[stdout]
+error /work/m0/checkpoint.mbt:11:23-11:30 Type Array[String] has no method to_json.
+error /work/m0/checkpoint.mbt:14:21-14:28 Type Int has no method to_json.
+error /work/m0/checkpoint.mbt:16:39-16:46 Type UInt has no method to_json.
+error /work/m0/checkpoint.mbt:17:26-17:33 Type Int has no method to_json.
+error /work/m0/checkpoint.mbt:18:19-18:26 Type Map[String, @moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/checkpoint.mbt:19:28-19:35 Type Map[String, Array[@moonbitlang/core/json.Json]] has no method to_json.
+error /work/m0/checkpoint.mbt:22:22-22:29 Type Map[String, @moonbitlang/core/json.Json] has no method to_json.
+warning /work/m0/generator.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/generator.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/generator.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/localized.mbt:31:58-31:65 Type Bool has no method to_json.
+error /work/m0/request.mbt:182:12-182:19 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+warning /work/m0/schema.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/schema.mbt:37:10-37:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/schema.mbt:178:49-178:56 Type Int has no method to_json.
+error /work/m0/schema.mbt:188:65-188:72 Type Int has no method to_json.
+error /work/m0/session.mbt:134:14-134:21 Type Map[String, @moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/session.mbt:145:10-145:17 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/session_api.mbt:22:26-22:33 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/session_api.mbt:24:22-24:29 Type Map[String, @moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/session_api.mbt:68:23-68:30 Type Bool has no method to_json.
+error /work/m0/session_api.mbt:69:10-69:17 Type Map[String, @moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/session_api.mbt:85:50-85:57 Type Array[String] has no method to_json.
+error /work/m0/session_api.mbt:87:48-87:55 Type Map[String, @moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/session_api.mbt:99:19-99:26 Type Int has no method to_json.
+error /work/m0/session_api.mbt:100:38-100:45 Type Int has no method to_json.
+error /work/m0/session_api.mbt:115:66-115:73 Type Int has no method to_json.
+error /work/m0/session_api.mbt:120:52-120:59 Type Int has no method to_json.
+error /work/m0/session_api.mbt:131:22-131:29 Type Bool has no method to_json.
+warning /work/m0/tree_schema.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] peng-jun21/faker@Source@BuildCore:0
+Failed with 6 warnings, 24 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,6 @@
+[stdout]
+{"package":"HhWw96/moonmmdb/workflow","filename":"workflow_wbtest.mbt","index":"0","test_name":"task policy rejects extra path, duplicate role, version and deep documents","message":"src/workflow/workflow_wbtest.mbt:48:3-48:25@HhWw96/moonmmdb FAILED: `true` is not false"}
+Total tests: 92, passed: 91, failed: 1.
+
+[stderr]
+

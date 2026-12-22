@@ -1,0 +1,342 @@
+[stdout]
+warning /work/m1/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m1/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/internal/browser/adapter_test.mbt:3:15-3:27 Warning (test_unqualified_package): `AdapterState` is implicitly imported in test. Use `@browser.AdapterState` instead.
+warning /work/m0/internal/browser/adapter_test.mbt:14:15-14:27 Warning (test_unqualified_package): `AdapterState` is implicitly imported in test. Use `@browser.AdapterState` instead.
+warning /work/m0/internal/browser/adapter_test.mbt:22:15-22:27 Warning (test_unqualified_package): `AdapterState` is implicitly imported in test. Use `@browser.AdapterState` instead.
+warning /work/m0/internal/browser/adapter_test.mbt:34:15-34:27 Warning (test_unqualified_package): `AdapterState` is implicitly imported in test. Use `@browser.AdapterState` instead.
+warning /work/m0/internal/browser/adapter_test.mbt:43:15-43:27 Warning (test_unqualified_package): `AdapterState` is implicitly imported in test. Use `@browser.AdapterState` instead.
+warning /work/m0/internal/browser/adapter_test.mbt:55:15-55:27 Warning (test_unqualified_package): `AdapterState` is implicitly imported in test. Use `@browser.AdapterState` instead.
+warning /work/m0/internal/browser/adapter_test.mbt:66:15-66:27 Warning (test_unqualified_package): `AdapterState` is implicitly imported in test. Use `@browser.AdapterState` instead.
+warning /work/m0/internal/browser/adapter_test.mbt:76:15-76:27 Warning (test_unqualified_package): `AdapterState` is implicitly imported in test. Use `@browser.AdapterState` instead.
+warning /work/m0/internal/browser/adapter_test.mbt:90:15-90:27 Warning (test_unqualified_package): `AdapterState` is implicitly imported in test. Use `@browser.AdapterState` instead.
+warning /work/m0/src/commands/commands_test.mbt:3:16-3:23 Warning (test_unqualified_package): `Command` is implicitly imported in test. Use `@commands.Command` instead.
+warning /work/m0/src/commands/commands_test.mbt:3:39-3:47 Warning (test_unqualified_package): `KeyChord` is implicitly imported in test. Use `@commands.KeyChord` instead.
+warning /work/m0/src/commands/commands_test.mbt:4:14-4:21 Warning (test_unqualified_package): `Command` is implicitly imported in test. Use `@commands.Command` instead.
+warning /work/m0/src/commands/commands_test.mbt:6:5-6:13 Warning (test_unqualified_package): `KeyChord` is implicitly imported in test. Use `@commands.KeyChord` instead.
+warning /work/m0/src/commands/commands_test.mbt:9:18-9:26 Warning (test_unqualified_package): `Registry` is implicitly imported in test. Use `@commands.Registry` instead.
+warning /work/m0/src/commands/commands_test.mbt:12:23-12:31 Warning (test_unqualified_package): `KeyChord` is implicitly imported in test. Use `@commands.KeyChord` instead.
+warning /work/m0/src/commands/commands_test.mbt:16:23-16:31 Warning (test_unqualified_package): `KeyChord` is implicitly imported in test. Use `@commands.KeyChord` instead.
+warning /work/m0/src/commands/commands_test.mbt:24:17-24:24 Warning (test_unqualified_package): `Command` is implicitly imported in test. Use `@commands.Command` instead.
+warning /work/m0/src/commands/commands_test.mbt:24:38-24:46 Warning (test_unqualified_package): `KeyChord` is implicitly imported in test. Use `@commands.KeyChord` instead.
+warning /work/m0/src/commands/commands_test.mbt:25:18-25:26 Warning (test_unqualified_package): `Registry` is implicitly imported in test. Use `@commands.Registry` instead.
+warning /work/m0/src/core/editor.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/core/editor.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/core/editor.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/core/editor.mbt:40:10-40:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/core/editor.mbt:55:10-55:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/core/editor_test.mbt:3:13-3:21 Warning (test_unqualified_package): `Document` is implicitly imported in test. Use `@core.Document` instead.
+warning /work/m0/src/core/editor_test.mbt:6:5-6:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:6:19-6:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:6:30-6:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:6:51-6:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:13:5-13:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:13:19-13:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:13:30-13:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:13:51-13:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:21:13-21:21 Warning (test_unqualified_package): `Document` is implicitly imported in test. Use `@core.Document` instead.
+warning /work/m0/src/core/editor_test.mbt:23:5-23:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:23:19-23:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:23:30-23:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:23:51-23:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:24:5-24:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:24:19-24:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:24:30-24:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:24:51-24:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:33:5-33:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:33:19-33:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:33:30-33:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:33:51-33:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:34:5-34:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:34:19-34:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:34:30-34:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:34:51-34:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:48:13-48:21 Warning (test_unqualified_package): `Document` is implicitly imported in test. Use `@core.Document` instead.
+warning /work/m0/src/core/editor_test.mbt:49:11-49:20 Warning (test_unqualified_package): `Selection` is implicitly imported in test. Use `@core.Selection` instead.
+warning /work/m0/src/core/editor_test.mbt:49:26-49:34 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:49:47-49:55 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:62:13-62:21 Warning (test_unqualified_package): `Document` is implicitly imported in test. Use `@core.Document` instead.
+warning /work/m0/src/core/editor_test.mbt:65:5-65:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:65:19-65:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:65:30-65:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:65:51-65:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:66:5-66:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:66:19-66:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:66:30-66:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:66:51-66:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:74:13-74:21 Warning (test_unqualified_package): `Document` is implicitly imported in test. Use `@core.Document` instead.
+warning /work/m0/src/core/editor_test.mbt:76:5-76:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:76:19-76:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:76:30-76:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:76:51-76:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:83:5-83:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:83:19-83:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:83:30-83:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:83:51-83:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:86:5-86:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:86:19-86:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:86:30-86:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:86:51-86:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:102:13-102:21 Warning (test_unqualified_package): `Document` is implicitly imported in test. Use `@core.Document` instead.
+warning /work/m0/src/core/editor_test.mbt:104:5-104:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:105:7-105:12 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:105:18-105:26 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:105:43-105:51 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:115:13-115:21 Warning (test_unqualified_package): `Document` is implicitly imported in test. Use `@core.Document` instead.
+warning /work/m0/src/core/editor_test.mbt:117:5-117:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:117:19-117:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:117:30-117:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:117:51-117:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:123:5-123:13 Warning (test_unqualified_package): `TextEdit` is implicitly imported in test. Use `@core.TextEdit` instead.
+warning /work/m0/src/core/editor_test.mbt:123:19-123:24 Warning (test_unqualified_package): `Range` is implicitly imported in test. Use `@core.Range` instead.
+warning /work/m0/src/core/editor_test.mbt:123:30-123:38 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:123:51-123:59 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:138:13-138:21 Warning (test_unqualified_package): `Document` is implicitly imported in test. Use `@core.Document` instead.
+warning /work/m0/src/core/editor_test.mbt:139:37-139:45 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:140:36-140:44 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:142:24-142:32 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:146:24-146:32 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:150:24-150:32 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:154:25-154:33 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:158:24-158:32 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:162:25-162:33 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:166:24-166:32 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:170:25-170:33 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:173:36-173:44 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:174:37-174:45 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:179:13-179:21 Warning (test_unqualified_package): `Document` is implicitly imported in test. Use `@core.Document` instead.
+warning /work/m0/src/core/editor_test.mbt:180:11-180:19 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/core/editor_test.mbt:181:13-181:21 Warning (test_unqualified_package): `Position` is implicitly imported in test. Use `@core.Position` instead.
+warning /work/m0/src/input/input.mbt:30:10-30:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/input/input.mbt:40:10-40:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/input/input.mbt:46:10-46:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/input/input_test.mbt:25:20-25:30 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:36:20-36:30 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:49:20-49:30 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:66:14-66:24 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:72:14-72:24 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:82:12-82:22 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:88:12-88:22 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:96:12-96:22 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:105:20-105:30 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:115:20-115:30 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:129:20-129:30 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:140:20-140:30 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:151:20-151:30 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/input/input_test.mbt:160:20-160:30 Warning (test_unqualified_package): `Controller` is implicitly imported in test. Use `@input.Controller` instead.
+warning /work/m0/src/language/acceptance_test.mbt:2:45-2:55 Warning (test_unqualified_package): `SessionKey` is implicitly imported in test. Use `@language.SessionKey` instead.
+warning /work/m0/src/language/acceptance_test.mbt:3:3-3:13 Warning (test_unqualified_package): `SessionKey` is implicitly imported in test. Use `@language.SessionKey` instead.
+warning /work/m0/src/language/acceptance_test.mbt:7:25-7:45 Warning (test_unqualified_package): `ProviderCapabilities` is implicitly imported in test. Use `@language.ProviderCapabilities` instead.
+warning /work/m0/src/language/acceptance_test.mbt:8:3-8:23 Warning (test_unqualified_package): `ProviderCapabilities` is implicitly imported in test. Use `@language.ProviderCapabilities` instead.
+warning /work/m0/src/language/acceptance_test.mbt:18:13-18:28 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:21:6-21:17 Warning (test_unqualified_package): `DocumentKey` is implicitly imported in test. Use `@language.DocumentKey` instead.
+warning /work/m0/src/language/acceptance_test.mbt:22:21-22:31 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/acceptance_test.mbt:32:13-32:28 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:33:9-33:20 Warning (test_unqualified_package): `DocumentKey` is implicitly imported in test. Use `@language.DocumentKey` instead.
+warning /work/m0/src/language/acceptance_test.mbt:34:6-34:16 Warning (test_unqualified_package): `RequestKey` is implicitly imported in test. Use `@language.RequestKey` instead.
+warning /work/m0/src/language/acceptance_test.mbt:43:13-43:28 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:44:9-44:20 Warning (test_unqualified_package): `DocumentKey` is implicitly imported in test. Use `@language.DocumentKey` instead.
+warning /work/m0/src/language/acceptance_test.mbt:45:6-45:16 Warning (test_unqualified_package): `RequestKey` is implicitly imported in test. Use `@language.RequestKey` instead.
+warning /work/m0/src/language/acceptance_test.mbt:54:13-54:28 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:55:9-55:20 Warning (test_unqualified_package): `DocumentKey` is implicitly imported in test. Use `@language.DocumentKey` instead.
+warning /work/m0/src/language/acceptance_test.mbt:56:6-56:16 Warning (test_unqualified_package): `RequestKey` is implicitly imported in test. Use `@language.RequestKey` instead.
+warning /work/m0/src/language/acceptance_test.mbt:65:13-65:28 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:66:9-66:20 Warning (test_unqualified_package): `DocumentKey` is implicitly imported in test. Use `@language.DocumentKey` instead.
+warning /work/m0/src/language/acceptance_test.mbt:67:6-67:16 Warning (test_unqualified_package): `RequestKey` is implicitly imported in test. Use `@language.RequestKey` instead.
+warning /work/m0/src/language/acceptance_test.mbt:75:30-75:43 Warning (test_unqualified_package): `AcceptOutcome` is implicitly imported in test. Use `@language.AcceptOutcome` instead.
+warning /work/m0/src/language/acceptance_test.mbt:83:27-83:40 Warning (test_unqualified_package): `AcceptOutcome` is implicitly imported in test. Use `@language.AcceptOutcome` instead.
+warning /work/m0/src/language/acceptance_test.mbt:91:29-91:42 Warning (test_unqualified_package): `AcceptOutcome` is implicitly imported in test. Use `@language.AcceptOutcome` instead.
+warning /work/m0/src/language/acceptance_test.mbt:102:6-102:20 Warning (test_unqualified_package): `LanguageLimits` is implicitly imported in test. Use `@language.LanguageLimits` instead.
+warning /work/m0/src/language/acceptance_test.mbt:103:3-103:17 Warning (test_unqualified_package): `LanguageLimits` is implicitly imported in test. Use `@language.LanguageLimits` instead.
+warning /work/m0/src/language/acceptance_test.mbt:111:13-111:26 Warning (test_unqualified_package): `AcceptOutcome` is implicitly imported in test. Use `@language.AcceptOutcome` instead.
+warning /work/m0/src/language/acceptance_test.mbt:122:17-122:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:132:9-132:19 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:142:9-142:19 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:154:9-154:19 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:163:17-163:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:173:9-173:19 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:181:9-181:19 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:193:9-193:19 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:202:17-202:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:224:9-224:19 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:247:17-247:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:253:16-253:26 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:255:14-255:24 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:264:9-264:19 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:279:17-279:27 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:290:17-290:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:307:37-307:47 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/acceptance_test.mbt:315:17-315:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:327:16-327:30 Warning (test_unqualified_package): `LanguageLimits` is implicitly imported in test. Use `@language.LanguageLimits` instead.
+warning /work/m0/src/language/acceptance_test.mbt:332:17-332:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:342:9-342:19 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:350:9-350:19 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:351:9-351:19 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:359:9-359:19 Warning (test_unqualified_package): `Diagnostic` is implicitly imported in test. Use `@language.Diagnostic` instead.
+warning /work/m0/src/language/acceptance_test.mbt:368:16-368:30 Warning (test_unqualified_package): `LanguageLimits` is implicitly imported in test. Use `@language.LanguageLimits` instead.
+warning /work/m0/src/language/acceptance_test.mbt:369:17-369:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:376:6-376:19 Warning (test_unqualified_package): `SemanticToken` is implicitly imported in test. Use `@language.SemanticToken` instead.
+warning /work/m0/src/language/acceptance_test.mbt:377:6-377:19 Warning (test_unqualified_package): `SemanticToken` is implicitly imported in test. Use `@language.SemanticToken` instead.
+warning /work/m0/src/language/acceptance_test.mbt:379:7-379:20 Warning (test_unqualified_package): `SemanticToken` is implicitly imported in test. Use `@language.SemanticToken` instead.
+warning /work/m0/src/language/acceptance_test.mbt:380:7-380:20 Warning (test_unqualified_package): `SemanticToken` is implicitly imported in test. Use `@language.SemanticToken` instead.
+warning /work/m0/src/language/acceptance_test.mbt:383:7-383:20 Warning (test_unqualified_package): `SemanticToken` is implicitly imported in test. Use `@language.SemanticToken` instead.
+warning /work/m0/src/language/acceptance_test.mbt:384:7-384:20 Warning (test_unqualified_package): `SemanticToken` is implicitly imported in test. Use `@language.SemanticToken` instead.
+warning /work/m0/src/language/acceptance_test.mbt:386:6-386:19 Warning (test_unqualified_package): `SemanticToken` is implicitly imported in test. Use `@language.SemanticToken` instead.
+warning /work/m0/src/language/acceptance_test.mbt:394:5-394:18 Warning (test_unqualified_package): `SemanticToken` is implicitly imported in test. Use `@language.SemanticToken` instead.
+warning /work/m0/src/language/acceptance_test.mbt:395:5-395:18 Warning (test_unqualified_package): `SemanticToken` is implicitly imported in test. Use `@language.SemanticToken` instead.
+warning /work/m0/src/language/acceptance_test.mbt:400:14-400:27 Warning (test_unqualified_package): `SemanticToken` is implicitly imported in test. Use `@language.SemanticToken` instead.
+warning /work/m0/src/language/acceptance_test.mbt:406:15-406:28 Warning (test_unqualified_package): `SemanticToken` is implicitly imported in test. Use `@language.SemanticToken` instead.
+warning /work/m0/src/language/acceptance_test.mbt:415:17-415:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:421:6-421:20 Warning (test_unqualified_package): `CompletionItem` is implicitly imported in test. Use `@language.CompletionItem` instead.
+warning /work/m0/src/language/acceptance_test.mbt:423:7-423:21 Warning (test_unqualified_package): `CompletionItem` is implicitly imported in test. Use `@language.CompletionItem` instead.
+warning /work/m0/src/language/acceptance_test.mbt:424:7-424:21 Warning (test_unqualified_package): `CompletionItem` is implicitly imported in test. Use `@language.CompletionItem` instead.
+warning /work/m0/src/language/acceptance_test.mbt:426:6-426:20 Warning (test_unqualified_package): `CompletionItem` is implicitly imported in test. Use `@language.CompletionItem` instead.
+warning /work/m0/src/language/acceptance_test.mbt:436:5-436:19 Warning (test_unqualified_package): `CompletionItem` is implicitly imported in test. Use `@language.CompletionItem` instead.
+warning /work/m0/src/language/acceptance_test.mbt:449:14-449:28 Warning (test_unqualified_package): `CompletionItem` is implicitly imported in test. Use `@language.CompletionItem` instead.
+warning /work/m0/src/language/acceptance_test.mbt:455:15-455:29 Warning (test_unqualified_package): `CompletionItem` is implicitly imported in test. Use `@language.CompletionItem` instead.
+warning /work/m0/src/language/acceptance_test.mbt:464:17-464:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/acceptance_test.mbt:474:9-474:17 Warning (test_unqualified_package): `Location` is implicitly imported in test. Use `@language.Location` instead.
+warning /work/m0/src/language/acceptance_test.mbt:482:9-482:17 Warning (test_unqualified_package): `Location` is implicitly imported in test. Use `@language.Location` instead.
+warning /work/m0/src/language/acceptance_test.mbt:490:28-490:36 Warning (test_unqualified_package): `Location` is implicitly imported in test. Use `@language.Location` instead.
+warning /work/m0/src/language/acceptance_test.mbt:494:16-494:24 Warning (test_unqualified_package): `Location` is implicitly imported in test. Use `@language.Location` instead.
+warning /work/m0/src/language/acceptance_test.mbt:500:14-500:22 Warning (test_unqualified_package): `Location` is implicitly imported in test. Use `@language.Location` instead.
+warning /work/m0/src/language/acceptance_test.mbt:511:15-511:23 Warning (test_unqualified_package): `Location` is implicitly imported in test. Use `@language.Location` instead.
+warning /work/m0/src/language/language.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/language.mbt:25:41-25:43 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/language.mbt:46:10-46:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/language.mbt:70:10-70:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/language.mbt:79:10-79:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/language.mbt:105:10-105:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/language.mbt:123:10-123:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/language.mbt:168:10-168:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/language.mbt:188:10-188:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/language.mbt:944:37-944:39 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/src/language/language_test.mbt:2:43-2:53 Warning (test_unqualified_package): `SessionKey` is implicitly imported in test. Use `@language.SessionKey` instead.
+warning /work/m0/src/language/language_test.mbt:8:9-8:19 Warning (test_unqualified_package): `SessionKey` is implicitly imported in test. Use `@language.SessionKey` instead.
+warning /work/m0/src/language/language_test.mbt:15:26-15:46 Warning (test_unqualified_package): `ProviderCapabilities` is implicitly imported in test. Use `@language.ProviderCapabilities` instead.
+warning /work/m0/src/language/language_test.mbt:16:3-16:23 Warning (test_unqualified_package): `ProviderCapabilities` is implicitly imported in test. Use `@language.ProviderCapabilities` instead.
+warning /work/m0/src/language/language_test.mbt:26:13-26:23 Warning (test_unqualified_package): `RequestKey` is implicitly imported in test. Use `@language.RequestKey` instead.
+warning /work/m0/src/language/language_test.mbt:27:9-27:20 Warning (test_unqualified_package): `DocumentKey` is implicitly imported in test. Use `@language.DocumentKey` instead.
+warning /work/m0/src/language/language_test.mbt:29:10-29:21 Warning (test_unqualified_package): `RequestLane` is implicitly imported in test. Use `@language.RequestLane` instead.
+warning /work/m0/src/language/language_test.mbt:38:17-38:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/language_test.mbt:44:16-44:26 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:52:16-52:26 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:81:17-81:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/language_test.mbt:86:33-86:43 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:120:17-120:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/language_test.mbt:125:32-125:42 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:190:17-190:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/language_test.mbt:195:33-195:43 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:240:17-240:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/language_test.mbt:245:28-245:38 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:248:28-248:38 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:293:17-293:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/language_test.mbt:295:5-295:25 Warning (test_unqualified_package): `ProviderCapabilities` is implicitly imported in test. Use `@language.ProviderCapabilities` instead.
+warning /work/m0/src/language/language_test.mbt:298:31-298:41 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:309:17-309:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/language_test.mbt:314:34-314:44 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:317:34-317:44 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:330:17-330:32 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/language_test.mbt:335:33-335:43 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:379:11-379:26 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/language_test.mbt:383:11-383:26 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/language_test.mbt:388:35-388:45 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:391:35-391:45 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:416:14-416:34 Warning (test_unqualified_package): `ProviderCapabilities` is implicitly imported in test. Use `@language.ProviderCapabilities` instead.
+warning /work/m0/src/language/language_test.mbt:417:11-417:26 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/language_test.mbt:418:11-418:26 Warning (test_unqualified_package): `LanguageSession` is implicitly imported in test. Use `@language.LanguageSession` instead.
+warning /work/m0/src/language/language_test.mbt:420:31-420:41 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/language_test.mbt:423:31-423:41 Warning (test_unqualified_package): `LanguageId` is implicitly imported in test. Use `@language.LanguageId` instead.
+warning /work/m0/src/language/results.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/results.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/results.mbt:27:10-27:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/results.mbt:36:10-36:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/results.mbt:74:10-74:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/results.mbt:108:10-108:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/results.mbt:152:10-152:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/results.mbt:184:10-184:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/results.mbt:220:10-220:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/results.mbt:254:10-254:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/results.mbt:289:10-289:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/results.mbt:357:10-357:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/language/results.mbt:444:10-444:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/digest.mbt:5:32-5:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/merge/merge_test.mbt:18:54-18:61 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/merge/merge_test.mbt:120:54-120:61 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/merge/merge_test.mbt:141:54-141:61 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/src/merge/types.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:36:10-36:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:74:10-74:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:85:10-85:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:141:10-141:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:151:10-151:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:164:10-164:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:173:10-173:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:204:10-204:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:217:10-217:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:229:10-229:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:235:10-235:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:363:10-363:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:369:10-369:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:414:10-414:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:435:10-435:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:441:10-441:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:467:10-467:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:500:10-500:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/merge/types.mbt:532:10-532:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/surface/provider.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/surface/provider.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/surface/provider.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/surface/public_test.mbt:8:52-8:56 Warning (unused_value): Unused trait implementation
+warning /work/m0/src/surface/public_test.mbt:10:6-10:22 Warning (test_unqualified_package): `DocumentSnapshot` is implicitly imported in test. Use `@surface.DocumentSnapshot` instead.
+warning /work/m0/src/surface/public_test.mbt:22:47-22:51 Warning (unused_value): Unused trait implementation
+error /work/m0/src/surface/public_test.mbt:37:21-37:25 Type StatefulProvider has no method load.
+  (hint: did you mean `@vectie/moonedit/src/surface.DocumentProvider::load`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/surface/public_test.mbt:41:21-41:25 Type StatefulProvider has no method load.
+  (hint: did you mean `@vectie/moonedit/src/surface.DocumentProvider::load`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/surface/public_test.mbt:45:21-45:25 Type StatefulProvider has no method load.
+  (hint: did you mean `@vectie/moonedit/src/surface.DocumentProvider::load`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/surface/public_test.mbt:76:6-76:10 Type StatefulViewer has no method show.
+  (hint: did you mean `@vectie/moonedit/src/surface.ViewerSurface::show`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/surface/public_test.mbt:77:6-77:12 Type StatefulViewer has no method reveal.
+  (hint: did you mean `@vectie/moonedit/src/surface.ViewerSurface::reveal`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/surface/public_test.mbt:78:6-78:10 Type StatefulViewer has no method show.
+  (hint: did you mean `@vectie/moonedit/src/surface.ViewerSurface::show`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/surface/public_test.mbt:79:6-79:12 Type StatefulViewer has no method reveal.
+  (hint: did you mean `@vectie/moonedit/src/surface.ViewerSurface::reveal`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/surface/surface.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/workspace/merge_hooks_test.mbt:2:25-2:34 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/merge_hooks_test.mbt:3:19-3:28 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/merge_hooks_test.mbt:10:33-10:42 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/workspace.mbt:3:44-3:46 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/workspace/workspace.mbt:16:10-16:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/workspace/workspace.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/workspace/workspace.mbt:33:10-33:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/workspace/workspace.mbt:52:10-52:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/workspace/workspace.mbt:82:10-82:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/workspace/workspace.mbt:176:10-176:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/workspace/workspace_test.mbt:2:50-2:61 Warning (test_unqualified_package): `FileVersion` is implicitly imported in test. Use `@workspace.FileVersion` instead.
+warning /work/m0/src/workspace/workspace_test.mbt:2:66-2:75 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/workspace_test.mbt:10:28-10:37 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/workspace_test.mbt:41:19-41:28 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/workspace_test.mbt:56:19-56:28 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/workspace_test.mbt:123:19-123:28 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/workspace_test.mbt:176:19-176:28 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/workspace_test.mbt:212:19-212:28 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/workspace_test.mbt:248:19-248:28 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/workspace_test.mbt:265:19-265:28 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/workspace_test.mbt:359:28-359:39 Warning (test_unqualified_package): `FileVersion` is implicitly imported in test. Use `@workspace.FileVersion` instead.
+warning /work/m0/src/workspace/workspace_test.mbt:629:19-629:28 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m0/src/workspace/workspace_test.mbt:810:19-810:28 Warning (test_unqualified_package): `Workspace` is implicitly imported in test. Use `@workspace.Workspace` instead.
+warning /work/m1/crypto/chacha.mbt:260:3-260:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m1/crypto/chacha.mbt:261:3-261:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m1/crypto/chacha.mbt:262:3-262:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m1/crypto/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/bench'
+warning /work/m1/crypto/sha256.mbt:53:3-53:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m1/crypto/sm3.mbt:100:3-100:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m1/crypto/utils.mbt:42:16-42:34 Warning (deprecated): Use `StringBuilder()` instead
+
+[stderr]
+[build failed] vectie/moonedit/src/surface@BlackboxTest@BuildCore:0
+

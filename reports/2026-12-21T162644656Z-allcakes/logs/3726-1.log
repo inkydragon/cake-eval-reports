@@ -1,0 +1,38 @@
+[stdout]
+warning /work/m0/web_bridge/moon.pkg:6:3-6:7 Package manifest `/work/m0/web_bridge/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/cards.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/evaluator.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/evaluator.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/holdem.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/holdem.mbt:64:10-64:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/web_bridge/bridge.mbt:6:10-6:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/web_bridge/bridge.mbt:31:41-31:48 Type String has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:82:34-82:41 Type String has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:83:72-83:79 Type Array[String] has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:86:6-86:13 Type Array[String] has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:92:7-92:14 Type Int has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:93:25-93:32 Type Int has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:94:29-94:36 Type Int has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:95:25-95:32 Type Int has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:96:27-96:34 Type Int has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:97:35-97:42 Type Double has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:171:30-171:37 Type Int has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:172:36-172:43 Type String has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:173:69-173:76 Type Array[String] has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:174:38-174:45 Type Int has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:175:38-175:45 Type Int has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:176:42-176:49 Type Int has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:177:42-177:49 Type Double has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:181:24-181:31 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:182:24-182:31 Type Array[Int] has no method to_json.
+error /work/m0/web_bridge/bridge.mbt:183:27-183:34 Type Int has no method to_json.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] Ryan-1125/moonholdem/web_bridge@Source@BuildCore:0
+Failed with 6 warnings, 20 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

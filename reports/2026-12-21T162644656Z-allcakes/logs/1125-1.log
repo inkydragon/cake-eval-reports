@@ -1,0 +1,52 @@
+[stdout]
+warning /work/m0/cmd/liwenfuel/moon.pkg:2:3-2:35 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/wasm'
+warning /work/m0/cmd/liwenfuel/moon.pkg:3:3-3:35 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/cost'
+warning /work/m0/cmd/liwenfuel/moon.pkg:4:3-4:35 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/plan'
+warning /work/m0/cmd/liwenfuel/moon.pkg:5:3-5:41 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/instrument'
+warning /work/m0/cmd/liwenfuel/moon.pkg:6:3-6:37 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/verify'
+warning /work/m0/cmd/liwenfuel/moon.pkg:7:3-7:35 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/cert'
+warning /work/m0/cmd/liwenfuel/moon.pkg:8:3-8:40 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/liwenfuel'
+warning /work/m0/cmd/liwenfuel/moon.pkg:8:41-8:48 Warning (unused_package): Unused package alias 'facade'
+warning /work/m0/cmd/liwenfuel/moon.pkg:9:3-9:37 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/engine'
+warning /work/m0/cmd/liwenfuel/moon.pkg:10:3-10:34 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/lab'
+warning /work/m0/cmd/liwenfuel/moon.pkg:11:3-11:39 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/symbolic'
+warning /work/m0/cmd/liwenfuel/moon.pkg:12:3-12:36 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/proof'
+warning /work/m0/cmd/liwenfuel/moon.pkg:13:3-13:39 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/contract'
+warning /work/m0/cmd/liwenfuel/moon.pkg:14:3-14:34 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/abi'
+warning /work/m0/cmd/liwenfuel/moon.pkg:15:3-15:35 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/gate'
+warning /work/m0/cmd/liwenfuel/moon.pkg:16:3-16:41 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/invocation'
+warning /work/m0/cmd/liwenfuel/moon.pkg:17:3-17:40 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/component'
+warning /work/m0/cmd/liwenfuel/moon.pkg:18:3-18:37 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/future'
+warning /work/m0/cmd/liwenfuel/moon.pkg:19:3-19:37 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/stream'
+warning /work/m0/cmd/liwenfuel/moon.pkg:20:3-20:40 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/gcprofile'
+warning /work/m0/cmd/liwenfuel/moon.pkg:21:3-21:47 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/gcprofile_legacy'
+warning /work/m0/cmd/liwenfuel/moon.pkg:22:3-22:39 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/identity'
+warning /work/m0/cmd/liwenfuel/moon.pkg:23:3-23:37 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/policy'
+warning /work/m0/cmd/liwenfuel/moon.pkg:24:3-24:40 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/verify_v2'
+warning /work/m0/cmd/liwenfuel/moon.pkg:25:3-25:35 Warning (unused_package): Unused package 'zhanshishan/liwenfuel/src/wcet'
+warning /work/m0/cmd/liwenfuel/moon.pkg:26:3-26:21 Warning (unused_package): Unused package 'moonbitlang/x/fs'
+warning /work/m0/cmd/liwenfuel/moon.pkg:27:3-27:22 Warning (unused_package): Unused package 'moonbitlang/x/sys'
+warning /work/m0/cmd/liwenfuel/moon.pkg:28:3-28:30 Warning (unused_package): Unused package 'moonbitlang/async/process'
+warning /work/m0/cmd/liwenfuel/moon.pkg:29:3-29:25 Warning (unused_package): Unused package 'moonbitlang/async/fs'
+warning /work/m0/cmd/liwenfuel/moon.pkg:29:26-29:34 Warning (unused_package): Unused package alias 'asyncfs'
+warning /work/m0/cmd/liwenfuel/moon.pkg:30:3-30:28 Warning (unused_package): Unused package 'moonbitlang/async/stdio'
+warning /work/m0/cmd/liwenfuel/moon.pkg:30:29-30:40 Warning (unused_package): Unused package alias 'asyncstdio'
+warning /work/m0/cmd/liwenfuel/moon.pkg:31:3-31:25 Warning (unused_package): Unused package 'moonbitlang/core/env'
+warning /work/m0/cmd/liwenfuel/moon.pkg:32:3-32:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m0/cmd/liwenfuel/moon.pkg:33:3-33:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+error /work/m0/cmd/liwenfuel/moon.pkg:91:15-91:27 Executable packages must define a `fn main` entry point.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:109:17-109:20 Warning (deprecated): Use `insert` instead
+warning /work/m3/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] zhanshishan/liwenfuel/cmd/liwenfuel@Source@BuildCore:0
+Failed with 41 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

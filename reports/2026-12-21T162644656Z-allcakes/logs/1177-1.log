@@ -1,0 +1,19 @@
+[stdout]
+error /work/m0/src/bindings/web/serialization.mbt:14:48-14:57 Type @Sidney-sunny/moonspoof/src/security.SecurityRiskLevel has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/bindings/web/serialization.mbt:19:66-19:75 Type @Sidney-sunny/moonspoof/src/script.RestrictionLevel has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/bindings/web/web.mbt:108:49-108:58 Type @Sidney-sunny/moonspoof/src/script.RestrictionLevel has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+
+[stderr]
+Warning: `link.wasm.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] Sidney-sunny/moonspoof/src/bindings/web@Source@BuildCore:0
+Failed with 0 warnings, 3 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

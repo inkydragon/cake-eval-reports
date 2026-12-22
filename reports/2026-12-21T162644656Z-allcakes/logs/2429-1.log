@@ -1,0 +1,130 @@
+[stdout]
+warning /work/m0/adapters.mbt:78:10-78:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/adapters.mbt:86:10-86:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/adapters.mbt:130:10-130:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/adapters.mbt:138:10-138:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cmd/device/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/cmd/device/moon.pkg:3:3-3:24 Warning (unused_package): Unused package 'zyyaa125/edgeweaver'
+warning /work/m0/cmd/device/moon.pkg:4:3-4:37 Warning (unused_package): Unused package 'zyyaa125/edgeweaver/linux_device'
+error /work/m0/cmd/device/moon.pkg:7:15-7:27 Executable packages must define a `fn main` entry point.
+error /work/m0/cmd/netdemo/main.mbt:14:5-14:28 The value identifier service_unbuffer_stdout is unbound.
+error /work/m0/cmd/netdemo/main.mbt:15:5-15:24 The value identifier run_control_service is unbound.
+warning /work/m0/cmd/netdemo/main.mbt:15:5-15:33 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/cmd/netdemo/main.mbt:16:16-16:36 The value identifier report_service_error is unbound.
+error /work/m0/cmd/netdemo/main.mbt:19:5-19:28 The value identifier service_unbuffer_stdout is unbound.
+error /work/m0/cmd/netdemo/main.mbt:20:5-20:21 The value identifier run_node_service is unbound.
+warning /work/m0/cmd/netdemo/main.mbt:20:5-20:30 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/cmd/netdemo/main.mbt:21:16-21:36 The value identifier report_service_error is unbound.
+warning /work/m0/cmd/netdemo/main.mbt:24:42-24:46 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/cmd/netdemo/main.mbt:25:46-25:50 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/cmd/netdemo/main.mbt:26:48-26:52 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/cmd/netdemo/main.mbt:32:43-32:47 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/cmd/netdemo/main.mbt:39:42-39:46 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/cmd/netdemo/main.mbt:40:48-40:52 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+error /work/m0/cmd/netdemo/main.mbt:74:18-74:33 Value listen not found in package `network`.
+error /work/m0/cmd/netdemo/main.mbt:88:12-88:27 The type @network.Socket is undefined.
+error /work/m0/cmd/netdemo/main.mbt:180:13-180:31 Value receive_once not found in package `disk`.
+error /work/m0/cmd/netdemo/main.mbt:214:12-214:27 The type @network.Socket is undefined.
+error /work/m0/cmd/netdemo/main.mbt:238:5-238:26 Value save_checkpoint not found in package `disk`.
+error /work/m0/cmd/netdemo/main.mbt:241:5-241:26 Value load_checkpoint not found in package `disk`.
+error /work/m0/cmd/netdemo/main.mbt:262:5-262:26 Value save_checkpoint not found in package `disk`.
+error /work/m0/cmd/netdemo/main.mbt:278:9-278:40 Value load_checkpoint_if_exists not found in package `disk`.
+error /work/m0/cmd/netdemo/main.mbt:312:5-312:26 Value save_checkpoint not found in package `disk`.
+error /work/m0/cmd/netdemo/main.mbt:319:15-319:36 Value load_checkpoint not found in package `disk`.
+error /work/m0/cmd/netdemo/main.mbt:331:7-331:28 The type/trait @network.NetworkError is not found.
+error /work/m0/cmd/netdemo/main.mbt:332:9-332:30 The type/trait @network.NetworkError is not found.
+error /work/m0/cmd/netdemo/main.mbt:333:9-333:30 The type/trait @network.NetworkError is not found.
+error /work/m0/cmd/netdemo/main.mbt:344:7-344:21 Value pause not found in package `network`.
+error /work/m0/cmd/netdemo/main.mbt:354:5-354:26 Value save_checkpoint not found in package `disk`.
+error /work/m0/cmd/netdemo/main.mbt:366:16-366:32 Value connect not found in package `network`.
+warning /work/m0/cmd/netdemo/moon.pkg:4:3-4:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/cmd/netdemo/moon.pkg:5:3-5:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+error /work/m0/cmd/recovery/main.mbt:27:21-27:52 Value load_checkpoint_if_exists not found in package `disk`.
+error /work/m0/cmd/recovery/main.mbt:46:3-46:24 Value save_checkpoint not found in package `disk`.
+error /work/m0/cmd/recovery/main.mbt:47:6-47:24 Value receive_once not found in package `disk`.
+error /work/m0/cmd/recovery/main.mbt:98:15-98:36 Value load_checkpoint not found in package `disk`.
+error /work/m0/cmd/recovery/main.mbt:113:7-113:25 Value receive_once not found in package `disk`.
+error /work/m0/cmd/recovery/main.mbt:122:3-122:24 Value save_checkpoint not found in package `disk`.
+error /work/m0/cmd/recovery/main.mbt:123:19-123:40 Value load_checkpoint not found in package `disk`.
+error /work/m0/cmd/safety/main.mbt:74:11-74:39 Value save_execution_records not found in package `disk`.
+warning /work/m0/cmd/safety/main.mbt:74:11-74:77 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/cmd/safety/main.mbt:104:18-104:49 Value load_execution_checkpoint not found in package `disk`.
+warning /work/m0/cmd/safety/main.mbt:106:25-106:40 Warning (unresolved_type_variable): The type of this expression is (@zyyaa125/edgeweaver.Command, @zyyaa125/edgeweaver.Timestamp, (Unit) -> Bool, (_/0) -> @zyyaa125/edgeweaver.ExecutionResult) -> _/1, which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/cmd/safety/main.mbt:106:25-106:40 Warning (unresolved_type_variable): The type of this expression is (@zyyaa125/edgeweaver.Command, @zyyaa125/edgeweaver.Timestamp, (_/0) -> Bool, (_/1) -> @zyyaa125/edgeweaver.ExecutionResult) -> _/2, which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/command.mbt:40:10-40:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/command.mbt:58:10-58:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/command.mbt:72:10-72:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/config.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/control.mbt:57:10-57:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/control.mbt:68:10-68:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/deploy.mbt:37:10-37:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/deploy.mbt:66:10-66:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/deploy.mbt:137:10-137:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/device_observation.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/diagnostics_json.mbt:24:10-24:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/disk/moon.pkg:2:3-2:24 Warning (unused_package): Unused package 'zyyaa125/edgeweaver'
+warning /work/m0/disk/moon.pkg:3:3-3:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m0/disk/moon.pkg:4:3-4:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/disk/moon.pkg:5:3-5:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/edge.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/edge.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/edge.mbt:83:10-83:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/edge.mbt:91:10-91:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/edge.mbt:107:10-107:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/edge.mbt:119:10-119:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/edge.mbt:133:10-133:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/linux_device/moon.pkg:2:3-2:24 Warning (unused_package): Unused package 'zyyaa125/edgeweaver'
+warning /work/m0/network/moon.pkg:2:3-2:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m0/network/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/network/moon.pkg:4:3-4:24 Warning (unused_package): Unused package 'zyyaa125/edgeweaver'
+warning /work/m0/node.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/node.mbt:27:10-27:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/node.mbt:41:10-41:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/node.mbt:56:10-56:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/node.mbt:76:10-76:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/observability.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/observability.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/observability.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/observability.mbt:36:10-36:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/observability.mbt:199:10-199:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/policy.mbt:15:10-15:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/policy.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/policy.mbt:97:10-97:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/policy.mbt:117:10-117:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol.mbt:52:10-52:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol.mbt:63:10-63:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol_wire.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol_wire.mbt:45:10-45:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol_wire.mbt:58:10-58:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/store.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/store.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/store.mbt:42:10-42:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/store.mbt:51:10-51:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/store.mbt:65:10-65:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/store.mbt:75:10-75:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sync.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sync.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sync.mbt:71:10-71:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sync.mbt:81:10-81:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sync.mbt:90:10-90:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sync.mbt:103:10-103:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/transport.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/transport.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/transport.mbt:35:10-35:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/transport.mbt:49:10-49:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/transport.mbt:93:10-93:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/transport.mbt:109:10-109:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/transport.mbt:124:10-124:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] zyyaa125/edgeweaver/cmd/safety@Source@BuildCore:0
+[build failed] zyyaa125/edgeweaver/cmd/device@Source@BuildCore:0
+[build failed] zyyaa125/edgeweaver/cmd/recovery@Source@BuildCore:0
+[build failed] zyyaa125/edgeweaver/cmd/netdemo@Source@BuildCore:0
+Failed with 85 warnings, 32 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

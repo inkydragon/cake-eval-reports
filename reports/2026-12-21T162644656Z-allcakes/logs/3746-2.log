@@ -1,0 +1,55 @@
+[stdout]
+warning /work/m0/cmd/main/moon.pkg:9:3-9:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m1/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m1/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/check.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/check.mbt:45:10-45:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/check.mbt:66:10-66:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/check.mbt:90:10-90:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/check.mbt:122:10-122:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/check.mbt:156:10-156:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cli.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cmd/main/main.mbt:22:5-22:17 Warning (deprecated): Use `abort` from the prelude instead of `@abort.abort`
+warning /work/m0/cmd/main/main.mbt:43:19-43:31 Warning (deprecated): Use `abort` from the prelude instead of `@abort.abort`
+warning /work/m0/cmd/main/main.mbt:53:17-53:29 Warning (deprecated): Use `abort` from the prelude instead of `@abort.abort`
+warning /work/m0/cmd/main/main.mbt:58:17-58:29 Warning (deprecated): Use `abort` from the prelude instead of `@abort.abort`
+warning /work/m0/cmd/main/main.mbt:60:19-60:31 Warning (deprecated): Use `abort` from the prelude instead of `@abort.abort`
+warning /work/m0/cmd/main/main.mbt:78:21-78:33 Warning (deprecated): Use `abort` from the prelude instead of `@abort.abort`
+warning /work/m0/cmd/main/moon.pkg:4:3-4:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/commands.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/config.mbt:52:10-52:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/config.mbt:169:40-169:42 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/config.mbt:197:34-197:36 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/diagnostic_query.mbt:67:35-67:37 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/documentation_analysis.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/documentation_analysis.mbt:28:10-28:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/inventory.mbt:50:10-50:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/inventory.mbt:133:37-133:39 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/manifest.mbt:31:10-31:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/manifest.mbt:49:10-49:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/metrics.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/metrics.mbt:46:10-46:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/package_graph.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/package_graph.mbt:40:10-40:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/package_graph.mbt:172:35-172:37 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/package_graph.mbt:184:44-184:46 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/package_graph.mbt:245:37-245:39 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/package_graph.mbt:247:40-247:42 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/project.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/project.mbt:240:37-240:39 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/quality_score.mbt:36:10-36:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/release_analysis.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/remediation.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/remediation.mbt:32:10-32:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/report_bundle.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/workflow_analysis.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/internal/ffi/byte_array_wasm.mbt:58:13-58:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/dir_wasm.mbt:34:13-34:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/string_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+{"package":"sheldonshi115/moon_doctor","filename":"integration_test.mbt","index":"0","test_name":"fixture good_project reports pass grade","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"integration_test.mbt\",\"start_line\":7,\"start_column\":3,\"end_line\":7,\"end_column\":43}, \"args_loc\": [{\"filename\":\"integration_test.mbt\",\"start_line\":7,\"start_column\":11,\"end_line\":7,\"end_column\":29}, {\"filename\":\"integration_test.mbt\",\"start_line\":7,\"start_column\":39,\"end_line\":7,\"end_column\":42}, null, null], \"expect\": \"0\", \"actual\": \"2\", \"expect_base64\": \"MAAAAA==\", \"actual_base64\": \"MgAAAA==\"}"}
+{"package":"sheldonshi115/moon_doctor","filename":"integration_test.mbt","index":"3","test_name":"fixture weak_ci_project reports incomplete CI and placeholders","message":"integration_test.mbt:30:3-32:4@sheldonshi115/moon_doctor FAILED: `false` is not true"}
+Total tests: 27, passed: 25, failed: 2.
+
+[stderr]
+

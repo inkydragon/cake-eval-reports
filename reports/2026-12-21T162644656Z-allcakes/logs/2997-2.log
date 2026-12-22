@@ -1,0 +1,63 @@
+[stdout]
+warning /work/m2/src/impl_contextual.mbt:41:31-41:47 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m2/src/impl_contextual.mbt:191:40-191:56 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m3/src/binary/bin_coeff.mbt:117:36-117:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/src/binary/bin_coeff.mbt:117:43-117:48 Warning (deprecated): Use Compare::le instead
+warning /work/m3/src/binary/bin_coeff.mbt:117:50-117:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/src/binary/bin_coeff.mbt:117:57-117:62 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/src/binary/binary.mbt:1363:34-1363:39 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/src/binary/binary.mbt:1363:41-1363:46 Warning (deprecated): Use Compare::le instead
+warning /work/m3/src/binary/binary.mbt:1363:48-1363:53 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/src/binary/binary.mbt:1363:55-1363:60 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/src/decimal/traits.mbt:505:35-505:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/src/decimal/traits.mbt:505:42-505:47 Warning (deprecated): Use Compare::le instead
+warning /work/m3/src/decimal/traits.mbt:505:49-505:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/src/decimal/traits.mbt:505:56-505:61 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/src/decimal_gda/traits.mbt:530:35-530:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/src/decimal_gda/traits.mbt:530:42-530:47 Warning (deprecated): Use Compare::le instead
+warning /work/m3/src/decimal_gda/traits.mbt:530:49-530:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/src/decimal_gda/traits.mbt:530:56-530:61 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/src/internal/binary_kernel/coeff_nonjs.mbt:1606:33-1606:38 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/src/internal/binary_kernel/coeff_nonjs.mbt:1606:40-1606:45 Warning (deprecated): Use Compare::le instead
+warning /work/m3/src/internal/binary_kernel/coeff_nonjs.mbt:1606:47-1606:52 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/src/internal/binary_kernel/coeff_nonjs.mbt:1606:54-1606:59 Warning (deprecated): Use Compare::gt instead
+warning /work/m4/src/hom.mbt:154:10-154:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/env_detect/target.mbt:8:1-8:20 Warning (invalid_attribute): `#cfg(target="llvm")` is deprecated, use `target="native"` instead
+warning /work/m5/src/event/protocol.mbt:171:42-171:46 Warning (deprecated): Use radix= instead
+warning /work/m6/src/core/extends.mbt:31:32-31:37 Warning (deprecated): Use Compare::lt instead
+warning /work/m6/src/core/extends.mbt:36:32-36:37 Warning (deprecated): Use Compare::le instead
+warning /work/m6/src/core/extends.mbt:41:32-41:37 Warning (deprecated): Use Compare::gt instead
+warning /work/m6/src/core/extends.mbt:46:32-46:37 Warning (deprecated): Use Compare::ge instead
+warning /work/m6/src/core/renaming.mbt:73:20-73:32 Warning (deprecated): Use HashSet::empty instead.
+warning /work/m6/src/core/renaming.mbt:75:21-75:24 Warning (deprecated): Use `insert` instead
+warning /work/m6/src/core/renaming.mbt:75:34-75:37 Warning (deprecated): Use `insert` instead
+warning /work/m6/src/core/renaming.mbt:83:20-83:32 Warning (deprecated): Use HashSet::empty instead.
+warning /work/m6/src/core/renaming.mbt:85:21-85:24 Warning (deprecated): Use `insert` instead
+warning /work/m6/src/syntax/analysis.mbt:56:17-56:38 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m6/src/syntax/analysis.mbt:57:18-57:39 Warning (deprecated): `new` is deprecated, use `empty` instead
+warning /work/m6/src/syntax/analysis.mbt:98:30-98:33 Warning (deprecated): Use `insert` instead
+warning /work/m6/src/syntax/analysis.mbt:99:32-99:35 Warning (deprecated): Use `insert` instead
+warning /work/m6/src/syntax/binding_trait.mbt:50:20-50:32 Warning (deprecated): Use HashSet::empty instead.
+warning /work/m6/src/syntax/binding_trait.mbt:51:25-51:37 Warning (deprecated): Use HashSet::empty instead.
+warning /work/m6/src/syntax/binding_trait.mbt:57:27-57:30 Warning (deprecated): Use `insert` instead
+warning /work/m6/src/syntax/binding_trait.mbt:65:66-65:69 Warning (deprecated): Use `insert` instead
+warning /work/m6/src/syntax/binding_trait.mbt:76:20-76:32 Warning (deprecated): Use HashSet::empty instead.
+warning /work/m6/src/syntax/binding_trait.mbt:81:54-81:57 Warning (deprecated): Use `insert` instead
+warning /work/m6/src/syntax/binding_trait.mbt:89:25-89:28 Warning (deprecated): Use `insert` instead
+warning /work/m6/src/syntax/term.mbt:115:66-115:69 Warning (deprecated): Use `insert` instead
+warning /work/m7/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m7/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m7/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m7/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m7/src/timer.mbt:109:17-109:20 Warning (deprecated): Use `insert` instead
+warning /work/m8/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+not a .decTest file: moon.mod
+--backend requires a value
+usage: floating-conformance --backend <gda|testfloat|mpfr|itl> [backend options]
+--backend requires a value
+usage: floating-conformance --backend <gda|testfloat|mpfr|itl> [backend options]
+{"package":"Luna-Flow/floating-tools/internal/runner_cli","filename":"runner_cli_wbtest.mbt","index":"4","test_name":"collect_files lists each file once and skips directories","message":"Error\n    at @moonbitlang/core/builtin.Result::unwrap[@moonbitlang/core/builtin.Array[String], String] /moon/lib/core/builtin/result.mbt:266 (wasm://wasm/00097242:wasm-function[347]:0xb2fd)\n    at @Luna-Flow/floating-tools/internal/runner_cli.__test_72756e6e65725f636c695f7762746573742e6d6274_4 /work/m0/src/internal/runner_cli/runner_cli_wbtest.mbt:64 (wasm://wasm/00097242:wasm-function[55]:0x24d7)\n    at @Luna-Flow/floating-tools/internal/runner_cli.__test_72756e6e65725f636c695f7762746573742e6d6274_4.dyncall (wasm://wasm/00097242:wasm-function[28]:0x1baa)\n    at @Luna-Flow/floating-tools/internal/runner_cli.moonbit_test_driver_internal_catch_error /work/m0/src/internal/runner_cli/__generated_driver_for_whitebox_test.mbt:505 (wasm://wasm/00097242:wasm-function[43]:0x2152)\n    at impl @Luna-Flow/floating-tools/internal/runner_cli.MoonBit_Test_Driver for @Luna-Flow/floating-tools/internal/runner_cli.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/src/internal/runner_cli/__generated_driver_for_whitebox_test.mbt:550 (wasm://wasm/00097242:wasm-function[41]:0x2109)\n    at @Luna-Flow/floating-tools/internal/runner_cli.moonbit_test_driver_internal_do_execute /work/m0/src/internal/runner_cli/__generated_driver_for_whitebox_test.mbt:728 (wasm://wasm/00097242:wasm-function[33]:0x1c47)\n    at @Luna-Flow/floating-tools/internal/runner_cli.moonbit_test_driver_internal_execute /work/m0/src/internal/runner_cli/__generated_driver_for_whitebox_test.mbt:655 (wasm://wasm/00097242:wasm-function[32]:0x1bd9)\n    at @Luna-Flow/floating-tools/internal/runner_cli.moonbit_test_driver_internal_execute.wrapper /work/m0/src/internal/runner_cli/__generated_driver_for_whitebox_test.mbt:673 (wasm://wasm/00097242:wasm-function[31]:0x1bbe)"}
+Total tests: 293, passed: 292, failed: 1.
+
+[stderr]
+

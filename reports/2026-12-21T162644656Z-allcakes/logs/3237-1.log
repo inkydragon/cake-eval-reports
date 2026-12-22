@@ -1,0 +1,9 @@
+[stdout]
+
+[stderr]
+Error: Failed when discovering packages
+
+Caused by:
+    0: Unable to read `moon.pkg` for module 'youyong5/MoonTetris@0.1.0 (local /work/m0)' package 'src' at path '/work/m0/src'
+    1: `moon.pkg.json` at '/work/m0/src' is no longer supported. Run `moon fmt` to migrate to `moon.pkg`.
+

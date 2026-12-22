@@ -1,0 +1,79 @@
+[stdout]
+warning /work/m0/src/algo/bellman_ford.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/algo/bellman_ford.mbt:21:35-21:40 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/algo/dominators.mbt:30:10-30:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/algo/dominators.mbt:126:3-126:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/algo/matching.mbt:39:3-39:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/algo/matching.mbt:57:3-57:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/algo/simple_paths.mbt:151:3-151:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/algo/simple_paths.mbt:266:3-266:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/algo/toposort.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/dot/dot.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/dot/dot.mbt:62:13-62:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/graph/access.mbt:102:3-102:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/graph/access.mbt:118:3-118:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/graph/edge_refs.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/graph/edge_refs.mbt:28:3-28:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/graph/edge_refs.mbt:99:3-99:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/graph/index.mbt:14:31-14:33 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/graph/index.mbt:39:31-39:33 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/graph/index.mbt:74:10-74:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/graph/index.mbt:105:10-105:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/graph/neighbors.mbt:75:3-75:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/graph/neighbors.mbt:116:3-116:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/graph/neighbors.mbt:149:3-149:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+error /work/m0/src/visit/adapters_test.mbt:25:30-25:48 Type @I3eg1nner/petgraph/visit.Reversed[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:26:30-26:48 Type @I3eg1nner/petgraph/visit.Reversed[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:28:15-28:25 Type @I3eg1nner/petgraph/visit.Reversed[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method node_count.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::node_count`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:29:30-29:38 Type @I3eg1nner/petgraph/visit.Reversed[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method node_ids.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::node_ids`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:81:30-81:38 Type @I3eg1nner/petgraph/visit.NodeFiltered[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method node_ids.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::node_ids`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:84:19-84:37 Type @I3eg1nner/petgraph/visit.NodeFiltered[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:89:19-89:37 Type @I3eg1nner/petgraph/visit.NodeFiltered[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:93:19-93:37 Type @I3eg1nner/petgraph/visit.NodeFiltered[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:98:19-98:37 Type @I3eg1nner/petgraph/visit.NodeFiltered[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:103:15-103:25 Type @I3eg1nner/petgraph/visit.NodeFiltered[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method node_count.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::node_count`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:124:31-124:39 Type @I3eg1nner/petgraph/visit.NodeFiltered[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method node_ids.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::node_ids`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:137:30-137:38 Type @I3eg1nner/petgraph/visit.EdgeFiltered[Int, Unit] has no method node_ids.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::node_ids`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:138:15-138:25 Type @I3eg1nner/petgraph/visit.EdgeFiltered[Int, Unit] has no method node_count.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::node_count`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:141:19-141:37 Type @I3eg1nner/petgraph/visit.EdgeFiltered[Int, Unit] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:146:19-146:37 Type @I3eg1nner/petgraph/visit.EdgeFiltered[Int, Unit] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:151:19-151:37 Type @I3eg1nner/petgraph/visit.EdgeFiltered[Int, Unit] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:176:30-176:48 Type @I3eg1nner/petgraph/visit.EdgeFiltered[Int, Int] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:177:30-177:48 Type @I3eg1nner/petgraph/visit.EdgeFiltered[Int, Int] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:190:30-190:48 Type @I3eg1nner/petgraph/visit.UndirectedAdaptor[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:191:30-191:48 Type @I3eg1nner/petgraph/visit.UndirectedAdaptor[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:194:19-194:37 Type @I3eg1nner/petgraph/visit.UndirectedAdaptor[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:198:19-198:37 Type @I3eg1nner/petgraph/visit.UndirectedAdaptor[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method neighbors_directed.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::neighbors_directed`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:201:15-201:25 Type @I3eg1nner/petgraph/visit.UndirectedAdaptor[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method node_count.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::node_count`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/visit/adapters_test.mbt:202:30-202:38 Type @I3eg1nner/petgraph/visit.UndirectedAdaptor[@I3eg1nner/petgraph/graph.Graph[Int, Unit]] has no method node_ids.
+  (hint: did you mean `@I3eg1nner/petgraph/graph.NeighborSource::node_ids`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/visit/dfs_visit.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/visit/dfs_visit.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/visit/walker.mbt:40:3-40:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+
+[stderr]
+[build failed] I3eg1nner/petgraph/visit@BlackboxTest@BuildCore:0
+

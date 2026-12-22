@@ -1,0 +1,204 @@
+[stdout]
+error /work/m0/compatibility_wbtest.mbt:25:18-25:22 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/compatibility_wbtest.mbt:25:44-25:50 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+error /work/m0/compatibility_wbtest.mbt:52:16-52:20 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/compatibility_wbtest.mbt:52:45-52:68 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : DecodedStream
+error /work/m0/compatibility_wbtest.mbt:53:16-53:20 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/compatibility_wbtest.mbt:53:42-53:65 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+error /work/m0/compatibility_wbtest.mbt:56:6-56:10 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/compatibility_wbtest.mbt:56:61-56:77 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : DecodedStream
+error /work/m0/compatibility_wbtest.mbt:60:8-60:12 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/compatibility_wbtest.mbt:61:10-61:33 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : DecodedStream
+error /work/m0/compatibility_wbtest.mbt:77:16-77:20 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/compatibility_wbtest.mbt:77:65-77:77 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : DecodedStream
+error /work/m0/compatibility_wbtest.mbt:108:6-108:10 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/compatibility_wbtest.mbt:109:8-109:32 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+error /work/m0/compatibility_wbtest.mbt:119:6-119:10 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/compatibility_wbtest.mbt:120:8-120:32 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : DecodedStream
+error /work/m0/internal/layer3/decoder_wbtest.mbt:106:5-106:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/decoder_wbtest.mbt:107:5-107:8 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/decoder_wbtest.mbt:107:5-107:42 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Array[Float]
+error /work/m0/internal/layer3/decoder_wbtest.mbt:116:5-116:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/decoder_wbtest.mbt:117:5-117:8 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/decoder_wbtest.mbt:117:5-117:62 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Array[Float]
+error /work/m0/internal/layer3/decoder_wbtest.mbt:156:7-156:11 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/decoder_wbtest.mbt:157:7-157:10 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/decoder_wbtest.mbt:157:7-157:80 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Array[Float]
+error /work/m0/internal/layer3/decoder_wbtest.mbt:160:7-160:11 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/decoder_wbtest.mbt:161:7-161:10 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/decoder_wbtest.mbt:161:7-161:64 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Array[Float]
+error /work/m0/internal/layer3/decoder_wbtest.mbt:177:5-177:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/decoder_wbtest.mbt:178:5-178:8 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/decoder_wbtest.mbt:178:5-178:58 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Array[Float]
+warning /work/m0/internal/layer3/decoder_wbtest.mbt:185:5-185:8 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/decoder_wbtest.mbt:185:5-185:70 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Array[Float]
+error /work/m0/internal/layer3/decoder_wbtest.mbt:204:5-204:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/decoder_wbtest.mbt:205:5-205:8 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/decoder_wbtest.mbt:205:5-205:54 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Array[Float]
+error /work/m0/internal/layer3/decoder_wbtest.mbt:210:5-210:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/decoder_wbtest.mbt:211:5-211:8 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/decoder_wbtest.mbt:211:5-211:62 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Array[Float]
+error /work/m0/internal/layer3/low_version_wbtest.mbt:314:12-314:16 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/internal/layer3/low_version_wbtest.mbt:315:14-315:20 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Array[Float]
+error /work/m0/internal/layer3/reservoir_wbtest.mbt:14:13-14:17 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/reservoir_wbtest.mbt:14:46-14:49 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/reservoir_wbtest.mbt:14:46-14:76 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Bytes
+error /work/m0/internal/layer3/reservoir_wbtest.mbt:41:13-41:17 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/reservoir_wbtest.mbt:41:48-41:51 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/reservoir_wbtest.mbt:41:48-41:78 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Bytes
+error /work/m0/internal/layer3/reservoir_wbtest.mbt:44:7-44:11 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/reservoir_wbtest.mbt:45:7-45:10 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/reservoir_wbtest.mbt:45:7-45:67 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Bytes
+error /work/m0/internal/layer3/reservoir_wbtest.mbt:51:7-51:11 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/reservoir_wbtest.mbt:52:7-52:10 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/reservoir_wbtest.mbt:52:7-52:38 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Unit
+error /work/m0/internal/layer3/side_info_wbtest.mbt:138:7-138:11 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/side_info_wbtest.mbt:139:7-139:10 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/side_info_wbtest.mbt:139:7-139:53 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : SideInfo
+error /work/m0/internal/layer3/side_info_wbtest.mbt:143:5-143:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/side_info_wbtest.mbt:144:5-144:8 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/side_info_wbtest.mbt:144:5-144:56 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : SideInfo
+error /work/m0/internal/layer3/side_info_wbtest.mbt:148:7-148:11 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/side_info_wbtest.mbt:149:7-149:10 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/side_info_wbtest.mbt:149:7-149:56 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : SideInfo
+error /work/m0/internal/layer3/side_info_wbtest.mbt:154:5-154:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/side_info_wbtest.mbt:155:5-155:8 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/side_info_wbtest.mbt:155:5-155:63 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : SideInfo
+error /work/m0/internal/layer3/side_info_wbtest.mbt:158:13-158:17 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/side_info_wbtest.mbt:158:41-158:44 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/side_info_wbtest.mbt:158:41-158:72 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : SideInfo
+error /work/m0/internal/layer3/side_info_wbtest.mbt:165:5-165:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/side_info_wbtest.mbt:166:5-166:8 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/side_info_wbtest.mbt:166:5-166:36 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : SideInfo
+error /work/m0/internal/layer3/side_info_wbtest.mbt:176:18-176:22 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/internal/layer3/side_info_wbtest.mbt:176:61-176:67 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : SideInfo
+error /work/m0/internal/layer3/side_info_wbtest.mbt:179:5-179:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+warning /work/m0/internal/layer3/side_info_wbtest.mbt:180:5-180:8 Warning (unresolved_type_variable): The type of this expression is (DecodeError) -> Result[_/0, DecodeError], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/internal/layer3/side_info_wbtest.mbt:180:5-180:65 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : SideInfo
+error /work/m0/internal/layer3/side_info_wbtest.mbt:184:5-184:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/internal/layer3/side_info_wbtest.mbt:185:5-185:58 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : SideInfo
+error /work/m0/streaming_wbtest.mbt:101:10-101:14 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/streaming_wbtest.mbt:101:33-101:37 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/streaming_wbtest.mbt:102:6-102:15 Constr Type Mismatch(constructor Ok)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+error /work/m0/streaming_wbtest.mbt:102:17-102:28 Constr Type Mismatch(constructor Ok)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+warning /work/m0/streaming_wbtest.mbt:103:17-103:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/streaming_wbtest.mbt:103:17-103:36 This expression has type _/0, which is a unknown type and not a struct.
+warning /work/m0/streaming_wbtest.mbt:103:38-103:43 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/streaming_wbtest.mbt:103:38-103:55 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/streaming_wbtest.mbt:104:17-104:33 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/streaming_wbtest.mbt:104:35-104:49 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/streaming_wbtest.mbt:105:17-105:32 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/streaming_wbtest.mbt:105:34-105:47 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/streaming_wbtest.mbt:107:6-107:16 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+error /work/m0/streaming_wbtest.mbt:107:18-107:30 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+warning /work/m0/streaming_wbtest.mbt:108:17-108:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/streaming_wbtest.mbt:108:25-108:34 Type _/0 has no method to_string.
+warning /work/m0/streaming_wbtest.mbt:108:38-108:43 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/streaming_wbtest.mbt:108:44-108:53 Type _/0 has no method to_string.
+error /work/m0/streaming_wbtest.mbt:109:6-109:11 Constr Type Mismatch(constructor Ok)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+error /work/m0/streaming_wbtest.mbt:109:13-109:23 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+warning /work/m0/streaming_wbtest.mbt:109:65-109:70 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/streaming_wbtest.mbt:110:6-110:16 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+error /work/m0/streaming_wbtest.mbt:110:18-110:23 Constr Type Mismatch(constructor Ok)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+warning /work/m0/streaming_wbtest.mbt:110:70-110:75 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/streaming_wbtest.mbt:271:18-271:22 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/streaming_wbtest.mbt:271:72-271:78 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+error /work/m0/streaming_wbtest.mbt:275:18-275:22 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/streaming_wbtest.mbt:275:55-275:61 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+error /work/m0/streaming_wbtest.mbt:543:16-543:20 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/streaming_wbtest.mbt:544:25-544:40 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : (Array[PcmFrame], Int)
+error /work/m0/streaming_wbtest.mbt:547:6-547:10 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/streaming_wbtest.mbt:547:57-547:72 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : (Array[PcmFrame], Int)
+error /work/m0/streaming_wbtest.mbt:588:16-588:20 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/streaming_wbtest.mbt:588:52-588:68 Constr Type Mismatch(constructor Err)
+        has type : Result[_/0, _/1]
+        wanted   : Audio
+
+[stderr]
+[build failed] enanandesu/mp3@WhiteboxTest@BuildCore:0
+[build failed] enanandesu/mp3/internal/layer3@WhiteboxTest@BuildCore:0
+

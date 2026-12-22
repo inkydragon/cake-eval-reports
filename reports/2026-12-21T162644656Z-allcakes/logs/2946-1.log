@@ -1,0 +1,113 @@
+[stdout]
+warning /work/m0/asset_path.mbt:43:1-43:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/asset_path.mbt:54:19-54:30 Value readdir not found in package `fs`.
+error /work/m0/asset_path.mbt:62:13-62:21 Value kind not found in package `fs`.
+error /work/m0/asset_path.mbt:63:9-63:21 The type/trait @fs.FileKind is not found.
+error /work/m0/asset_path.mbt:64:9-64:21 The type/trait @fs.FileKind is not found.
+error /work/m0/asset_path.mbt:64:33-64:45 The type/trait @fs.FileKind is not found.
+warning /work/m0/avif.mbt:248:1-248:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/avif.mbt:259:14-259:22 Value open not found in package `fs`.
+error /work/m0/avif.mbt:259:34-259:46 Value ReadOnly not found in package `fs`.
+warning /work/m0/avif_structure.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/avif_structure.mbt:24:10-24:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/avif_structure.mbt:40:10-40:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/avif_structure.mbt:55:10-55:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/avif_structure_file.mbt:5:5-5:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/avif_structure_file.mbt:8:16-8:19 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/avif_structure_file.mbt:9:16-9:29 Value file_size not found in package `fs`.
+error /work/m0/avif_structure_file.mbt:11:16-11:24 Value open not found in package `fs`.
+error /work/m0/avif_structure_file.mbt:11:36-11:48 Value ReadOnly not found in package `fs`.
+error /work/m0/avif_structure_file.mbt:14:8-14:21 Value file_size not found in package `fs`.
+warning /work/m0/content_format.mbt:94:1-94:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/content_format.mbt:102:14-102:22 Value open not found in package `fs`.
+error /work/m0/content_format.mbt:102:34-102:46 Value ReadOnly not found in package `fs`.
+error /work/m0/content_format.mbt:229:7-229:17 Value exists not found in package `fs`.
+error /work/m0/content_format.mbt:230:5-230:14 Value mkdir not found in package `fs`.
+error /work/m0/content_format.mbt:237:3-237:17 Value write_file not found in package `fs`.
+error /work/m0/content_format.mbt:246:3-246:17 Value write_file not found in package `fs`.
+warning /work/m0/ico.mbt:34:1-34:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/ico.mbt:38:14-38:22 Value open not found in package `fs`.
+error /work/m0/ico.mbt:38:34-38:46 Value ReadOnly not found in package `fs`.
+warning /work/m0/image.mbt:12:10-12:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/image.mbt:24:10-24:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/image.mbt:40:10-40:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/image.mbt:53:10-53:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/image.mbt:104:12-104:17 Type @gmlewis/crc32.Digest has no method write.
+  (hint: did you mean `@gmlewis/crc32.HashFunc::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/image.mbt:533:1-533:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/image.mbt:534:14-534:22 Value open not found in package `fs`.
+error /work/m0/image.mbt:534:34-534:46 Value ReadOnly not found in package `fs`.
+error /work/m0/image.mbt:546:12-546:18 Type Unit does not implement trait @moonbitlang/x/crypto.ByteSource: no `impl` is defined
+error /work/m0/image.mbt:549:6-549:19 Value file_size not found in package `fs`.
+error /work/m0/image.mbt:647:14-647:22 Value open not found in package `fs`.
+error /work/m0/image.mbt:647:34-647:46 Value ReadOnly not found in package `fs`.
+warning /work/m0/image.mbt:665:1-665:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/image.mbt:665:38-665:46 The type @fs.File is undefined.
+error /work/m0/image.mbt:715:14-715:19 Type @gmlewis/crc32.Digest has no method write.
+  (hint: did you mean `@gmlewis/crc32.HashFunc::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/image.mbt:729:16-729:21 Type @gmlewis/crc32.Digest has no method write.
+  (hint: did you mean `@gmlewis/crc32.HashFunc::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/image.mbt:779:1-779:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/image.mbt:789:14-789:22 Value open not found in package `fs`.
+error /work/m0/image.mbt:789:34-789:46 Value ReadOnly not found in package `fs`.
+warning /work/m0/image.mbt:796:1-796:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/image.mbt:800:14-800:22 Value open not found in package `fs`.
+error /work/m0/image.mbt:800:34-800:46 Value ReadOnly not found in package `fs`.
+warning /work/m0/image.mbt:807:1-807:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/image.mbt:811:14-811:22 Value open not found in package `fs`.
+error /work/m0/image.mbt:811:34-811:46 Value ReadOnly not found in package `fs`.
+warning /work/m0/image.mbt:818:1-818:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/image.mbt:829:14-829:22 Value open not found in package `fs`.
+error /work/m0/image.mbt:829:34-829:46 Value ReadOnly not found in package `fs`.
+warning /work/m0/image.mbt:851:10-851:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/image.mbt:1029:16-1029:24 Value kind not found in package `fs`.
+error /work/m0/image.mbt:1030:16-1030:28 The type/trait @fs.FileKind is not found.
+error /work/m0/image.mbt:1042:16-1042:29 Value file_size not found in package `fs`.
+error /work/m0/image.mbt:1208:10-1208:18 Value kind not found in package `fs`.
+error /work/m0/image.mbt:1208:50-1208:62 The type/trait @fs.FileKind is not found.
+error /work/m0/image.mbt:1209:20-1209:33 Value file_size not found in package `fs`.
+error /work/m0/image.mbt:1249:12-1249:20 Value kind not found in package `fs`.
+error /work/m0/image.mbt:1249:52-1249:64 The type/trait @fs.FileKind is not found.
+error /work/m0/image.mbt:1250:22-1250:35 Value file_size not found in package `fs`.
+warning /work/m0/jp2.mbt:46:1-46:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/jp2.mbt:57:14-57:22 Value open not found in package `fs`.
+error /work/m0/jp2.mbt:57:34-57:46 Value ReadOnly not found in package `fs`.
+error /work/m0/manifest.mbt:20:8-20:16 Value kind not found in package `fs`.
+error /work/m0/manifest.mbt:20:48-20:60 The type/trait @fs.FileKind is not found.
+error /work/m0/manifest.mbt:21:18-21:31 Value file_size not found in package `fs`.
+warning /work/m0/manifest_json.mbt:70:14-70:18 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/psd.mbt:35:1-35:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/psd.mbt:39:14-39:22 Value open not found in package `fs`.
+error /work/m0/psd.mbt:39:34-39:46 Value ReadOnly not found in package `fs`.
+warning /work/m0/svg.mbt:269:1-269:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/svg.mbt:276:14-276:22 Value open not found in package `fs`.
+error /work/m0/svg.mbt:276:34-276:46 Value ReadOnly not found in package `fs`.
+error /work/m0/webp.mbt:87:14-87:22 Value open not found in package `fs`.
+error /work/m0/webp.mbt:87:34-87:46 Value ReadOnly not found in package `fs`.
+warning /work/m0/webp.mbt:105:1-105:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/webp.mbt:105:39-105:47 The type @fs.File is undefined.
+warning /work/m1/crc32.mbt:36:23-36:32 Warning (deprecated): Use capacity= instead
+warning /work/m1/moon.pkg:2:3-2:28 Warning (unused_package): Unused package 'moonbitlang/core/buffer'
+warning /work/m2/src/aqueue/aqueue.mbt:279:40-279:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/internal/coroutine/coroutine.mbt:171:23-171:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:195:21-195:24 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/io/pipe.mbt:141:32-141:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/task.mbt:26:35-26:40 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+warning /work/m3/crypto/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/v128'
+warning /work/m3/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] hxiuzheng/media-pack-audit@Source@BuildCore:0
+Failed with 41 warnings, 58 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

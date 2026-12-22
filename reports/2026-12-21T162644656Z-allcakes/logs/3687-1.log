@@ -1,0 +1,38 @@
+[stdout]
+error /work/m0/cmd/moon-wit/main.mbt:90:7-90:17 The value identifier create_dir is unbound.
+error /work/m0/cmd/moon-wit/main.mbt:91:11-91:21 The value identifier write_file is unbound.
+error /work/m0/cmd/moon-wit/main.mbt:94:11-94:21 The value identifier write_file is unbound.
+error /work/m0/cmd/moon-wit/main.mbt:105:9-105:18 The value identifier read_file is unbound.
+warning /work/m0/cmd/moon-wit/moon.pkg:3:3-3:28 Warning (unused_package): Unused package 'moonbitlang/core/string'
+warning /work/m0/cmd/moon-wit/moon.pkg:4:3-4:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m0/lexer.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lexer.mbt:36:10-36:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lexer.mbt:266:31-266:41 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/moon.pkg:2:3-2:28 Warning (unused_package): Unused package 'moonbitlang/core/string'
+warning /work/m0/moon.pkg:3:3-3:26 Warning (unused_package): Unused package 'moonbitlang/core/char'
+warning /work/m0/parser.mbt:120:32-120:42 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:143:22-143:32 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:162:38-162:48 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:194:22-194:32 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:198:38-198:48 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:282:32-282:42 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:341:34-341:44 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:410:32-410:42 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:502:31-502:41 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:521:29-521:39 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:543:31-543:41 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:579:35-579:45 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:582:37-582:47 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:626:31-626:41 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:643:5-643:15 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:656:39-656:49 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/parser.mbt:839:32-839:42 Warning (deprecated): Use `Array(capacity=...)` instead
+
+[stderr]
+[build failed] pei0331/moon-wit/cmd/moon-wit@Source@BuildCore:0
+Failed with 24 warnings, 4 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

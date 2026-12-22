@@ -1,0 +1,99 @@
+[stdout]
+warning /work/m0/catalog/catalog.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/catalog/catalog.mbt:26:10-26:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine/binder.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine/binder.mbt:54:10-54:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine/binder.mbt:73:10-73:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine/binder.mbt:82:10-82:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine/binder.mbt:92:10-92:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine/binder.mbt:103:10-103:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine/binder.mbt:128:10-128:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine/binder.mbt:148:10-148:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/engine/property_test.mbt:128:16-128:42 Warning (deprecated): Pass inclusive=false to keep the previous int_range behavior
+warning /work/m0/engine/property_test.mbt:169:16-169:42 Warning (deprecated): Pass inclusive=false to keep the previous int_range behavior
+warning /work/m0/engine/property_test.mbt:209:16-209:42 Warning (deprecated): Pass inclusive=false to keep the previous int_range behavior
+warning /work/m0/engine/property_test.mbt:246:16-246:42 Warning (deprecated): Pass inclusive=false to keep the previous int_range behavior
+warning /work/m0/engine/property_test.mbt:650:16-650:42 Warning (deprecated): Pass inclusive=false to keep the previous int_range behavior
+warning /work/m0/engine/property_test.mbt:1024:16-1024:42 Warning (deprecated): Pass inclusive=false to keep the previous int_range behavior
+warning /work/m0/sources/csv/reader.mbt:333:53-333:62 Warning (deprecated): Use capacity= instead
+warning /work/m0/sources/csv/scan.mbt:116:57-116:66 Warning (deprecated): Use capacity= instead
+warning /work/m0/sources/csv/scan.mbt:117:11-117:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/csv/scan_wbtest.mbt:33:57-33:66 Warning (deprecated): Use capacity= instead
+warning /work/m0/sources/csv/scan_wbtest.mbt:34:11-34:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/scan.mbt:60:24-60:33 Warning (deprecated): Use capacity= instead
+warning /work/m0/sources/parquet/scan.mbt:61:11-61:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/scan_file_test.mbt:20:7-20:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/scan_file_test.mbt:44:11-44:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/scan_wbtest.mbt:225:7-225:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/scan_wbtest.mbt:226:7-226:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/scan_wbtest.mbt:227:7-227:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/scan_wbtest.mbt:246:7-246:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/scan_wbtest.mbt:249:7-249:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/scan_wbtest.mbt:250:7-250:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write.mbt:103:7-103:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write.mbt:110:7-110:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write.mbt:228:11-228:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write.mbt:263:7-263:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write.mbt:296:7-296:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write.mbt:307:7-307:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write.mbt:323:9-323:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write.mbt:343:9-343:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write.mbt:349:9-349:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write.mbt:707:8-707:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write.mbt:708:8-708:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write.mbt:810:41-810:52 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write_wbtest.mbt:134:8-134:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write_wbtest.mbt:135:8-135:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write_wbtest.mbt:136:8-136:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write_wbtest.mbt:139:8-139:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sources/parquet/write_wbtest.mbt:140:8-140:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/sql/ast.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/ast.mbt:34:10-34:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/ast.mbt:49:10-49:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/ast.mbt:83:10-83:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/ast.mbt:95:10-95:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/ast.mbt:108:10-108:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/ast.mbt:128:10-128:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/ast.mbt:140:10-140:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/ast.mbt:155:10-155:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/ast.mbt:172:10-172:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/ast.mbt:188:10-188:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/ast.mbt:212:10-212:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/ast.mbt:220:10-220:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sql/lexer.mbt:72:10-72:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types/op.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types/op.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types/spillfmt.mbt:268:11-268:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/types/spillfmt.mbt:269:11-269:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/types/spillfmt.mbt:488:53-488:62 Warning (deprecated): Use capacity= instead
+warning /work/m0/types/spillfmt.mbt:489:7-489:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/types/spillfmt.mbt:526:11-526:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/types/types.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types/types.mbt:38:10-38:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types/types.mbt:60:10-60:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/rose/rose.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/rose/rose.mbt:131:38-131:47 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m1/src/property/testable.mbt:30:26-30:33 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/encoders/delta.mbt:418:9-418:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/encoders/delta.mbt:499:12-499:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/encoders/delta.mbt:500:12-500:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/encoders/fsst.mbt:365:10-365:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/encoders/fsst.mbt:383:9-383:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/encoders/fsst.mbt:389:11-389:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/encoders/fsst.mbt:397:11-397:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/encoders/fsst.mbt:528:19-528:30 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/encoders/plain.mbt:82:9-82:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/encoders/rle.mbt:272:7-272:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/encoders/roaring.mbt:894:28-894:37 Warning (deprecated): Use capacity= instead
++++ [80/0/80] Ok, passed!
++++ [80/0/80] Ok, passed!
++++ [80/0/80] Ok, passed!
++++ [80/0/80] Ok, passed!
++++ [80/0/80] Ok, passed!
+{"package":"superbigcup325/moonlake/engine","filename":"property_test.mbt","index":"4","test_name":"property: eval_vec agrees with eval_scalar on random expressions","message":"src/driver.mbt:37:5-37:19@moonbitlang/quickcheck FAILED: *** [9/0/60] Failed! Falsified.\n77083"}
+Total tests: 420, passed: 419, failed: 1.
+
+[stderr]
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+

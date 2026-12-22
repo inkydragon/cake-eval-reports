@@ -1,0 +1,9 @@
+[stdout]
+warning /work/m0/exit.mbt:7:1-7:42 Warning (invalid_attribute): `#cfg(target="llvm")` is deprecated, use `target="native"` instead
+warning /work/m0/exit.mbt:11:1-11:47 Warning (invalid_attribute): `#cfg(target="llvm")` is deprecated, use `target="native"` instead
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+{"package":"ShunjunGu/agentsurface","filename":"agentsurface_test.mbt","index":"0","test_name":"risky fixture finds the expected critical rules","message":"agentsurface_test.mbt:27:3-27:33@ShunjunGu/agentsurface FAILED: `false` is not true"}
+Total tests: 35, passed: 34, failed: 1.
+
+[stderr]
+

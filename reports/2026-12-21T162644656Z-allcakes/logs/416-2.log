@@ -1,0 +1,94 @@
+[stdout]
+plr_cluster_se: cluster_se=0.13359133763701572 row_se=0.08348484985764741
+pliv_cluster_se_finite: cluster_coef=5.5093844653401005 cluster_se=1.4390043788042186
+iivm_cluster_se_finite: cluster_coef=6.012911448074982 cluster_se=1.8484034196751133 row_se=1.5361571080719565
+[v1510] residual variance of unit means after removing X = 1.2790272228968935
+[v1510] within-cohort residual variance (cohort 1) = 1.0093992025627205  overall = 1.2790272228968935  ratio = 0.7891928994884978
+mean(m_hat)=0.5627032315060088  mean(D)=0.5625
+v122 IRM coef plain=1.960990791080643 isotonic=1.9603016544875
+v121 adjust_ps worst gap vs upstream = 0
+v121 CV-vs-upstream gap (known) = 0.10560384015355784
+v121 isotonic movement = 0.5163157894736842
+v121 cv vs full-sample isotonic gap = 0.21176470588235297
+v121 APO coef plain=2.964162770845759 isotonic=2.9602088935501736
+ridge worst coefficient gap = 1.275792405747156e-12
+elastic net worst relative objective gap = 1.213673983426968e-7
+  l1r0 n=30 p=3 alpha=0.05 gap@1e-10=9.44991529472361e-10 gap@1e-14=9.44991529472361e-10 iters=6/6
+  l1r0 n=30 p=3 alpha=0.7 gap@1e-10=8.145071284104688e-10 gap@1e-14=8.145071284104688e-10 iters=5/5
+  l1r0 n=30 p=3 alpha=5 gap@1e-10=2.3621021805197984e-11 gap@1e-14=2.3621021805197984e-11 iters=4/4
+  l1r0 n=40 p=3 alpha=0.05 gap@1e-10=9.205856069671725e-7 gap@1e-14=9.205856069671725e-7 iters=166/166
+  l1r0 n=40 p=3 alpha=0.7 gap@1e-10=4.6619906629574714e-8 gap@1e-14=4.6619906629574714e-8 iters=24/24
+  l1r0 n=40 p=3 alpha=5 gap@1e-10=6.964738438752782e-10 gap@1e-14=6.964738438752782e-10 iters=8/8
+  l1r0 n=60 p=5 alpha=0.05 gap@1e-10=1.5088625571202385e-8 gap@1e-14=1.5088625571202385e-8 iters=10/10
+  l1r0 n=60 p=5 alpha=0.7 gap@1e-10=2.5781580204053967e-9 gap@1e-14=2.5781580204053967e-9 iters=8/8
+  l1r0 n=60 p=5 alpha=5 gap@1e-10=1.2704098883986603e-9 gap@1e-14=1.2704098883986603e-9 iters=5/5
+l1_ratio=0 identity worst gap = 9.205856069671725e-7
+  l1norm alpha=0.02 n1=1.962949071582495 iters=263
+  l1norm alpha=0.1 n1=0.8586894816911128 iters=87
+  l1norm alpha=0.5 n1=0.29528820331022676 iters=7
+  l1norm alpha=2 n1=0 iters=1
+  l1norm alpha=8 n1=0 iters=1
+V119 normalized_ipw worst relative gap = 2.2646291918475274e-16 at row 23 got=0.4902449498672299 want=0.49024494986723
+QTE101 off(0,1)=0.00007225893210181248 corr=0.06985325059682257
+QTE101 off(0,2)=-0.0003459349881949261 corr=-0.29862468735066683
+QTE101 off(1,0)=0.00007225893210181248 corr=0.06985325059682257
+QTE101 off(1,2)=0.00008723015360691888 corr=0.08870208660058695
+QTE101 off(2,0)=-0.0003459349881949261 corr=-0.29862468735066683
+QTE101 off(2,1)=0.00008723015360691888 corr=0.08870208660058695
+QTE101 joint_var/indep_var = 1.2982429119337713
+QTE101 pooled off(0,1) = -0.00015255517103918793 (iid 0.00007225893210181248)
+DIDMULTI100 idx=1 inner=(0,2) hc0=0.004404084501995784 se_at_idx=0.004404084501995784 abs_diff=0 rel_diff=0
+DIDMULTI100 idx=2 inner=(0,3) hc0=0.003466639860957142 se_at_idx=0.003466639860957142 abs_diff=0 rel_diff=0
+DIDMULTI100 idx=5 inner=(1,3) hc0=0.004287951491044452 se_at_idx=0.004287951491044452 abs_diff=0 rel_diff=0
+DIDMULTI100CL idx=1 n_wide=100 hc0=0.004404084501995784 singleton=0.004404084501995784 pooled=0.004291839541613028
+DIDMULTI100CL idx=2 n_wide=100 hc0=0.003466639860957142 singleton=0.003466639860957142 pooled=0.004753709959852913
+DIDMULTI100CL idx=5 n_wide=100 hc0=0.004287951491044452 singleton=0.004287951491044452 pooled=0.005970128252676747
+DIDCS100 cell=(0,1) hc0=0.003938419719337844 se_at=0.003938419719337844 abs_diff=0 rel_diff=0
+DIDCS100 cell=(0,2) hc0=0.004404084501995784 se_at=0.004404084501995784 abs_diff=0 rel_diff=0
+DIDCS100 cell=(0,3) hc0=0.003466639860957142 se_at=0.003466639860957142 abs_diff=0 rel_diff=0
+DIDCS100 cell=(1,2) hc0=0.004993486186856739 se_at=0.004993486186856739 abs_diff=0 rel_diff=0
+DIDCS100 cell=(1,3) hc0=0.004287951491044452 se_at=0.004287951491044452 abs_diff=0 rel_diff=0
+DIDCS100 cell=(2,3) hc0=0.005292655435074994 se_at=0.005292655435074994 abs_diff=0 rel_diff=0
+DIDCS100HC cell=(0,1) n_wide=100 hc0=0.003938419719337844 hc1=0.003958260750297106 hc2=0.003958260750297106 hc3=0.003978201736704892
+DIDCS100HCGAP cell=(0,1) hc2_vs_hc1=0 hc3_vs_hc1sq_hc0=-8.673617379884035e-19
+DIDCS100HC cell=(0,2) n_wide=100 hc0=0.004404084501995784 hc1=0.004426271466102799 hc2=0.004426271466102799 hc3=0.004448570204036146
+DIDCS100HCGAP cell=(0,2) hc2_vs_hc1=0 hc3_vs_hc1sq_hc0=-8.673617379884035e-19
+DIDCS100HC cell=(0,3) n_wide=100 hc0=0.003466639860957142 hc1=0.0034841041521468646 hc2=0.003484104152146865 hc3=0.0035016564252092343
+DIDCS100HCGAP cell=(0,3) hc2_vs_hc1=4.336808689942018e-19 hc3_vs_hc1sq_hc0=4.336808689942018e-19
+DIDCS100HC cell=(1,2) n_wide=100 hc0=0.004993486186856739 hc1=0.0050186424477655514 hc2=0.005018642447765551 hc3=0.005043925441269434
+DIDCS100HCGAP cell=(1,2) hc2_vs_hc1=-8.673617379884035e-19 hc3_vs_hc1sq_hc0=-8.673617379884035e-19
+DIDCS100HC cell=(1,3) n_wide=100 hc0=0.004287951491044452 hc1=0.004309553398496798 hc2=0.004309553398496797 hc3=0.004331264132368133
+DIDCS100HCGAP cell=(1,3) hc2_vs_hc1=-8.673617379884035e-19 hc3_vs_hc1sq_hc0=-1.734723475976807e-18
+DIDCS100HC cell=(2,3) n_wide=100 hc0=0.005292655435074994 hc1=0.005319318855387566 hc2=0.005319318855387565 hc3=0.005346116601085852
+DIDCS100HCGAP cell=(2,3) hc2_vs_hc1=-8.673617379884035e-19 hc3_vs_hc1sq_hc0=0
+DIDCS100J cell=(0,1) n_wide=100 mean_psi_a=-1 m_inv2=1
+DIDCS100J cell=(0,2) n_wide=100 mean_psi_a=-1 m_inv2=1
+DIDCS100J cell=(0,3) n_wide=100 mean_psi_a=-1 m_inv2=1
+DIDCS100J cell=(1,2) n_wide=100 mean_psi_a=-1 m_inv2=1
+DIDCS100J cell=(1,3) n_wide=100 mean_psi_a=-1 m_inv2=1
+DIDCS100J cell=(2,3) n_wide=100 mean_psi_a=-1 m_inv2=1
+DIDCS100ORD cell=(0,1) mean_correct=-1.7347234759768072e-19 mean_reversed=-0.9999989371015973
+DIDCS100ORD cell=(0,2) mean_correct=-1.7208456881689926e-17 mean_reversed=-0.00697635990615054
+DIDCS100ORD cell=(0,3) mean_correct=-4.996003610813204e-18 mean_reversed=-0.0036878893516797072
+DIDCS100ORD cell=(1,2) mean_correct=-1.5265566588595903e-18 mean_reversed=-0.9999725992345161
+DIDCS100ORD cell=(1,3) mean_correct=2.4980018054066023e-17 mean_reversed=0.008473246108092676
+DIDCS100ORD cell=(2,3) mean_correct=-6.938893903907229e-19 mean_reversed=-0.9999109366892377
+DIDCS100CL cell=(0,1) n_wide=100 hc0=0.003938419719337844 singleton=0.003938419719337844 pooled=0.004265318595024567
+DIDCS100CL cell=(0,2) n_wide=100 hc0=0.004404084501995784 singleton=0.004404084501995784 pooled=0.004291839541613028
+DIDCS100CL cell=(0,3) n_wide=100 hc0=0.003466639860957142 singleton=0.003466639860957142 pooled=0.004753709959852913
+DIDCS100CL cell=(1,2) n_wide=100 hc0=0.004993486186856739 singleton=0.004993486186856739 pooled=0.006221314616079671
+DIDCS100CL cell=(1,3) n_wide=100 hc0=0.004287951491044452 singleton=0.004287951491044452 pooled=0.005970128252676747
+DIDCS100CL cell=(2,3) n_wide=100 hc0=0.005292655435074994 singleton=0.005292655435074994 pooled=0.005658270666277097
+APOS100 level=0 lvl=0 hc0=0.01643029329296277 ses=0.01643029329296277 abs_diff=0 rel_diff=0
+APOS100 level=1 lvl=1 hc0=0.0167877578558977 ses=0.0167877578558977 abs_diff=0 rel_diff=0
+APOS100M level=0 coef=0.009468031549875564 se=0.016893809669674218 mean_psi2=0.11416032206207126
+APOS100M level=1 coef=1.0038381560146754 se=0.015869662983773843 mean_psi2=0.10073848128742467
+{"package":"riantr/moonbit_doubleML","filename":"rdd_cluster_test.mbt","index":"2","test_name":"panic_rdd_sensitivity_cluster_cluster_ids_length_mismatch","message":"riantr/moonbit_doubleML.PreconditionError.Violated"}
+{"package":"riantr/moonbit_doubleML","filename":"rdd_cluster_test.mbt","index":"3","test_name":"panic_rdd_sensitivity_cluster_no_valid_cluster","message":"riantr/moonbit_doubleML.PreconditionError.Violated"}
+{"package":"riantr/moonbit_doubleML","filename":"rdd_cluster_test.mbt","index":"4","test_name":"panic_rdd_sensitivity_cluster_before_fit","message":"riantr/moonbit_doubleML.PreconditionError.Violated"}
+{"package":"riantr/moonbit_doubleML","filename":"quantile_test.mbt","index":"6","test_name":"panic_solve_pq_aborts_when_upper_bracket_structurally_invalid","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"quantile_test.mbt\",\"start_line\":238,\"start_column\":3,\"end_line\":241,\"end_column\":4}, \"args_loc\": [{\"filename\":\"quantile_test.mbt\",\"start_line\":239,\"start_column\":5,\"end_line\":239,\"end_column\":10}, {\"filename\":\"quantile_test.mbt\",\"start_line\":240,\"start_column\":13,\"end_line\":240,\"end_column\":81}, null, null], \"expect\": \"unreachable: solve_pq should abort on q=0.99 with sparse treatment\", \"actual\": \"false\", \"expect_base64\": \"dQAAAG4AAAByAAAAZQAAAGEAAABjAAAAaAAAAGEAAABiAAAAbAAAAGUAAAA6AAAAIAAAAHMAAABvAAAAbAAAAHYAAABlAAAAXwAAAHAAAABxAAAAIAAAAHMAAABoAAAAbwAAAHUAAABsAAAAZAAAACAAAABhAAAAYgAAAG8AAAByAAAAdAAAACAAAABvAAAAbgAAACAAAABxAAAAPQAAADAAAAAuAAAAOQAAADkAAAAgAAAAdwAAAGkAAAB0AAAAaAAAACAAAABzAAAAcAAAAGEAAAByAAAAcwAAAGUAAAAgAAAAdAAAAHIAAABlAAAAYQAAAHQAAABtAAAAZQAAAG4AAAB0AAAA\", \"actual_base64\": \"ZgAAAGEAAABsAAAAcwAAAGUAAAA=\"}"}
+{"package":"riantr/moonbit_doubleML","filename":"expand_v121_test.mbt","index":"9","test_name":"panic_v121_cv_calibration_requires_a_method","message":"riantr/moonbit_doubleML.PSConfigError.InconsistentCVCalibration"}
+Total tests: 1120, passed: 1115, failed: 5.
+
+[stderr]
+

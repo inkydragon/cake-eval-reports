@@ -1,0 +1,213 @@
+[stdout]
+error /work/m0/src/platform/local/fs.mbt:102:18-102:28 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/fs.mbt:102:18-102:34 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/fs.mbt:110:3-110:19 Value write_binary not found in package `fs`.
+warning /work/m0/src/platform/local/fs.mbt:110:3-115:4 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/fs.mbt:113:17-113:37 Value CreateOrTruncate not found in package `fs`.
+error /work/m0/src/platform/local/fs.mbt:114:10-114:18 Value Full not found in package `fs`.
+error /work/m0/src/platform/local/fs.mbt:121:3-121:13 Value rename not found in package `fs`.
+warning /work/m0/src/platform/local/fs.mbt:121:3-121:43 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/fs.mbt:124:20-124:30 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/fs.mbt:124:20-124:36 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/fs.mbt:211:1-211:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/fs.mbt:215:14-215:27 Value file_size not found in package `fs`.
+warning /work/m0/src/platform/local/fs.mbt:215:14-215:33 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/fs.mbt:220:17-220:32 Value read_binary not found in package `fs`.
+warning /work/m0/src/platform/local/fs.mbt:220:17-220:38 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/fs.mbt:225:15-225:18 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/fs.mbt:226:16-226:24 Value open not found in package `fs`.
+error /work/m0/src/platform/local/fs.mbt:226:36-226:48 Value ReadOnly not found in package `fs`.
+error /work/m0/src/platform/local/fs.mbt:226:62-226:78 Value OpenExisting not found in package `fs`.
+warning /work/m0/src/platform/local/fs.mbt:238:1-238:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/fs.mbt:239:3-239:13 Value remove not found in package `fs`.
+warning /work/m0/src/platform/local/fs.mbt:239:3-239:39 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/http.mbt:50:53-50:72 The type @http.RequestMethod is undefined.
+error /work/m0/src/platform/local/http.mbt:52:12-52:31 The type/trait @http.RequestMethod is not found.
+error /work/m0/src/platform/local/http.mbt:53:13-53:32 The type/trait @http.RequestMethod is not found.
+error /work/m0/src/platform/local/http.mbt:495:3-495:24 Value run_async_main not found in package `async`.
+error /work/m0/src/platform/local/http.mbt:517:3-517:24 Value run_async_main not found in package `async`.
+error /work/m0/src/platform/local/http.mbt:564:17-564:36 The type @http.RequestMethod is undefined.
+error /work/m0/src/platform/local/http.mbt:565:13-565:26 The type @http.Headers is undefined.
+error /work/m0/src/platform/local/http.mbt:567:11-567:22 The type @http.Proxy is undefined.
+error /work/m0/src/platform/local/http.mbt:601:17-601:30 The type @http.Headers is undefined.
+warning /work/m0/src/platform/local/http.mbt:601:37-601:39 Warning (unresolved_type_variable): The type of this expression is Array[_/0], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/src/platform/local/http.mbt:612:9-612:20 The type/trait @http.Proxy is not found.
+warning /work/m0/src/platform/local/http.mbt:697:1-697:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/http.mbt:698:16-698:38 Value ClientConnection not found in package `http`.
+warning /work/m0/src/platform/local/http.mbt:698:16-703:4 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/http.mbt:704:5-704:22 Value OsError not found in package `os_error`.
+warning /work/m0/src/platform/local/http.mbt:708:3-708:46 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/http.mbt:713:7-713:39 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/http.mbt:718:25-718:45 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/http.mbt:719:5-719:21 Value BadMessage not found in package `http`.
+error /work/m0/src/platform/local/http.mbt:719:24-719:44 Value NotImplemented not found in package `http`.
+error /work/m0/src/platform/local/http.mbt:721:5-721:34 Value HttpVersionNotSupported not found in package `http`.
+error /work/m0/src/platform/local/http.mbt:723:5-723:21 Value ProxyError not found in package `http`.
+error /work/m0/src/platform/local/http.mbt:724:5-724:22 Value OsError not found in package `os_error`.
+warning /work/m0/src/platform/local/http.mbt:727:20-727:37 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/http.mbt:732:37-732:42 Expr Type Mismatch
+        has type : (String, String)
+        wanted   : String
+error /work/m0/src/platform/local/http.mbt:753:28-753:42 The type @os_error.Kind is undefined.
+error /work/m0/src/platform/local/http.mbt:755:5-755:23 Value NotFound not found in package `os_error`.
+error /work/m0/src/platform/local/http.mbt:756:5-756:28 Value AlreadyExists not found in package `os_error`.
+error /work/m0/src/platform/local/http.mbt:757:5-757:27 Value AccessDenied not found in package `os_error`.
+error /work/m0/src/platform/local/http.mbt:758:5-758:27 Value NotDirectory not found in package `os_error`.
+error /work/m0/src/platform/local/http.mbt:759:5-759:32 Value ConnectionRefused not found in package `os_error`.
+error /work/m0/src/platform/local/http.mbt:760:5-760:36 Value OperationNotSupported not found in package `os_error`.
+error /work/m0/src/platform/local/http.mbt:761:5-761:23 Value NotEmpty not found in package `os_error`.
+error /work/m0/src/platform/local/journal.mbt:93:16-93:26 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/journal.mbt:93:16-93:32 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/journal.mbt:97:14-97:27 Value file_size not found in package `fs`.
+warning /work/m0/src/platform/local/journal.mbt:97:14-97:33 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/journal.mbt:191:3-191:17 Value write_text not found in package `fs`.
+warning /work/m0/src/platform/local/journal.mbt:191:3-191:79 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/journal.mbt:191:43-191:63 Value CreateOrTruncate not found in package `fs`.
+error /work/m0/src/platform/local/journal.mbt:191:70-191:78 Value Full not found in package `fs`.
+error /work/m0/src/platform/local/journal.mbt:197:3-197:13 Value rename not found in package `fs`.
+warning /work/m0/src/platform/local/journal.mbt:197:3-197:43 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/lock.mbt:46:15-46:23 The type @fs.File is undefined.
+warning /work/m0/src/platform/local/lock.mbt:62:5-62:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/lock.mbt:71:14-71:22 Value open not found in package `fs`.
+warning /work/m0/src/platform/local/lock.mbt:71:14-76:4 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/lock.mbt:73:10-73:23 Value ReadWrite not found in package `fs`.
+error /work/m0/src/platform/local/lock.mbt:74:17-74:33 Value OpenOrCreate not found in package `fs`.
+warning /work/m0/src/platform/local/lock.mbt:79:16-79:44 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/lock.mbt:79:30-79:43 Value Exclusive not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:184:1-184:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/model_cache.mbt:185:3-185:12 Value chmod not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:185:3-185:25 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/model_cache.mbt:209:1-209:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/model_cache.mbt:210:3-210:12 Value chmod not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:210:3-210:25 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/model_cache.mbt:228:1-228:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/model_cache.mbt:229:11-229:21 Value remove not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:229:11-229:47 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:240:16-240:26 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:240:16-240:35 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:244:5-244:14 Value mkdir not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:244:5-244:78 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:248:14-248:22 Value kind not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:248:14-248:53 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:257:19-257:31 Value realpath not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:257:19-257:40 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:279:18-279:28 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:279:18-279:36 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:284:7-284:16 Value mkdir not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:284:7-284:80 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:291:16-291:24 Value kind not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:291:16-291:54 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:305:16-305:28 Value realpath not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:305:16-305:36 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/model_cache.mbt:326:1-326:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/model_cache.mbt:336:18-336:28 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:336:18-336:36 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:343:16-343:24 Value kind not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:343:16-343:54 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:357:16-357:28 Value realpath not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:357:16-357:36 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:370:16-370:26 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:370:16-370:37 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:376:14-376:22 Value kind not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:376:14-376:55 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:385:14-385:26 Value realpath not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:385:14-385:37 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:405:21-405:31 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:405:21-405:40 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:411:14-411:22 Value kind not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:411:14-411:53 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:420:19-420:31 Value realpath not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:420:19-420:40 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:432:14-432:27 Value file_size not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:432:14-432:39 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:438:15-438:30 Value read_binary not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:438:15-438:42 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:471:16-471:26 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:471:16-471:38 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/model_cache.mbt:482:19-482:22 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:483:7-483:23 Value write_binary not found in package `fs`.
+error /work/m0/src/platform/local/model_cache.mbt:486:21-486:34 Value CreateNew not found in package `fs`.
+error /work/m0/src/platform/local/model_cache.mbt:488:14-488:22 Value Full not found in package `fs`.
+error /work/m0/src/platform/local/model_cache.mbt:500:32-500:42 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:500:32-500:53 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/model_cache.mbt:519:17-519:20 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:520:5-520:15 Value rename not found in package `fs`.
+error /work/m0/src/platform/local/model_cache.mbt:529:20-529:30 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/model_cache.mbt:529:20-529:42 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/model_cache.mbt:547:3-547:24 Value run_async_main not found in package `async`.
+error /work/m0/src/platform/local/model_cache.mbt:567:3-567:24 Value run_async_main not found in package `async`.
+error /work/m0/src/platform/local/model_cache.mbt:584:3-584:24 Value run_async_main not found in package `async`.
+error /work/m0/src/platform/local/process.mbt:93:13-93:23 Value tmpdir not found in package `fs`.
+warning /work/m0/src/platform/local/process.mbt:93:13-93:48 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/process.mbt:96:9-96:19 Value remove not found in package `fs`.
+error /work/m0/src/platform/local/process.mbt:101:7-101:19 Value run not found in package `process`.
+warning /work/m0/src/platform/local/process.mbt:101:7-101:19 Warning (unresolved_type_variable): The type of this expression is (String, Array[String], Unit, Unit, String, (_/0) -> Bool) -> _/1, which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/src/platform/local/process.mbt:101:7-108:8 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/process.mbt:104:16-104:31 Value ToFile not found in package `process`.
+error /work/m0/src/platform/local/process.mbt:105:16-105:31 Value ToFile not found in package `process`.
+error /work/m0/src/platform/local/process.mbt:112:7-112:19 Value run not found in package `process`.
+warning /work/m0/src/platform/local/process.mbt:112:7-112:19 Warning (unresolved_type_variable): The type of this expression is (String, Array[String], Unit, Unit, (_/0) -> Bool) -> Unit, which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/src/platform/local/process.mbt:112:7-118:8 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/process.mbt:115:16-115:31 Value ToFile not found in package `process`.
+error /work/m0/src/platform/local/process.mbt:116:16-116:31 Value ToFile not found in package `process`.
+error /work/m0/src/platform/local/process.mbt:145:16-145:26 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/process.mbt:145:16-145:32 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:721:5-721:15 Value rename not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:721:5-721:56 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:915:24-915:34 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:915:24-915:48 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:919:18-919:28 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:919:18-919:41 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:922:21-922:31 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:922:21-922:43 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:1106:5-1106:15 Value rename not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1106:5-1106:56 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:1175:13-1175:23 Value remove not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1175:13-1175:56 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/publish_txn.mbt:1250:1-1250:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/publish_txn.mbt:1254:19-1254:31 Value realpath not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1254:19-1254:37 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:1268:18-1268:28 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1268:18-1268:36 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:1274:16-1274:24 Value kind not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1274:16-1274:54 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:1284:16-1284:28 Value realpath not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1284:16-1284:36 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:1326:16-1326:26 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1326:16-1326:32 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:1330:14-1330:22 Value kind not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1330:14-1330:50 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:1349:16-1349:26 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1349:16-1349:32 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/publish_txn.mbt:1372:1-1372:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/publish_txn.mbt:1373:15-1373:30 Value read_binary not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1373:15-1373:36 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:1389:3-1389:19 Value write_binary not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1389:3-1389:81 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/publish_txn.mbt:1389:45-1389:65 Value CreateOrTruncate not found in package `fs`.
+error /work/m0/src/platform/local/publish_txn.mbt:1389:72-1389:80 Value Full not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1397:1-1397:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/publish_txn.mbt:1398:3-1398:12 Value mkdir not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1398:3-1398:55 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/publish_txn.mbt:1415:1-1415:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/publish_txn.mbt:1416:3-1416:13 Value remove not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1416:3-1416:39 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/publish_txn.mbt:1424:1-1424:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/publish_txn.mbt:1425:3-1425:13 Value remove not found in package `fs`.
+warning /work/m0/src/platform/local/publish_txn.mbt:1425:3-1425:55 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/platform/local/state_file.mbt:105:5-105:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/platform/local/state_file.mbt:116:16-116:26 Value exists not found in package `fs`.
+warning /work/m0/src/platform/local/state_file.mbt:116:16-116:32 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/state_file.mbt:120:14-120:27 Value file_size not found in package `fs`.
+warning /work/m0/src/platform/local/state_file.mbt:120:14-120:33 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/platform/local/state_file.mbt:126:15-126:30 Value read_binary not found in package `fs`.
+warning /work/m0/src/platform/local/state_file.mbt:126:15-126:36 Warning (unused_try): The body of this try expression never raises any error.
+
+[stderr]
+[build failed] hnlyxiaobing/moonwiki/src/platform/local@Source@BuildCore:0
+Failed with 88 warnings, 113 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

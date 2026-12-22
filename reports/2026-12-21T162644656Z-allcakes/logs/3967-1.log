@@ -1,0 +1,102 @@
+[stdout]
+warning /work/m0/ambulatory.mbt:55:10-55:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/application_audit.mbt:38:10-38:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/application_audit.mbt:59:10-59:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/configuration_registry.mbt:39:10-39:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/decision_support.mbt:65:10-65:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/export_plus.mbt:19:10-19:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/export_plus.mbt:93:16-93:34 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/export_plus.mbt:111:16-111:34 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/export_plus.mbt:139:16-139:34 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/export_plus.mbt:204:16-204:33 Value from_str not found in package `strconv`.
+warning /work/m0/export_plus.mbt:204:16-204:44 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/export_plus.mbt:205:16-205:33 Value from_str not found in package `strconv`.
+warning /work/m0/export_plus.mbt:205:16-205:44 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/forecast_plus.mbt:58:10-58:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/hrvkit.mbt:67:10-67:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/longitudinal_plus.mbt:18:10-18:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/longitudinal_plus.mbt:48:10-48:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/longitudinal_plus.mbt:79:10-79:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/longitudinal_plus.mbt:102:10-102:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/model_features.mbt:28:10-28:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moon.pkg:3:3-3:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/parser.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/parser.mbt:36:18-36:36 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/parser.mbt:58:14-58:32 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/parser.mbt:61:14-61:32 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/parser.mbt:67:16-67:34 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/parser.mbt:91:12-91:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/parser.mbt:134:9-134:12 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/parser.mbt:135:30-135:47 Value from_str not found in package `strconv`.
+error /work/m0/parser.mbt:185:17-185:34 Value from_str not found in package `strconv`.
+warning /work/m0/parser.mbt:185:17-185:48 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/parser.mbt:189:16-189:33 Value from_str not found in package `strconv`.
+warning /work/m0/parser.mbt:189:16-189:47 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/parser.mbt:193:19-193:36 Value from_str not found in package `strconv`.
+warning /work/m0/parser.mbt:193:19-193:50 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/pipeline.mbt:29:10-29:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol_adapters.mbt:11:10-11:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol_adapters.mbt:49:10-49:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol_adapters.mbt:71:10-71:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol_adapters.mbt:83:10-83:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/protocol_adapters.mbt:118:3-118:20 Value from_str not found in package `strconv`.
+warning /work/m0/protocol_adapters.mbt:118:3-118:33 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/quality_pipeline.mbt:69:10-69:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/quality_pipeline.mbt:81:10-81:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/quality_pipeline.mbt:92:10-92:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/reporting_plus.mbt:46:10-46:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/reporting_plus.mbt:576:17-576:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/runtime_diagnostics.mbt:45:10-45:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/runtime_diagnostics.mbt:54:10-54:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/scenario_planner.mbt:43:10-43:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/scenario_planner.mbt:56:10-56:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/scenario_planner.mbt:64:10-64:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/segments.mbt:7:10-7:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/session.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/session.mbt:20:10-20:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/session_analytics.mbt:15:10-15:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/signal_quality_plus.mbt:22:10-22:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/signal_quality_plus.mbt:32:10-32:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sleep_recovery.mbt:23:10-23:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sleep_recovery.mbt:41:10-41:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/spectral_tools.mbt:33:10-33:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/statistics.mbt:26:10-26:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/streaming.mbt:10:10-10:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/telemetry_store.mbt:16:10-16:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/telemetry_store.mbt:25:10-25:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/telemetry_store.mbt:44:10-44:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/telemetry_store.mbt:51:10-51:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/telemetry_store.mbt:62:10-62:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/telemetry_store.mbt:77:10-77:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/telemetry_store.mbt:85:10-85:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/time_domain_plus.mbt:24:10-24:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/training_load_plus.mbt:13:10-13:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/training_load_plus.mbt:36:10-36:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/training_load_plus.mbt:80:10-80:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/training_load_plus.mbt:110:10-110:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/training_load_plus.mbt:122:10-122:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/training_load_plus.mbt:134:10-134:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/trend_decomposition.mbt:14:10-14:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/validation.mbt:8:10-8:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/validation.mbt:34:10-34:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/wearable_pipeline.mbt:17:10-17:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/wearable_pipeline.mbt:27:10-27:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/wearable_pipeline.mbt:37:10-37:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/wearable_pipeline.mbt:50:10-50:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/wearable_pipeline.mbt:82:10-82:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/wearable_pipeline.mbt:95:10-95:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/wearable_pipeline.mbt:104:10-104:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/wearable_pipeline.mbt:683:10-683:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/windowed_analysis.mbt:12:10-12:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/workout.mbt:9:10-9:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/workout.mbt:21:10-21:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/workout.mbt:35:10-35:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] zhzh12345678/hrvkit@Source@BuildCore:0
+Failed with 85 warnings, 7 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,47 @@
+[stdout]
+warning /work/m0/analysis.mbt:10:10-10:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis.mbt:103:10-103:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/bands.mbt:94:18-94:25 Type Double has no method to_json.
+error /work/m0/bands.mbt:102:25-102:32 Type Int has no method to_json.
+error /work/m0/bands.mbt:103:39-103:46 Type Double has no method to_json.
+error /work/m0/bands.mbt:105:25-105:32 Type String has no method to_json.
+warning /work/m0/bands.mbt:118:10-118:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/bands.mbt:147:39-147:46 Type String has no method to_json.
+error /work/m0/bands.mbt:148:36-148:43 Type Double has no method to_json.
+error /work/m0/bands.mbt:149:32-149:39 Type Double has no method to_json.
+error /work/m0/bands.mbt:150:30-150:37 Type Int has no method to_json.
+error /work/m0/bands.mbt:151:32-151:39 Type Int has no method to_json.
+error /work/m0/bands.mbt:154:27-154:34 Type String has no method to_json.
+error /work/m0/bands.mbt:155:41-155:48 Type Bool has no method to_json.
+error /work/m0/bands.mbt:156:41-156:48 Type Bool has no method to_json.
+error /work/m0/bands.mbt:157:37-157:44 Type Bool has no method to_json.
+error /work/m0/bands.mbt:158:39-158:46 Type Int has no method to_json.
+error /work/m0/bands.mbt:159:39-159:46 Type Int has no method to_json.
+error /work/m0/bands.mbt:160:45-160:52 Type Int has no method to_json.
+error /work/m0/bands.mbt:169:27-169:34 Type Array[BandIssue] has no method to_json.
+error /work/m0/bands.mbt:170:47-170:54 Type Bool has no method to_json.
+warning /work/m0/bands.mbt:187:10-187:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/complex.mbt:6:10-6:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/document.mbt:9:10-9:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/ripple.mbt:27:25-27:32 Type String has no method to_json.
+error /work/m0/ripple.mbt:28:27-28:34 Type String has no method to_json.
+error /work/m0/ripple.mbt:29:31-29:38 Type Double has no method to_json.
+error /work/m0/ripple.mbt:30:27-30:34 Type Double has no method to_json.
+error /work/m0/ripple.mbt:31:25-31:32 Type Int has no method to_json.
+error /work/m0/ripple.mbt:32:27-32:34 Type Int has no method to_json.
+error /work/m0/ripple.mbt:33:49-33:56 Type Double has no method to_json.
+error /work/m0/ripple.mbt:34:39-34:46 Type Int has no method to_json.
+error /work/m0/ripple.mbt:35:41-35:48 Type Bool has no method to_json.
+error /work/m0/ripple.mbt:36:41-36:48 Type Bool has no method to_json.
+error /work/m0/ripple.mbt:37:37-37:44 Type Bool has no method to_json.
+error /work/m0/ripple.mbt:39:39-39:46 Type String has no method to_json.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] guolei-dev/touchstone@Source@BuildCore:0
+Failed with 6 warnings, 30 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

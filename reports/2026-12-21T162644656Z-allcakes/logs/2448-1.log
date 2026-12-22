@@ -1,0 +1,55 @@
+[stdout]
+warning /work/m0/src/bencode/moon.pkg:8:3-8:10 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/bencode/bvalue_walk.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/decoder.mbt:229:25-229:29 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/decoder.mbt:240:25-240:29 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/json.mbt:4:10-4:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/json.mbt:19:58-19:62 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/json.mbt:24:47-24:51 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/json.mbt:61:11-61:14 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/bencode/json.mbt:62:31-62:48 Value from_str not found in package `strconv`.
+warning /work/m0/src/bencode/json.mbt:71:18-71:28 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/bencode/json.mbt:78:18-78:28 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/bencode/magnet.mbt:257:21-257:25 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/magnet.mbt:258:25-258:29 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/magnet.mbt:262:26-262:30 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/metainfo.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/metainfo.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/metainfo.mbt:28:10-28:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/src/bencode/path.mbt:9:9-9:12 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/bencode/path.mbt:10:27-10:44 Value from_str not found in package `strconv`.
+warning /work/m0/src/bencode/path.mbt:50:9-50:12 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/bencode/path.mbt:51:27-51:44 Value from_str not found in package `strconv`.
+warning /work/m0/src/bencode/torrent_builder.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/torrent_checksum.mbt:47:17-47:21 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/torrent_cli_support.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/torrent_compat.mbt:17:23-17:27 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/torrent_compat.mbt:28:16-28:20 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/torrent_compat.mbt:77:33-77:37 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/torrent_compat.mbt:78:33-78:37 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/torrent_compat.mbt:83:32-83:36 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/torrent_files.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/torrent_files.mbt:16:10-16:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/torrent_format.mbt:22:11-22:15 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/torrent_format.mbt:32:6-32:10 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/torrent_format.mbt:111:11-111:15 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/torrent_metrics.mbt:42:19-42:23 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/bencode/torrent_plan.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/torrent_policy.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/torrent_policy.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/torrent_query.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/torrent_report.mbt:15:10-15:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/torrent_security.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/types.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/types.mbt:27:10-27:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bencode/types.mbt:36:10-36:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] 2515050243qyf/moon_bencode/src/bencode@Source@BuildCore:0
+Failed with 41 warnings, 3 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

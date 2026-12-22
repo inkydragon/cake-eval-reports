@@ -1,0 +1,13 @@
+[stdout]
+error /work/m0/cmd/asynctax/main.mbt:108:3-108:24 Value run_async_main not found in package `async`.
+error /work/m0/cmd/benchmark/main.mbt:106:3-106:24 Value run_async_main not found in package `async`.
+
+[stderr]
+[build failed] bobzhang/ajson/cmd/asynctax@Source@BuildCore:0
+[build failed] bobzhang/ajson/cmd/benchmark@Source@BuildCore:0
+Failed with 0 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

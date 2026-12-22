@@ -1,0 +1,42 @@
+[stdout]
+error /work/m0/config_validation_test.mbt:46:30-46:39 Type @spectacleCase/moonbook.MoonBookError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/incremental.mbt:29:13-29:31 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/incremental_test.mbt:19:30-19:39 Type @spectacleCase/moonbook.MoonBookError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/incremental_test.mbt:29:34-29:43 Type @spectacleCase/moonbook.MoonBookError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/incremental_test.mbt:44:30-44:39 Type @spectacleCase/moonbook.MoonBookError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/incremental_test.mbt:53:34-53:43 Type @spectacleCase/moonbook.MoonBookError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/incremental_test.mbt:85:30-85:39 Type @spectacleCase/moonbook.MoonBookError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/incremental_test.mbt:119:30-119:39 Type @spectacleCase/moonbook.MoonBookError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/markdown.mbt:3:13-3:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/markdown.mbt:3:32-3:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/markdown.mbt:19:13-19:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/markdown.mbt:67:13-67:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/markdown.mbt:249:13-249:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/markdown.mbt:249:32-249:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/markdown.mbt:391:13-391:31 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/moonbook_test.mbt:51:30-51:39 Type @spectacleCase/moonbook.MoonBookError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/render_test.mbt:47:30-47:39 Type @spectacleCase/moonbook.MoonBookError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/render_test.mbt:96:18-96:27 Type @spectacleCase/moonbook.MoonBookError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/render_test.mbt:117:18-117:27 Type @spectacleCase/moonbook.MoonBookError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/site.mbt:35:13-35:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/site.mbt:49:13-49:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/site.mbt:83:13-83:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/site.mbt:98:13-98:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/site.mbt:113:13-113:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/site.mbt:375:13-375:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/summary.mbt:110:22-110:40 Warning (deprecated): Use `StringBuilder()` instead
+
+[stderr]
+[build failed] spectacleCase/moonbook@BlackboxTest@BuildCore:0
+

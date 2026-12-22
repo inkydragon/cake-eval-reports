@@ -1,0 +1,125 @@
+[stdout]
+error /work/m0/src/_bench.mbt:98:14-98:22 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/_bench.mbt:126:14-126:22 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/all_of_schema.mbt:17:29-17:37 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/array_schema.mbt:11:3-11:8 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/array_schema.mbt:69:21-69:29 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/array_schema.mbt:84:25-84:33 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/builder.mbt:17:30-17:35 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/builder.mbt:170:25-170:32 Type String has no method to_json.
+error /work/m0/src/builder.mbt:179:33-179:40 Type String has no method to_json.
+error /work/m0/src/builder.mbt:234:10-234:18 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/builder.mbt:235:31-235:35 Expr Type Mismatch
+        has type : Double
+        wanted   : String
+error /work/m0/src/builder.mbt:241:10-241:18 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/builder.mbt:242:26-242:30 Expr Type Mismatch
+        has type : Double
+        wanted   : Int
+error /work/m0/src/builder.mbt:273:10-273:18 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/builder.mbt:280:10-280:18 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/builder.mbt:281:11-281:12 Expr Type Mismatch
+        has type : Int
+        wanted   : String
+error /work/m0/src/builder.mbt:318:10-318:18 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/builder.mbt:321:14-321:16 Expr Type Mismatch
+        has type : Int
+        wanted   : String
+error /work/m0/src/builder.mbt:322:19-322:24 Expr Type Mismatch
+        has type : String
+        wanted   : Char
+error /work/m0/src/builder.mbt:323:20-323:24 Expr Type Mismatch
+        has type : @moonbitlang/core/json.Json
+        wanted   : String
+error /work/m0/src/builder.mbt:331:10-331:18 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/builder.mbt:334:14-334:16 Expr Type Mismatch
+        has type : Int
+        wanted   : String
+error /work/m0/src/builder.mbt:335:19-335:20 Expr Type Mismatch
+        has type : Int
+        wanted   : Char
+error /work/m0/src/builder.mbt:336:20-336:24 Expr Type Mismatch
+        has type : @moonbitlang/core/json.Json
+        wanted   : String
+warning /work/m0/src/errors.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/jsonpointer.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/jsonpointer.mbt:104:18-104:27 Type JsonPointer has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/jsonschema.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/jsonschema.mbt:75:7-75:27 Type AnySchema has no method from_json.
+  (hint: did you mean `@moonbitlang/core/json.FromJson::from_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/jsonschema.mbt:82:7-82:30 Type ObjectSchema has no method from_json.
+  (hint: did you mean `@moonbitlang/core/json.FromJson::from_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/jsonschema.mbt:84:7-84:29 Type ArraySchema has no method from_json.
+  (hint: did you mean `@moonbitlang/core/json.FromJson::from_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/jsonschema.mbt:88:7-88:30 Type StringSchema has no method from_json.
+  (hint: did you mean `@moonbitlang/core/json.FromJson::from_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/jsonschema.mbt:90:7-90:30 Type NumberSchema has no method from_json.
+  (hint: did you mean `@moonbitlang/core/json.FromJson::from_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/jsonschema.mbt:92:7-92:31 Type IntegerSchema has no method from_json.
+  (hint: did you mean `@moonbitlang/core/json.FromJson::from_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/jsonschema.mbt:122:32-122:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/jsonschema.mbt:137:33-137:38 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/jsonschema.mbt:157:36-157:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/number_schema.mbt:9:3-9:8 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/object_schema.mbt:71:33-71:41 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/object_schema.mbt:95:39-95:47 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/one_of_schema.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/one_of_schema.mbt:20:29-20:37 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/one_of_schema.mbt:55:10-55:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/one_of_schema.mbt:234:12-234:20 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/one_of_schema.mbt:234:12-234:20 Warning (unresolved_type_variable): The type of this expression is (String, Resolver, JsonPointer, JsonPointer) -> Array[_/0], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/src/one_of_schema.mbt:241:12-241:20 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/one_of_schema.mbt:241:12-241:20 Warning (unresolved_type_variable): The type of this expression is (String, Resolver, JsonPointer, JsonPointer) -> Array[_/0], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/src/one_of_schema.mbt:248:12-248:20 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/one_of_schema.mbt:248:12-248:20 Warning (unresolved_type_variable): The type of this expression is (Array[String], Resolver, JsonPointer, JsonPointer) -> Array[_/0], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/src/one_of_schema.mbt:249:11-249:12 Expr Type Mismatch
+        has type : Int
+        wanted   : String
+error /work/m0/src/one_of_schema.mbt:255:12-255:20 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/one_of_schema.mbt:255:12-255:20 Warning (unresolved_type_variable): The type of this expression is (Array[String], Resolver, JsonPointer, JsonPointer) -> Array[_/0], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/src/one_of_schema.mbt:256:11-256:15 Expr Type Mismatch
+        has type : Double
+        wanted   : String
+warning /work/m0/src/ref_schema.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/ref_schema.mbt:19:36-19:44 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/resolver.mbt:59:15-59:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/resolver.mbt:63:17-63:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/resolver.mbt:71:15-71:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/string_schema.mbt:7:3-7:8 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/string_schema.mbt:46:15-46:22 Type String has no method to_json.
+error /work/m0/src/string_schema.mbt:56:15-56:22 Type String has no method to_json.
+error /work/m0/src/string_schema.mbt:66:15-66:22 Type String has no method to_json.
+error /work/m0/src/string_schema.mbt:81:5-81:13 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/string_schema.mbt:81:5-81:13 Warning (unresolved_type_variable): The type of this expression is (String, Resolver, JsonPointer, JsonPointer) -> Array[_/0], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/src/validate.mbt:27:28-27:36 Type JsonSchema has no method validate.
+  (hint: did you mean `Validatable::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+
+[stderr]
+[build failed] mizchi/jsonschema@Source@BuildCore:0
+Failed with 21 warnings, 44 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

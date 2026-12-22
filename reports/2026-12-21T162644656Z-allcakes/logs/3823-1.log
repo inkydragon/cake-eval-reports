@@ -1,0 +1,23 @@
+[stdout]
+warning /work/m0/src/main/moon.pkg:6:3-6:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+error /work/m0/src/lib/flowgate.mbt:206:23-206:24 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/flowgate.mbt:207:24-207:25 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/flowgate.mbt:210:12-210:13 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/flowgate.mbt:219:23-219:24 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/flowgate.mbt:220:24-220:25 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/flowgate.mbt:230:23-230:24 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/flowgate.mbt:231:24-231:25 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/flowgate.mbt:240:23-240:24 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/flowgate.mbt:241:24-241:25 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/flowgate.mbt:247:12-247:13 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/flowgate.mbt:249:12-249:13 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/flowgate.mbt:250:12-250:13 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+
+[stderr]
+[build failed] tuya-me/flowgate/lib@Source@BuildCore:0
+Failed with 0 warnings, 12 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

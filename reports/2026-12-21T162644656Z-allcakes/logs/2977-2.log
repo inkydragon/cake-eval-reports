@@ -1,0 +1,38 @@
+[stdout]
+warning /work/m2/src/examples/browser/moon.pkg:22:3-22:7 Package manifest `/work/m2/src/examples/browser/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/analysis/run.mbt:199:7-199:24 Warning (deprecated): 
+warning /work/m0/analysis/run.mbt:202:7-202:25 Warning (alert_visibility): Type `ParseError` will be changed to abstract.
+warning /work/m0/analysis/run.mbt:204:7-204:31 Warning (alert_visibility): Type `ParseError` will be changed to abstract.
+warning /work/m0/base64url/base64url.mbt:74:5-74:22 Warning (alert_visibility): Type `Malformed` will be changed to abstract.
+warning /work/m0/cbor/decoder.mbt:375:11-375:26 Warning (alert_visibility): Type `Malformed` will be changed to abstract.
+warning /work/m0/webauthn/clientdata.mbt:171:9-171:24 Warning (alert_visibility): Type `Malformed` will be changed to abstract.
+warning /work/m0/webauthn/clientdata.mbt:474:7-474:22 Warning (alert_visibility): Type `Malformed` will be changed to abstract.
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/asn1/asn1.mbt:38:7-38:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/src/asn1/asn1.mbt:39:7-39:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/src/asn1/asn1.mbt:58:9-58:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/src/asn1/asn1.mbt:98:7-98:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/src/asn1/asn1.mbt:113:9-113:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/src/asn1/asn1.mbt:123:9-123:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/src/internal/ec/ec.mbt:26:3-26:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m4/src/date.mbt:55:41-55:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m4/src/date.mbt:55:48-55:53 Warning (deprecated): Use Compare::le instead
+warning /work/m4/src/date.mbt:55:55-55:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m4/src/date.mbt:55:62-55:67 Warning (deprecated): Use Compare::gt instead
+warning /work/m4/src/date.mbt:78:41-78:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m4/src/date.mbt:78:48-78:53 Warning (deprecated): Use Compare::le instead
+warning /work/m4/src/date.mbt:78:55-78:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m4/src/date.mbt:78:62-78:67 Warning (deprecated): Use Compare::gt instead
+warning /work/m4/src/date.mbt:299:41-299:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m4/src/date.mbt:299:48-299:53 Warning (deprecated): Use Compare::le instead
+warning /work/m4/src/date.mbt:299:55-299:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m4/src/date.mbt:299:62-299:67 Warning (deprecated): Use Compare::gt instead
+{"package":"Ksuserkqy/moonpasskey_lab/analysis","filename":"analysis_test.mbt","index":"10","test_name":"bridge deep JSON is bounded before recursive processing","message":"analysis/analysis_test.mbt:215:3-218:4@Ksuserkqy/moonpasskey_lab FAILED: `String(\"WrongType\") != String(\"ResourceLimit\")`\ndiff:\nString(-\"WrongType\" +\"ResourceLimit\")"}
+Total tests: 491, passed: 490, failed: 1.
+
+[stderr]
+Warning: `link.wasm.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+

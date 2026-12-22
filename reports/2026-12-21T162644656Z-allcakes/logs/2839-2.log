@@ -1,0 +1,296 @@
+[stdout]
+warning /work/m0/src/analyzer/analyzer_test.mbt:5:15-5:27 Warning (test_unqualified_package): `TrafficStats` is implicitly imported in test. Use `@analyzer.TrafficStats` instead.
+warning /work/m0/src/analyzer/analyzer_test.mbt:23:17-23:27 Warning (test_unqualified_package): `RttTracker` is implicitly imported in test. Use `@analyzer.RttTracker` instead.
+warning /work/m0/src/analyzer/analyzer_test.mbt:34:18-34:33 Warning (test_unqualified_package): `AnomalyDetector` is implicitly imported in test. Use `@analyzer.AnomalyDetector` instead.
+warning /work/m0/src/analyzer/analyzer_test.mbt:44:18-44:33 Warning (test_unqualified_package): `SessionProfiler` is implicitly imported in test. Use `@analyzer.SessionProfiler` instead.
+warning /work/m0/src/analyzer/analyzer_test.mbt:57:16-57:35 Warning (test_unqualified_package): `ComplexPacketFilter` is implicitly imported in test. Use `@analyzer.ComplexPacketFilter` instead.
+warning /work/m0/src/analyzer/anomaly.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/analyzer/anomaly.mbt:30:16-30:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/analyzer/bandwidth.mbt:19:12-19:22 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/analyzer/bandwidth.mbt:72:13-72:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/analyzer/flow_report.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/analyzer/flow_report.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/analyzer/flow_report.mbt:30:10-30:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/analyzer/flow_report_test.mbt:3:16-3:29 Warning (test_unqualified_package): `TrafficReport` is implicitly imported in test. Use `@analyzer.TrafficReport` instead.
+warning /work/m0/src/analyzer/flow_report_test.mbt:18:16-18:29 Warning (test_unqualified_package): `TrafficReport` is implicitly imported in test. Use `@analyzer.TrafficReport` instead.
+warning /work/m0/src/analyzer/flow_report_test.mbt:29:15-29:33 Warning (test_unqualified_package): `classify_ethertype` is implicitly imported in test. Use `@analyzer.classify_ethertype` instead.
+warning /work/m0/src/analyzer/flow_report_test.mbt:30:15-30:33 Warning (test_unqualified_package): `classify_ethertype` is implicitly imported in test. Use `@analyzer.classify_ethertype` instead.
+warning /work/m0/src/analyzer/flow_report_test.mbt:31:15-31:33 Warning (test_unqualified_package): `classify_ethertype` is implicitly imported in test. Use `@analyzer.classify_ethertype` instead.
+warning /work/m0/src/analyzer/flow_report_test.mbt:32:15-32:35 Warning (test_unqualified_package): `classify_ip_protocol` is implicitly imported in test. Use `@analyzer.classify_ip_protocol` instead.
+warning /work/m0/src/analyzer/flow_report_test.mbt:33:15-33:35 Warning (test_unqualified_package): `classify_ip_protocol` is implicitly imported in test. Use `@analyzer.classify_ip_protocol` instead.
+warning /work/m0/src/analyzer/flow_report_test.mbt:34:15-34:35 Warning (test_unqualified_package): `classify_ip_protocol` is implicitly imported in test. Use `@analyzer.classify_ip_protocol` instead.
+warning /work/m0/src/analyzer/packet_filter.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/analyzer/packet_filter.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/analyzer/packet_filter.mbt:30:12-30:22 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/analyzer/report_queries.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/analyzer/report_queries_test.mbt:3:15-3:27 Warning (test_unqualified_package): `TrafficStats` is implicitly imported in test. Use `@analyzer.TrafficStats` instead.
+warning /work/m0/src/analyzer/report_queries_test.mbt:6:18-6:32 Warning (test_unqualified_package): `snapshot_stats` is implicitly imported in test. Use `@analyzer.snapshot_stats` instead.
+warning /work/m0/src/analyzer/report_queries_test.mbt:10:11-10:36 Warning (test_unqualified_package): `throughput_mib_per_second` is implicitly imported in test. Use `@analyzer.throughput_mib_per_second` instead.
+warning /work/m0/src/analyzer/report_queries_test.mbt:15:25-15:39 Warning (test_unqualified_package): `NetworkAnomaly` is implicitly imported in test. Use `@analyzer.NetworkAnomaly` instead.
+warning /work/m0/src/analyzer/report_queries_test.mbt:38:16-38:35 Warning (test_unqualified_package): `summarize_anomalies` is implicitly imported in test. Use `@analyzer.summarize_anomalies` instead.
+warning /work/m0/src/analyzer/report_queries_test.mbt:41:15-41:35 Warning (test_unqualified_package): `has_critical_anomaly` is implicitly imported in test. Use `@analyzer.has_critical_anomaly` instead.
+warning /work/m0/src/analyzer/report_queries_test.mbt:42:16-42:36 Warning (test_unqualified_package): `has_critical_anomaly` is implicitly imported in test. Use `@analyzer.has_critical_anomaly` instead.
+warning /work/m0/src/analyzer/report_queries_test.mbt:47:11-47:36 Warning (test_unqualified_package): `throughput_mib_per_second` is implicitly imported in test. Use `@analyzer.throughput_mib_per_second` instead.
+warning /work/m0/src/analyzer/report_queries_test.mbt:48:11-48:36 Warning (test_unqualified_package): `throughput_mib_per_second` is implicitly imported in test. Use `@analyzer.throughput_mib_per_second` instead.
+warning /work/m0/src/analyzer/report_queries_test.mbt:49:11-49:36 Warning (test_unqualified_package): `throughput_mib_per_second` is implicitly imported in test. Use `@analyzer.throughput_mib_per_second` instead.
+warning /work/m0/src/analyzer/rtt.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/analyzer/rtt.mbt:19:19-19:29 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/analyzer/session_analyzer.mbt:21:15-21:25 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/analyzer/statistics.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/analyzer/statistics.mbt:27:10-27:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/analyzer/statistics.mbt:37:10-37:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/analyzer/throughput_test.mbt:5:17-5:33 Warning (test_unqualified_package): `BandwidthTracker` is implicitly imported in test. Use `@analyzer.BandwidthTracker` instead.
+warning /work/m0/src/analyzer/throughput_test.mbt:17:13-17:33 Warning (test_unqualified_package): `ThroughputAggregator` is implicitly imported in test. Use `@analyzer.ThroughputAggregator` instead.
+warning /work/m0/src/analyzer/timeseries.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/analyzer/timeseries.mbt:18:14-18:24 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/binary/base64.mbt:21:13-21:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/binary/binary_reader.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/binary/binary_test.mbt:8:14-8:26 Warning (test_unqualified_package): `BinaryReader` is implicitly imported in test. Use `@binary.BinaryReader` instead.
+warning /work/m0/src/binary/binary_test.mbt:12:14-12:26 Warning (test_unqualified_package): `BinaryReader` is implicitly imported in test. Use `@binary.BinaryReader` instead.
+warning /work/m0/src/binary/binary_test.mbt:19:16-19:28 Warning (test_unqualified_package): `BinaryWriter` is implicitly imported in test. Use `@binary.BinaryWriter` instead.
+warning /work/m0/src/binary/binary_test.mbt:25:16-25:28 Warning (test_unqualified_package): `BinaryReader` is implicitly imported in test. Use `@binary.BinaryReader` instead.
+warning /work/m0/src/binary/binary_test.mbt:34:11-34:24 Warning (test_unqualified_package): `ip4_to_string` is implicitly imported in test. Use `@binary.ip4_to_string` instead.
+warning /work/m0/src/binary/binary_test.mbt:39:11-39:24 Warning (test_unqualified_package): `mac_to_string` is implicitly imported in test. Use `@binary.mac_to_string` instead.
+warning /work/m0/src/binary/binary_test.mbt:49:14-49:31 Warning (test_unqualified_package): `internet_checksum` is implicitly imported in test. Use `@binary.internet_checksum` instead.
+warning /work/m0/src/binary/binary_test.mbt:56:16-56:25 Warning (test_unqualified_package): `BitReader` is implicitly imported in test. Use `@binary.BitReader` instead.
+warning /work/m0/src/binary/binary_test.mbt:66:15-66:27 Warning (test_unqualified_package): `crc16_modbus` is implicitly imported in test. Use `@binary.crc16_modbus` instead.
+warning /work/m0/src/binary/binary_test.mbt:67:15-67:26 Warning (test_unqualified_package): `crc16_ccitt` is implicitly imported in test. Use `@binary.crc16_ccitt` instead.
+warning /work/m0/src/binary/binary_test.mbt:68:15-68:22 Warning (test_unqualified_package): `adler32` is implicitly imported in test. Use `@binary.adler32` instead.
+warning /work/m0/src/binary/binary_test.mbt:74:11-74:24 Warning (test_unqualified_package): `base64_encode` is implicitly imported in test. Use `@binary.base64_encode` instead.
+warning /work/m0/src/binary/binary_test.mbt:79:13-79:30 Warning (test_unqualified_package): `encode_varint_u64` is implicitly imported in test. Use `@binary.encode_varint_u64` instead.
+warning /work/m0/src/binary/binary_test.mbt:80:11-80:23 Warning (test_unqualified_package): `BinaryReader` is implicitly imported in test. Use `@binary.BinaryReader` instead.
+warning /work/m0/src/binary/binary_test.mbt:81:13-81:30 Warning (test_unqualified_package): `decode_varint_u64` is implicitly imported in test. Use `@binary.decode_varint_u64` instead.
+warning /work/m0/src/binary/binary_test.mbt:84:12-84:29 Warning (test_unqualified_package): `encode_zigzag_i64` is implicitly imported in test. Use `@binary.encode_zigzag_i64` instead.
+warning /work/m0/src/binary/binary_test.mbt:85:16-85:33 Warning (test_unqualified_package): `decode_zigzag_i64` is implicitly imported in test. Use `@binary.decode_zigzag_i64` instead.
+warning /work/m0/src/binary/binary_writer.mbt:12:10-12:20 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/binary/byte_cursor.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/binary/byte_cursor_test.mbt:3:16-3:26 Warning (test_unqualified_package): `ByteCursor` is implicitly imported in test. Use `@binary.ByteCursor` instead.
+warning /work/m0/src/binary/byte_cursor_test.mbt:18:16-18:26 Warning (test_unqualified_package): `ByteCursor` is implicitly imported in test. Use `@binary.ByteCursor` instead.
+warning /work/m0/src/binary/byte_cursor_test.mbt:29:16-29:26 Warning (test_unqualified_package): `ByteCursor` is implicitly imported in test. Use `@binary.ByteCursor` instead.
+warning /work/m0/src/binary/byte_queue_test.mbt:3:15-3:24 Warning (test_unqualified_package): `ByteQueue` is implicitly imported in test. Use `@binary.ByteQueue` instead.
+warning /work/m0/src/binary/byte_queue_test.mbt:16:15-16:24 Warning (test_unqualified_package): `ByteQueue` is implicitly imported in test. Use `@binary.ByteQueue` instead.
+warning /work/m0/src/binary/byte_queue_test.mbt:28:15-28:24 Warning (test_unqualified_package): `ByteQueue` is implicitly imported in test. Use `@binary.ByteQueue` instead.
+warning /work/m0/src/binary/hex.mbt:25:13-25:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/binary/hex.mbt:69:15-69:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/binary/hex.mbt:84:13-84:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/binary/varint.mbt:6:13-6:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/cli/args.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cli/cli_test.mbt:6:14-6:24 Warning (test_unqualified_package): `parse_args` is implicitly imported in test. Use `@cli.parse_args` instead.
+warning /work/m0/src/cli/cli_test.mbt:24:14-24:29 Warning (test_unqualified_package): `default_options` is implicitly imported in test. Use `@cli.default_options` instead.
+warning /work/m0/src/cli/cli_test.mbt:25:17-25:29 Warning (test_unqualified_package): `run_analysis` is implicitly imported in test. Use `@cli.run_analysis` instead.
+warning /work/m0/src/cli/runner.mbt:8:17-8:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/exporter/csv.mbt:6:13-6:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/exporter/exporter_test.mbt:9:18-9:35 Warning (test_unqualified_package): `export_stats_json` is implicitly imported in test. Use `@exporter.export_stats_json` instead.
+warning /work/m0/src/exporter/exporter_test.mbt:21:17-21:35 Warning (test_unqualified_package): `export_packets_csv` is implicitly imported in test. Use `@exporter.export_packets_csv` instead.
+warning /work/m0/src/exporter/exporter_test.mbt:29:19-29:29 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/exporter/exporter_test.mbt:31:22-31:45 Warning (test_unqualified_package): `export_terminal_summary` is implicitly imported in test. Use `@exporter.export_terminal_summary` instead.
+warning /work/m0/src/exporter/exporter_test.mbt:39:19-39:29 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/exporter/exporter_test.mbt:41:18-41:36 Warning (test_unqualified_package): `export_html_report` is implicitly imported in test. Use `@exporter.export_html_report` instead.
+warning /work/m0/src/exporter/html.mbt:9:13-9:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/exporter/json.mbt:14:13-14:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/exporter/json.mbt:48:13-48:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/exporter/markdown.mbt:5:17-5:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/exporter/markdown.mbt:34:17-34:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/exporter/markdown_test.mbt:5:16-5:38 Warning (test_unqualified_package): `export_markdown_report` is implicitly imported in test. Use `@exporter.export_markdown_report` instead.
+warning /work/m0/src/exporter/markdown_test.mbt:5:46-5:56 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/exporter/markdown_test.mbt:13:11-13:26 Warning (test_unqualified_package): `markdown_escape` is implicitly imported in test. Use `@exporter.markdown_escape` instead.
+warning /work/m0/src/layers/coap.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/dnp3.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/dnp3.mbt:38:10-38:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/dnp3.mbt:47:10-47:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/dnp3_test.mbt:10:16-10:26 Warning (test_unqualified_package): `parse_dnp3` is implicitly imported in test. Use `@layers.parse_dnp3` instead.
+warning /work/m0/src/layers/dnp3_test.mbt:22:15-22:25 Warning (test_unqualified_package): `parse_dnp3` is implicitly imported in test. Use `@layers.parse_dnp3` instead.
+warning /work/m0/src/layers/dnp3_test.mbt:24:5-24:15 Warning (test_unqualified_package): `parse_dnp3` is implicitly imported in test. Use `@layers.parse_dnp3` instead.
+warning /work/m0/src/layers/dnp3_test.mbt:29:15-29:25 Warning (test_unqualified_package): `parse_dnp3` is implicitly imported in test. Use `@layers.parse_dnp3` instead.
+warning /work/m0/src/layers/dnp3_test.mbt:38:15-38:25 Warning (test_unqualified_package): `parse_dnp3` is implicitly imported in test. Use `@layers.parse_dnp3` instead.
+warning /work/m0/src/layers/dns.mbt:37:10-37:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/dns.mbt:46:10-46:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/dns.mbt:50:16-50:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/layers/dns.mbt:77:17-77:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/layers/dns.mbt:92:13-92:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/layers/dns.mbt:141:19-141:29 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/layers/dns.mbt:154:16-154:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/layers/dns_ext.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/dns_ext.mbt:31:17-31:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/layers/dns_ext.mbt:60:10-60:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/ethernet.mbt:31:19-31:29 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/layers/ethernet_ip.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/ethernet_ip.mbt:27:10-27:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/ethernet_ip_test.mbt:12:16-12:33 Warning (test_unqualified_package): `parse_ethernet_ip` is implicitly imported in test. Use `@layers.parse_ethernet_ip` instead.
+warning /work/m0/src/layers/ethernet_ip_test.mbt:24:15-24:32 Warning (test_unqualified_package): `parse_ethernet_ip` is implicitly imported in test. Use `@layers.parse_ethernet_ip` instead.
+warning /work/m0/src/layers/ethernet_ip_test.mbt:31:15-31:32 Warning (test_unqualified_package): `parse_ethernet_ip` is implicitly imported in test. Use `@layers.parse_ethernet_ip` instead.
+warning /work/m0/src/layers/ethernet_ip_test.mbt:41:16-41:33 Warning (test_unqualified_package): `parse_ethernet_ip` is implicitly imported in test. Use `@layers.parse_ethernet_ip` instead.
+warning /work/m0/src/layers/http.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/http.mbt:26:10-26:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/http.mbt:32:10-32:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/http.mbt:36:15-36:25 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/layers/http.mbt:37:13-37:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/layers/http.mbt:67:17-67:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/layers/http.mbt:89:16-89:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/layers/http.mbt:98:16-98:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/layers/http_test.mbt:12:17-12:27 Warning (test_unqualified_package): `parse_http` is implicitly imported in test. Use `@layers.parse_http` instead.
+warning /work/m0/src/layers/http_test.mbt:15:5-15:16 Warning (test_unqualified_package): `HttpMessage` is implicitly imported in test. Use `@layers.HttpMessage` instead.
+warning /work/m0/src/layers/http_test.mbt:32:17-32:27 Warning (test_unqualified_package): `parse_http` is implicitly imported in test. Use `@layers.parse_http` instead.
+warning /work/m0/src/layers/http_test.mbt:35:5-35:16 Warning (test_unqualified_package): `HttpMessage` is implicitly imported in test. Use `@layers.HttpMessage` instead.
+warning /work/m0/src/layers/http_test.mbt:45:13-45:34 Warning (test_unqualified_package): `parse_http_first_line` is implicitly imported in test. Use `@layers.parse_http_first_line` instead.
+warning /work/m0/src/layers/industrial_objects.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/industrial_objects.mbt:175:10-175:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/industrial_objects.mbt:182:10-182:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/industrial_objects_test.mbt:10:17-10:26 Warning (test_unqualified_package): `parse_cip` is implicitly imported in test. Use `@layers.parse_cip` instead.
+warning /work/m0/src/layers/industrial_objects_test.mbt:20:15-20:24 Warning (test_unqualified_package): `parse_cip` is implicitly imported in test. Use `@layers.parse_cip` instead.
+warning /work/m0/src/layers/industrial_objects_test.mbt:21:18-21:27 Warning (test_unqualified_package): `parse_cip` is implicitly imported in test. Use `@layers.parse_cip` instead.
+warning /work/m0/src/layers/industrial_objects_test.mbt:31:16-31:40 Warning (test_unqualified_package): `parse_dnp3_binary_values` is implicitly imported in test. Use `@layers.parse_dnp3_binary_values` instead.
+warning /work/m0/src/layers/industrial_objects_test.mbt:39:23-39:47 Warning (test_unqualified_package): `parse_dnp3_analog_values` is implicitly imported in test. Use `@layers.parse_dnp3_analog_values` instead.
+warning /work/m0/src/layers/industrial_objects_test.mbt:46:15-46:39 Warning (test_unqualified_package): `parse_dnp3_binary_values` is implicitly imported in test. Use `@layers.parse_dnp3_binary_values` instead.
+warning /work/m0/src/layers/industrial_objects_test.mbt:48:5-48:29 Warning (test_unqualified_package): `parse_dnp3_analog_values` is implicitly imported in test. Use `@layers.parse_dnp3_analog_values` instead.
+warning /work/m0/src/layers/industrial_schema.mbt:30:10-30:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/industrial_schema_test.mbt:3:15-3:36 Warning (test_unqualified_package): `dnp3_function_is_read` is implicitly imported in test. Use `@layers.dnp3_function_is_read` instead.
+warning /work/m0/src/layers/industrial_schema_test.mbt:4:15-4:37 Warning (test_unqualified_package): `dnp3_function_is_write` is implicitly imported in test. Use `@layers.dnp3_function_is_write` instead.
+warning /work/m0/src/layers/industrial_schema_test.mbt:5:16-5:37 Warning (test_unqualified_package): `dnp3_function_is_read` is implicitly imported in test. Use `@layers.dnp3_function_is_read` instead.
+warning /work/m0/src/layers/industrial_schema_test.mbt:6:11-6:29 Warning (test_unqualified_package): `dnp3_function_name` is implicitly imported in test. Use `@layers.dnp3_function_name` instead.
+warning /work/m0/src/layers/industrial_schema_test.mbt:7:11-7:29 Warning (test_unqualified_package): `dnp3_function_name` is implicitly imported in test. Use `@layers.dnp3_function_name` instead.
+warning /work/m0/src/layers/industrial_schema_test.mbt:12:14-12:37 Warning (test_unqualified_package): `encode_cip_logical_path` is implicitly imported in test. Use `@layers.encode_cip_logical_path` instead.
+warning /work/m0/src/layers/industrial_schema_test.mbt:16:11-16:30 Warning (test_unqualified_package): `cip_path_word_count` is implicitly imported in test. Use `@layers.cip_path_word_count` instead.
+warning /work/m0/src/layers/industrial_schema_test.mbt:17:11-17:34 Warning (test_unqualified_package): `dnp3_object_value_width` is implicitly imported in test. Use `@layers.dnp3_object_value_width` instead.
+warning /work/m0/src/layers/industrial_schema_test.mbt:18:11-18:34 Warning (test_unqualified_package): `dnp3_object_value_width` is implicitly imported in test. Use `@layers.dnp3_object_value_width` instead.
+warning /work/m0/src/layers/industrial_schema_test.mbt:19:11-19:34 Warning (test_unqualified_package): `dnp3_object_value_width` is implicitly imported in test. Use `@layers.dnp3_object_value_width` instead.
+warning /work/m0/src/layers/ipv4.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/ipv6.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/ipv6.mbt:48:27-48:37 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/layers/layers_l2_l3_test.mbt:13:17-13:31 Warning (test_unqualified_package): `parse_ethernet` is implicitly imported in test. Use `@layers.parse_ethernet` instead.
+warning /work/m0/src/layers/layers_l2_l3_test.mbt:30:16-30:26 Warning (test_unqualified_package): `parse_ipv4` is implicitly imported in test. Use `@layers.parse_ipv4` instead.
+warning /work/m0/src/layers/layers_l4_l7_test.mbt:16:17-16:26 Warning (test_unqualified_package): `parse_tcp` is implicitly imported in test. Use `@layers.parse_tcp` instead.
+warning /work/m0/src/layers/layers_l4_l7_test.mbt:42:17-42:26 Warning (test_unqualified_package): `parse_dns` is implicitly imported in test. Use `@layers.parse_dns` instead.
+warning /work/m0/src/layers/layers_l4_l7_test.mbt:62:16-62:32 Warning (test_unqualified_package): `parse_modbus_tcp` is implicitly imported in test. Use `@layers.parse_modbus_tcp` instead.
+warning /work/m0/src/layers/layers_l4_l7_test.mbt:75:13-75:24 Warning (test_unqualified_package): `parse_icmp6` is implicitly imported in test. Use `@layers.parse_icmp6` instead.
+warning /work/m0/src/layers/layers_l4_l7_test.mbt:87:13-87:23 Warning (test_unqualified_package): `parse_coap` is implicitly imported in test. Use `@layers.parse_coap` instead.
+warning /work/m0/src/layers/layers_l4_l7_test.mbt:96:12-96:29 Warning (test_unqualified_package): `DnsResourceRecord` is implicitly imported in test. Use `@layers.DnsResourceRecord` instead.
+warning /work/m0/src/layers/layers_l4_l7_test.mbt:105:17-105:32 Warning (test_unqualified_package): `parse_edns0_opt` is implicitly imported in test. Use `@layers.parse_edns0_opt` instead.
+warning /work/m0/src/layers/mqtt.mbt:16:10-16:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/mqtt.mbt:52:17-52:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/layers/packet_summary_test.mbt:12:17-12:33 Warning (test_unqualified_package): `summarize_packet` is implicitly imported in test. Use `@layers.summarize_packet` instead.
+warning /work/m0/src/layers/packet_summary_test.mbt:22:15-22:31 Warning (test_unqualified_package): `summarize_packet` is implicitly imported in test. Use `@layers.summarize_packet` instead.
+warning /work/m0/src/layers/packet_summary_test.mbt:24:17-24:33 Warning (test_unqualified_package): `summarize_packet` is implicitly imported in test. Use `@layers.summarize_packet` instead.
+warning /work/m0/src/layers/protocol_registry.mbt:15:10-15:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/protocol_registry_test.mbt:3:15-3:40 Warning (test_unqualified_package): `classify_application_port` is implicitly imported in test. Use `@layers.classify_application_port` instead.
+warning /work/m0/src/layers/protocol_registry_test.mbt:4:15-4:40 Warning (test_unqualified_package): `classify_application_port` is implicitly imported in test. Use `@layers.classify_application_port` instead.
+warning /work/m0/src/layers/protocol_registry_test.mbt:5:15-5:40 Warning (test_unqualified_package): `classify_application_port` is implicitly imported in test. Use `@layers.classify_application_port` instead.
+warning /work/m0/src/layers/protocol_registry_test.mbt:6:15-6:40 Warning (test_unqualified_package): `classify_application_port` is implicitly imported in test. Use `@layers.classify_application_port` instead.
+warning /work/m0/src/layers/protocol_registry_test.mbt:7:15-7:40 Warning (test_unqualified_package): `classify_application_port` is implicitly imported in test. Use `@layers.classify_application_port` instead.
+warning /work/m0/src/layers/protocol_registry_test.mbt:8:15-8:40 Warning (test_unqualified_package): `is_industrial_application` is implicitly imported in test. Use `@layers.is_industrial_application` instead.
+warning /work/m0/src/layers/protocol_registry_test.mbt:9:16-9:41 Warning (test_unqualified_package): `is_industrial_application` is implicitly imported in test. Use `@layers.is_industrial_application` instead.
+warning /work/m0/src/layers/protocol_registry_test.mbt:14:14-14:42 Warning (test_unqualified_package): `classify_application_payload` is implicitly imported in test. Use `@layers.classify_application_payload` instead.
+warning /work/m0/src/layers/protocol_registry_test.mbt:19:14-19:42 Warning (test_unqualified_package): `classify_application_payload` is implicitly imported in test. Use `@layers.classify_application_payload` instead.
+warning /work/m0/src/layers/protocol_registry_test.mbt:24:17-24:45 Warning (test_unqualified_package): `classify_application_payload` is implicitly imported in test. Use `@layers.classify_application_payload` instead.
+warning /work/m0/src/layers/sctp.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/sctp.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/sctp.mbt:32:16-32:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/layers/sll.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/tcp.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/tcp.mbt:31:10-31:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/layers/tcp.mbt:35:17-35:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/layers/tcp.mbt:102:5-102:15 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/layers/udp.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcap/filter_builder_test.mbt:3:16-3:28 Warning (test_unqualified_package): `PacketFilter` is implicitly imported in test. Use `@pcap.PacketFilter` instead.
+warning /work/m0/src/pcap/filter_builder_test.mbt:17:16-17:28 Warning (test_unqualified_package): `PacketFilter` is implicitly imported in test. Use `@pcap.PacketFilter` instead.
+warning /work/m0/src/pcap/filter_builder_test.mbt:20:16-20:26 Warning (test_unqualified_package): `PcapPacket` is implicitly imported in test. Use `@pcap.PcapPacket` instead.
+warning /work/m0/src/pcap/header.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcap/linktype.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcap/packet.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcap/packet.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcap/pcap_test.mbt:5:16-5:26 Warning (test_unqualified_package): `PcapWriter` is implicitly imported in test. Use `@pcap.PcapWriter` instead.
+warning /work/m0/src/pcap/pcap_test.mbt:16:20-16:30 Warning (test_unqualified_package): `PcapReader` is implicitly imported in test. Use `@pcap.PcapReader` instead.
+warning /work/m0/src/pcap/pcap_test.mbt:34:12-34:26 Warning (test_unqualified_package): `parse_linktype` is implicitly imported in test. Use `@pcap.parse_linktype` instead.
+warning /work/m0/src/pcap/pcap_test.mbt:37:16-37:30 Warning (test_unqualified_package): `parse_linktype` is implicitly imported in test. Use `@pcap.parse_linktype` instead.
+warning /work/m0/src/pcap/pcap_test.mbt:43:16-43:28 Warning (test_unqualified_package): `PacketFilter` is implicitly imported in test. Use `@pcap.PacketFilter` instead.
+warning /work/m0/src/pcap/pcap_test.mbt:47:20-47:36 Warning (test_unqualified_package): `PcapPacketHeader` is implicitly imported in test. Use `@pcap.PcapPacketHeader` instead.
+warning /work/m0/src/pcap/pcap_test.mbt:53:13-53:23 Warning (test_unqualified_package): `PcapPacket` is implicitly imported in test. Use `@pcap.PcapPacket` instead.
+warning /work/m0/src/pcap/reader.mbt:51:17-51:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/pcap/validated.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcap/validated.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcap/validated_test.mbt:3:16-3:26 Warning (test_unqualified_package): `PcapWriter` is implicitly imported in test. Use `@pcap.PcapWriter` instead.
+warning /work/m0/src/pcap/validated_test.mbt:9:16-9:29 Warning (test_unqualified_package): `validate_pcap` is implicitly imported in test. Use `@pcap.validate_pcap` instead.
+warning /work/m0/src/pcap/validated_test.mbt:16:17-16:30 Warning (test_unqualified_package): `validate_pcap` is implicitly imported in test. Use `@pcap.validate_pcap` instead.
+warning /work/m0/src/pcap/validated_test.mbt:23:16-23:26 Warning (test_unqualified_package): `PcapWriter` is implicitly imported in test. Use `@pcap.PcapWriter` instead.
+warning /work/m0/src/pcap/validated_test.mbt:27:11-27:22 Warning (test_unqualified_package): `parse_magic` is implicitly imported in test. Use `@pcap.parse_magic` instead.
+warning /work/m0/src/pcap/validated_test.mbt:33:16-33:29 Warning (test_unqualified_package): `validate_pcap` is implicitly imported in test. Use `@pcap.validate_pcap` instead.
+warning /work/m0/src/pcap/validated_test.mbt:40:16-40:29 Warning (test_unqualified_package): `validate_pcap` is implicitly imported in test. Use `@pcap.validate_pcap` instead.
+warning /work/m0/src/pcapng/blocks.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcapng/blocks.mbt:33:10-33:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcapng/blocks.mbt:39:10-39:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcapng/blocks.mbt:48:10-48:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcapng/blocks.mbt:73:5-73:15 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/pcapng/blocks.mbt:102:5-102:15 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/pcapng/blocks.mbt:148:5-148:15 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/pcapng/isb.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcapng/isb.mbt:30:5-30:15 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/pcapng/nrb.mbt:18:14-18:24 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/pcapng/option_builder.mbt:54:17-54:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/pcapng/option_builder_test.mbt:3:16-3:34 Warning (test_unqualified_package): `make_pcapng_option` is implicitly imported in test. Use `@pcapng.make_pcapng_option` instead.
+warning /work/m0/src/pcapng/option_builder_test.mbt:5:11-5:32 Warning (test_unqualified_package): `pcapng_option_padding` is implicitly imported in test. Use `@pcapng.pcapng_option_padding` instead.
+warning /work/m0/src/pcapng/option_builder_test.mbt:6:16-6:36 Warning (test_unqualified_package): `is_pcapng_end_option` is implicitly imported in test. Use `@pcapng.is_pcapng_end_option` instead.
+warning /work/m0/src/pcapng/option_builder_test.mbt:7:13-7:35 Warning (test_unqualified_package): `make_pcapng_end_option` is implicitly imported in test. Use `@pcapng.make_pcapng_end_option` instead.
+warning /work/m0/src/pcapng/option_builder_test.mbt:8:15-8:35 Warning (test_unqualified_package): `is_pcapng_end_option` is implicitly imported in test. Use `@pcapng.is_pcapng_end_option` instead.
+warning /work/m0/src/pcapng/option_builder_test.mbt:14:16-14:39 Warning (test_unqualified_package): `make_pcapng_text_option` is implicitly imported in test. Use `@pcapng.make_pcapng_text_option` instead.
+warning /work/m0/src/pcapng/option_builder_test.mbt:15:15-15:35 Warning (test_unqualified_package): `option_value_as_text` is implicitly imported in test. Use `@pcapng.option_value_as_text` instead.
+warning /work/m0/src/pcapng/option_builder_test.mbt:17:5-17:25 Warning (test_unqualified_package): `option_value_as_text` is implicitly imported in test. Use `@pcapng.option_value_as_text` instead.
+warning /work/m0/src/pcapng/option_builder_test.mbt:17:26-17:44 Warning (test_unqualified_package): `make_pcapng_option` is implicitly imported in test. Use `@pcapng.make_pcapng_option` instead.
+warning /work/m0/src/pcapng/option_builder_test.mbt:21:5-21:25 Warning (test_unqualified_package): `option_value_as_text` is implicitly imported in test. Use `@pcapng.option_value_as_text` instead.
+warning /work/m0/src/pcapng/option_builder_test.mbt:21:26-21:44 Warning (test_unqualified_package): `make_pcapng_option` is implicitly imported in test. Use `@pcapng.make_pcapng_option` instead.
+warning /work/m0/src/pcapng/options.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcapng/options.mbt:16:17-16:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/pcapng/options.mbt:53:31-53:41 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/pcapng/options.mbt:60:17-60:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/pcapng/pcapng_test.mbt:5:16-5:28 Warning (test_unqualified_package): `PcapngWriter` is implicitly imported in test. Use `@pcapng.PcapngWriter` instead.
+warning /work/m0/src/pcapng/pcapng_test.mbt:13:16-13:28 Warning (test_unqualified_package): `PcapngReader` is implicitly imported in test. Use `@pcapng.PcapngReader` instead.
+warning /work/m0/src/pcapng/pcapng_test.mbt:23:18-23:30 Warning (test_unqualified_package): `NameResolver` is implicitly imported in test. Use `@pcapng.NameResolver` instead.
+warning /work/m0/src/pcapng/pcapng_test.mbt:24:13-24:23 Warning (test_unqualified_package): `NameRecord` is implicitly imported in test. Use `@pcapng.NameRecord` instead.
+warning /work/m0/src/pcapng/reader.mbt:14:25-14:35 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/pcapng/reader.mbt:89:17-89:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/pcapng/validated.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcapng/validated.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pcapng/validated_test.mbt:3:16-3:28 Warning (test_unqualified_package): `PcapngWriter` is implicitly imported in test. Use `@pcapng.PcapngWriter` instead.
+warning /work/m0/src/pcapng/validated_test.mbt:9:16-9:31 Warning (test_unqualified_package): `validate_pcapng` is implicitly imported in test. Use `@pcapng.validate_pcapng` instead.
+warning /work/m0/src/pcapng/validated_test.mbt:18:15-18:30 Warning (test_unqualified_package): `validate_pcapng` is implicitly imported in test. Use `@pcapng.validate_pcapng` instead.
+warning /work/m0/src/pcapng/validated_test.mbt:26:16-26:31 Warning (test_unqualified_package): `validate_pcapng` is implicitly imported in test. Use `@pcapng.validate_pcapng` instead.
+warning /work/m0/src/reassembly/flow_test.mbt:5:17-5:31 Warning (test_unqualified_package): `UdpFlowTracker` is implicitly imported in test. Use `@reassembly.UdpFlowTracker` instead.
+warning /work/m0/src/reassembly/flow_test.mbt:6:13-6:23 Warning (test_unqualified_package): `SessionKey` is implicitly imported in test. Use `@reassembly.SessionKey` instead.
+warning /work/m0/src/reassembly/flow_test.mbt:25:21-25:42 Warning (test_unqualified_package): `IpFragmentReassembler` is implicitly imported in test. Use `@reassembly.IpFragmentReassembler` instead.
+warning /work/m0/src/reassembly/flow_test.mbt:26:15-26:25 Warning (test_unqualified_package): `IpFragment` is implicitly imported in test. Use `@reassembly.IpFragment` instead.
+warning /work/m0/src/reassembly/flow_test.mbt:32:15-32:25 Warning (test_unqualified_package): `IpFragment` is implicitly imported in test. Use `@reassembly.IpFragment` instead.
+warning /work/m0/src/reassembly/ip_fragment.mbt:21:36-21:46 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/reassembly/ip_fragment.mbt:54:13-54:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/reassembly/reassembly_test.mbt:5:14-5:24 Warning (test_unqualified_package): `SessionKey` is implicitly imported in test. Use `@reassembly.SessionKey` instead.
+warning /work/m0/src/reassembly/reassembly_test.mbt:6:14-6:24 Warning (test_unqualified_package): `SessionKey` is implicitly imported in test. Use `@reassembly.SessionKey` instead.
+warning /work/m0/src/reassembly/reassembly_test.mbt:16:13-16:23 Warning (test_unqualified_package): `SessionKey` is implicitly imported in test. Use `@reassembly.SessionKey` instead.
+warning /work/m0/src/reassembly/reassembly_test.mbt:17:21-17:41 Warning (test_unqualified_package): `TcpStreamReassembler` is implicitly imported in test. Use `@reassembly.TcpStreamReassembler` instead.
+warning /work/m0/src/reassembly/reassembly_test.mbt:28:17-28:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/reassembly/stream_window.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/reassembly/stream_window_test.mbt:3:16-3:29 Warning (test_unqualified_package): `SegmentWindow` is implicitly imported in test. Use `@reassembly.SegmentWindow` instead.
+warning /work/m0/src/reassembly/stream_window_test.mbt:16:16-16:29 Warning (test_unqualified_package): `SegmentWindow` is implicitly imported in test. Use `@reassembly.SegmentWindow` instead.
+warning /work/m0/src/reassembly/stream_window_test.mbt:26:16-26:29 Warning (test_unqualified_package): `SegmentWindow` is implicitly imported in test. Use `@reassembly.SegmentWindow` instead.
+warning /work/m0/src/reassembly/stream_window_test.mbt:36:16-36:29 Warning (test_unqualified_package): `SegmentWindow` is implicitly imported in test. Use `@reassembly.SegmentWindow` instead.
+warning /work/m0/src/reassembly/tcp_stream.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/reassembly/tcp_stream.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/reassembly/tcp_stream.mbt:42:13-42:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/reassembly/tcp_stream.mbt:43:23-43:33 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/reassembly/udp_flow.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/reassembly/udp_flow.mbt:20:12-20:22 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/wasm/wasm_api.mbt:20:19-20:29 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/wasm/wasm_test.mbt:9:18-9:40 Warning (test_unqualified_package): `wasm_analyze_pcap_json` is implicitly imported in test. Use `@wasm.wasm_analyze_pcap_json` instead.
+warning /work/m0/src/wasm/wasm_test.mbt:19:21-19:46 Warning (test_unqualified_package): `wasm_analyze_pcap_summary` is implicitly imported in test. Use `@wasm.wasm_analyze_pcap_summary` instead.
+{"package":"cghyyrrt/moonbit-pcap/src/binary","filename":"byte_queue_test.mbt","index":"0","test_name":"byte queue supports streaming append and consume","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/binary/byte_queue_test.mbt\",\"start_line\":7,\"start_column\":3,\"end_line\":7,\"end_column\":53}, \"args_loc\": [{\"filename\":\"src/binary/byte_queue_test.mbt\",\"start_line\":7,\"start_column\":11,\"end_line\":7,\"end_column\":32}, {\"filename\":\"src/binary/byte_queue_test.mbt\",\"start_line\":7,\"start_column\":42,\"end_line\":7,\"end_column\":52}, null, null], \"expect\": \"b'\\\\x61'\", \"actual\": \"97\", \"expect_base64\": \"YgAAACcAAABcAAAAeAAAADYAAAAxAAAAJwAAAA==\", \"actual_base64\": \"OQAAADcAAAA=\"}"}
+{"package":"cghyyrrt/moonbit-pcap/src/binary","filename":"byte_queue_test.mbt","index":"2","test_name":"byte queue finds and consumes delimiters","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/binary/byte_queue_test.mbt\",\"start_line\":34,\"start_column\":3,\"end_line\":34,\"end_column\":53}, \"args_loc\": [{\"filename\":\"src/binary/byte_queue_test.mbt\",\"start_line\":34,\"start_column\":11,\"end_line\":34,\"end_column\":32}, {\"filename\":\"src/binary/byte_queue_test.mbt\",\"start_line\":34,\"start_column\":42,\"end_line\":34,\"end_column\":52}, null, null], \"expect\": \"b'\\\\x62'\", \"actual\": \"98\", \"expect_base64\": \"YgAAACcAAABcAAAAeAAAADYAAAAyAAAAJwAAAA==\", \"actual_base64\": \"OQAAADgAAAA=\"}"}
+{"package":"cghyyrrt/moonbit-pcap/src/binary","filename":"byte_cursor_test.mbt","index":"0","test_name":"byte cursor reads bounded values and supports marks","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/binary/byte_cursor_test.mbt\",\"start_line\":8,\"start_column\":3,\"end_line\":8,\"end_column\":57}, \"args_loc\": [{\"filename\":\"src/binary/byte_cursor_test.mbt\",\"start_line\":8,\"start_column\":11,\"end_line\":8,\"end_column\":36}, {\"filename\":\"src/binary/byte_cursor_test.mbt\",\"start_line\":8,\"start_column\":46,\"end_line\":8,\"end_column\":56}, null, null], \"expect\": \"b'\\\\x03'\", \"actual\": \"3\", \"expect_base64\": \"YgAAACcAAABcAAAAeAAAADAAAAAzAAAAJwAAAA==\", \"actual_base64\": \"MwAAAA==\"}"}
+{"package":"cghyyrrt/moonbit-pcap/src/binary","filename":"binary_test.mbt","index":"1","test_name":"binary writer & reader roundtrip","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/binary/binary_test.mbt\",\"start_line\":26,\"start_column\":3,\"end_line\":26,\"end_column\":48}, \"args_loc\": [{\"filename\":\"src/binary/binary_test.mbt\",\"start_line\":26,\"start_column\":11,\"end_line\":26,\"end_column\":27}, {\"filename\":\"src/binary/binary_test.mbt\",\"start_line\":26,\"start_column\":37,\"end_line\":26,\"end_column\":47}, null, null], \"expect\": \"b'\\\\x42'\", \"actual\": \"66\", \"expect_base64\": \"YgAAACcAAABcAAAAeAAAADQAAAAyAAAAJwAAAA==\", \"actual_base64\": \"NgAAADYAAAA=\"}"}
+{"package":"cghyyrrt/moonbit-pcap/src/layers","filename":"layers_l4_l7_test.mbt","index":"0","test_name":"tcp & options parsing","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/layers/layers_l4_l7_test.mbt\",\"start_line\":24,\"start_column\":3,\"end_line\":24,\"end_column\":51}, \"args_loc\": [{\"filename\":\"src/layers/layers_l4_l7_test.mbt\",\"start_line\":24,\"start_column\":11,\"end_line\":24,\"end_column\":30}, {\"filename\":\"src/layers/layers_l4_l7_test.mbt\",\"start_line\":24,\"start_column\":40,\"end_line\":24,\"end_column\":50}, null, null], \"expect\": \"b'\\\\x02'\", \"actual\": \"2\", \"expect_base64\": \"YgAAACcAAABcAAAAeAAAADAAAAAyAAAAJwAAAA==\", \"actual_base64\": \"MgAAAA==\"}"}
+{"package":"cghyyrrt/moonbit-pcap/src/layers","filename":"layers_l4_l7_test.mbt","index":"2","test_name":"industrial modbus tcp parsing","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/layers/layers_l4_l7_test.mbt\",\"start_line\":66,\"start_column\":3,\"end_line\":66,\"end_column\":48}, \"args_loc\": [{\"filename\":\"src/layers/layers_l4_l7_test.mbt\",\"start_line\":66,\"start_column\":11,\"end_line\":66,\"end_column\":27}, {\"filename\":\"src/layers/layers_l4_l7_test.mbt\",\"start_line\":66,\"start_column\":37,\"end_line\":66,\"end_column\":47}, null, null], \"expect\": \"b'\\\\x03'\", \"actual\": \"3\", \"expect_base64\": \"YgAAACcAAABcAAAAeAAAADAAAAAzAAAAJwAAAA==\", \"actual_base64\": \"MwAAAA==\"}"}
+{"package":"cghyyrrt/moonbit-pcap/src/layers","filename":"layers_l4_l7_test.mbt","index":"4","test_name":"coap parsing","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/layers/layers_l4_l7_test.mbt\",\"start_line\":90,\"start_column\":3,\"end_line\":90,\"end_column\":41}, \"args_loc\": [{\"filename\":\"src/layers/layers_l4_l7_test.mbt\",\"start_line\":90,\"start_column\":11,\"end_line\":90,\"end_column\":20}, {\"filename\":\"src/layers/layers_l4_l7_test.mbt\",\"start_line\":90,\"start_column\":30,\"end_line\":90,\"end_column\":40}, null, null], \"expect\": \"b'\\\\x01'\", \"actual\": \"1\", \"expect_base64\": \"YgAAACcAAABcAAAAeAAAADAAAAAxAAAAJwAAAA==\", \"actual_base64\": \"MQAAAA==\"}"}
+{"package":"cghyyrrt/moonbit-pcap/src/layers","filename":"layers_l2_l3_test.mbt","index":"1","test_name":"ipv4 header parsing & checksum","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/layers/layers_l2_l3_test.mbt\",\"start_line\":33,\"start_column\":3,\"end_line\":33,\"end_column\":43}, \"args_loc\": [{\"filename\":\"src/layers/layers_l2_l3_test.mbt\",\"start_line\":33,\"start_column\":11,\"end_line\":33,\"end_column\":22}, {\"filename\":\"src/layers/layers_l2_l3_test.mbt\",\"start_line\":33,\"start_column\":32,\"end_line\":33,\"end_column\":42}, null, null], \"expect\": \"b'\\\\x06'\", \"actual\": \"6\", \"expect_base64\": \"YgAAACcAAABcAAAAeAAAADAAAAA2AAAAJwAAAA==\", \"actual_base64\": \"NgAAAA==\"}"}
+{"package":"cghyyrrt/moonbit-pcap/src/layers","filename":"industrial_schema_test.mbt","index":"1","test_name":"cip logical path encoder and dnp3 object widths","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/layers/industrial_schema_test.mbt\",\"start_line\":14,\"start_column\":3,\"end_line\":14,\"end_column\":39}, \"args_loc\": [{\"filename\":\"src/layers/industrial_schema_test.mbt\",\"start_line\":14,\"start_column\":11,\"end_line\":14,\"end_column\":18}, {\"filename\":\"src/layers/industrial_schema_test.mbt\",\"start_line\":14,\"start_column\":28,\"end_line\":14,\"end_column\":38}, null, null], \"expect\": \"b'\\\\x20'\", \"actual\": \"32\", \"expect_base64\": \"YgAAACcAAABcAAAAeAAAADIAAAAwAAAAJwAAAA==\", \"actual_base64\": \"MwAAADIAAAA=\"}"}
+{"package":"cghyyrrt/moonbit-pcap/src/layers","filename":"dnp3_test.mbt","index":"0","test_name":"dnp3 parses valid link and transport headers","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/layers/dnp3_test.mbt\",\"start_line\":15,\"start_column\":3,\"end_line\":15,\"end_column\":56}, \"args_loc\": [{\"filename\":\"src/layers/dnp3_test.mbt\",\"start_line\":15,\"start_column\":11,\"end_line\":15,\"end_column\":35}, {\"filename\":\"src/layers/dnp3_test.mbt\",\"start_line\":15,\"start_column\":45,\"end_line\":15,\"end_column\":55}, null, null], \"expect\": \"b'\\\\x00'\", \"actual\": \"0\", \"expect_base64\": \"YgAAACcAAABcAAAAeAAAADAAAAAwAAAAJwAAAA==\", \"actual_base64\": \"MAAAAA==\"}"}
+{"package":"cghyyrrt/moonbit-pcap/src/layers","filename":"dnp3_test.mbt","index":"2","test_name":"dnp3 exposes unknown object headers without panicking","message":"@EXPECT_FAILED {\"loc\": {\"filename\":\"src/layers/dnp3_test.mbt\",\"start_line\":39,\"start_column\":3,\"end_line\":39,\"end_column\":54}, \"args_loc\": [{\"filename\":\"src/layers/dnp3_test.mbt\",\"start_line\":39,\"start_column\":11,\"end_line\":39,\"end_column\":33}, {\"filename\":\"src/layers/dnp3_test.mbt\",\"start_line\":39,\"start_column\":43,\"end_line\":39,\"end_column\":53}, null, null], \"expect\": \"b'\\\\xFE'\", \"actual\": \"254\", \"expect_base64\": \"YgAAACcAAABcAAAAeAAAAEYAAABFAAAAJwAAAA==\", \"actual_base64\": \"MgAAADUAAAA0AAAA\"}"}
+Total tests: 86, passed: 75, failed: 11.
+
+[stderr]
+

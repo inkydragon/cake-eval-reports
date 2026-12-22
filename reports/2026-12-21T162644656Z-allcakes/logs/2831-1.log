@@ -1,0 +1,21 @@
+[stdout]
+error /work/m0/recovery/journal.mbt:5:7-5:12 Type @gmlewis/sha256.Digest has no method write.
+  (hint: did you mean `@gmlewis/sha256.HashFunc::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/recovery/journal.mbt:7:5-7:14 Type @gmlewis/sha256.Digest has no method check_sum.
+  (hint: did you mean `@gmlewis/sha256.HashFunc::check_sum`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/recovery/value.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/recovery/value.mbt:74:10-74:22 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/bytes-2-str.mbt:10:20-10:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/bytes-2-str.mbt:40:20-40:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/moon.pkg:2:3-2:28 Warning (unused_package): Unused package 'moonbitlang/core/buffer'
+warning /work/m2/moon.pkg:3:3-3:28 Warning (unused_package): Unused package 'moonbitlang/core/buffer'
+warning /work/m2/sha256.mbt:82:23-82:32 Warning (deprecated): Use capacity= instead
+
+[stderr]
+[build failed] btlqql/moon_tracelens/recovery@Source@BuildCore:0
+Failed with 7 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

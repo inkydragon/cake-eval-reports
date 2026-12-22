@@ -1,0 +1,36 @@
+[stdout]
+warning /work/m1/types/moon.pkg:7:3-7:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/types/fpath/moon.pkg:6:3-6:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/file/moon.pkg:8:3-8:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/member/moon.pkg:7:3-7:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/gzip/moon.pkg:12:3-12:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/deflate/moon.pkg:10:3-10:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/deflate/internal/bitstream/moon.pkg:6:3-6:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/checksum/adler32/moon.pkg:5:3-5:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/deflate/internal/lz77/moon.pkg:9:3-9:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/checksum/crc32/moon.pkg:5:3-5:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/deflate/internal/huffman/moon.pkg:5:3-5:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/tar/moon.pkg:11:3-11:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/deflate/internal/bytebuf/moon.pkg:2:3-2:12 `is-main: false` is deprecated; remove it.
+warning /work/m0/cmd/main/main.mbt:116:1-116:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cmd/main/main.mbt:120:7-120:17 Value exists not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:124:4-124:19 Value read_binary not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:388:5-388:14 Value mkdir not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:389:5-389:21 Value write_binary not found in package `fs`.
+error /work/m0/cmd/main/main.mbt:657:1-657:6 Cannot use `async fn main`: package moonbitlang/async is not imported.
+warning /work/m0/examples/basic.mbt:15:1-15:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/examples/basic.mbt:17:17-17:32 Value read_binary not found in package `fs`.
+error /work/m0/examples/basic.mbt:23:29-23:30 Type @hnlyxiaobing/apk.ApkError does not implement trait Show: no `impl` is defined
+warning /work/m1/checksum/adler32/adler32.mbt:10:31-10:33 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/deflate/deflate.mbt:1387:10-1387:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: Unknown configuration key `alert-list` in `/work/m1/moon.mod`.
+[build failed] hnlyxiaobing/apk/examples@Source@BuildCore:0
+[build failed] hnlyxiaobing/apk/cmd/main@Source@BuildCore:0
+Failed with 4 warnings, 7 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

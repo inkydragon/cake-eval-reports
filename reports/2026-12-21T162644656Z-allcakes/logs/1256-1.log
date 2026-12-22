@@ -1,0 +1,68 @@
+[stdout]
+
+[stderr]
+[build failed] Milky2018/moon_wesl/internal/binding_parse@RunPrebuild_1:0
+[build failed] Milky2018/moon_wesl/internal/attribute_parse@RunPrebuild_1:0
+[build failed] Milky2018/moon_wesl/internal/attribute_parse@RunPrebuild_0:0
+[build failed] Milky2018/moon_wesl/internal/cond_expr_parse@RunPrebuild_1:0
+[build failed] Milky2018/moon_wesl/internal/function_parse@RunPrebuild_0:0
+[build failed] Milky2018/moon_wesl/internal/expression_parse@RunPrebuild_1:0
+[build failed] Milky2018/moon_wesl/internal/directive_parse@RunPrebuild_0:0
+[build failed] Milky2018/moon_wesl/internal/binding_parse@RunPrebuild_0:0
+[build failed] Milky2018/moon_wesl/internal/global_parse@RunPrebuild_1:0
+[build failed] Milky2018/wgsl/parser@RunPrebuild_0:0
+Error: failed to run script Milky2018/moon_wesl/internal/binding_parse parser.mbt (prebuild): /moon/bin/moon tool exec --shell "moonx moonbitlang/yacc@0.7.23 ./internal/binding_parse/parser.mbty --external-tokens --input-mode array -o ./internal/binding_parse/parser.mbt && sed 's/@list[.]empty()/List([])/g' ./internal/binding_parse/parser.mbt > ./internal/binding_parse/parser.mbt.tmp && mv ./internal/binding_parse/parser.mbt.tmp ./internal/binding_parse/parser.mbt && moonfmt -w ./internal/binding_parse/parser.mbt"
+Error: failed to run script Milky2018/moon_wesl/internal/attribute_parse parser.mbt (prebuild): /moon/bin/moon tool exec --shell "moonx moonbitlang/yacc@0.7.23 ./internal/attribute_parse/parser.mbty --external-tokens --input-mode array -o ./internal/attribute_parse/parser.mbt && sed 's/@list[.]empty()/List([])/g' ./internal/attribute_parse/parser.mbt > ./internal/attribute_parse/parser.mbt.tmp && mv ./internal/attribute_parse/parser.mbt.tmp ./internal/attribute_parse/parser.mbt && moonfmt -w ./internal/attribute_parse/parser.mbt"
+Error: failed to run script Milky2018/moon_wesl/internal/attribute_parse parser_tokens.mbt (prebuild): /moon/bin/moon tool exec --shell "moonx moonbitlang/yacc@0.7.23 ./internal/attribute_parse/parser.mbty --mode only-tokens -o ./internal/attribute_parse/parser_tokens.mbt && sed 's/@list[.]empty()/List([])/g' ./internal/attribute_parse/parser_tokens.mbt > ./internal/attribute_parse/parser_tokens.mbt.tmp && mv ./internal/attribute_parse/parser_tokens.mbt.tmp ./internal/attribute_parse/parser_tokens.mbt && moonfmt -w ./internal/attribute_parse/parser_tokens.mbt"
+Error: failed to run script Milky2018/moon_wesl/internal/cond_expr_parse parser.mbt (prebuild): /moon/bin/moon tool exec --shell "moonx moonbitlang/yacc@0.7.23 ./internal/cond_expr_parse/parser.mbty --external-tokens --input-mode array -o ./internal/cond_expr_parse/parser.mbt && sed 's/@list[.]empty()/List([])/g' ./internal/cond_expr_parse/parser.mbt > ./internal/cond_expr_parse/parser.mbt.tmp && mv ./internal/cond_expr_parse/parser.mbt.tmp ./internal/cond_expr_parse/parser.mbt && moonfmt -w ./internal/cond_expr_parse/parser.mbt"
+Error: failed to run script Milky2018/moon_wesl/internal/function_parse parser_tokens.mbt (prebuild): /moon/bin/moon tool exec --shell "moonx moonbitlang/yacc@0.7.23 ./internal/function_parse/parser.mbty --mode only-tokens -o ./internal/function_parse/parser_tokens.mbt && sed 's/@list[.]empty()/List([])/g' ./internal/function_parse/parser_tokens.mbt > ./internal/function_parse/parser_tokens.mbt.tmp && mv ./internal/function_parse/parser_tokens.mbt.tmp ./internal/function_parse/parser_tokens.mbt && moonfmt -w ./internal/function_parse/parser_tokens.mbt"
+Error: failed to run script Milky2018/moon_wesl/internal/expression_parse parser.mbt (prebuild): /moon/bin/moon tool exec --shell "moonx moonbitlang/yacc@0.7.23 ./internal/expression_parse/parser.mbty --external-tokens --input-mode array -o ./internal/expression_parse/parser.mbt && sed 's/@list[.]empty()/List([])/g' ./internal/expression_parse/parser.mbt > ./internal/expression_parse/parser.mbt.tmp && mv ./internal/expression_parse/parser.mbt.tmp ./internal/expression_parse/parser.mbt && moonfmt -w ./internal/expression_parse/parser.mbt"
+Error: failed to run script Milky2018/moon_wesl/internal/directive_parse parser_tokens.mbt (prebuild): /moon/bin/moon tool exec --shell "moonx moonbitlang/yacc@0.7.23 ./internal/directive_parse/parser.mbty --mode only-tokens -o ./internal/directive_parse/parser_tokens.mbt && sed 's/@list[.]empty()/List([])/g' ./internal/directive_parse/parser_tokens.mbt > ./internal/directive_parse/parser_tokens.mbt.tmp && mv ./internal/directive_parse/parser_tokens.mbt.tmp ./internal/directive_parse/parser_tokens.mbt && moonfmt -w ./internal/directive_parse/parser_tokens.mbt"
+Error: failed to run script Milky2018/moon_wesl/internal/binding_parse parser_tokens.mbt (prebuild): /moon/bin/moon tool exec --shell "moonx moonbitlang/yacc@0.7.23 ./internal/binding_parse/parser.mbty --mode only-tokens -o ./internal/binding_parse/parser_tokens.mbt && sed 's/@list[.]empty()/List([])/g' ./internal/binding_parse/parser_tokens.mbt > ./internal/binding_parse/parser_tokens.mbt.tmp && mv ./internal/binding_parse/parser_tokens.mbt.tmp ./internal/binding_parse/parser_tokens.mbt && moonfmt -w ./internal/binding_parse/parser_tokens.mbt"
+Error: failed to run script Milky2018/moon_wesl/internal/global_parse parser.mbt (prebuild): /moon/bin/moon tool exec --shell "moonx moonbitlang/yacc@0.7.23 ./internal/global_parse/parser.mbty --external-tokens --input-mode array -o ./internal/global_parse/parser.mbt && sed 's/@list[.]empty()/List([])/g' ./internal/global_parse/parser.mbt > ./internal/global_parse/parser.mbt.tmp && mv ./internal/global_parse/parser.mbt.tmp ./internal/global_parse/parser.mbt && moonfmt -w ./internal/global_parse/parser.mbt"
+Error: failed to run script Milky2018/wgsl/parser wgsl_generated_parser.mbt (prebuild): /moon/bin/moon tool exec --shell "moonx moonbitlang/yacc@0.7.23 ./parser/wgsl_parser.mbty --input-mode array -o ./parser/wgsl_generated_parser.mbt && sed 's/@list[.]empty()/List([])/g' ./parser/wgsl_generated_parser.mbt > ./parser/wgsl_generated_parser.mbt.tmp && mv ./parser/wgsl_generated_parser.mbt.tmp ./parser/wgsl_generated_parser.mbt && moonfmt -w ./parser/wgsl_generated_parser.mbt"
+Error: failed to create HTTP client
+Caused by:
+    0: builder error
+    1: unexpected error: No CA certificates were loaded from the system
+Error: failed to create HTTP client
+Caused by:
+    0: builder error
+    1: unexpected error: No CA certificates were loaded from the system
+Error: failed to create HTTP client
+Caused by:
+    0: builder error
+    1: unexpected error: No CA certificates were loaded from the system
+Error: failed to create HTTP client
+Caused by:
+    0: builder error
+    1: unexpected error: No CA certificates were loaded from the system
+Error: failed to create HTTP client
+Caused by:
+    0: builder error
+    1: unexpected error: No CA certificates were loaded from the system
+Error: failed to create HTTP client
+Caused by:
+    0: builder error
+    1: unexpected error: No CA certificates were loaded from the system
+Error: failed to create HTTP client
+Caused by:
+    0: builder error
+    1: unexpected error: No CA certificates were loaded from the system
+Error: failed to create HTTP client
+Caused by:
+    0: builder error
+    1: unexpected error: No CA certificates were loaded from the system
+Error: failed to create HTTP client
+Caused by:
+    0: builder error
+    1: unexpected error: No CA certificates were loaded from the system
+Error: failed to create HTTP client
+Caused by:
+    0: builder error
+    1: unexpected error: No CA certificates were loaded from the system
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

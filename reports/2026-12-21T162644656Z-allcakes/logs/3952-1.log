@@ -1,0 +1,294 @@
+[stdout]
+warning /work/m0/analysis/chromatic_dispersion_pulse_propagation.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/coherence_and_partial_coherence.mbt:57:18-57:28 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/colorimetry.mbt:51:10-51:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/colorimetry.mbt:77:13-77:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/colorimetry.mbt:78:13-78:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/colorimetry.mbt:79:13-79:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/colorimetry.mbt:80:13-80:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/colorimetry.mbt:81:13-81:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/ellipsometric_models.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/fresnel_ellipsometry_mueller_matrix_calibration.mbt:32:16-32:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/jones_calculus_polarimetry.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/jones_calculus_polarimetry.mbt:34:10-34:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/photometric_quantities.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/photometric_quantities.mbt:27:13-27:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/photometric_quantities.mbt:28:18-28:28 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/photometric_quantities.mbt:29:18-29:28 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/photometric_quantities.mbt:30:17-30:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/polarization_metrics.mbt:77:10-77:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/scatterometry_rcwa_1d.mbt:48:16-48:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/spectroscopic_unmixing.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/spectroscopic_unmixing.mbt:30:19-30:29 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/wavefront_aberrations.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/wavefront_aberrations.mbt:34:17-34:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/analysis/zernike_circular_polynomials.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/complex.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/layer.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/layer.mbt:30:10-30:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/layer.mbt:52:10-52:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/layer.mbt:146:10-146:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/layer.mbt:197:10-197:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/matrix.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/matrix.mbt:109:10-109:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/matrix.mbt:242:10-242:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/matrix.mbt:378:10-378:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/matrix.mbt:421:10-421:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/matrix.mbt:472:10-472:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/matrix.mbt:521:10-521:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/result.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/result.mbt:53:10-53:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/result.mbt:75:10-75:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/result.mbt:97:10-97:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/result.mbt:140:10-140:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/result.mbt:159:10-159:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/result.mbt:175:10-175:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/result.mbt:194:10-194:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/spectrum.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/spectrum.mbt:83:10-83:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/spectrum.mbt:106:21-106:31 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/core/spectrum.mbt:154:10-154:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/spectrum.mbt:175:16-175:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/dispersion/cody_lorentz.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dispersion/models.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dispersion/models.mbt:52:10-52:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dispersion/models.mbt:115:10-115:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dispersion/models.mbt:205:10-205:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dispersion/models.mbt:255:10-255:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dispersion/models.mbt:273:10-273:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dispersion/models.mbt:341:10-341:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dispersion/models.mbt:439:10-439:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dispersion/models.mbt:475:10-475:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/dispersion/models.mbt:525:10-525:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/materials/comprehensive_infrared_crystals.mbt:23:34-23:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/comprehensive_infrared_crystals.mbt:43:34-43:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/comprehensive_infrared_crystals.mbt:61:33-61:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/comprehensive_infrared_crystals.mbt:81:34-81:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/comprehensive_infrared_crystals.mbt:94:36-94:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/materials/database.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/materials/database.mbt:100:34-100:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:112:34-112:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:125:36-125:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:138:36-138:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:151:36-151:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:163:36-163:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:175:36-175:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:188:36-188:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:200:36-200:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:231:33-231:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:243:32-243:49 Type @zc222er/thinfilm_tmm/dispersion.TaucLorentzDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:260:33-260:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:283:33-283:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:311:33-311:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:335:33-335:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:352:35-352:52 Type @zc222er/thinfilm_tmm/dispersion.DrudeLorentzDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:369:33-369:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:386:35-386:52 Type @zc222er/thinfilm_tmm/dispersion.DrudeDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:399:36-399:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:411:36-411:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:423:36-423:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/database.mbt:435:36-435:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:30:33-30:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:53:33-53:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:71:33-71:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:84:36-84:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:108:34-108:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:121:36-121:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:141:34-141:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:154:36-154:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:167:36-167:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:189:33-189:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:205:33-205:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:221:33-221:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:234:36-234:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:254:33-254:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:270:33-270:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:286:33-286:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:301:33-301:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:317:33-317:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:339:33-339:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:357:33-357:50 Type @zc222er/thinfilm_tmm/dispersion.TabulatedDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:376:34-376:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:389:36-389:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:409:34-409:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:426:36-426:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:439:36-439:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/extended_database.mbt:452:36-452:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/high_temperature_ceramics.mbt:16:36-16:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/high_temperature_ceramics.mbt:36:34-36:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/high_temperature_ceramics.mbt:56:34-56:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/high_temperature_ceramics.mbt:69:36-69:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/materials/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/math'
+error /work/m0/materials/tabulated_2d_materials.mbt:59:36-59:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_advanced_superconductors.mbt:16:35-16:52 Type @zc222er/thinfilm_tmm/dispersion.DrudeDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_advanced_superconductors.mbt:29:35-29:52 Type @zc222er/thinfilm_tmm/dispersion.DrudeDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_advanced_superconductors.mbt:42:35-42:52 Type @zc222er/thinfilm_tmm/dispersion.DrudeDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_dielectrics.mbt:18:34-18:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_dielectrics.mbt:33:34-33:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_dielectrics.mbt:48:34-48:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_dielectrics.mbt:68:34-68:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_dielectrics.mbt:88:34-88:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_dielectrics.mbt:101:36-101:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_dielectrics.mbt:114:36-114:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_dielectrics.mbt:127:36-127:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_full_solids.mbt:63:34-63:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_laser_crystals.mbt:78:34-78:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_laser_dyes_organic.mbt:60:36-60:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_magneto_optics.mbt:45:34-45:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_magneto_optics.mbt:58:34-58:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_non_linear_crystals_extended.mbt:73:34-73:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_optical_polymers.mbt:15:36-15:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_optical_polymers.mbt:28:36-28:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_optical_polymers.mbt:41:36-41:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_optical_polymers.mbt:54:36-54:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/materials/tabulated_photonic_chalcogenide_glasses_extended.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/materials/tabulated_photonic_liquid_crystals.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/materials/tabulated_rare_earth_oxides.mbt:36:36-36:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_rare_earth_oxides.mbt:49:36-49:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_rare_earth_oxides.mbt:62:36-62:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_rare_earth_oxides.mbt:75:36-75:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_scintillators_radiation.mbt:16:34-16:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_scintillators_radiation.mbt:29:34-29:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_scintillators_radiation.mbt:42:34-42:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_scintillators_radiation.mbt:55:34-55:51 Type @zc222er/thinfilm_tmm/dispersion.Sellmeier3Dispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_solvents_liquids.mbt:29:36-29:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_solvents_liquids.mbt:42:36-42:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_solvents_liquids.mbt:55:36-55:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_solvents_liquids.mbt:68:36-68:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/materials/tabulated_solvents_liquids.mbt:81:36-81:53 Type @zc222er/thinfilm_tmm/dispersion.CauchyDispersion has no method get_complex_index.
+  (hint: did you mean `@zc222er/thinfilm_tmm/dispersion.OpticalDispersion::get_complex_index`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/materials/tabulated_thermo_optical_coefficients.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/math/interpolation.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/math/interpolation.mbt:20:17-20:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/interpolation.mbt:36:11-36:21 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/interpolation.mbt:41:15-41:25 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/interpolation.mbt:50:11-50:21 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/interpolation.mbt:51:12-51:22 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/interpolation.mbt:52:11-52:21 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/interpolation.mbt:73:11-73:21 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/interpolation.mbt:74:11-74:21 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/interpolation.mbt:75:11-75:21 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/interpolation.mbt:140:10-140:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/math/kramers_kronig.mbt:21:15-21:25 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/kramers_kronig.mbt:22:15-22:25 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/linalg.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/math/linalg.mbt:28:14-28:24 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/linalg.mbt:130:13-130:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/linalg.mbt:147:10-147:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/math/linalg.mbt:153:16-153:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/linalg.mbt:206:11-206:21 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/linalg.mbt:249:18-249:28 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/linalg.mbt:272:10-272:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/math/linalg.mbt:277:14-277:24 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/linalg.mbt:333:13-333:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/linalg.mbt:349:10-349:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/math/linalg.mbt:355:16-355:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/linalg.mbt:404:11-404:21 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/linalg.mbt:435:18-435:28 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/matrix_dense.mbt:66:15-66:25 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/matrix_dense.mbt:93:17-93:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/math/random.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tmm4x4/berreman.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tmm4x4/berreman.mbt:153:16-153:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/tmm4x4/berreman.mbt:166:16-166:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/tmm4x4/berreman.mbt:184:10-184:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] zc222er/thinfilm_tmm/materials@Source@BuildCore:0
+Failed with 100 warnings, 92 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

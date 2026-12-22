@@ -1,0 +1,65 @@
+[stdout]
+error /work/m0/agent/agent_test.mbt:136:19-136:24 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/agent/agent_test.mbt:144:19-144:24 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/agent/agent_test.mbt:147:19-147:24 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/agent/agent_test.mbt:161:19-161:24 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/client/pipelined_test.mbt:84:22-84:27 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/client/pipelined_test.mbt:148:20-148:25 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/client/pipelined_test.mbt:217:20-217:25 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/client/pipelined_test.mbt:226:20-226:25 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/client/pipelined_test.mbt:263:20-263:25 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/client/pipelined_test.mbt:318:20-318:25 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/client/pipelined_test.mbt:358:20-358:25 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/client/pipelined_test.mbt:404:20-404:25 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/client/pipelined_test.mbt:412:20-412:25 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/client/pipelined_test.mbt:449:20-449:25 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/client/pipelined_test.mbt:451:20-451:25 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/client/pipelined_test.mbt:452:20-452:25 Type @moonbitlang/async/io.PipeWrite has no method write.
+  (hint: did you mean `@moonbitlang/async/io.Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/spop/codec.mbt:252:7-252:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/spop/codec.mbt:300:11-300:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/spop/codec.mbt:358:20-358:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/spop/codec.mbt:378:21-378:30 Warning (deprecated): Use capacity= instead
+warning /work/m0/spop/codec.mbt:391:20-391:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/spop/codec.mbt:393:7-393:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/spop/types.mbt:27:10-27:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/spop/types.mbt:54:10-54:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/spop/types.mbt:88:10-88:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/spop/types.mbt:96:10-96:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/spop/types.mbt:107:10-107:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/spop/types.mbt:154:10-154:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/spop/types.mbt:209:10-209:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/spop/types.mbt:224:10-224:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/spop/varint.mbt:21:20-21:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/src/aqueue/aqueue.mbt:279:40-279:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:171:23-171:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:195:21-195:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/io/pipe.mbt:141:32-141:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/task.mbt:26:35-26:40 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] pangbit/moonspoa/agent@BlackboxTest@BuildCore:0
+[build failed] pangbit/moonspoa/client@BlackboxTest@BuildCore:0
+

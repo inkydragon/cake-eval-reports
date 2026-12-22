@@ -1,0 +1,24 @@
+[stdout]
+warning /work/m0/cmd/cli/cli.mbt:45:1-45:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cmd/cli/cli.mbt:49:7-49:17 Value exists not found in package `fs`.
+error /work/m0/cmd/cli/cli.mbt:53:4-53:19 Value read_binary not found in package `fs`.
+warning /work/m0/tools/check_fixtures/main.mbt:16:1-16:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/tools/check_fixtures/main.mbt:19:22-19:37 Value read_binary not found in package `fs`.
+error /work/m0/tools/check_fixtures/main.mbt:29:43-29:58 Value read_binary not found in package `fs`.
+error /work/m0/tools/check_fixtures/main.mbt:51:9-51:19 Value exists not found in package `fs`.
+error /work/m0/tools/check_fixtures/main.mbt:56:16-56:31 Value read_binary not found in package `fs`.
+warning /work/m0/tools/genconfig/main.mbt:17:1-17:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/tools/genconfig/main.mbt:23:3-23:19 Value write_binary not found in package `fs`.
+error /work/m0/tools/genconfig/main.mbt:24:3-24:19 Value write_binary not found in package `fs`.
+error /work/m0/tools/genconfig/main.mbt:38:3-38:19 Value write_binary not found in package `fs`.
+
+[stderr]
+[build failed] hnlyxiaobing/axml/tools/check_fixtures@Source@BuildCore:0
+[build failed] hnlyxiaobing/axml/tools/genconfig@Source@BuildCore:0
+[build failed] hnlyxiaobing/axml/cmd/cli@Source@BuildCore:0
+Failed with 3 warnings, 9 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

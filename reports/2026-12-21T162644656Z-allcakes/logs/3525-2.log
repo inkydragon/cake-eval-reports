@@ -1,0 +1,30 @@
+[stdout]
+warning /work/m0/moon.pkg:6:3-6:12 `is-main: false` is deprecated; remove it.
+warning /work/m0/cmd/main/moon.pkg:6:3-6:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/der.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/der.mbt:204:10-204:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/der.mbt:258:10-258:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/der.mbt:269:17-269:21 Warning (unused_value): Unused variable 'next'
+warning /work/m0/der_test.mbt:3:21-3:29 Warning (test_unqualified_package): `read_tlv` is implicitly imported in test. Use `@der.read_tlv` instead.
+error /work/m0/der_test.mbt:4:3-4:12 Type @lindividual/der.Tag does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+warning /work/m0/der_test.mbt:11:18-11:26 Warning (test_unqualified_package): `read_tlv` is implicitly imported in test. Use `@der.read_tlv` instead.
+error /work/m0/der_test.mbt:12:3-12:12 Type @lindividual/der.Tag does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+warning /work/m0/der_test.mbt:21:21-21:29 Warning (test_unqualified_package): `read_tlv` is implicitly imported in test. Use `@der.read_tlv` instead.
+error /work/m0/der_test.mbt:22:3-22:12 Type @lindividual/der.Tag does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+warning /work/m0/der_test.mbt:29:18-29:36 Warning (test_unqualified_package): `read_integer_bytes` is implicitly imported in test. Use `@der.read_integer_bytes` instead.
+warning /work/m0/der_test.mbt:37:18-37:36 Warning (test_unqualified_package): `read_integer_bytes` is implicitly imported in test. Use `@der.read_integer_bytes` instead.
+warning /work/m0/der_test.mbt:44:22-44:36 Warning (test_unqualified_package): `enter_sequence` is implicitly imported in test. Use `@der.enter_sequence` instead.
+warning /work/m0/der_test.mbt:51:16-51:30 Warning (test_unqualified_package): `enter_sequence` is implicitly imported in test. Use `@der.enter_sequence` instead.
+warning /work/m0/der_test.mbt:56:13-56:21 Warning (test_unqualified_package): `skip_tlv` is implicitly imported in test. Use `@der.skip_tlv` instead.
+warning /work/m0/der_test.mbt:58:18-58:36 Warning (test_unqualified_package): `read_integer_bytes` is implicitly imported in test. Use `@der.read_integer_bytes` instead.
+warning /work/m0/der_test.mbt:65:19-65:27 Warning (test_unqualified_package): `read_oid` is implicitly imported in test. Use `@der.read_oid` instead.
+warning /work/m0/der_test.mbt:72:15-72:23 Warning (test_unqualified_package): `from_pem` is implicitly imported in test. Use `@der.from_pem` instead.
+warning /work/m0/der_test.mbt:79:16-79:29 Warning (test_unqualified_package): `parse_rsa_key` is implicitly imported in test. Use `@der.parse_rsa_key` instead.
+warning /work/m0/der_test.mbt:90:16-90:29 Warning (test_unqualified_package): `parse_rsa_key` is implicitly imported in test. Use `@der.parse_rsa_key` instead.
+warning /work/m0/der_test.mbt:97:16-97:29 Warning (test_unqualified_package): `parse_rsa_key` is implicitly imported in test. Use `@der.parse_rsa_key` instead.
+warning /work/m0/der_test.mbt:109:13-109:25 Warning (test_unqualified_package): `parse_ec_key` is implicitly imported in test. Use `@der.parse_ec_key` instead.
+warning /work/m0/der_test.mbt:121:12-121:28 Warning (test_unqualified_package): `parse_public_key` is implicitly imported in test. Use `@der.parse_public_key` instead.
+
+[stderr]
+[build failed] lindividual/der@BlackboxTest@BuildCore:0
+

@@ -1,0 +1,43 @@
+[stdout]
+warning /work/m0/openapi/input.mbt:142:9-142:26 Warning (deprecated): 
+warning /work/m0/openapi/number.mbt:37:15-37:42 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/openapi/number.mbt:38:5-38:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/openapi/number.mbt:57:5-57:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/schema/bounds.mbt:47:20-47:47 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/schema/bounds.mbt:49:5-49:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/schema/bounds.mbt:234:17-234:44 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/schema/bounds.mbt:235:17-235:44 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/schema/bounds.mbt:333:15-333:42 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/schema/bounds.mbt:334:15-334:42 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/schema/value.mbt:31:15-31:42 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m1/crypto/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/v128'
+warning /work/m1/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+warning /work/m2/keywords.mbt:187:17-187:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/keywords.mbt:223:17-223:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/keywords.mbt:274:17-274:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/keywords.mbt:323:31-323:34 Warning (deprecated): Use `insert` instead
+warning /work/m2/keywords.mbt:347:31-347:34 Warning (deprecated): Use `insert` instead
+warning /work/m2/keywords.mbt:388:23-388:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/keywords.mbt:504:23-504:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/keywords.mbt:527:23-527:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/schema.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/schema.mbt:117:10-117:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/validate.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/validate.mbt:56:10-56:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/validate.mbt:222:16-222:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/validate.mbt:225:14-225:17 Warning (deprecated): Use `insert` instead
+warning /work/m3/src/codec.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/doc.mbt:25:10-25:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/write.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/write.mbt:35:10-35:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/write.mbt:64:10-64:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/yaml.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/yaml.mbt:50:10-50:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/yaml.mbt:94:10-94:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/yaml.mbt:112:10-112:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/yaml.mbt:183:10-183:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+{"package":"shen-E/oas-auth-diff/openapi","filename":"input_test.mbt","index":"3","test_name":"depth, node, byte and authentication alternative budgets are enforced","message":"openapi/input_test.mbt:8:14-8:63@shen-E/oas-auth-diff FAILED: `false` is not true"}
+Total tests: 233, passed: 232, failed: 1.
+
+[stderr]
+

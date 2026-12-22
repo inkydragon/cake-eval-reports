@@ -1,0 +1,31 @@
+[stdout]
+error /work/m0/credentials_test.mbt:51:18-51:27 Type @moonrockz/artifact-resources.Authorization has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/resources.mbt:108:10-108:13 Warning (deprecated): Use `insert` instead
+warning /work/m0/resources.mbt:112:13-112:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/resources.mbt:239:10-239:13 Warning (deprecated): Use `insert` instead
+warning /work/m0/tar.mbt:191:12-191:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/tar.mbt:199:17-199:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/tar.mbt:201:17-201:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/zip.mbt:233:10-233:13 Warning (deprecated): Use `insert` instead
+warning /work/m1/status.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/zip.mbt:67:10-67:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/zip.mbt:391:8-391:19 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m2/zip.mbt:422:7-422:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m2/zip.mbt:423:7-423:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m2/zip.mbt:465:7-465:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m3/codec/base64/base64.mbt:190:10-190:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/crypto/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/v128'
+warning /work/m3/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+warning /work/m3/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/path/path.mbt:26:37-26:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/path/posix/path.mbt:17:37-17:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/path/posix/unix_path.mbt:22:10-22:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/path/posix/unix_path.mbt:30:10-30:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/path/win32/path.mbt:17:37-17:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/path/win32/win_path.mbt:28:10-28:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/path/win32/win_path.mbt:87:10-87:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] moonrockz/artifact-resources@BlackboxTest@BuildCore:0
+

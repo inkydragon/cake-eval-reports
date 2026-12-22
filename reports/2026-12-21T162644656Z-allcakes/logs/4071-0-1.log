@@ -1,0 +1,6 @@
+[stdout]
+{"version":1,"status":"failure","error":"Failed to read registry dependency `moonbit-community/charclass@0.1.2` for module `moonbit-community/cmark`: Module `moonbit-community/charclass` not found or access denied","root":null,"modules":[],"edges":[],"logs":[]}
+
+[stderr]
+
+{"version":1,"status":"failure","error":"Failed to read registry dependency `moonbit-community/charclass@0.1.2` for module `moonbit-community/cmark`: Module `moonbit-community/charclass` not found or access denied","root":null,"modules":[],"edges":[],"logs":[]}

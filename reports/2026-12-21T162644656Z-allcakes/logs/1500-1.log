@@ -1,0 +1,22 @@
+[stdout]
+error /work/m0/cmd/main/main.mbt:32:1-32:6 Cannot use `async fn main`: package moonbitlang/async is not imported.
+error /work/m0/cmd/main/scan.mbt:134:17-134:25 Value open not found in package `fs`.
+error /work/m0/cmd/main/scan.mbt:139:17-139:31 Type Unit does not implement trait @moonbitlang/core/async/io.BinaryReader: no `impl` is defined
+warning /work/m0/cmd/main/sorted.mbt:5:1-5:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cmd/main/sorted.mbt:6:10-6:18 The type @fs.File is undefined.
+warning /work/m0/cmd/main/sources.mbt:4:1-4:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cmd/main/sources.mbt:8:14-8:26 Value realpath not found in package `fs`.
+error /work/m0/cmd/main/sources.mbt:9:9-9:17 Value kind not found in package `fs`.
+error /work/m0/cmd/main/sources.mbt:27:10-27:18 Value kind not found in package `fs`.
+error /work/m0/cmd/main/sources.mbt:31:20-31:32 Value realpath not found in package `fs`.
+error /work/m0/cmd/main/sources.mbt:33:7-33:15 Value kind not found in package `fs`.
+error /work/m0/cmd/main/sources.mbt:36:16-36:24 Value open not found in package `fs`.
+
+[stderr]
+[build failed] LING71671/readtags/cmd/main@Source@BuildCore:0
+Failed with 2 warnings, 10 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

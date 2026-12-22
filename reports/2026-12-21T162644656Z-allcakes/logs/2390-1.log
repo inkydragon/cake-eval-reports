@@ -1,0 +1,55 @@
+[stdout]
+warning /work/m0/src/humanize/i18n.mbt:290:4-290:12 Warning (unused_value): Unused function 'msgid_of'
+error /work/m0/src/humanize/i18n.mbt:315:16-315:24 Type MsgKey has no method msgid_of.
+warning /work/m0/src/humanize/moon.pkg:3:3-3:28 Warning (unused_package): Unused package 'moonbitlang/core/bigint'
+warning /work/m0/src/humanize/number.mbt:286:82-286:86 Warning (deprecated): Use radix= instead
+warning /work/m0/src/humanize/number.mbt:299:30-299:34 Warning (deprecated): Use radix= instead
+error /work/m0/src/humanize/number.mbt:539:28-539:34 Type MsgId has no method format.
+warning /work/m0/src/humanize/number.mbt:546:30-546:34 Warning (deprecated): Use radix= instead
+warning /work/m0/src/humanize/time.mbt:367:3-367:7 Warning (unused_value): Unused variable 'when'
+error /work/m0/src/humanize/time.mbt:395:3-395:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:399:3-399:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:400:3-400:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+warning /work/m0/src/humanize/time.mbt:423:12-423:20 Warning (struct_never_constructed): The struct DateTime is never constructed
+error /work/m0/src/humanize/time.mbt:459:3-459:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:460:3-460:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:461:3-461:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:475:5-475:20 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:530:3-530:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:531:3-531:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:532:3-532:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:533:3-533:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:534:3-534:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:539:3-539:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:541:3-541:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:551:3-551:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:553:3-553:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:555:3-555:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+error /work/m0/src/humanize/time.mbt:557:3-557:18 Cannot use @test: package test is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/test`.
+
+[stderr]
+[build failed] vicoproplus/moon-humanize/src/humanize@Source@BuildCore:0
+Failed with 7 warnings, 20 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

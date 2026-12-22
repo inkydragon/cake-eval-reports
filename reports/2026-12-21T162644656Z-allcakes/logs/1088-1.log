@@ -1,0 +1,26 @@
+[stdout]
+warning /work/m0/wire/wire.mbt:7:5-7:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/wire/wire.mbt:7:33-7:44 The type @socket.Tcp is undefined.
+error /work/m0/wire/wire.mbt:14:32-14:43 The type @socket.Tcp is undefined.
+warning /work/m0/wire/wire.mbt:23:5-23:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/wire/wire.mbt:23:36-23:47 The type @socket.Tcp is undefined.
+error /work/m0/wire/wire.mbt:30:35-30:46 The type @socket.Tcp is undefined.
+warning /work/m0/wire/wire.mbt:54:5-54:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/wire/wire.mbt:54:28-54:39 The type @socket.Tcp is undefined.
+error /work/m0/wire/wire.mbt:80:33-80:44 The type @socket.Tcp is undefined.
+warning /work/m0/wire/wire.mbt:86:5-86:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/wire/wire.mbt:86:34-86:45 The type @socket.Tcp is undefined.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:109:17-109:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+[build failed] yiii0012/mooniperf/wire@Source@BuildCore:0
+Failed with 9 warnings, 7 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

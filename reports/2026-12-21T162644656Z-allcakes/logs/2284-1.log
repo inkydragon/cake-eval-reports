@@ -1,0 +1,26 @@
+[stdout]
+warning /work/m0/anim/env.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/backend/svg/svg.mbt:10:12-10:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/backend/svg/svg.mbt:64:12-64:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/geom/path.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/geom/path.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/graph/axes.mbt:29:18-29:24 Type @Lmy271828/moonim/tex.MiniTex has no method render.
+  (hint: did you mean `@Lmy271828/moonim/tex.FormulaRenderer::render`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/graph/count.mbt:22:22-22:28 Type @Lmy271828/moonim/tex.CachedRenderer[@Lmy271828/moonim/tex.MiniTex] has no method render.
+  (hint: did you mean `@Lmy271828/moonim/tex.FormulaRenderer::render`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/math/color.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/math/mat3.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/math/vec2.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/mobject/mobject.mbt:28:10-28:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/mobject/parts.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tex/minitex_parse.mbt:71:13-71:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/tex/renderer.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] Lmy271828/moonim/graph@Source@BuildCore:0
+Failed with 12 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

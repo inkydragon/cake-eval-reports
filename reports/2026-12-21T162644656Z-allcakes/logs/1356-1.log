@@ -1,0 +1,448 @@
+[stdout]
+warning /work/m1/src/tests/moon.pkg:16:3-16:7 Package manifest `/work/m1/src/tests/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m1/src/tests_macos/moon.pkg:11:3-11:7 Package manifest `/work/m1/src/tests_macos/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m1/src/c/moon.pkg:5:3-5:7 Package manifest `/work/m1/src/c/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m1/src/tests_windows/moon.pkg:7:3-7:7 Package manifest `/work/m1/src/tests_windows/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m1/src/tests_linux/moon.pkg:8:3-8:7 Package manifest `/work/m1/src/tests_linux/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/cmd/api/moon.pkg:2:3-2:28 Warning (unused_package): Unused package 'IvanAXu/moonvsr/src/api'
+warning /work/m0/cmd/api/moon.pkg:2:29-2:36 Warning (unused_package): Unused package alias 'vsrapi'
+warning /work/m0/cmd/api/moon.pkg:3:3-3:25 Warning (unused_package): Unused package 'moonbitlang/core/env'
+warning /work/m0/cmd/api/moon.pkg:4:3-4:21 Warning (unused_package): Unused package 'moonbitlang/x/fs'
+error /work/m0/cmd/api/moon.pkg:7:15-7:27 Executable packages must define a `fn main` entry point.
+warning /work/m0/src/api/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/async'
+warning /work/m0/src/api/moon.pkg:3:3-3:32 Warning (unused_package): Unused package 'moonbitlang/core/async/http'
+warning /work/m0/src/api/moon.pkg:4:3-4:34 Warning (unused_package): Unused package 'moonbitlang/core/async/socket'
+warning /work/m0/src/api/moon.pkg:5:3-5:35 Warning (unused_package): Unused package 'moonbitlang/core/async/process'
+warning /work/m0/src/api/moon.pkg:6:3-6:37 Warning (unused_package): Unused package 'moonbitlang/core/async/semaphore'
+warning /work/m0/src/api/moon.pkg:7:3-7:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/src/api/moon.pkg:8:3-8:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m0/src/api/moon.pkg:9:3-9:25 Warning (unused_package): Unused package 'moonbitlang/core/env'
+warning /work/m0/src/api/moon.pkg:10:3-10:21 Warning (unused_package): Unused package 'moonbitlang/x/fs'
+warning /work/m0/src/codec/moon.pkg:2:3-2:29 Warning (unused_package): Unused package 'IvanAXu/moonvsr/src/core'
+warning /work/m0/src/codec/moon.pkg:3:3-3:21 Warning (unused_package): Unused package 'moonbitlang/x/fs'
+warning /work/m0/src/codec/moon.pkg:4:3-4:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m0/src/codec/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/src/cuda/moon.pkg:2:3-2:29 Warning (unused_package): Unused package 'IvanAXu/moonvsr/src/core'
+warning /work/m0/src/cuda/moon.pkg:3:3-3:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m0/src/infer/registry.mbt:232:14-232:17 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/infer/registry.mbt:233:5-233:18 Value read_file not found in package `fs`.
+warning /work/m0/src/infer/registry.mbt:293:14-293:17 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/infer/registry.mbt:294:5-294:18 Value read_file not found in package `fs`.
+warning /work/m0/src/infer/registry.mbt:403:14-403:17 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/infer/registry.mbt:404:5-404:18 Value read_file not found in package `fs`.
+warning /work/m0/src/infer/registry.mbt:423:14-423:17 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/infer/registry.mbt:424:18-424:31 Value read_file not found in package `fs`.
+warning /work/m0/src/infer/sample_model.mbt:387:14-387:17 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/infer/sample_model.mbt:388:5-388:18 Value read_file not found in package `fs`.
+error /work/m1/src/c/desc_builders.mbt:22:1-26:64 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:29:1-32:46 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:35:1-35:113 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:38:1-38:100 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:41:1-41:107 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:44:1-44:74 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:48:1-50:78 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:49:11-49:20 The type OpaquePtr is undefined.
+error /work/m1/src/c/desc_builders.mbt:54:1-57:74 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:55:13-55:22 The type OpaquePtr is undefined.
+error /work/m1/src/c/desc_builders.mbt:56:13-56:22 The type OpaquePtr is undefined.
+error /work/m1/src/c/desc_builders.mbt:61:1-64:79 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:62:15-62:24 The type OpaquePtr is undefined.
+error /work/m1/src/c/desc_builders.mbt:63:10-63:19 The type OpaquePtr is undefined.
+error /work/m1/src/c/desc_builders.mbt:68:1-71:70 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:69:16-69:25 The type OpaquePtr is undefined.
+error /work/m1/src/c/desc_builders.mbt:75:1-78:71 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:76:13-76:22 The type OpaquePtr is undefined.
+error /work/m1/src/c/desc_builders.mbt:82:1-84:88 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:83:12-83:21 The type OpaquePtr is undefined.
+error /work/m1/src/c/desc_builders.mbt:88:1-90:83 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:89:18-89:27 The type OpaquePtr is undefined.
+error /work/m1/src/c/desc_builders.mbt:93:1-96:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:99:1-108:76 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:111:1-123:94 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:126:1-129:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:132:1-138:79 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:162:1-165:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:168:1-168:96 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:171:1-177:81 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:180:1-188:78 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:191:1-194:46 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:198:1-203:61 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:206:1-209:61 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:212:1-224:70 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:227:1-228:87 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:231:1-231:107 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:234:1-234:79 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:237:1-240:78 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:243:1-248:84 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:251:1-259:79 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:262:1-265:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:268:1-268:111 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:271:1-274:83 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:277:1-281:86 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:284:1-290:92 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:293:1-302:70 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:305:1-317:88 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:320:1-323:81 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:326:1-329:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:332:1-332:135 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:335:1-335:133 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:338:1-338:137 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:341:1-341:135 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:344:1-344:151 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:347:1-347:149 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:350:1-361:70 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:364:1-367:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:370:1-374:82 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:377:1-382:82 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:385:1-388:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:391:1-391:147 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:394:1-394:173 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:397:1-397:171 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:400:1-400:169 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:403:1-403:165 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:406:1-406:181 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:409:1-409:165 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:412:1-412:199 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:415:1-418:57 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:421:1-425:90 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:428:1-431:79 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:434:1-437:82 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:440:1-443:86 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:446:1-449:89 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:452:1-455:86 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:458:1-461:90 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:464:1-467:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:470:1-472:83 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:475:1-478:83 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:481:1-481:142 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:484:1-488:86 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:491:1-495:92 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:498:1-504:97 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:507:1-515:102 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:518:1-521:55 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:524:1-524:159 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:527:1-530:61 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:533:1-533:140 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:536:1-539:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:545:1-548:83 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:551:1-554:82 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:557:1-560:61 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:563:1-568:74 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:571:1-574:68 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:577:1-580:75 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:583:1-586:97 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:589:1-592:58 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:595:1-600:72 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:603:1-606:66 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:609:1-612:73 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:615:1-618:56 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:621:1-624:87 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:627:1-631:94 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:634:1-638:106 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:641:1-652:113 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:676:1-679:99 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:682:1-685:93 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:688:1-691:92 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:694:1-697:92 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:700:1-703:55 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:706:1-706:137 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:709:1-712:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:718:1-720:72 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:723:1-726:56 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:729:1-732:63 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:735:1-738:70 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:741:1-752:73 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:755:1-760:84 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:763:1-767:86 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:770:1-782:81 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:785:1-788:79 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:791:1-794:78 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:797:1-800:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:803:1-805:93 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:808:1-811:94 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:814:1-818:86 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:821:1-837:97 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:840:1-856:104 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:949:1-959:83 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:962:1-965:103 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:968:1-970:84 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:973:1-979:85 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:982:1-985:85 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:988:1-1001:96 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1038:1-1041:51 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1044:1-1046:82 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1049:1-1055:74 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1058:1-1061:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1064:1-1068:76 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1071:1-1074:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1077:1-1082:72 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1085:1-1088:51 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1091:1-1095:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1098:1-1099:93 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1102:1-1102:92 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1105:1-1105:92 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1108:1-1108:112 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1111:1-1111:110 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1114:1-1114:156 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1117:1-1117:152 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1120:1-1120:114 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1123:1-1123:144 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1126:1-1126:120 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1129:1-1129:112 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1132:1-1132:142 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1135:1-1138:69 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1141:1-1144:89 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1147:1-1152:94 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/desc_builders.mbt:1155:1-1158:49 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:483:1-483:89 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:486:1-490:37 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:493:1-497:39 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:500:1-504:41 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:507:1-510:36 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:513:1-515:41 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:518:1-518:91 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:521:1-526:45 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:529:1-529:97 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:532:1-534:40 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:537:1-539:41 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:542:1-545:42 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:548:1-548:99 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:551:1-554:36 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:557:1-557:85 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:560:1-560:87 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:563:1-567:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:570:1-572:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:575:1-579:42 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:582:1-582:89 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:585:1-585:100 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:588:1-594:39 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:597:1-603:46 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:606:1-606:87 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:609:1-612:33 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:615:1-615:83 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:618:1-624:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:627:1-629:38 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:632:1-634:39 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:637:1-640:40 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:643:1-645:39 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:648:1-652:67 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:655:1-659:65 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:662:1-667:44 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:670:1-675:45 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:678:1-685:51 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:688:1-694:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:697:1-703:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:706:1-712:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:715:1-719:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:722:1-725:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:728:1-730:46 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:733:1-736:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:739:1-741:40 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:744:1-751:48 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:754:1-757:41 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:760:1-764:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:767:1-769:43 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:772:1-776:65 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:779:1-784:55 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:787:1-791:63 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:794:1-796:40 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:799:1-801:63 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:804:1-807:54 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:810:1-812:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:815:1-818:51 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:821:1-823:44 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:826:1-833:49 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:836:1-842:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:845:1-848:45 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:851:1-854:48 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:857:1-861:51 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:864:1-866:40 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:869:1-872:67 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:875:1-877:41 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:880:1-883:42 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:886:1-889:41 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:892:1-892:85 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:895:1-899:49 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:902:1-906:61 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:909:1-913:43 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:916:1-920:59 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:923:1-927:61 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:930:1-935:57 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:938:1-942:59 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:945:1-949:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:952:1-956:69 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:959:1-963:59 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:966:1-971:56 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:974:1-978:45 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:981:1-985:55 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:988:1-992:60 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:995:1-1000:62 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1003:1-1007:45 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1010:1-1010:87 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1013:1-1017:45 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1020:1-1024:36 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1027:1-1031:40 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1034:1-1034:105 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1037:1-1039:48 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1042:1-1042:94 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1045:1-1048:35 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1051:1-1056:29 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1059:1-1062:44 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1065:1-1068:39 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1071:1-1071:87 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1074:1-1077:33 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1080:1-1082:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1085:1-1087:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1090:1-1092:40 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1095:1-1097:41 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1100:1-1103:42 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1106:1-1110:33 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1113:1-1116:38 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1119:1-1122:42 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1125:1-1125:99 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1128:1-1128:62 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1131:1-1133:37 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1136:1-1136:93 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1139:1-1143:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1146:1-1151:46 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1154:1-1158:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1161:1-1164:49 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1167:1-1167:107 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1170:1-1170:95 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1173:1-1178:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1181:1-1187:44 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1190:1-1192:39 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1195:1-1197:40 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1200:1-1203:41 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1206:1-1206:93 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1209:1-1209:95 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1212:1-1212:97 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1215:1-1215:104 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1218:1-1218:95 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1221:1-1224:35 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1227:1-1227:81 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1230:1-1232:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1235:1-1235:106 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1238:1-1241:49 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1244:1-1244:83 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1247:1-1250:32 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1253:1-1258:30 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1261:1-1266:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1269:1-1276:35 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1279:1-1287:36 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1290:1-1292:37 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1295:1-1297:44 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1300:1-1306:42 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1309:1-1316:49 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1319:1-1323:57 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1326:1-1330:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1333:1-1337:56 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1340:1-1343:55 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1346:1-1348:51 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1351:1-1354:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1357:1-1359:45 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1362:1-1369:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1372:1-1378:51 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1381:1-1387:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1390:1-1393:46 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1396:1-1399:49 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1402:1-1408:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1411:1-1413:38 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1416:1-1419:39 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1422:1-1424:42 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1427:1-1430:55 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1433:1-1437:64 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1440:1-1446:40 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1449:1-1456:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1459:1-1463:55 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1466:1-1470:48 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1473:1-1475:39 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1478:1-1480:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1483:1-1485:62 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1488:1-1493:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1496:1-1499:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1502:1-1507:60 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1510:1-1517:65 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1520:1-1525:53 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1528:1-1535:58 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1538:1-1540:49 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1543:1-1546:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1549:1-1551:43 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1554:1-1561:48 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1564:1-1568:52 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1571:1-1577:49 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1580:1-1586:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1589:1-1592:44 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1595:1-1598:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1601:1-1607:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1610:1-1613:55 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1616:1-1622:51 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1625:1-1633:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1636:1-1640:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1643:1-1645:39 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1648:1-1651:66 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1654:1-1656:40 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1659:1-1662:41 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1665:1-1665:89 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1668:1-1668:91 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1671:1-1674:34 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1677:1-1681:33 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1684:1-1684:84 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1687:1-1689:37 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1692:1-1695:55 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1698:1-1700:38 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1703:1-1706:39 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1709:1-1711:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1714:1-1716:55 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1719:1-1721:59 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1724:1-1724:89 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1727:1-1729:49 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1732:1-1736:35 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1739:1-1744:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1747:1-1751:43 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1754:1-1754:97 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1757:1-1757:91 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1760:1-1763:34 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1766:1-1766:99 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1769:1-1769:89 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1772:1-1776:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1779:1-1779:91 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1782:1-1784:47 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1787:1-1789:54 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1792:1-1794:48 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1797:1-1797:95 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1800:1-1800:109 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1803:1-1805:50 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1808:1-1808:105 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1811:1-1813:76 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1816:1-1818:46 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1821:1-1821:93 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1824:1-1824:91 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1827:1-1830:34 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1833:1-1833:105 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1836:1-1836:107 extern "C" is unsupported in wasm-gc backend.
+error /work/m1/src/c/webgpu_capi.mbt:1839:1-1842:38 extern "C" is unsupported in wasm-gc backend.
+warning /work/m2/raw_handle.mbt:4:10-4:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/raw_handle.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/raw_handle.mbt:33:10-33:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/raw_handle.mbt:57:10-57:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/raw_handle.mbt:67:10-67:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/raw_handle.mbt:85:10-85:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/raw_handle.mbt:104:10-104:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/raw_handle.mbt:129:10-129:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/raw_handle.mbt:153:10-153:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/raw_handle.mbt:178:10-178:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/raw_handle.mbt:205:10-205:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/raw_handle.mbt:214:10-214:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: Legacy stdin JSON for prebuild script `build.js` in module `Milky2018/wgpu_mbt` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+[build failed] Milky2018/wgpu_mbt/c@Source@BuildCore:0
+[build failed] IvanAXu/moonvsr/cmd/api@Source@BuildCore:0
+[build failed] IvanAXu/moonvsr/src/infer@Source@BuildCore:0
+Failed with 36 warnings, 394 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

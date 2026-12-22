@@ -1,0 +1,405 @@
+[stdout]
+warning /work/m0/leakage_harness/moon.pkg:20:3-20:10 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/getrandom/moon.pkg:8:3-8:7 Package manifest `/work/m0/getrandom/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/pgp/gpg_interop/moon.pkg:7:3-7:10 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/tests/jwe_interop/moon.pkg:8:3-8:7 Package manifest `/work/m0/tests/jwe_interop/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/tests/pkcs8_interop/moon.pkg:11:3-11:7 Package manifest `/work/m0/tests/pkcs8_interop/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/tests/tls12_interop/moon.pkg:6:3-6:7 Package manifest `/work/m0/tests/tls12_interop/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/tests/tls13_interop/moon.pkg:11:3-11:7 Package manifest `/work/m0/tests/tls13_interop/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/tests/jose_interop/moon.pkg:9:3-9:10 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/tests/pgp_interop/moon.pkg:6:3-6:7 Package manifest `/work/m0/tests/pgp_interop/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/tests/verify_shim/moon.pkg:8:3-8:7 Package manifest `/work/m0/tests/verify_shim/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/tests/ssh_interop/moon.pkg:6:3-6:7 Package manifest `/work/m0/tests/ssh_interop/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/tests/aead_interop/moon.pkg:6:3-6:10 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/tests/cms_interop/moon.pkg:6:3-6:7 Package manifest `/work/m0/tests/cms_interop/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/tests/pkix_interop/moon.pkg:7:3-7:7 Package manifest `/work/m0/tests/pkix_interop/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/aead/aead.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/aead/aead.mbt:57:10-57:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/aead/aead_test.mbt:35:13-35:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/aead/aead_wbtest.mbt:35:13-35:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/aead/aes_gcm_test.mbt:37:13-37:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/aead/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/aeskw/aeskw.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/aeskw/aeskw_test.mbt:31:12-31:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/age_format/age.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/age_format/age.mbt:61:13-61:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/age_format/age.mbt:97:12-97:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/age_format/age.mbt:116:13-116:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/age_format/age.mbt:157:21-157:39 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/age_format/age.mbt:175:16-175:34 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/age_format/age.mbt:189:20-189:38 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/age_format/bech32.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/age_format/bech32.mbt:83:13-83:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/age_format/bech32.mbt:138:13-138:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/argon2/argon2.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/argon2/argon2.mbt:31:10-31:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/argon2/argon2.mbt:70:10-70:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/asn1/asn1.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/asn1/asn1.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/asn1/asn1.mbt:68:10-68:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/asn1/asn1.mbt:159:13-159:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/asn1/asn1.mbt:282:10-282:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/asn1/asn1.mbt:300:10-300:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/asn1/asn1.mbt:306:10-306:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/asn1/asn1.mbt:321:10-321:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/asn1/asn1.mbt:1029:17-1029:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/asn1/asn1.mbt:1068:17-1068:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/asn1/asn1.mbt:1237:31-1237:42 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/asn1/asn1.mbt:1238:35-1238:46 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/asn1/asn1.mbt:1251:17-1251:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/asn1/asn1.mbt:1256:15-1256:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/asn1/asn1.mbt:1259:31-1259:42 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/asn1/asn1.mbt:1283:11-1283:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/asn1/asn1_fuzz_test.mbt:118:13-118:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/asn1/asn1_test.mbt:10:7-10:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/bip32/bip32.mbt:45:10-45:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/bip32/bip32.mbt:51:3-51:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/bip32/bip32_test.mbt:42:13-42:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/bip39/bip39.mbt:24:10-24:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/bip39/bip39_test.mbt:34:13-34:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/bip39/bip39_test.mbt:48:11-48:30 Warning (test_unqualified_package): `entropy_to_mnemonic` is implicitly imported in test. Use `@bip39.entropy_to_mnemonic` instead.
+warning /work/m0/bip39/bip39_test.mbt:59:11-59:30 Warning (test_unqualified_package): `entropy_to_mnemonic` is implicitly imported in test. Use `@bip39.entropy_to_mnemonic` instead.
+warning /work/m0/bip39/bip39_test.mbt:71:11-71:30 Warning (test_unqualified_package): `entropy_to_mnemonic` is implicitly imported in test. Use `@bip39.entropy_to_mnemonic` instead.
+warning /work/m0/bip39/bip39_test.mbt:81:11-81:30 Warning (test_unqualified_package): `entropy_to_mnemonic` is implicitly imported in test. Use `@bip39.entropy_to_mnemonic` instead.
+warning /work/m0/bip39/bip39_test.mbt:90:11-90:30 Warning (test_unqualified_package): `entropy_to_mnemonic` is implicitly imported in test. Use `@bip39.entropy_to_mnemonic` instead.
+warning /work/m0/bip39/bip39_test.mbt:99:11-99:30 Warning (test_unqualified_package): `entropy_to_mnemonic` is implicitly imported in test. Use `@bip39.entropy_to_mnemonic` instead.
+warning /work/m0/bip39/bip39_test.mbt:100:14-100:33 Warning (test_unqualified_package): `mnemonic_to_entropy` is implicitly imported in test. Use `@bip39.mnemonic_to_entropy` instead.
+warning /work/m0/bip39/bip39_test.mbt:109:11-109:30 Warning (test_unqualified_package): `entropy_to_mnemonic` is implicitly imported in test. Use `@bip39.entropy_to_mnemonic` instead.
+warning /work/m0/bip39/bip39_test.mbt:110:14-110:33 Warning (test_unqualified_package): `mnemonic_to_entropy` is implicitly imported in test. Use `@bip39.mnemonic_to_entropy` instead.
+warning /work/m0/bip39/bip39_test.mbt:117:7-117:26 Warning (test_unqualified_package): `mnemonic_to_entropy` is implicitly imported in test. Use `@bip39.mnemonic_to_entropy` instead.
+warning /work/m0/bip39/bip39_test.mbt:130:7-130:26 Warning (test_unqualified_package): `mnemonic_to_entropy` is implicitly imported in test. Use `@bip39.mnemonic_to_entropy` instead.
+warning /work/m0/bip39/bip39_test.mbt:141:7-141:26 Warning (test_unqualified_package): `mnemonic_to_entropy` is implicitly imported in test. Use `@bip39.mnemonic_to_entropy` instead.
+warning /work/m0/bip39/bip39_test.mbt:152:7-152:26 Warning (test_unqualified_package): `mnemonic_to_entropy` is implicitly imported in test. Use `@bip39.mnemonic_to_entropy` instead.
+warning /work/m0/bip39/bip39_test.mbt:162:7-162:26 Warning (test_unqualified_package): `entropy_to_mnemonic` is implicitly imported in test. Use `@bip39.entropy_to_mnemonic` instead.
+warning /work/m0/bip39/bip39_test.mbt:169:5-169:24 Warning (test_unqualified_package): `entropy_to_mnemonic` is implicitly imported in test. Use `@bip39.entropy_to_mnemonic` instead.
+warning /work/m0/bip39/bip39_test.mbt:181:14-181:30 Warning (test_unqualified_package): `mnemonic_to_seed` is implicitly imported in test. Use `@bip39.mnemonic_to_seed` instead.
+warning /work/m0/bip39/bip39_test.mbt:191:14-191:30 Warning (test_unqualified_package): `mnemonic_to_seed` is implicitly imported in test. Use `@bip39.mnemonic_to_seed` instead.
+warning /work/m0/bip39/bip39_test.mbt:201:14-201:30 Warning (test_unqualified_package): `mnemonic_to_seed` is implicitly imported in test. Use `@bip39.mnemonic_to_seed` instead.
+warning /work/m0/bip39/bip39_test.mbt:211:14-211:30 Warning (test_unqualified_package): `mnemonic_to_seed` is implicitly imported in test. Use `@bip39.mnemonic_to_seed` instead.
+warning /work/m0/cbor/cbor.mbt:40:10-40:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cbor/cbor.mbt:54:10-54:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cbor/cbor.mbt:75:11-75:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cbor/cbor.mbt:80:11-80:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/cms/cms.mbt:40:10-40:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cms/cms.mbt:496:10-496:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cose/cose.mbt:31:10-31:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cose/cose.mbt:74:10-74:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/crl/crl.mbt:30:10-30:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/crl/crl.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/crl/crl.mbt:58:10-58:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/crypto_bigint/crypto_bigint.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/crypto_bigint/crypto_bigint.mbt:45:13-45:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/crypto_bigint/crypto_bigint.mbt:67:10-67:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ct/ct.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ech/ech.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ed25519/ed25519.mbt:36:10-36:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ed25519/ed25519.mbt:63:10-63:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ed25519/ed25519.mbt:313:3-313:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/ed25519/ed25519_test.mbt:32:13-32:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ed25519/ed25519_wbtest.mbt:6:13-6:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ed25519/moon.pkg:3:3-3:28 Warning (unused_package): Unused package 'moonbitlang/core/bigint'
+warning /work/m0/ed25519/moon.pkg:7:3-7:42 Warning (unused_package): Unused package 'justinwongcn/experimental_crypto/pkix'
+warning /work/m0/ed25519/moon.pkg:14:3-14:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/ed448/ed448.mbt:12:3-12:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/git_object/git_object.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/git_object/git_object.mbt:24:10-24:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/git_object/git_object.mbt:145:12-145:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/git_object/git_object.mbt:154:13-154:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/git_object/git_object.mbt:363:12-363:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/git_object/git_object.mbt:395:13-395:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/git_object/git_object.mbt:434:12-434:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/git_object/git_object.mbt:446:12-446:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/git_object/git_object.mbt:460:14-460:32 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/git_object/git_object.mbt:472:12-472:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/git_object/git_object_test.mbt:207:12-207:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/hash/blake2b.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/hash/blake3.mbt:65:10-65:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/hash/moon.pkg:7:3-7:32 Warning (unused_package): Unused package 'moonbitlang/core/quickcheck'
+warning /work/m0/hkdf/hkdf.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/hkdf/hkdf.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/hkdf/hkdf.mbt:85:13-85:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/hkdf/hkdf.mbt:86:13-86:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/hkdf/hkdf.mbt:89:9-89:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/hpke/hpke.mbt:53:10-53:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwe/jwe.mbt:46:10-46:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwe/jwe.mbt:52:10-52:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwe/jwe.mbt:87:10-87:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwe/jwe.mbt:164:13-164:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwe/jwe.mbt:174:13-174:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwe/jwe.mbt:276:13-276:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwe/jwe_fuzz_test.mbt:58:15-58:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwe/jwe_reference_test.mbt:5:13-5:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwe/jwe_test.mbt:108:13-108:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwe/jwe_test.mbt:126:13-126:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwe/jwe_test.mbt:175:13-175:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwe/jwe_test.mbt:372:15-372:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwe/jwe_test.mbt:666:15-666:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwk/jwk.mbt:63:10-63:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwk/jwk.mbt:72:13-72:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwk/jwk.mbt:82:13-82:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwk/jwk.mbt:141:13-141:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwk/jwk.mbt:878:13-878:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwk/jwk.mbt:943:13-943:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwk/jwk_fuzz_test.mbt:8:13-8:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt.mbt:36:10-36:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:181:10-181:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:189:10-189:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:200:10-200:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:214:10-214:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:235:13-235:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt.mbt:248:13-248:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt.mbt:553:13-553:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt.mbt:776:13-776:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt.mbt:1346:10-1346:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:1579:13-1579:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt.mbt:1922:10-1922:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:2124:10-2124:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:2387:10-2387:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:2513:10-2513:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:2615:10-2615:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:2723:10-2723:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:3253:10-3253:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:3270:10-3270:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt_fuzz_test.mbt:11:13-11:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_fuzz_test.mbt:36:13-36:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_fuzz_test.mbt:54:15-54:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_fuzz_test.mbt:104:15-104:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_reference_test.mbt:15:13-15:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_reference_test.mbt:25:13-25:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_reference_test.mbt:128:13-128:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_reference_test.mbt:162:13-162:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_test.mbt:43:13-43:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_test.mbt:62:13-62:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_test.mbt:3127:15-3127:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_test.mbt:3195:15-3195:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_test.mbt:3229:15-3229:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_test.mbt:3559:15-3559:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_test.mbt:3612:15-3612:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_test.mbt:3665:15-3665:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_test.mbt:4707:15-4707:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/jwt/jwt_test.mbt:6143:15-6143:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/leakage_harness/main.mbt:253:13-253:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/leakage_harness/main.mbt:681:7-681:16 Warning (deprecated): Use `@env.exit()` from `moonbitlang/core/env` instead.
+warning /work/m0/leakage_harness/main.mbt:778:29-778:46 Warning (deprecated): Use `@env.args()` from `moonbitlang/core/env` instead. On the JavaScript backend, `@env.args()` returns `process.argv` unchanged, while this function omits `process.argv[0]`, the JavaScript runtime executable.
+warning /work/m0/leakage_harness/main.mbt:791:7-791:16 Warning (deprecated): Use `@env.exit()` from `moonbitlang/core/env` instead.
+warning /work/m0/leakage_harness/main.mbt:803:7-803:16 Warning (deprecated): Use `@env.exit()` from `moonbitlang/core/env` instead.
+warning /work/m0/leakage_harness/main.mbt:815:7-815:16 Warning (deprecated): Use `@env.exit()` from `moonbitlang/core/env` instead.
+warning /work/m0/leakage_harness/main.mbt:825:7-825:16 Warning (deprecated): Use `@env.exit()` from `moonbitlang/core/env` instead.
+warning /work/m0/leakage_harness/main.mbt:832:7-832:16 Warning (deprecated): Use `@env.exit()` from `moonbitlang/core/env` instead.
+warning /work/m0/leakage_harness/main.mbt:842:7-842:16 Warning (deprecated): Use `@env.exit()` from `moonbitlang/core/env` instead.
+warning /work/m0/leakage_harness/main.mbt:846:7-846:16 Warning (deprecated): Use `@env.exit()` from `moonbitlang/core/env` instead.
+warning /work/m0/leakage_harness/main.mbt:859:9-859:18 Warning (deprecated): Use `@env.exit()` from `moonbitlang/core/env` instead.
+warning /work/m0/leakage_harness/main.mbt:868:7-868:16 Warning (deprecated): Use `@env.exit()` from `moonbitlang/core/env` instead.
+warning /work/m0/leakage_harness/main.mbt:874:5-874:14 Warning (deprecated): Use `@env.exit()` from `moonbitlang/core/env` instead.
+warning /work/m0/leakage_harness/main.mbt:889:5-889:14 Warning (deprecated): Use `@env.exit()` from `moonbitlang/core/env` instead.
+warning /work/m0/mlkem/mlkem.mbt:71:10-71:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/naclbox/naclbox.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/naclbox/naclbox_test.mbt:47:13-47:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/noise/noise.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/noise/noise.mbt:259:10-259:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/noise/noise.mbt:268:10-268:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocsp/ocsp.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocsp/ocsp.mbt:43:10-43:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocsp/ocsp.mbt:56:10-56:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocsp/ocsp.mbt:75:10-75:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocsp/ocsp.mbt:88:10-88:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocsp/ocsp.mbt:133:10-133:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/p256/ecdh_test.mbt:31:12-31:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/p256/fe_wbtest.mbt:88:11-88:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:103:17-103:36 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:117:11-117:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:144:18-144:37 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:153:11-153:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:168:17-168:36 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:169:17-169:36 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:193:11-193:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:208:17-208:36 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:209:17-209:36 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:223:11-223:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:232:17-232:36 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:245:15-245:34 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:246:15-246:34 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:314:13-314:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/fe_wbtest.mbt:366:13-366:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/moon.pkg:6:3-6:42 Warning (unused_package): Unused package 'justinwongcn/experimental_crypto/pkix'
+warning /work/m0/p256/p256.mbt:26:3-26:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/p256.mbt:34:3-34:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/p256.mbt:43:3-43:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/p256.mbt:51:3-51:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/p256.mbt:59:3-59:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p256/p256.mbt:256:10-256:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/p256/p256.mbt:412:10-412:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/p256/point_mont_fe_wbtest.mbt:125:13-125:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p384/ecdh_test.mbt:31:12-31:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/p384/moon.pkg:6:3-6:42 Warning (unused_package): Unused package 'justinwongcn/experimental_crypto/pkix'
+warning /work/m0/p384/p384.mbt:17:3-17:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p384/p384.mbt:25:3-25:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p384/p384.mbt:34:3-34:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p384/p384.mbt:42:3-42:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p384/p384.mbt:50:3-50:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p384/p384.mbt:218:10-218:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/p384/p384.mbt:354:10-354:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/p384/point_fe_wbtest.mbt:114:13-114:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p521/moon.pkg:6:3-6:42 Warning (unused_package): Unused package 'justinwongcn/experimental_crypto/pkix'
+warning /work/m0/p521/moon.pkg:12:3-12:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/p521/p521.mbt:17:3-17:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p521/p521.mbt:25:3-25:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p521/p521.mbt:34:3-34:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p521/p521.mbt:42:3-42:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p521/p521.mbt:50:3-50:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/p521/p521.mbt:218:10-218:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/p521/p521.mbt:354:10-354:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/p521/point_fe_wbtest.mbt:114:13-114:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/pbkdf2/pbkdf2.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pbkdf2/pbkdf2.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pem/pem.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pem/pem.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pem/pem.mbt:101:13-101:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pem/pem.mbt:218:15-218:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pem/pem.mbt:262:13-262:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pem/pem.mbt:299:13-299:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pem/pem.mbt:338:13-338:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pem/pem.mbt:364:14-364:32 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pem/pem.mbt:365:14-365:32 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pem/pem_fuzz_test.mbt:64:15-64:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pem/pem_test.mbt:286:13-286:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pgp/armor.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pgp/armor.mbt:50:13-50:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pgp/armor.mbt:160:13-160:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pgp/armor.mbt:180:13-180:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pgp/pgp.mbt:1025:12-1025:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pkcs8/pkcs8.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkcs8/pkcs8.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkcs8/pkcs8.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkcs8/pkcs8.mbt:241:13-241:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/pkcs8/pkcs8.mbt:279:7-279:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/pkcs8/pkcs8_test.mbt:463:16-463:27 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/pkcs8/pkcs8_test.mbt:466:16-466:27 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/pkix/pkix.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkix/pkix.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkix/pkix.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkix/pkix.mbt:27:10-27:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkix/pkix.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkix/pkix.mbt:40:10-40:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkix/pkix.mbt:54:10-54:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkix/pkix.mbt:61:10-61:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkix/pkix.mbt:69:10-69:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkix/pkix.mbt:775:7-775:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/pkix/pkix_test.mbt:45:9-45:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/pkix/pkix_test.mbt:58:7-58:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/pkix_verify/moon.pkg:12:3-12:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/pkix_verify/pkix_verify.mbt:79:10-79:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pkix_verify/pkix_verify.mbt:399:13-399:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pkix_verify/pkix_verify.mbt:603:13-603:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pqhybrid/x25519mlkem768.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/quic/quic.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/quic/quic_test.mbt:30:12-30:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/rsa/moon.pkg:6:3-6:42 Warning (unused_package): Unused package 'justinwongcn/experimental_crypto/pkix'
+warning /work/m0/rsa/oaep.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/rsa/rsa.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/rsa/rsa.mbt:37:10-37:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/scrypt/scrypt.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/scrypt/scrypt.mbt:30:10-30:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/secp256k1/point_fe_wbtest.mbt:116:13-116:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/secp256k1/secp256k1.mbt:26:3-26:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/secp256k1/secp256k1.mbt:40:3-40:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/secp256k1/secp256k1.mbt:50:3-50:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/secp256k1/secp256k1.mbt:58:3-58:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/secp256k1/secp256k1.mbt:66:3-66:22 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/secp256k1/secp256k1.mbt:236:10-236:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/secp256k1/secp256k1.mbt:417:10-417:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/secp256k1/secp256k1_test.mbt:244:11-244:30 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/sha3/sha3_test.mbt:6:12-6:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/allowed_signers.mbt:77:14-77:32 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/allowed_signers.mbt:643:13-643:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/allowed_signers.mbt:680:13-680:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/allowed_signers.mbt:700:13-700:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/allowed_signers.mbt:729:12-729:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/allowed_signers.mbt:750:13-750:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/pubkey.mbt:41:10-41:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ssh/pubkey.mbt:139:13-139:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/pubkey.mbt:348:14-348:32 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/pubkey.mbt:486:12-486:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/pubkey.mbt:521:14-521:32 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/pubkey.mbt:532:13-532:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/ssh_test.mbt:174:12-174:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/sshsig.mbt:127:13-127:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/sshsig.mbt:163:13-163:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/sshsig.mbt:192:13-192:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/sshsig.mbt:232:12-232:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/sshsig.mbt:257:13-257:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/sshsig.mbt:275:13-275:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ssh/wire.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ssh/wire.mbt:105:13-105:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/tests/aead_interop/main.mbt:16:12-16:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/tests/jose_interop/main.mbt:17:12-17:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/tests/jwe_interop/interop.mbt:39:12-39:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/tests/verify_shim/interop.mbt:39:12-39:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/tls12/handshake.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls12/handshake.mbt:60:10-60:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls12/key_exchange.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls12/messages.mbt:15:10-15:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls12/moon.pkg:10:3-10:45 Warning (unused_package): Unused package 'justinwongcn/experimental_crypto/ed25519'
+warning /work/m0/tls12/moon.pkg:15:3-15:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/tls12/prf_test.mbt:33:12-33:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/tls12/record.mbt:26:10-26:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls12/record.mbt:57:10-57:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls12/server_auth.mbt:27:10-27:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls12/server_auth.mbt:37:10-37:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls13/auth.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls13/client.mbt:59:10-59:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls13/client.mbt:314:13-314:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/tls13/handshake.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls13/handshake.mbt:67:10-67:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls13/key_schedule.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls13/key_schedule.mbt:92:9-92:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/tls13/key_schedule.mbt:93:9-93:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/tls13/key_schedule.mbt:96:9-96:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/tls13/key_schedule.mbt:127:6-127:17 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/tls13/key_schedule.mbt:129:6-129:17 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/tls13/messages.mbt:15:10-15:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls13/messages.mbt:98:10-98:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls13/messages.mbt:139:10-139:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls13/moon.pkg:9:3-9:45 Warning (unused_package): Unused package 'justinwongcn/experimental_crypto/ed25519'
+warning /work/m0/tls13/record.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls13/record.mbt:48:10-48:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/tls13/record.mbt:111:10-111:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/totp/totp.mbt:103:13-103:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/totp/totp.mbt:275:13-275:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/totp/totp.mbt:310:13-310:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/totp/totp.mbt:343:13-343:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/webauthn/webauthn.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/webauthn/webauthn.mbt:46:10-46:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/webpush/webpush.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/webpush/webpush_test.mbt:39:13-39:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/x25519/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/x25519/x25519.mbt:33:10-33:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/x25519/x25519.mbt:44:10-44:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/x25519/x25519.mbt:49:10-49:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/x25519/x25519.mbt:67:10-67:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/x448/x448.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/x448/x448_test.mbt:28:12-28:30 Warning (deprecated): Use `StringBuilder()` instead
+{"package":"justinwongcn/experimental_crypto/asn1","filename":"asn1_fuzz_test.mbt","index":"4","test_name":"fuzz asn1: length write_length / read_length round-trip","message":"Error\n    at @justinwongcn/experimental_crypto/asn1.write_length /work/m0/asn1/asn1.mbt:453 (wasm://wasm/0013cc66:wasm-function[293]:0x9a2b)\n    at @justinwongcn/experimental_crypto/asn1_blackbox_test.__test_61736e315f66757a7a5f746573742e6d6274_4 /work/m0/asn1/asn1_fuzz_test.mbt:80 (wasm://wasm/0013cc66:wasm-function[135]:0x35d0)\n    at @justinwongcn/experimental_crypto/asn1_blackbox_test.__test_61736e315f66757a7a5f746573742e6d6274_4.dyncall (wasm://wasm/0013cc66:wasm-function[16]:0x282c)\n    at @justinwongcn/experimental_crypto/asn1_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/asn1/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/0013cc66:wasm-function[121]:0x301d)\n    at impl @justinwongcn/experimental_crypto/asn1_blackbox_test.MoonBit_Test_Driver for @justinwongcn/experimental_crypto/asn1_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/asn1/__generated_driver_for_blackbox_test.mbt:639 (wasm://wasm/0013cc66:wasm-function[119]:0x2fcf)\n    at @justinwongcn/experimental_crypto/asn1_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/asn1/__generated_driver_for_blackbox_test.mbt:817 (wasm://wasm/0013cc66:wasm-function[111]:0x2af5)\n    at @justinwongcn/experimental_crypto/asn1_blackbox_test.moonbit_test_driver_internal_execute /work/m0/asn1/__generated_driver_for_blackbox_test.mbt:744 (wasm://wasm/0013cc66:wasm-function[110]:0x2a82)\n    at @justinwongcn/experimental_crypto/asn1_blackbox_test.moonbit_test_driver_internal_execute.wrapper /work/m0/asn1/__generated_driver_for_blackbox_test.mbt:762 (wasm://wasm/0013cc66:wasm-function[109]:0x2a64)"}
+{"package":"justinwongcn/experimental_crypto/hkdf","filename":"hkdf_fuzz_test.mbt","index":"2","test_name":"fuzz hkdf: length parameter respected","message":"Error\n    at @justinwongcn/experimental_crypto/hkdf_blackbox_test.__test_686b64665f66757a7a5f746573742e6d6274_2 /work/m0/hkdf/hkdf_fuzz_test.mbt:48 (wasm://wasm/0009d15e:wasm-function[59]:0x2916)\n    at @justinwongcn/experimental_crypto/hkdf_blackbox_test.__test_686b64665f66757a7a5f746573742e6d6274_2.dyncall (wasm://wasm/0009d15e:wasm-function[24]:0x1a9b)\n    at @justinwongcn/experimental_crypto/hkdf_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/hkdf/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/0009d15e:wasm-function[44]:0x2051)\n    at impl @justinwongcn/experimental_crypto/hkdf_blackbox_test.MoonBit_Test_Driver for @justinwongcn/experimental_crypto/hkdf_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/hkdf/__generated_driver_for_blackbox_test.mbt:560 (wasm://wasm/0009d15e:wasm-function[42]:0x2008)\n    at @justinwongcn/experimental_crypto/hkdf_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/hkdf/__generated_driver_for_blackbox_test.mbt:738 (wasm://wasm/0009d15e:wasm-function[34]:0x1b56)\n    at @justinwongcn/experimental_crypto/hkdf_blackbox_test.moonbit_test_driver_internal_execute /work/m0/hkdf/__generated_driver_for_blackbox_test.mbt:665 (wasm://wasm/0009d15e:wasm-function[33]:0x1ae8)\n    at @justinwongcn/experimental_crypto/hkdf_blackbox_test.moonbit_test_driver_internal_execute.wrapper /work/m0/hkdf/__generated_driver_for_blackbox_test.mbt:683 (wasm://wasm/0009d15e:wasm-function[32]:0x1acc)"}
+{"package":"justinwongcn/experimental_crypto/hkdf","filename":"hkdf_fuzz_test.mbt","index":"5","test_name":"fuzz hkdf: SHA-384 / SHA-512 deterministic and length-exact","message":"Error\n    at @justinwongcn/experimental_crypto/hkdf_blackbox_test.__test_686b64665f66757a7a5f746573742e6d6274_5 /work/m0/hkdf/hkdf_fuzz_test.mbt:92 (wasm://wasm/0009d15e:wasm-function[56]:0x24c8)\n    at @justinwongcn/experimental_crypto/hkdf_blackbox_test.__test_686b64665f66757a7a5f746573742e6d6274_5.dyncall (wasm://wasm/0009d15e:wasm-function[14]:0x1a59)\n    at @justinwongcn/experimental_crypto/hkdf_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/hkdf/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/0009d15e:wasm-function[44]:0x2051)\n    at impl @justinwongcn/experimental_crypto/hkdf_blackbox_test.MoonBit_Test_Driver for @justinwongcn/experimental_crypto/hkdf_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/hkdf/__generated_driver_for_blackbox_test.mbt:560 (wasm://wasm/0009d15e:wasm-function[42]:0x2008)\n    at @justinwongcn/experimental_crypto/hkdf_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/hkdf/__generated_driver_for_blackbox_test.mbt:738 (wasm://wasm/0009d15e:wasm-function[34]:0x1b56)\n    at @justinwongcn/experimental_crypto/hkdf_blackbox_test.moonbit_test_driver_internal_execute /work/m0/hkdf/__generated_driver_for_blackbox_test.mbt:665 (wasm://wasm/0009d15e:wasm-function[33]:0x1ae8)\n    at @justinwongcn/experimental_crypto/hkdf_blackbox_test.moonbit_test_driver_internal_execute.wrapper /work/m0/hkdf/__generated_driver_for_blackbox_test.mbt:683 (wasm://wasm/0009d15e:wasm-function[32]:0x1acc)"}
+{"package":"justinwongcn/experimental_crypto/jwk","filename":"jwk_fuzz_test.mbt","index":"0","test_name":"fuzz jwk: parsers never panic on random strings","message":"Error\n    at @moonbitlang/core/option.Option::unwrap[Char] /moon/lib/core/builtin/option.mbt:40 (wasm://wasm/001de20a:wasm-function[888]:0x24a0f)\n    at @justinwongcn/experimental_crypto/jwk.json_scan_value /work/m0/jwk/jwk.mbt:261 (wasm://wasm/001de20a:wasm-function[174]:0x95ed)\n    at @justinwongcn/experimental_crypto/jwk.reject_duplicate_json_keys /work/m0/jwk/jwk.mbt:273 (wasm://wasm/001de20a:wasm-function[171]:0x90ea)\n    at @justinwongcn/experimental_crypto/jwk.parse_object /work/m0/jwk/jwk.mbt:115 (wasm://wasm/001de20a:wasm-function[170]:0x900e)\n    at @justinwongcn/experimental_crypto/jwk.parse_public /work/m0/jwk/jwk.mbt:688 (wasm://wasm/001de20a:wasm-function[145]:0x78ac)\n    at @justinwongcn/experimental_crypto/jwk_blackbox_test.__test_6a776b5f66757a7a5f746573742e6d6274_0 /work/m0/jwk/jwk_fuzz_test.mbt:51 (wasm://wasm/001de20a:wasm-function[78]:0x4a59)\n    at @justinwongcn/experimental_crypto/jwk_blackbox_test.__test_6a776b5f66757a7a5f746573742e6d6274_0.dyncall (wasm://wasm/001de20a:wasm-function[21]:0x397c)\n    at @justinwongcn/experimental_crypto/jwk_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/jwk/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/001de20a:wasm-function[63]:0x3fe2)\n    at impl @justinwongcn/experimental_crypto/jwk_blackbox_test.MoonBit_Test_Driver for @justinwongcn/experimental_crypto/jwk_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/jwk/__generated_driver_for_blackbox_test.mbt:579 (wasm://wasm/001de20a:wasm-function[61]:0x3f94)\n    at @justinwongcn/experimental_crypto/jwk_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/jwk/__generated_driver_for_blackbox_test.mbt:757 (wasm://wasm/001de20a:wasm-function[53]:0x3ac9)"}
+{"package":"justinwongcn/experimental_crypto/pem","filename":"pem_fuzz_test.mbt","index":"0","test_name":"fuzz pem: decode never panics on random strings","message":"Error\n    at @moonbitlang/core/option.Option::unwrap[Char] /moon/lib/core/builtin/option.mbt:40 (wasm://wasm/000c33fa:wasm-function[376]:0xcefc)\n    at @justinwongcn/experimental_crypto/pem.trim /work/m0/pem/pem.mbt:321 (wasm://wasm/000c33fa:wasm-function[121]:0x4d12)\n    at @justinwongcn/experimental_crypto/pem.decode_all /work/m0/pem/pem.mbt:174 (wasm://wasm/000c33fa:wasm-function[120]:0x4934)\n    at @justinwongcn/experimental_crypto/pem.decode /work/m0/pem/pem.mbt:26 (wasm://wasm/000c33fa:wasm-function[119]:0x47ff)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.__test_70656d5f66757a7a5f746573742e6d6274_0 /work/m0/pem/pem_fuzz_test.mbt:14 (wasm://wasm/000c33fa:wasm-function[67]:0x2bf5)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.__test_70656d5f66757a7a5f746573742e6d6274_0.dyncall (wasm://wasm/000c33fa:wasm-function[35]:0x1d7c)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/pem/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/000c33fa:wasm-function[52]:0x2338)\n    at impl @justinwongcn/experimental_crypto/pem_blackbox_test.MoonBit_Test_Driver for @justinwongcn/experimental_crypto/pem_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/pem/__generated_driver_for_blackbox_test.mbt:570 (wasm://wasm/000c33fa:wasm-function[50]:0x22f1)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/pem/__generated_driver_for_blackbox_test.mbt:748 (wasm://wasm/000c33fa:wasm-function[42]:0x1e28)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.moonbit_test_driver_internal_execute /work/m0/pem/__generated_driver_for_blackbox_test.mbt:675 (wasm://wasm/000c33fa:wasm-function[41]:0x1db9)"}
+{"package":"justinwongcn/experimental_crypto/pem","filename":"pem_fuzz_test.mbt","index":"1","test_name":"fuzz pem: decode_all never panics on random strings","message":"Error\n    at @moonbitlang/core/option.Option::unwrap[Char] /moon/lib/core/builtin/option.mbt:40 (wasm://wasm/000c33fa:wasm-function[376]:0xcefc)\n    at @justinwongcn/experimental_crypto/pem.trim /work/m0/pem/pem.mbt:321 (wasm://wasm/000c33fa:wasm-function[121]:0x4d12)\n    at @justinwongcn/experimental_crypto/pem.decode_all /work/m0/pem/pem.mbt:174 (wasm://wasm/000c33fa:wasm-function[120]:0x4934)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.__test_70656d5f66757a7a5f746573742e6d6274_1 /work/m0/pem/pem_fuzz_test.mbt:22 (wasm://wasm/000c33fa:wasm-function[66]:0x2b4e)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.__test_70656d5f66757a7a5f746573742e6d6274_1.dyncall (wasm://wasm/000c33fa:wasm-function[12]:0x1cec)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/pem/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/000c33fa:wasm-function[52]:0x2338)\n    at impl @justinwongcn/experimental_crypto/pem_blackbox_test.MoonBit_Test_Driver for @justinwongcn/experimental_crypto/pem_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/pem/__generated_driver_for_blackbox_test.mbt:570 (wasm://wasm/000c33fa:wasm-function[50]:0x22f1)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/pem/__generated_driver_for_blackbox_test.mbt:748 (wasm://wasm/000c33fa:wasm-function[42]:0x1e28)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.moonbit_test_driver_internal_execute /work/m0/pem/__generated_driver_for_blackbox_test.mbt:675 (wasm://wasm/000c33fa:wasm-function[41]:0x1db9)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.moonbit_test_driver_internal_execute.wrapper /work/m0/pem/__generated_driver_for_blackbox_test.mbt:693 (wasm://wasm/000c33fa:wasm-function[40]:0x1d9d)"}
+{"package":"justinwongcn/experimental_crypto/pem","filename":"pem_fuzz_test.mbt","index":"2","test_name":"fuzz pem: accepted block round-trips through encode/decode","message":"Error\n    at @moonbitlang/core/option.Option::unwrap[Char] /moon/lib/core/builtin/option.mbt:40 (wasm://wasm/000c33fa:wasm-function[376]:0xcefc)\n    at @justinwongcn/experimental_crypto/pem.trim /work/m0/pem/pem.mbt:321 (wasm://wasm/000c33fa:wasm-function[121]:0x4d12)\n    at @justinwongcn/experimental_crypto/pem.decode_all /work/m0/pem/pem.mbt:174 (wasm://wasm/000c33fa:wasm-function[120]:0x4934)\n    at @justinwongcn/experimental_crypto/pem.decode /work/m0/pem/pem.mbt:26 (wasm://wasm/000c33fa:wasm-function[119]:0x47ff)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.__test_70656d5f66757a7a5f746573742e6d6274_2 /work/m0/pem/pem_fuzz_test.mbt:31 (wasm://wasm/000c33fa:wasm-function[65]:0x296d)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.__test_70656d5f66757a7a5f746573742e6d6274_2.dyncall (wasm://wasm/000c33fa:wasm-function[28]:0x1d50)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/pem/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/000c33fa:wasm-function[52]:0x2338)\n    at impl @justinwongcn/experimental_crypto/pem_blackbox_test.MoonBit_Test_Driver for @justinwongcn/experimental_crypto/pem_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/pem/__generated_driver_for_blackbox_test.mbt:570 (wasm://wasm/000c33fa:wasm-function[50]:0x22f1)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/pem/__generated_driver_for_blackbox_test.mbt:748 (wasm://wasm/000c33fa:wasm-function[42]:0x1e28)\n    at @justinwongcn/experimental_crypto/pem_blackbox_test.moonbit_test_driver_internal_execute /work/m0/pem/__generated_driver_for_blackbox_test.mbt:675 (wasm://wasm/000c33fa:wasm-function[41]:0x1db9)"}
+{"package":"justinwongcn/experimental_crypto/pkcs8","filename":"pkcs8_fuzz_test.mbt","index":"2","test_name":"fuzz pkcs8: parse_pem never panics on random strings","message":"Error\n    at @moonbitlang/core/option.Option::unwrap[Char] /moon/lib/core/builtin/option.mbt:40 (wasm://wasm/001989ee:wasm-function[750]:0x1f907)\n    at @justinwongcn/experimental_crypto/pem.trim /work/m0/pem/pem.mbt:321 (wasm://wasm/001989ee:wasm-function[288]:0xc91f)\n    at @justinwongcn/experimental_crypto/pem.decode_strict /work/m0/pem/pem.mbt:83 (wasm://wasm/001989ee:wasm-function[286]:0xc587)\n    at @justinwongcn/experimental_crypto/pkcs8.parse_pem /work/m0/pkcs8/pkcs8.mbt:566 (wasm://wasm/001989ee:wasm-function[228]:0x8df4)\n    at @justinwongcn/experimental_crypto/pkcs8_blackbox_test.__test_706b6373385f66757a7a5f746573742e6d6274_2 /work/m0/pkcs8/pkcs8_fuzz_test.mbt:26 (wasm://wasm/001989ee:wasm-function[152]:0x5c82)\n    at @justinwongcn/experimental_crypto/pkcs8_blackbox_test.__test_706b6373385f66757a7a5f746573742e6d6274_2.dyncall (wasm://wasm/001989ee:wasm-function[38]:0x324b)\n    at @justinwongcn/experimental_crypto/pkcs8_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/pkcs8/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/001989ee:wasm-function[91]:0x390f)\n    at impl @justinwongcn/experimental_crypto/pkcs8_blackbox_test.MoonBit_Test_Driver for @justinwongcn/experimental_crypto/pkcs8_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/pkcs8/__generated_driver_for_blackbox_test.mbt:597 (wasm://wasm/001989ee:wasm-function[89]:0x38c7)\n    at @justinwongcn/experimental_crypto/pkcs8_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/pkcs8/__generated_driver_for_blackbox_test.mbt:775 (wasm://wasm/001989ee:wasm-function[81]:0x33f4)\n    at @justinwongcn/experimental_crypto/pkcs8_blackbox_test.moonbit_test_driver_internal_execute /work/m0/pkcs8/__generated_driver_for_blackbox_test.mbt:702 (wasm://wasm/001989ee:wasm-function[80]:0x337f)"}
+{"package":"justinwongcn/experimental_crypto/pkcs8","filename":"pkcs8_fuzz_test.mbt","index":"3","test_name":"fuzz pkcs8: parse_encrypted_pem never panics on random strings","message":"Error\n    at @moonbitlang/core/option.Option::unwrap[Char] /moon/lib/core/builtin/option.mbt:40 (wasm://wasm/001989ee:wasm-function[750]:0x1f907)\n    at @justinwongcn/experimental_crypto/pem.trim /work/m0/pem/pem.mbt:321 (wasm://wasm/001989ee:wasm-function[288]:0xc91f)\n    at @justinwongcn/experimental_crypto/pem.decode_strict /work/m0/pem/pem.mbt:83 (wasm://wasm/001989ee:wasm-function[286]:0xc587)\n    at @justinwongcn/experimental_crypto/pkcs8.parse_encrypted_pem /work/m0/pkcs8/pkcs8.mbt:589 (wasm://wasm/001989ee:wasm-function[226]:0x8cfd)\n    at @justinwongcn/experimental_crypto/pkcs8_blackbox_test.__test_706b6373385f66757a7a5f746573742e6d6274_3 /work/m0/pkcs8/pkcs8_fuzz_test.mbt:34 (wasm://wasm/001989ee:wasm-function[151]:0x5bda)\n    at @justinwongcn/experimental_crypto/pkcs8_blackbox_test.__test_706b6373385f66757a7a5f746573742e6d6274_3.dyncall (wasm://wasm/001989ee:wasm-function[75]:0x3345)\n    at @justinwongcn/experimental_crypto/pkcs8_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/pkcs8/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/001989ee:wasm-function[91]:0x390f)\n    at impl @justinwongcn/experimental_crypto/pkcs8_blackbox_test.MoonBit_Test_Driver for @justinwongcn/experimental_crypto/pkcs8_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/pkcs8/__generated_driver_for_blackbox_test.mbt:597 (wasm://wasm/001989ee:wasm-function[89]:0x38c7)\n    at @justinwongcn/experimental_crypto/pkcs8_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/pkcs8/__generated_driver_for_blackbox_test.mbt:775 (wasm://wasm/001989ee:wasm-function[81]:0x33f4)\n    at @justinwongcn/experimental_crypto/pkcs8_blackbox_test.moonbit_test_driver_internal_execute /work/m0/pkcs8/__generated_driver_for_blackbox_test.mbt:702 (wasm://wasm/001989ee:wasm-function[80]:0x337f)"}
+{"package":"justinwongcn/experimental_crypto/rsa","filename":"rsa_fuzz_test.mbt","index":"2","test_name":"fuzz rsa: private key PEM loader never panics on random strings","message":"Error\n    at @moonbitlang/core/option.Option::unwrap[Char] /moon/lib/core/builtin/option.mbt:40 (wasm://wasm/001ad92a:wasm-function[744]:0x1e407)\n    at @justinwongcn/experimental_crypto/pem.trim /work/m0/pem/pem.mbt:321 (wasm://wasm/001ad92a:wasm-function[293]:0xc2f5)\n    at @justinwongcn/experimental_crypto/pem.decode_strict /work/m0/pem/pem.mbt:83 (wasm://wasm/001ad92a:wasm-function[291]:0xbf77)\n    at @justinwongcn/experimental_crypto/pkcs8.parse_pem /work/m0/pkcs8/pkcs8.mbt:566 (wasm://wasm/001ad92a:wasm-function[249]:0x9b28)\n    at @justinwongcn/experimental_crypto/rsa.RsaPrivateKey::from_pkcs8_pem /work/m0/rsa/rsa.mbt:580 (wasm://wasm/001ad92a:wasm-function[219]:0x8594)\n    at @justinwongcn/experimental_crypto/rsa_blackbox_test.__test_7273615f66757a7a5f746573742e6d6274_2 /work/m0/rsa/rsa_fuzz_test.mbt:24 (wasm://wasm/001ad92a:wasm-function[114]:0x45c5)\n    at @justinwongcn/experimental_crypto/rsa_blackbox_test.__test_7273615f66757a7a5f746573742e6d6274_2.dyncall (wasm://wasm/001ad92a:wasm-function[18]:0x3283)\n    at @justinwongcn/experimental_crypto/rsa_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/rsa/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/001ad92a:wasm-function[84]:0x399e)\n    at impl @justinwongcn/experimental_crypto/rsa_blackbox_test.MoonBit_Test_Driver for @justinwongcn/experimental_crypto/rsa_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/rsa/__generated_driver_for_blackbox_test.mbt:606 (wasm://wasm/001ad92a:wasm-function[82]:0x394f)\n    at @justinwongcn/experimental_crypto/rsa_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/rsa/__generated_driver_for_blackbox_test.mbt:784 (wasm://wasm/001ad92a:wasm-function[74]:0x3466)"}
+{"package":"justinwongcn/experimental_crypto/ssh","filename":"ssh_fuzz_test.mbt","index":"1","test_name":"fuzz ssh: text parsers never panic on random strings","message":"Error\n    at @moonbitlang/core/option.Option::unwrap[Char] /moon/lib/core/builtin/option.mbt:40 (wasm://wasm/001f29a2:wasm-function[1013]:0x2839b)\n    at @justinwongcn/experimental_crypto/ssh.trim_ascii /work/m0/ssh/pubkey.mbt:515 (wasm://wasm/001f29a2:wasm-function[260]:0xbb5b)\n    at @justinwongcn/experimental_crypto/ssh.parse_ssh_pubkey_text /work/m0/ssh/pubkey.mbt:332 (wasm://wasm/001f29a2:wasm-function[229]:0x9e36)\n    at @justinwongcn/experimental_crypto/ssh_blackbox_test.__test_7373685f66757a7a5f746573742e6d6274_1 /work/m0/ssh/ssh_fuzz_test.mbt:110 (wasm://wasm/001f29a2:wasm-function[100]:0x5165)\n    at @justinwongcn/experimental_crypto/ssh_blackbox_test.__test_7373685f66757a7a5f746573742e6d6274_1.dyncall (wasm://wasm/001f29a2:wasm-function[38]:0x3dd4)\n    at @justinwongcn/experimental_crypto/ssh_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/ssh/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/001f29a2:wasm-function[82]:0x446b)\n    at impl @justinwongcn/experimental_crypto/ssh_blackbox_test.MoonBit_Test_Driver for @justinwongcn/experimental_crypto/ssh_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/ssh/__generated_driver_for_blackbox_test.mbt:598 (wasm://wasm/001f29a2:wasm-function[80]:0x441c)\n    at @justinwongcn/experimental_crypto/ssh_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/ssh/__generated_driver_for_blackbox_test.mbt:776 (wasm://wasm/001f29a2:wasm-function[72]:0x3f33)\n    at @justinwongcn/experimental_crypto/ssh_blackbox_test.moonbit_test_driver_internal_execute /work/m0/ssh/__generated_driver_for_blackbox_test.mbt:703 (wasm://wasm/001f29a2:wasm-function[71]:0x3ebc)\n    at @justinwongcn/experimental_crypto/ssh_blackbox_test.moonbit_test_driver_internal_execute.wrapper /work/m0/ssh/__generated_driver_for_blackbox_test.mbt:721 (wasm://wasm/001f29a2:wasm-function[70]:0x3e9e)"}
+Total tests: 1569, passed: 1558, failed: 11.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+

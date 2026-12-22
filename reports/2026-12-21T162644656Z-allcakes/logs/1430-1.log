@@ -1,0 +1,141 @@
+[stdout]
+error /work/m0/security/resolver.mbt:11:44-11:56 The type @socket.Addr is undefined.
+error /work/m0/security/resolver.mbt:12:54-12:66 The type @socket.Addr is undefined.
+error /work/m0/security/resolver.mbt:33:3-33:15 The type/trait @socket.Addr is not found.
+warning /work/m0/security/resolver.mbt:33:3-33:54 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/storage/catalog.mbt:51:15-51:26 Value readdir not found in package `fs`.
+error /work/m0/storage/catalog.mbt:52:13-52:23 Type _/0 has no method has_prefix.
+error /work/m0/storage/catalog.mbt:52:42-52:52 Type _/0 has no method has_suffix.
+error /work/m0/storage/catalog.mbt:53:39-53:60 Type _/0 has no method op_as_view.
+error /work/m0/storage/catalog.mbt:53:47-53:53 Type _/0 has no method length.
+warning /work/m0/storage/export.mbt:4:5-4:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/storage/export.mbt:6:14-6:22 Value open not found in package `fs`.
+warning /work/m0/storage/journal.mbt:45:1-45:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/storage/journal.mbt:46:6-46:14 Value kind not found in package `fs`.
+error /work/m0/storage/journal.mbt:49:14-49:22 Value open not found in package `fs`.
+error /work/m0/storage/journal.mbt:101:16-101:24 Value open not found in package `fs`.
+error /work/m0/storage/journal.mbt:115:3-115:13 Value rename not found in package `fs`.
+error /work/m0/storage/journal.mbt:243:15-243:26 Value readdir not found in package `fs`.
+error /work/m0/storage/journal.mbt:244:26-244:36 Type _/0 has no method has_prefix.
+error /work/m0/storage/journal.mbt:245:12-245:22 Type _/0 has no method has_suffix.
+error /work/m0/storage/journal.mbt:246:13-246:23 Type _/0 has no method has_prefix.
+error /work/m0/storage/journal.mbt:247:29-247:39 Type _/0 has no method has_prefix.
+error /work/m0/storage/journal.mbt:247:58-247:68 Type _/0 has no method has_suffix.
+error /work/m0/storage/journal.mbt:248:39-248:60 Type _/0 has no method op_as_view.
+error /work/m0/storage/journal.mbt:248:47-248:53 Type _/0 has no method length.
+warning /work/m0/storage/journal.mbt:258:21-258:24 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/storage/journal.mbt:258:25-258:35 Value remove not found in package `fs`.
+error /work/m0/storage/journal.mbt:315:7-315:17 Value exists not found in package `fs`.
+error /work/m0/storage/journal.mbt:316:9-316:19 Value exists not found in package `fs`.
+warning /work/m0/storage/publication.mbt:4:1-4:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/storage/publication.mbt:5:6-5:21 Value platform not found in package `async`.
+error /work/m0/storage/publication.mbt:6:18-6:26 Value open not found in package `fs`.
+error /work/m0/storage/reader.mbt:16:7-16:17 Value exists not found in package `fs`.
+error /work/m0/storage/reader.mbt:88:14-88:22 Value open not found in package `fs`.
+error /work/m0/storage/storage.mbt:57:20-57:28 The type @fs.File is undefined.
+error /work/m0/storage/storage.mbt:72:3-72:12 Value mkdir not found in package `fs`.
+error /work/m0/storage/storage.mbt:73:6-73:14 Value kind not found in package `fs`.
+error /work/m0/storage/storage.mbt:76:6-76:16 Value exists not found in package `fs`.
+error /work/m0/storage/storage.mbt:77:5-77:13 Value kind not found in package `fs`.
+error /work/m0/storage/storage.mbt:80:19-80:27 Value open not found in package `fs`.
+error /work/m0/storage/storage.mbt:92:15-92:26 Value readdir not found in package `fs`.
+warning /work/m0/storage/storage.mbt:92:15-92:37 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/storage/storage.mbt:115:1-115:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/storage/storage.mbt:116:3-116:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/storage/storage.mbt:117:8-117:16 Value kind not found in package `fs`.
+error /work/m0/storage/storage.mbt:120:5-120:15 Value remove not found in package `fs`.
+error /work/m0/storage/storage.mbt:148:34-148:44 Value exists not found in package `fs`.
+error /work/m0/storage/streaming.mbt:18:7-18:17 Value exists not found in package `fs`.
+error /work/m0/storage/streaming.mbt:37:6-37:16 Value exists not found in package `fs`.
+error /work/m0/storage/streaming.mbt:59:7-59:17 Value exists not found in package `fs`.
+warning /work/m1/src/dom.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/dom.mbt:64:10-64:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/dom.mbt:79:10-79:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:37:10-37:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:45:10-45:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:52:10-52:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:163:10-163:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:171:10-171:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:243:10-243:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:250:10-250:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:258:10-258:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/io/reader.mbt:36:39-36:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+warning /work/m3/time/duration.mbt:77:27-77:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/time/duration.mbt:141:27-141:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/time/duration.mbt:335:36-335:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/time/duration.mbt:335:43-335:48 Warning (deprecated): Use Compare::le instead
+warning /work/m3/time/duration.mbt:335:50-335:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/time/duration.mbt:335:66-335:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/time/internal/tzif/types.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/internal/tzif/types.mbt:33:10-33:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/internal/tzif/types.mbt:41:10-41:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/internal/tzif/types.mbt:53:10-53:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/internal/tzif/types.mbt:62:10-62:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/internal/tzif/types.mbt:71:10-71:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/internal/tzif/types.mbt:79:10-79:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/internal/tzif/types.mbt:87:10-87:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/internal/tzif/types.mbt:94:10-94:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/internal/tzif/types.mbt:100:10-100:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m3/time/period.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/period.mbt:46:27-46:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/time/period.mbt:82:27-82:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/time/period.mbt:259:34-259:39 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/time/period.mbt:259:41-259:46 Warning (deprecated): Use Compare::le instead
+warning /work/m3/time/period.mbt:259:48-259:53 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/time/period.mbt:259:64-259:69 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/time/plain_date.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/plain_date.mbt:103:27-103:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/time/plain_date.mbt:623:37-623:42 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/time/plain_date.mbt:623:44-623:49 Warning (deprecated): Use Compare::le instead
+warning /work/m3/time/plain_date.mbt:623:51-623:56 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/time/plain_date.mbt:623:67-623:72 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/time/plain_date_time.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/plain_date_time.mbt:447:41-447:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/time/plain_date_time.mbt:447:48-447:53 Warning (deprecated): Use Compare::le instead
+warning /work/m3/time/plain_date_time.mbt:447:55-447:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/time/plain_date_time.mbt:447:71-447:76 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/time/plain_time.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/plain_time.mbt:88:27-88:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/time/plain_time.mbt:455:37-455:42 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/time/plain_time.mbt:455:44-455:49 Warning (deprecated): Use Compare::le instead
+warning /work/m3/time/plain_time.mbt:455:51-455:56 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/time/plain_time.mbt:455:67-455:72 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/time/util.mbt:17:27-17:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/time/util.mbt:75:27-75:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/time/zone.mbt:39:10-39:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/zone.mbt:45:10-45:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/zone.mbt:56:10-56:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/zone_offset.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/zone_offset.mbt:138:27-138:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/time/zone_offset.mbt:187:38-187:43 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/time/zone_offset.mbt:187:45-187:50 Warning (deprecated): Use Compare::le instead
+warning /work/m3/time/zone_offset.mbt:187:52-187:57 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/time/zone_offset.mbt:187:68-187:73 Warning (deprecated): Use Compare::gt instead
+warning /work/m3/time/zone_recurring.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/zone_windows.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/zone_windows_data.mbt:57:10-57:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/zoned_date_time.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/zoned_date_time.mbt:37:10-37:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/zoned_date_time.mbt:55:10-55:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/time/zoned_date_time.mbt:213:27-213:36 Warning (deprecated): Use capacity= instead
+
+[stderr]
+[build failed] miik-su/mooncrawler/security@Source@BuildCore:0
+[build failed] miik-su/mooncrawler/storage@Source@BuildCore:0
+Failed with 89 warnings, 41 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

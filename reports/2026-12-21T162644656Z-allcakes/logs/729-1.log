@@ -1,0 +1,79 @@
+[stdout]
+error /work/m0/connection/transport.mbt:244:12-244:23 The type @socket.Tcp is undefined.
+error /work/m0/connection/transport.mbt:251:13-251:21 The type @tls.Tls is undefined.
+error /work/m0/connection/transport.mbt:261:12-261:23 The type @socket.Tcp is undefined.
+error /work/m0/connection/transport.mbt:312:11-312:27 The type @tls.TrustedRoot is undefined.
+warning /work/m0/connection/transport.mbt:334:49-334:54 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/connection/transport.mbt:335:5-335:13 The type/trait @tls.Tls is not found.
+warning /work/m0/connection/transport.mbt:370:34-370:39 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/connection/transport.mbt:371:9-371:23 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/connection/transport.mbt:472:14-472:26 The type/trait @socket.Addr is not found.
+warning /work/m0/connection/transport.mbt:472:14-472:50 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/connection/transport.mbt:478:45-478:50 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/connection/transport.mbt:479:5-479:16 The type/trait @socket.Tcp is not found.
+error /work/m0/connection/transport.mbt:528:11-528:27 The type @tls.TrustedRoot is undefined.
+error /work/m0/connection/transport.mbt:542:12-542:28 The type @tls.TrustedRoot is undefined.
+error /work/m0/connection/transport.mbt:542:31-542:47 The type/trait @tls.TrustedRoot is not found.
+warning /work/m1/src/aqueue/aqueue.mbt:277:40-277:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/async.mbt:50:34-50:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:66:36-66:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:132:23-132:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:154:21-154:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/io/pipe.mbt:139:32-139:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/lazy_init.mbt:69:16-69:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'moonbitlang/core/set'
+warning /work/m1/src/task_group.mbt:93:17-93:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/time/duration.mbt:69:27-69:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/time/duration.mbt:129:27-129:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/time/duration.mbt:312:36-312:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/time/duration.mbt:312:43-312:48 Warning (deprecated): Use Compare::le instead
+warning /work/m2/time/duration.mbt:312:50-312:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/time/duration.mbt:312:66-312:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/time/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m2/time/period.mbt:46:27-46:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/time/period.mbt:79:27-79:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/time/period.mbt:256:34-256:39 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/time/period.mbt:256:41-256:46 Warning (deprecated): Use Compare::le instead
+warning /work/m2/time/period.mbt:256:48-256:53 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/time/period.mbt:256:64-256:69 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/time/plain_date.mbt:103:27-103:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/time/plain_date.mbt:623:37-623:42 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/time/plain_date.mbt:623:44-623:49 Warning (deprecated): Use Compare::le instead
+warning /work/m2/time/plain_date.mbt:623:51-623:56 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/time/plain_date.mbt:623:67-623:72 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/time/plain_date_time.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/time/plain_date_time.mbt:447:41-447:46 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/time/plain_date_time.mbt:447:48-447:53 Warning (deprecated): Use Compare::le instead
+warning /work/m2/time/plain_date_time.mbt:447:55-447:60 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/time/plain_date_time.mbt:447:71-447:76 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/time/plain_time.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/time/plain_time.mbt:88:27-88:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/time/plain_time.mbt:455:37-455:42 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/time/plain_time.mbt:455:44-455:49 Warning (deprecated): Use Compare::le instead
+warning /work/m2/time/plain_time.mbt:455:51-455:56 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/time/plain_time.mbt:455:67-455:72 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/time/util.mbt:17:27-17:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/time/util.mbt:75:27-75:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/time/weekday.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/time/zone.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/time/zone_offset.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/time/zone_offset.mbt:136:27-136:36 Warning (deprecated): Use capacity= instead
+warning /work/m2/time/zone_offset.mbt:185:38-185:43 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/time/zone_offset.mbt:185:45-185:50 Warning (deprecated): Use Compare::le instead
+warning /work/m2/time/zone_offset.mbt:185:52-185:57 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/time/zone_offset.mbt:185:68-185:73 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/time/zoned_date_time.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/time/zoned_date_time.mbt:110:27-110:36 Warning (deprecated): Use capacity= instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] PaiGack/ftp/connection@Source@BuildCore:0
+Failed with 58 warnings, 10 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

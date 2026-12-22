@@ -1,0 +1,244 @@
+[stdout]
+warning /work/m4/src/gen_nquads/moon.pkg:15:3-15:12 `is-main: false` is deprecated; remove it.
+warning :0:0-0:0 Warning (unresolved_type_variable): The type of this expression is Iter[_/0], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/bridge/bridge_test.mbt:243:19-243:30 Value readdir not found in package `fs`.
+warning /work/m0/bridge/bridge_test.mbt:243:19-243:30 Warning (unresolved_type_variable): The type of this expression is (String, Bool) -> Array[_/0], which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/bridge/bridge_test.mbt:243:19-243:46 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/bridge/bridge_test.mbt:245:17-245:27 Type _/0 has no method has_suffix.
+error /work/m0/bridge/bridge_test.mbt:247:22-247:35 Value read_file not found in package `fs`.
+error /work/m0/bridge/bridge_test.mbt:304:15-304:28 Value read_file not found in package `fs`.
+error /work/m0/bridge/bridge_test.mbt:310:13-310:26 Value read_file not found in package `fs`.
+error /work/m0/bridge/bridge_test.mbt:316:13-316:26 Value read_file not found in package `fs`.
+error /work/m0/bridge/bridge_test.mbt:322:15-322:28 Value read_file not found in package `fs`.
+error /work/m0/bridge/bridge_test.mbt:328:13-328:26 Value read_file not found in package `fs`.
+error /work/m0/bridge/bridge_test.mbt:340:12-340:25 Value read_file not found in package `fs`.
+error /work/m0/bridge/bridge_test.mbt:341:12-341:25 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_agg_bridge_audit_wbtest.mbt:194:19-194:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_agg_bridge_audit_wbtest.mbt:219:19-219:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_agg_bridge_audit_wbtest.mbt:238:17-238:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_agg_bridge_audit_wbtest.mbt:241:23-241:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_agg_bridge_audit_wbtest.mbt:241:25-241:31 Type _/0 has no method to_int.
+error /work/m0/core/w3c_agg_bridge_audit_wbtest.mbt:243:17-243:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_construct_wbtest.mbt:51:17-51:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_construct_wbtest.mbt:126:17-126:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_eval_cast_wbtest.mbt:360:17-360:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_eval_cast_wbtest.mbt:362:17-362:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_eval_cast_wbtest.mbt:365:23-365:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_eval_cast_wbtest.mbt:365:25-365:31 Type _/0 has no method to_int.
+warning /work/m0/core/w3c_eval_load_wbtest.mbt:107:1-107:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/core/w3c_eval_load_wbtest.mbt:108:13-108:26 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_eval_load_wbtest.mbt:111:20-111:21 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_eval_load_wbtest.mbt:111:22-111:28 Type _/0 has no method to_int.
+error /work/m0/core/w3c_eval_misc_wbtest.mbt:715:17-715:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_eval_misc_wbtest.mbt:734:21-734:34 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_eval_misc_wbtest.mbt:737:27-737:29 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_eval_misc_wbtest.mbt:737:30-737:36 Type _/0 has no method to_int.
+error /work/m0/core/w3c_eval_misc_wbtest.mbt:776:25-776:38 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_eval_misc_wbtest.mbt:781:31-781:32 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_eval_misc_wbtest.mbt:781:33-781:39 Type _/0 has no method to_int.
+error /work/m0/core/w3c_eval_misc_wbtest.mbt:794:23-794:36 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_eval_misc_wbtest.mbt:797:29-797:30 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_eval_misc_wbtest.mbt:797:31-797:37 Type _/0 has no method to_int.
+error /work/m0/core/w3c_eval_misc_wbtest.mbt:882:17-882:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_eval_wbtest.mbt:59:17-59:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_eval_wbtest.mbt:85:21-85:34 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_eval_wbtest.mbt:88:27-88:28 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_eval_wbtest.mbt:88:29-88:35 Type _/0 has no method to_int.
+error /work/m0/core/w3c_eval_wbtest.mbt:224:17-224:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_eval_wbtest.mbt:234:23-234:36 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_eval_wbtest.mbt:237:27-237:28 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_eval_wbtest.mbt:237:29-237:35 Type _/0 has no method to_int.
+error /work/m0/core/w3c_eval_wbtest.mbt:320:15-320:28 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_eval_wbtest.mbt:322:17-322:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_eval_wbtest.mbt:325:21-325:22 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_eval_wbtest.mbt:325:23-325:29 Type _/0 has no method to_int.
+error /work/m0/core/w3c_eval_wbtest.mbt:560:17-560:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_eval_wbtest.mbt:579:21-579:34 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_eval_wbtest.mbt:582:27-582:29 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_eval_wbtest.mbt:582:30-582:36 Type _/0 has no method to_int.
+error /work/m0/core/w3c_eval_wbtest.mbt:603:21-603:34 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_eval_wbtest.mbt:606:27-606:28 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_eval_wbtest.mbt:606:29-606:35 Type _/0 has no method to_int.
+error /work/m0/core/w3c_misc_bridge_audit_wbtest.mbt:723:19-723:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_misc_bridge_audit_wbtest.mbt:747:19-747:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_misc_bridge_audit_wbtest.mbt:770:19-770:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_misc_bridge_audit_wbtest.mbt:775:23-775:36 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_misc_bridge_audit_wbtest.mbt:778:29-778:31 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_misc_bridge_audit_wbtest.mbt:778:32-778:38 Type _/0 has no method to_int.
+error /work/m0/core/w3c_misc_bridge_audit_wbtest.mbt:793:23-793:36 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_misc_bridge_audit_wbtest.mbt:796:29-796:31 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_misc_bridge_audit_wbtest.mbt:796:32-796:38 Type _/0 has no method to_int.
+error /work/m0/core/w3c_misc_bridge_audit_wbtest.mbt:803:27-803:40 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_misc_bridge_audit_wbtest.mbt:806:33-806:35 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_misc_bridge_audit_wbtest.mbt:806:36-806:42 Type _/0 has no method to_int.
+error /work/m0/core/w3c_paths_wbtest.mbt:268:17-268:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_paths_wbtest.mbt:282:17-282:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_paths_wbtest.mbt:285:23-285:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_paths_wbtest.mbt:285:25-285:31 Type _/0 has no method to_int.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:60:17-60:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:85:19-85:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:90:25-90:38 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:93:29-93:30 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:93:31-93:37 Type _/0 has no method to_int.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:142:15-142:28 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:160:17-160:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:165:23-165:36 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:170:27-170:28 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:170:29-170:35 Type _/0 has no method to_int.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:251:17-251:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:287:19-287:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:427:19-427:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:451:19-451:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:484:17-484:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:487:23-487:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:487:25-487:31 Type _/0 has no method to_int.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:498:19-498:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:535:17-535:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:561:19-561:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:863:19-863:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:887:19-887:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:906:17-906:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:909:23-909:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:909:25-909:31 Type _/0 has no method to_int.
+error /work/m0/core/w3c_rest_bridge_audit_wbtest.mbt:919:19-919:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s10_bridge_audit_wbtest.mbt:74:19-74:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s10_bridge_audit_wbtest.mbt:97:21-97:34 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s10_bridge_audit_wbtest.mbt:157:17-157:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_s10_bridge_audit_wbtest.mbt:160:23-160:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_s10_bridge_audit_wbtest.mbt:160:25-160:31 Type _/0 has no method to_int.
+error /work/m0/core/w3c_s10_bridge_audit_wbtest.mbt:169:17-169:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s10_wbtest.mbt:96:17-96:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s10_wbtest.mbt:134:17-134:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_s10_wbtest.mbt:137:23-137:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_s10_wbtest.mbt:137:25-137:31 Type _/0 has no method to_int.
+error /work/m0/core/w3c_s11_bridge_audit_wbtest.mbt:67:19-67:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s11_bridge_audit_wbtest.mbt:111:19-111:32 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s11_bridge_audit_wbtest.mbt:140:17-140:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_s11_bridge_audit_wbtest.mbt:143:23-143:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_s11_bridge_audit_wbtest.mbt:143:25-143:31 Type _/0 has no method to_int.
+error /work/m0/core/w3c_s11_bridge_audit_wbtest.mbt:145:17-145:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s11_bridge_audit_wbtest.mbt:244:17-244:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s11_bridge_audit_wbtest.mbt:265:17-265:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_s11_bridge_audit_wbtest.mbt:268:23-268:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_s11_bridge_audit_wbtest.mbt:268:25-268:31 Type _/0 has no method to_int.
+error /work/m0/core/w3c_s12_tt_wbtest.mbt:117:17-117:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s12_tt_wbtest.mbt:222:17-222:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s12_tt_wbtest.mbt:310:17-310:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s12_tt_wbtest.mbt:311:17-311:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_s12_tt_wbtest.mbt:314:23-314:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_s12_tt_wbtest.mbt:314:25-314:31 Type _/0 has no method to_int.
+error /work/m0/core/w3c_s12_tt_wbtest.mbt:511:17-511:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s12_wbtest.mbt:80:17-80:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s12_wbtest.mbt:204:17-204:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_s12_wbtest.mbt:205:17-205:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_s12_wbtest.mbt:208:23-208:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_s12_wbtest.mbt:208:25-208:31 Type _/0 has no method to_int.
+error /work/m0/core/w3c_subquery_wbtest.mbt:105:17-105:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_subquery_wbtest.mbt:119:17-119:30 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_subquery_wbtest.mbt:122:23-122:24 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_subquery_wbtest.mbt:122:25-122:31 Type _/0 has no method to_int.
+error /work/m0/core/w3c_subquery_wbtest.mbt:165:17-165:30 Value read_file not found in package `fs`.
+error /work/m0/core/w3c_suite_wbtest.mbt:82:16-82:29 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_update_wbtest.mbt:6:1-6:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/core/w3c_update_wbtest.mbt:7:14-7:27 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_update_wbtest.mbt:11:14-11:18 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_update_wbtest.mbt:11:19-11:27 Type _/0 has no method to_owned.
+error /work/m0/core/w3c_update_wbtest.mbt:42:18-42:31 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_update_wbtest.mbt:71:1-71:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/core/w3c_update_wbtest.mbt:76:14-76:27 Value read_file not found in package `fs`.
+warning /work/m0/core/w3c_update_wbtest.mbt:90:14-90:18 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/core/w3c_update_wbtest.mbt:90:19-90:27 Type _/0 has no method to_owned.
+error /work/m0/core/w3c_update_wbtest.mbt:229:19-229:32 Value read_file not found in package `fs`.
+warning /work/m0/gen/lexer_keywords_gen.mbt:134:10-134:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/internal/coroutine/coroutine.mbt:171:23-171:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:195:21-195:24 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+warning /work/m4/src/gen_nquads/error.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/error.mbt:93:10-93:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/error.mbt:184:10-184:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/iri.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/iri.mbt:48:10-48:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/iri.mbt:64:35-64:58 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/iri.mbt:90:6-90:29 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/iri.mbt:151:53-151:76 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/iri.mbt:491:48-491:75 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/langtag.mbt:15:10-15:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/langtag.mbt:47:10-47:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/langtag.mbt:79:10-79:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/langtag.mbt:124:10-124:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/langtag.mbt:484:48-484:80 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/langtag.mbt:503:35-503:67 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/langtag.mbt:734:6-734:38 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/langtag.mbt:837:47-837:79 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/langtag.mbt:1041:45-1041:70 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/langtag.mbt:1066:44-1066:69 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/literal.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/literal.mbt:46:10-46:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/literal.mbt:81:54-81:56 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/literal.mbt:131:6-131:37 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/literal.mbt:160:6-160:37 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/materialize_quad.mbt:4:41-4:69 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/nquads.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/nquads.mbt:106:10-106:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/parser_slice.mbt:38:6-38:34 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/serialize_nquads.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/serialize_nquads.mbt:37:10-37:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/serialize_nquads.mbt:69:6-69:32 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/serialize_nquads.mbt:82:6-82:32 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/serialize_nquads.mbt:114:6-114:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/serialize_nquads.mbt:182:6-182:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/serialize_nquads.mbt:241:6-241:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/serialize_nquads.mbt:265:6-265:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/term.mbt:65:10-65:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/term.mbt:91:10-91:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/token.mbt:28:10-28:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/type.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/type.mbt:35:10-35:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_nquads/validate_helper.mbt:10:6-10:34 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/validate_helper.mbt:192:55-192:79 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/validate_helper.mbt:250:6-250:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/validate_helper.mbt:341:6-341:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/validate_helper.mbt:390:6-390:29 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/validate_helper.mbt:468:6-468:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/validate_helper.mbt:565:6-565:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/validate_helper.mbt:656:6-656:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_nquads/validate_helper.mbt:911:6-911:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_shared/materialize_common.mbt:11:6-11:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_shared/materialize_common.mbt:107:49-107:73 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_shared/materialize_common.mbt:238:50-238:74 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_shared/materialize_common.mbt:257:52-257:76 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/materialize_trig.mbt:121:6-121:38 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/materialize_trig.mbt:245:6-245:31 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/materialize_trig.mbt:288:6-288:41 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/materialize_trig.mbt:327:6-327:38 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/materialize_trig.mbt:354:6-354:38 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/materialize_trig.mbt:416:6-416:37 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/materialize_trig.mbt:495:6-495:41 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/materialize_trig.mbt:525:6-525:42 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/materialize_trig.mbt:842:6-842:41 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/materialize_trig.mbt:857:6-857:41 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/materialize_trig.mbt:872:6-872:41 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/materialize_trig.mbt:887:6-887:41 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/parser_slice.mbt:270:6-270:34 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/serialize_trig.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_trig/serialize_trig.mbt:38:10-38:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_trig/serialize_trig.mbt:96:6-96:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/serialize_trig.mbt:193:6-193:32 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m4/src/gen_trig/trig.mbt:96:10-96:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_trig/trig.mbt:202:10-202:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_trig/types.mbt:46:10-46:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/src/gen_trig/types.mbt:64:10-64:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] thy1016/sparql/bridge@BlackboxTest@BuildCore:0
+[build failed] thy1016/sparql/core@WhiteboxTest@BuildCore:0
+

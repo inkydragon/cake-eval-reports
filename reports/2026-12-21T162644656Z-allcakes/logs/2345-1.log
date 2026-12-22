@@ -1,0 +1,18 @@
+[stdout]
+error /work/m0/client/client.mbt:340:52-340:69 The type @socket.UdpClient is undefined.
+error /work/m0/client/client.mbt:404:10-404:22 The type @socket.Addr is undefined.
+error /work/m0/client/client.mbt:449:16-449:33 Value UdpClient not found in package `socket`.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:109:17-109:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+[build failed] Ryan-1125/moonstatsd/client@Source@BuildCore:0
+Failed with 5 warnings, 3 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

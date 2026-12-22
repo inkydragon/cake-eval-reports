@@ -1,0 +1,59 @@
+[stdout]
+warning /work/m1/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m1/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/analysis/advanced_analysis.mbt:53:10-53:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/advanced_analysis.mbt:156:10-156:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/analysis.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/analysis.mbt:25:10-25:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/chinese/chinese.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/chinese/chinese.mbt:35:10-35:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/chinese/chinese.mbt:50:10-50:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/chinese/dictionary_resource.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/chinese/hmm.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/analysis/chinese/hmm.mbt:94:10-94:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/errors.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/model.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/model.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/model.mbt:36:10-36:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/model.mbt:57:10-57:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/model.mbt:310:10-310:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/index/persistence.mbt:106:14-106:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/index/persistence.mbt:226:12-226:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/index/persistence.mbt:257:5-257:14 Warning (deprecated): Use capacity= instead
+warning /work/m0/index/persistence.mbt:259:10-259:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/index/persistence.mbt:263:10-263:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/index/persistence.mbt:769:10-769:14 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/index/persistence.mbt:853:6-853:10 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/index/segment.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/index/segment.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/index/segment.mbt:51:10-51:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/index/segment.mbt:333:10-333:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/index/segment.mbt:653:32-653:41 Type @Lucius646/MoonSearch/analysis.AnalysisError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/index/stored_fields.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/index/stored_fields.mbt:52:14-52:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/index/stored_fields.mbt:95:31-95:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/index/stored_fields.mbt:126:12-126:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/index/stored_fields.mbt:136:31-136:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/index/stored_fields.mbt:146:14-146:25 Warning (deprecated): Use `write_bytesview` instead
+error /work/m0/index/stored_fields.mbt:281:26-281:35 Type @Lucius646/MoonSearch/core.PersistenceError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/codec/codec.mbt:22:10-22:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/internal/codec/codec.mbt:28:10-28:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/internal/codec/codec.mbt:122:7-122:26 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m0/internal/codec/codec.mbt:152:6-152:10 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/internal/codec/codec.mbt:214:25-214:29 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/schema/schema.mbt:144:10-144:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/internal/ffi/byte_array_wasm.mbt:58:13-58:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/dir_wasm.mbt:34:13-34:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/string_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+
+[stderr]
+[build failed] Lucius646/MoonSearch/index@Source@BuildCore:0
+Failed with 43 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

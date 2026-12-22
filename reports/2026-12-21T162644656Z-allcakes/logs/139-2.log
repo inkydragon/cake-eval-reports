@@ -1,0 +1,125 @@
+[stdout]
+warning /work/m8/src/native/moon.pkg:6:3-6:7 Package manifest `/work/m8/src/native/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m6/src/moon.pkg:11:3-11:7 Package manifest `/work/m6/src/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m6/src/e2e/moon.pkg:8:3-8:7 Package manifest `/work/m6/src/e2e/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m11/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/attributes.mbt:794:35-794:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/src/attributes.mbt:794:42-794:47 Warning (deprecated): Use Compare::le instead
+warning /work/m2/src/attributes.mbt:794:49-794:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/src/attributes.mbt:794:65-794:70 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/src/attributes.mbt:812:34-812:39 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/src/attributes.mbt:812:41-812:46 Warning (deprecated): Use Compare::le instead
+warning /work/m2/src/attributes.mbt:812:48-812:53 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/src/attributes.mbt:812:64-812:69 Warning (deprecated): Use Compare::gt instead
+warning /work/m4/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/bench'
+warning /work/m4/transform.mbt:49:13-49:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m6/src/lib.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/parser.mbt:166:13-166:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:175:13-175:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:986:17-986:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:994:13-994:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:1061:17-1061:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:1067:15-1067:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:1082:17-1082:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:1088:15-1088:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:1437:13-1437:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:1509:13-1509:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:1557:13-1557:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:2853:13-2853:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:2865:17-2865:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:2871:15-2871:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:2997:17-2997:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/parser.mbt:3003:15-3003:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/path.mbt:117:13-117:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/scene.mbt:1280:13-1280:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/scene.mbt:1398:13-1398:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/types.mbt:80:10-80:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:87:10-87:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:185:10-185:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:213:10-213:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:362:10-362:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:396:10-396:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:447:10-447:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:454:10-454:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:461:10-461:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:1047:10-1047:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:1334:10-1334:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:2216:10-2216:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:2223:10-2223:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:3783:10-3783:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:3845:10-3845:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:3852:10-3852:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:4251:10-4251:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:4259:10-4259:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:4270:10-4270:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:4278:10-4278:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:4288:10-4288:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:4310:10-4310:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:4316:10-4316:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:4343:10-4343:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/src/types.mbt:4831:13-4831:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m7/src/types.mbt:4857:15-4857:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m8/src/zlib.mbt:15:10-15:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+{"package":"mizchi/font","filename":"vorg_wbtest.mbt","index":"0","test_name":"vorg/vert_origin_fallback","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"vorg_wbtest.mbt","index":"1","test_name":"vorg/cff_font","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"vlayout_wbtest.mbt","index":"0","test_name":"vlayout/basic_vertical","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"vlayout_wbtest.mbt","index":"1","test_name":"vlayout/measure_vertical","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"vlayout_wbtest.mbt","index":"2","test_name":"vlayout/empty_string","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"vlayout_wbtest.mbt","index":"3","test_name":"vlayout/monospace_uniform_height","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"text_bounds_wbtest.mbt","index":"0","test_name":"text bounds measure real CFF outlines","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"text_bounds_wbtest.mbt","index":"1","test_name":"text bounds keep whitespace advance without ink","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"text_bounds_wbtest.mbt","index":"2","test_name":"text bounds use baseline coordinates and preserve fractional precision","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"text_bounds_wbtest.mbt","index":"3","test_name":"text bounds include kerning and UTF-16 source ranges","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"text_bounds_wbtest.mbt","index":"4","test_name":"text bounds exclude leading and trailing spaces from ink","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"subset_wbtest.mbt","index":"0","test_name":"subset/abc_glyph_count","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"subset_wbtest.mbt","index":"1","test_name":"subset/cmap_preserved","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"subset_wbtest.mbt","index":"2","test_name":"subset/outline_matches","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"subset_wbtest.mbt","index":"3","test_name":"subset/advance_width_preserved","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"subset_wbtest.mbt","index":"4","test_name":"subset/smaller_than_original","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"subset_wbtest.mbt","index":"5","test_name":"subset/single_codepoint","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"subset_wbtest.mbt","index":"6","test_name":"subset/empty_codepoints","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"post_wbtest.mbt","index":"0","test_name":"post/noto_regular_present","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"post_wbtest.mbt","index":"1","test_name":"post/noto_regular_fixed_pitch","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"post_wbtest.mbt","index":"2","test_name":"post/noto_regular_italic_angle","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"post_wbtest.mbt","index":"3","test_name":"post/noto_regular_underline","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"os2_wbtest.mbt","index":"0","test_name":"os2/noto_regular_weight_class","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"os2_wbtest.mbt","index":"1","test_name":"os2/noto_regular_os2_present","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"os2_wbtest.mbt","index":"2","test_name":"os2/noto_regular_sx_height","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"os2_wbtest.mbt","index":"3","test_name":"os2/noto_regular_cap_height","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"os2_wbtest.mbt","index":"4","test_name":"os2/noto_regular_version","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"os2_wbtest.mbt","index":"5","test_name":"os2/noto_regular_typo_metrics","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"os2_wbtest.mbt","index":"6","test_name":"os2/noto_regular_fs_selection","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"metrics_var_wbtest.mbt","index":"0","test_name":"glyph_metrics_at: non-variable font returns same as glyph_metrics","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"metrics_var_wbtest.mbt","index":"4","test_name":"glyph_metrics_at: CFF font computes bbox","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"layout_wbtest.mbt","index":"8","test_name":"layout/noto_monospace_equal_advances","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"layout_wbtest.mbt","index":"9","test_name":"layout/noto_measure_hello","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"gasp_wbtest.mbt","index":"0","test_name":"gasp/noto_sans_mono_absent","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"0","test_name":"external/noto_regular_parse","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"1","test_name":"external/noto_regular_cmap_bmp","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"2","test_name":"external/noto_regular_cmap12_non_bmp","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"3","test_name":"external/noto_regular_non_bmp_count","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"4","test_name":"external/noto_regular_name","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"5","test_name":"external/noto_regular_full_name","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"6","test_name":"external/noto_regular_outline_non_bmp","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"7","test_name":"external/noto_bold_name","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"8","test_name":"external/noto_bold_cmap12_non_bmp","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"9","test_name":"external/noto_light_name","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"10","test_name":"external/noto_sans_otf_name","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"11","test_name":"external/noto_sans_otf_no_non_bmp","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"12","test_name":"external/woff1_name","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"external_wbtest.mbt","index":"13","test_name":"external/woff1_cmap12","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"bbox_wbtest.mbt","index":"6","test_name":"CFF font glyph_metrics returns non-zero bbox","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"bbox_wbtest.mbt","index":"7","test_name":"glyf font glyph_metrics bbox unchanged","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"analyze_wbtest.mbt","index":"0","test_name":"analyze/noto_table_list","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"analyze_wbtest.mbt","index":"1","test_name":"analyze/noto_table_lengths","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"analyze_wbtest.mbt","index":"2","test_name":"analyze/codepoint_coverage","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"analyze_wbtest.mbt","index":"3","test_name":"analyze/codepoint_coverage_sorted","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"analyze_wbtest.mbt","index":"6","test_name":"analyze/glyph_ids","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"mizchi/font","filename":"analyze_wbtest.mbt","index":"7","test_name":"analyze/vertical_metrics_absent","message":"moonbitlang/x/fs.IOError.IOError"}
+Total tests: 228, passed: 172, failed: 56.
+
+[stderr]
+Warning: Unknown configuration key `link.native.stub-cc-link-flags` in `/work/m8/src/native/moon.pkg`.
+Warning: Unknown configuration key `cc-flags` in `/work/m6/src/moon.pkg`.
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+

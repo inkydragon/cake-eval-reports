@@ -1,0 +1,46 @@
+[stdout]
+warning /work/m0/any.mbt:215:41-215:46 Warning (deprecated): Use Compare::ge instead
+warning /work/m0/any.mbt:215:48-215:53 Warning (deprecated): Use Compare::gt instead
+warning /work/m0/any.mbt:215:55-215:60 Warning (deprecated): Use Compare::le instead
+warning /work/m0/any.mbt:215:62-215:67 Warning (deprecated): Use Compare::lt instead
+warning /work/m0/any.mbt:224:35-224:40 Warning (deprecated): Use Compare::ge instead
+warning /work/m0/any.mbt:231:35-231:40 Warning (deprecated): Use Compare::gt instead
+warning /work/m0/any.mbt:238:35-238:40 Warning (deprecated): Use Compare::le instead
+warning /work/m0/any.mbt:245:35-245:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m0/any.mbt:272:3-272:7 Warning (unused_constructor): Variant 'None' is unused
+error /work/m0/impls.mbt:74:25-74:33 Type Bool has no method to_int16.
+warning /work/m0/impls.mbt:82:11-82:22 Warning (deprecated): Use `write_bytesview` instead
+error /work/m0/impls.mbt:97:25-97:33 Type Bool has no method to_int16.
+error /work/m0/impls.mbt:119:25-119:33 Type Bool has no method to_int16.
+error /work/m0/impls.mbt:141:25-141:33 Type Bool has no method to_int16.
+error /work/m0/impls.mbt:163:25-163:33 Type Bool has no method to_int16.
+error /work/m0/impls.mbt:185:25-185:33 Type Bool has no method to_int16.
+error /work/m0/impls.mbt:207:25-207:33 Type Bool has no method to_int16.
+error /work/m0/impls.mbt:223:25-223:33 Type Bool has no method to_int16.
+error /work/m0/impls.mbt:245:25-245:33 Type Bool has no method to_int16.
+error /work/m0/impls.mbt:267:25-267:33 Type Bool has no method to_int16.
+error /work/m0/impls.mbt:289:25-289:33 Type Bool has no method to_int16.
+warning /work/m0/impls.mbt:337:11-337:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:584:11-584:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:831:11-831:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:1078:11-1078:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:1904:11-1904:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:2342:11-2342:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:2699:11-2699:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:2705:11-2705:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:2711:11-2711:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:2717:11-2717:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:2723:11-2723:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:2729:11-2729:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:2735:11-2735:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:2741:11-2741:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/impls.mbt:2742:11-2742:22 Warning (deprecated): Use `write_bytesview` instead
+
+[stderr]
+[build failed] SyoujyoujiNaiki/oops@Source@BuildCore:0
+Failed with 25 warnings, 11 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

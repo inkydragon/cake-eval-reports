@@ -1,0 +1,26 @@
+[stdout]
+warning /work/m0/reader.mbt:40:1-40:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/reader.mbt:41:6-41:14 Value kind not found in package `fs`.
+error /work/m0/reader.mbt:41:46-41:57 Value Regular not found in package `fs`.
+error /work/m0/reader.mbt:44:14-44:22 Value open not found in package `fs`.
+error /work/m0/reader.mbt:88:15-88:26 Value readdir not found in package `fs`.
+error /work/m0/reader.mbt:89:11-89:19 Value kind not found in package `fs`.
+error /work/m0/reader.mbt:112:6-112:14 Value kind not found in package `fs`.
+error /work/m0/reader.mbt:112:45-112:58 Value Directory not found in package `fs`.
+warning /work/m2/bytes-2-str.mbt:10:20-10:29 Warning (deprecated): Use capacity= instead
+warning /work/m2/bytes-2-str.mbt:40:20-40:29 Warning (deprecated): Use capacity= instead
+warning /work/m3/sha256.mbt:82:23-82:32 Warning (deprecated): Use capacity= instead
+warning /work/m4/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m4/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m4/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m4/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m4/src/timer.mbt:109:17-109:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+[build failed] WeiR-h/orderkey_snapshot@Source@BuildCore:0
+Failed with 9 warnings, 7 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

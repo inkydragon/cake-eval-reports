@@ -1,0 +1,60 @@
+[stdout]
+warning /work/m0/ini_file.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ini_file.mbt:5:20-5:24 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/ini_file.mbt:8:32-8:34 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ini_file.mbt:11:34-11:38 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ini_file.mbt:11:34-11:38 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/ini_file.mbt:22:24-22:36 Warning (deprecated): Use `HashMap([], capacity=...)` instead
+warning /work/m0/ini_file.mbt:102:27-102:39 Warning (deprecated): Use `HashMap([], capacity=...)` instead
+warning /work/m0/ini_file.mbt:155:51-155:54 Warning (deprecated): Use !expr instead
+warning /work/m0/ini_file.mbt:173:19-173:37 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ini_file.mbt:178:13-178:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/ini_file.mbt:263:11-263:33 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+error /work/m0/ini_file.mbt:270:5-270:49 This expression has type IniFile, its value cannot be implicitly ignored (hint: use `ignore(...)` or `let _ = ...` to explicitly ignore it).
+warning /work/m0/ini_file.mbt:280:11-280:44 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+error /work/m0/ini_file.mbt:287:5-287:42 This expression has type IniFile, its value cannot be implicitly ignored (hint: use `ignore(...)` or `let _ = ...` to explicitly ignore it).
+error /work/m0/ini_file.mbt:288:5-288:46 This expression has type IniFile, its value cannot be implicitly ignored (hint: use `ignore(...)` or `let _ = ...` to explicitly ignore it).
+warning /work/m0/ini_file.mbt:298:5-298:35 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+error /work/m0/ini_file.mbt:309:5-309:29 This expression has type IniFile, its value cannot be implicitly ignored (hint: use `ignore(...)` or `let _ = ...` to explicitly ignore it).
+error /work/m0/ini_file.mbt:310:5-310:28 This expression has type IniFile, its value cannot be implicitly ignored (hint: use `ignore(...)` or `let _ = ...` to explicitly ignore it).
+error /work/m0/ini_file.mbt:311:5-311:27 This expression has type IniFile, its value cannot be implicitly ignored (hint: use `ignore(...)` or `let _ = ...` to explicitly ignore it).
+error /work/m0/ini_file.mbt:312:5-312:45 This expression has type IniFile, its value cannot be implicitly ignored (hint: use `ignore(...)` or `let _ = ...` to explicitly ignore it).
+error /work/m0/ini_file.mbt:313:5-313:44 This expression has type IniFile, its value cannot be implicitly ignored (hint: use `ignore(...)` or `let _ = ...` to explicitly ignore it).
+error /work/m0/ini_file.mbt:314:5-314:43 This expression has type IniFile, its value cannot be implicitly ignored (hint: use `ignore(...)` or `let _ = ...` to explicitly ignore it).
+warning /work/m0/ini_file.mbt:322:11-322:47 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/ini_file.mbt:338:11-338:31 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/ini_file.mbt:345:11-345:38 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/ini_file.mbt:363:5-363:38 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/ini_file.mbt:385:5-385:38 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/ini_file.mbt:410:5-410:38 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/ini_file.mbt:453:9-453:11 Warning (deprecated_syntax): This `fn` may raise error but is not annotated with `raise`, this kind of effect inference is deprecated, use arrow function `(..) => ...` instead or add explicit `raise` annotation.
+warning /work/m0/ini_file.mbt:457:11-457:13 Warning (deprecated_syntax): This `fn` may raise error but is not annotated with `raise`, this kind of effect inference is deprecated, use arrow function `(..) => ...` instead or add explicit `raise` annotation.
+warning /work/m0/parser.mbt:26:10-26:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/parser.mbt:26:10-26:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/parser.mbt:35:10-35:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/parser.mbt:35:10-35:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/parser.mbt:73:56-73:68 Warning (deprecated): Use `HashMap([], capacity=...)` instead
+warning /work/m0/parser.mbt:77:15-77:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/parser.mbt:185:60-185:69 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/parser.mbt:187:10-187:13 Warning (deprecated): Use !expr instead
+warning /work/m0/parser.mbt:188:57-188:69 Warning (deprecated): Use `HashMap([], capacity=...)` instead
+warning /work/m0/parser.mbt:216:42-216:51 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/parser.mbt:224:10-224:13 Warning (deprecated): Use !expr instead
+warning /work/m0/parser.mbt:225:44-225:53 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/parser.mbt:259:68-259:72 Warning (deprecated): Use radix= instead
+warning /work/m0/parser.mbt:287:21-287:39 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/parser.mbt:302:35-302:38 Warning (deprecated): Use !expr instead
+warning /work/m0/parser.mbt:365:14-365:17 Warning (deprecated): Use !expr instead
+warning /work/m0/parser.mbt:412:18-412:27 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/parser.mbt:416:9-416:12 Warning (deprecated): Use !expr instead
+warning /work/m0/parser.mbt:620:5-620:24 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/parser.mbt:675:5-675:10 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+
+[stderr]
+[build failed] moonbit-community/ini@Source@BuildCore:0
+Failed with 41 warnings, 9 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

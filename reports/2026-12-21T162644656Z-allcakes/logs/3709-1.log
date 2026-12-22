@@ -1,0 +1,39 @@
+[stdout]
+warning /work/m0/src/lib/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/src/lib/normalize.mbt:6:13-6:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/lib/normalize.mbt:21:13-21:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/lib/path_ops.mbt:6:16-6:34 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/lib/percent.mbt:68:13-68:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/lib/percent.mbt:110:15-110:25 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/lib/percent.mbt:145:13-145:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/lib/search_params.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/search_params.mbt:12:16-12:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/lib/search_params.mbt:68:16-68:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/lib/search_params.mbt:79:16-79:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/lib/search_params.mbt:90:42-90:52 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/lib/search_params.mbt:148:13-148:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/lib/search_params.mbt:177:13-177:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/lib/search_params.mbt:218:20-218:30 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/lib/search_params.mbt:240:20-240:30 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/lib/search_params.mbt:253:13-253:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/lib/security.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/security.mbt:67:16-67:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/lib/template.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/template.mbt:17:13-17:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/lib/types.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:46:13-46:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/lib/url_tools.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/url_tools.mbt:52:16-52:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/src/lib/url_tools.mbt:92:16-92:26 Warning (deprecated): Use `Array(capacity=...)` instead
+error /work/m0/src/main/main.mbt:47:48-47:55 Type @Qlcdsba/uri/src/lib.URI has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+
+[stderr]
+[build failed] Qlcdsba/uri/src/main@Source@BuildCore:0
+Failed with 27 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

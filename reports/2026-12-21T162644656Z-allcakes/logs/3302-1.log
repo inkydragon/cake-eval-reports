@@ -1,0 +1,28 @@
+[stdout]
+warning /work/m0/content_digest.mbt:28:7-28:18 Warning (deprecated): Use `write_bytesview` instead
+error /work/m0/portable.mbt:16:36-16:45 Type @xcc-ordinary/moonbit-roaring.RoaringError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/uint32_bitmap.mbt:358:36-358:45 Type @xcc-ordinary/moonbit-roaring.RoaringError has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/uint32_snapshot.mbt:91:7-91:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/uint32_snapshot.mbt:92:7-92:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/uint32_snapshot.mbt:95:7-95:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/uint32_snapshot.mbt:96:7-96:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/uint32_snapshot.mbt:99:7-99:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/uint32_snapshot.mbt:100:7-100:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/iter.mbt:105:3-105:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m1/types.mbt:25:10-25:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types.mbt:32:10-32:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types.mbt:43:10-43:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types.mbt:50:10-50:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types.mbt:56:10-56:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types.mbt:82:10-82:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] cauchyQ/moonbit-roaring@Source@BuildCore:0
+Failed with 14 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

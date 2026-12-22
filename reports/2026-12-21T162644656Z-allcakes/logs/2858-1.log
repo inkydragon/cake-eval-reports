@@ -1,0 +1,20 @@
+[stdout]
+warning /work/m0/bridge/moon.pkg:6:3-6:7 Package manifest `/work/m0/bridge/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+error /work/m0/bridge/bridge.mbt:29:47-29:54 Type String has no method to_json.
+error /work/m0/bridge/bridge.mbt:32:52-32:59 Type String has no method to_json.
+error /work/m0/bridge/bridge.mbt:38:23-38:30 Type Array[String] has no method to_json.
+warning /work/m0/graph/model.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/graph/model.mbt:15:10-15:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/graph/model.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/graph/model.mbt:32:10-32:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/graph/model.mbt:48:10-48:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] code3055/moon_graph/bridge@Source@BuildCore:0
+Failed with 5 warnings, 3 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

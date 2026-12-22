@@ -1,0 +1,47 @@
+[stdout]
+warning /work/m0/errors.mbt:38:10-38:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/hash_model.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/hash_model.mbt:44:10-44:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/hash_model.mbt:60:10-60:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/hash_model.mbt:80:10-80:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/hash_test.mbt:175:15-175:30 Value read_binary not found in package `fs`.
+error /work/m0/hash_test.mbt:290:15-290:30 Value read_binary not found in package `fs`.
+error /work/m0/hash_test.mbt:312:17-312:32 Value read_binary not found in package `fs`.
+error /work/m0/header_test.mbt:110:15-110:30 Value read_binary not found in package `fs`.
+warning /work/m0/length.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/length.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/list_model.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/list_test.mbt:288:15-288:30 Value read_binary not found in package `fs`.
+error /work/m0/list_test.mbt:415:15-415:30 Value read_binary not found in package `fs`.
+warning /work/m0/model.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/model.mbt:54:10-54:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/model.mbt:70:10-70:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/model.mbt:93:10-93:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/model.mbt:113:10-113:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/rdb_test.mbt:48:15-48:30 Value read_binary not found in package `fs`.
+error /work/m0/rdb_test.mbt:63:15-63:30 Value read_binary not found in package `fs`.
+error /work/m0/rdb_test.mbt:72:15-72:30 Value read_binary not found in package `fs`.
+error /work/m0/rdb_test.mbt:80:15-80:30 Value read_binary not found in package `fs`.
+error /work/m0/rdb_test.mbt:95:15-95:30 Value read_binary not found in package `fs`.
+warning /work/m0/set_model.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/set_model.mbt:34:10-34:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/set_test.mbt:277:15-277:30 Value read_binary not found in package `fs`.
+error /work/m0/set_test.mbt:378:15-378:30 Value read_binary not found in package `fs`.
+warning /work/m0/sorted_set_model.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sorted_set_model.mbt:31:10-31:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/sorted_set_model.mbt:43:10-43:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/sorted_set_test.mbt:320:15-320:30 Value read_binary not found in package `fs`.
+error /work/m0/sorted_set_test.mbt:559:15-559:30 Value read_binary not found in package `fs`.
+warning /work/m0/stream.mbt:24:10-24:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/stream.mbt:36:10-36:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/stream.mbt:49:10-49:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/stream.mbt:63:10-63:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/stream.mbt:78:10-78:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/stream.mbt:242:10-242:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/strings_test.mbt:29:7-29:22 Value read_binary not found in package `fs`.
+error /work/m0/strings_test.mbt:96:15-96:30 Value read_binary not found in package `fs`.
+error /work/m0/strings_test.mbt:165:15-165:30 Value read_binary not found in package `fs`.
+
+[stderr]
+[build failed] Noverberrain/moonrdb@BlackboxTest@BuildCore:0
+

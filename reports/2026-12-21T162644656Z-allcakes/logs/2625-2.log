@@ -1,0 +1,278 @@
+[stdout]
+warning /work/m0/globset/error.mbt:32:10-32:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/globset/error.mbt:67:10-67:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/globset/glob.mbt:75:10-75:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/globset/glob.mbt:98:10-98:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/globset/glob.mbt:178:10-178:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/globset/set.mbt:234:10-234:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/grep_regex/config.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/grep_regex/error.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/grep_regex/error.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/matcher/interpolate_test.mbt:10:44-10:55 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/matcher/types.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/matcher/types.mbt:50:10-50:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/matcher/types.mbt:163:10-163:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/memchr/memchr.mbt:20:14-20:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:23:13-23:27 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:23:28-23:43 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:24:8-24:27 Warning (deprecated): use `@simd.v128_any_true` instead
+warning /work/m0/memchr/memchr.mbt:25:18-25:37 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/memchr.mbt:31:16-31:30 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:31:31-31:46 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:32:16-32:30 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:32:31-32:46 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:33:16-33:30 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:33:31-33:46 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:34:16-34:30 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:34:31-34:46 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:35:10-35:29 Warning (deprecated): use `@simd.v128_any_true` instead
+warning /work/m0/memchr/memchr.mbt:36:11-36:25 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:36:26-36:40 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:36:50-36:64 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:43:15-43:34 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/memchr.mbt:43:35-43:49 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:43:50-43:65 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:63:12-63:31 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/memchr.mbt:67:12-67:31 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/memchr.mbt:71:12-71:31 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/memchr.mbt:75:8-75:27 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/memchr.mbt:89:14-89:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:90:14-90:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:92:19-92:34 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:93:16-93:30 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:94:9-94:23 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:95:9-95:23 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:97:10-97:29 Warning (deprecated): use `@simd.v128_any_true` instead
+warning /work/m0/memchr/memchr.mbt:98:20-98:39 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/memchr.mbt:125:14-125:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:126:14-126:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:127:14-127:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:129:19-129:34 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:130:16-130:30 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:131:9-131:23 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:131:24-131:38 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:131:51-131:65 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:132:9-132:23 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:134:10-134:29 Warning (deprecated): use `@simd.v128_any_true` instead
+warning /work/m0/memchr/memchr.mbt:135:20-135:39 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/memchr.mbt:160:14-160:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:162:15-162:34 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/memchr.mbt:163:9-163:23 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:163:24-163:39 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:191:14-191:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:196:21-196:38 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:199:15-199:30 Warning (deprecated): use `@simd.i8x16_sub` instead
+warning /work/m0/memchr/memchr.mbt:199:36-199:50 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:199:51-199:66 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:218:11-218:46 Warning (deprecated): use `@simd.i32x4_extadd_pairwise_i16x8_u` instead
+warning /work/m0/memchr/memchr.mbt:219:5-219:40 Warning (deprecated): use `@simd.i16x8_extadd_pairwise_i8x16_u` instead
+warning /work/m0/memchr/memchr.mbt:221:4-221:28 Warning (deprecated): use `@simd.i32x4_extract_lane` instead
+warning /work/m0/memchr/memchr.mbt:222:3-222:27 Warning (deprecated): use `@simd.i32x4_extract_lane` instead
+warning /work/m0/memchr/memchr.mbt:223:3-223:27 Warning (deprecated): use `@simd.i32x4_extract_lane` instead
+warning /work/m0/memchr/memchr.mbt:224:3-224:27 Warning (deprecated): use `@simd.i32x4_extract_lane` instead
+warning /work/m0/memchr/memchr.mbt:304:14-304:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:305:14-305:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:309:16-309:31 Warning (deprecated): use `@simd.v128_and_` instead
+warning /work/m0/memchr/memchr.mbt:310:9-310:23 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:310:24-310:39 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:311:9-311:23 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:311:24-311:39 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:313:16-313:31 Warning (deprecated): use `@simd.v128_and_` instead
+warning /work/m0/memchr/memchr.mbt:314:9-314:23 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:314:24-314:39 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:315:9-315:23 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:315:24-315:39 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:317:10-317:29 Warning (deprecated): use `@simd.v128_any_true` instead
+warning /work/m0/memchr/memchr.mbt:317:30-317:44 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:318:21-318:40 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/memchr.mbt:318:48-318:67 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/memchr.mbt:330:16-330:31 Warning (deprecated): use `@simd.v128_and_` instead
+warning /work/m0/memchr/memchr.mbt:331:9-331:23 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:331:24-331:39 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:332:9-332:23 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:332:24-332:39 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:334:19-334:38 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/memchr.mbt:403:14-403:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:404:14-404:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:405:14-405:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:406:14-406:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:407:14-407:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:408:14-408:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:409:14-409:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:410:14-410:31 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/memchr.mbt:412:16-412:31 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:413:16-413:30 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:414:9-414:23 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:414:24-414:38 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:414:48-414:62 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:415:9-415:23 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:415:24-415:38 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:415:48-415:62 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:417:16-417:31 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/memchr.mbt:418:16-418:30 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:419:9-419:23 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:419:24-419:38 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:419:48-419:62 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:420:9-420:23 Warning (deprecated): use `@simd.v128_or_` instead
+warning /work/m0/memchr/memchr.mbt:420:24-420:38 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:420:48-420:62 Warning (deprecated): use `@simd.i8x16_eq` instead
+warning /work/m0/memchr/memchr.mbt:422:15-422:30 Warning (deprecated): use `@simd.v128_and_` instead
+warning /work/m0/memchr/memchr.mbt:423:10-423:29 Warning (deprecated): use `@simd.v128_any_true` instead
+warning /work/m0/memchr/memchr.mbt:424:20-424:39 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/teddy.mbt:150:15-150:32 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/teddy.mbt:151:16-151:33 Warning (deprecated): use `@simd.i8x16_splat` instead
+warning /work/m0/memchr/teddy.mbt:152:15-152:30 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/teddy.mbt:153:15-153:30 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/teddy.mbt:154:15-154:30 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/teddy.mbt:155:15-155:30 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/teddy.mbt:156:15-156:30 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/teddy.mbt:157:15-157:30 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/teddy.mbt:160:16-160:31 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/teddy.mbt:161:16-161:31 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/teddy.mbt:162:16-162:31 Warning (deprecated): use `@simd.v128_load` instead
+warning /work/m0/memchr/teddy.mbt:163:16-163:31 Warning (deprecated): use `@simd.v128_and_` instead
+warning /work/m0/memchr/teddy.mbt:164:9-164:28 Warning (deprecated): use `@simd.i8x16_swizzle` instead
+warning /work/m0/memchr/teddy.mbt:164:34-164:49 Warning (deprecated): use `@simd.v128_and_` instead
+warning /work/m0/memchr/teddy.mbt:165:9-165:28 Warning (deprecated): use `@simd.i8x16_swizzle` instead
+warning /work/m0/memchr/teddy.mbt:165:34-165:51 Warning (deprecated): use `@simd.i8x16_shr_u` instead
+warning /work/m0/memchr/teddy.mbt:167:16-167:31 Warning (deprecated): use `@simd.v128_and_` instead
+warning /work/m0/memchr/teddy.mbt:168:9-168:28 Warning (deprecated): use `@simd.i8x16_swizzle` instead
+warning /work/m0/memchr/teddy.mbt:168:34-168:49 Warning (deprecated): use `@simd.v128_and_` instead
+warning /work/m0/memchr/teddy.mbt:169:9-169:28 Warning (deprecated): use `@simd.i8x16_swizzle` instead
+warning /work/m0/memchr/teddy.mbt:169:34-169:51 Warning (deprecated): use `@simd.i8x16_shr_u` instead
+warning /work/m0/memchr/teddy.mbt:171:16-171:31 Warning (deprecated): use `@simd.v128_and_` instead
+warning /work/m0/memchr/teddy.mbt:172:9-172:28 Warning (deprecated): use `@simd.i8x16_swizzle` instead
+warning /work/m0/memchr/teddy.mbt:172:34-172:49 Warning (deprecated): use `@simd.v128_and_` instead
+warning /work/m0/memchr/teddy.mbt:173:9-173:28 Warning (deprecated): use `@simd.i8x16_swizzle` instead
+warning /work/m0/memchr/teddy.mbt:173:34-173:51 Warning (deprecated): use `@simd.i8x16_shr_u` instead
+warning /work/m0/memchr/teddy.mbt:175:17-175:32 Warning (deprecated): use `@simd.v128_and_` instead
+warning /work/m0/memchr/teddy.mbt:175:37-175:52 Warning (deprecated): use `@simd.v128_and_` instead
+warning /work/m0/memchr/teddy.mbt:177:10-177:29 Warning (deprecated): use `@simd.v128_any_true` instead
+warning /work/m0/memchr/teddy.mbt:178:21-178:40 Warning (deprecated): use `@simd.i8x16_bitmask` instead
+warning /work/m0/memchr/teddy.mbt:178:41-178:55 Warning (deprecated): use `@simd.i8x16_ne` instead
+warning /work/m0/memchr/teddy.mbt:179:9-179:25 Warning (deprecated): use `@simd.v128_store` instead
+warning /work/m0/osstr/osstr.mbt:12:26-12:35 Warning (deprecated): Use capacity= instead
+warning /work/m0/osstr/osstr.mbt:70:20-70:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/printer/color.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/color.mbt:68:10-68:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/color.mbt:82:10-82:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/color.mbt:101:10-101:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/color.mbt:110:10-110:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/color.mbt:130:10-130:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/hyperlink.mbt:48:10-48:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/hyperlink.mbt:169:10-169:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/hyperlink.mbt:301:10-301:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/hyperlink.mbt:307:10-307:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/hyperlink.mbt:481:10-481:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/stats.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/summary.mbt:34:10-34:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/printer/summary.mbt:579:10-579:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/automata/nfa.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/automata/nfa.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/automata/nfa.mbt:212:10-212:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/regex.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:47:10-47:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:54:10-54:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:70:10-70:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:101:10-101:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:108:10-108:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:126:10-126:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:154:10-154:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:161:10-161:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:168:10-168:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:183:10-183:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:195:10-195:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:201:10-201:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:208:10-208:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:219:10-219:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:225:10-225:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:231:10-231:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:237:10-237:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:270:10-270:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:278:10-278:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:286:10-286:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:293:10-293:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:300:10-300:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/ast.mbt:317:10-317:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/error.mbt:46:10-46:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/error.mbt:120:10-120:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/hir.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/hir.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/hir.mbt:35:10-35:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/hir.mbt:261:28-261:39 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/regex/syntax/hir.mbt:264:17-264:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/regex/syntax/interval.mbt:214:10-214:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/literal.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/literal.mbt:53:10-53:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/literal.mbt:235:7-235:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/regex/syntax/literal.mbt:236:7-236:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/regex/syntax/look.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/syntax/look.mbt:100:10-100:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/regex/unicode/unicode.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/searcher/decode.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/searcher/decode_wbtest.mbt:459:11-459:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/searcher/decode_wbtest.mbt:461:11-461:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/searcher/line_buffer.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/searcher/searcher.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/searcher/sink.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/searcher/sink.mbt:46:10-46:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/termcolor/color.mbt:16:10-16:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/termcolor/color.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/termcolor/color.mbt:30:10-30:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/termcolor/color.mbt:175:10-175:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/termcolor/color.mbt:330:10-330:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/termcolor/termcolor_test.mbt:92:31-92:40 Type @moonbit-community/rg/termcolor.Ansi has no method set_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:98:31-98:40 Type @moonbit-community/rg/termcolor.Ansi has no method set_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:104:31-104:40 Type @moonbit-community/rg/termcolor.Ansi has no method set_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:112:31-112:40 Type @moonbit-community/rg/termcolor.Ansi has no method set_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:116:31-116:40 Type @moonbit-community/rg/termcolor.Ansi has no method set_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:120:31-120:40 Type @moonbit-community/rg/termcolor.Ansi has no method set_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:134:23-134:32 Type @moonbit-community/rg/termcolor.Ansi has no method set_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:142:23-142:32 Type @moonbit-community/rg/termcolor.Ansi has no method set_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:201:7-201:20 Type @moonbit-community/rg/termcolor.Ansi has no method set_hyperlink.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_hyperlink`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:202:7-202:18 Type @moonbit-community/rg/termcolor.Ansi has no method write_bytes.
+  (hint: did you mean `@moonbit-community/rg/termcolor.Write::write_bytes`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:203:7-203:20 Type @moonbit-community/rg/termcolor.Ansi has no method set_hyperlink.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_hyperlink`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:211:7-211:16 Type @moonbit-community/rg/termcolor.Buffer has no method set_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:212:7-212:18 Type @moonbit-community/rg/termcolor.Buffer has no method write_bytes.
+  (hint: did you mean `@moonbit-community/rg/termcolor.Write::write_bytes`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:213:7-213:12 Type @moonbit-community/rg/termcolor.Buffer has no method reset.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::reset`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:215:19-215:33 Type @moonbit-community/rg/termcolor.Buffer has no method supports_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::supports_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:217:7-217:16 Type @moonbit-community/rg/termcolor.Buffer has no method set_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:218:7-218:18 Type @moonbit-community/rg/termcolor.Buffer has no method write_bytes.
+  (hint: did you mean `@moonbit-community/rg/termcolor.Write::write_bytes`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:219:7-219:12 Type @moonbit-community/rg/termcolor.Buffer has no method reset.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::reset`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:221:20-221:34 Type @moonbit-community/rg/termcolor.Buffer has no method supports_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::supports_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:224:5-224:14 Type @moonbit-community/rg/termcolor.NoColor has no method set_color.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::set_color`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:225:5-225:16 Type @moonbit-community/rg/termcolor.NoColor has no method write_bytes.
+  (hint: did you mean `@moonbit-community/rg/termcolor.Write::write_bytes`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:226:5-226:16 Type @moonbit-community/rg/termcolor.NoColor has no method write_slice.
+  (hint: did you mean `@moonbit-community/rg/termcolor.Write::write_slice`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:227:5-227:10 Type @moonbit-community/rg/termcolor.NoColor has no method reset.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::reset`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/termcolor/termcolor_test.mbt:229:18-229:37 Type @moonbit-community/rg/termcolor.NoColor has no method supports_hyperlinks.
+  (hint: did you mean `@moonbit-community/rg/termcolor.WriteColor::supports_hyperlinks`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/termcolor/writers.mbt:356:10-356:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/termcolor/writers.mbt:362:10-362:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] moonbit-community/rg/termcolor@BlackboxTest@BuildCore:0
+

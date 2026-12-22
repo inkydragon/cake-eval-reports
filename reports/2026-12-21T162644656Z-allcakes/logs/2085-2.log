@@ -1,0 +1,84 @@
+[stdout]
+warning /work/m0/ast/expression.mbt:38:10-38:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast/literal.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast/operator.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ast/span.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjq_qc_test.mbt:15:10-15:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjq_qc_test.mbt:204:10-204:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjq_qc_test.mbt:248:10-248:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjq_qc_test.mbt:297:10-297:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjq_qc_test.mbt:1397:10-1397:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/parser/lexer.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/parser/parse_error.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/parser/token.mbt:71:10-71:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/query.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/query.mbt:43:3-43:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/runtime/builtins.mbt:232:7-232:16 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/runtime/error.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/runtime/machine.mbt:303:3-303:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/runtime/plan.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/runtime/plan.mbt:37:10-37:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/runtime/plan.mbt:44:10-44:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/runtime/plan.mbt:50:10-50:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/runtime/plan.mbt:56:10-56:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/runtime/plan.mbt:62:10-62:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/runtime/primitive_error.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+observations:
+  labels:
+     74   25%  object
+     66   22%  array
+     53   18%  string
+     46   15%  number
+     35   12%  boolean
+     26    9%  null
+  classes:
+     88   29%  contains control chars
+     81   27%  nested (depth >= 2)
+     54   18%  contains astral chars
+observations:
+  labels:
+    150   50%  array
+    150   50%  object
+  classes:
+      0    0%  both raised
+observations:
+  classes:
+      0    0%  both raised
+observations:
+  labels:
+    190   38%  a < b
+    162   32%  a > b
+    148   30%  a == b
+  classes:
+    274   55%  same type
+     71   14%  both objects
+observations:
+  labels:
+     49   25%  3
+     45   23%  2
+     42   21%  0
+     35   18%  4
+     29   15%  1
+observations:
+  classes:
+    101   25%  f raised
+observations:
+  labels:
+     59   30%  1
+     48   24%  5
+     37   19%  2
+     30   15%  3
+     20   10%  4
+      6    3%  0
+observations:
+  classes:
+    346   69%  mutated
+    223   45%  more than 10 tokens
+    184   37%  parses
+{"package":"moonbit-community/moonjq/parser","filename":"parse_error_cases_test.mbt","index":"0","test_name":"panic unexpected token","message":"parser/parse_error_cases_test.mbt:7:10-7:63@moonbit-community/moonjq FAILED: expected UnexpectedToken(TAt, \"expression\")"}
+{"package":"moonbit-community/moonjq/parser","filename":"parse_error_cases_test.mbt","index":"1","test_name":"panic unexpected end","message":"parser/parse_error_cases_test.mbt:17:10-17:51@moonbit-community/moonjq FAILED: expected UnexpectedEnd(\"TElse\")"}
+Total tests: 985, passed: 983, failed: 2.
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+

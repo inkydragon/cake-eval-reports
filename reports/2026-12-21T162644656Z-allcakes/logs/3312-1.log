@@ -1,0 +1,55 @@
+[stdout]
+error /work/m0/dequantize.mbt:7:66-7:73 Type Array[Double] has no method to_json.
+error /work/m0/dequantize.mbt:15:68-15:75 Type Array[Array[Double]] has no method to_json.
+error /work/m0/dequantize.mbt:27:14-27:21 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/dequantize.mbt:51:22-51:29 Type Array[Array[Array[Double]]] has no method to_json.
+warning /work/m0/error_budget.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/feature.mbt:31:52-31:59 Type Array[Double] has no method to_json.
+error /work/m0/feature.mbt:33:62-33:69 Type Array[Array[Double]] has no method to_json.
+error /work/m0/feature.mbt:34:40-34:47 Type Array[Array[Double]] has no method to_json.
+error /work/m0/feature.mbt:35:64-35:71 Type Array[Array[Array[Double]]] has no method to_json.
+error /work/m0/feature.mbt:36:56-36:63 Type Array[Array[Array[Double]]] has no method to_json.
+error /work/m0/feature.mbt:38:70-38:77 Type Array[Array[Array[Array[Double]]]] has no method to_json.
+error /work/m0/feature.mbt:44:10-44:17 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/feature.mbt:48:19-48:26 Type String has no method to_json.
+error /work/m0/feature.mbt:55:24-55:31 Type String has no method to_json.
+error /work/m0/feature.mbt:87:8-87:15 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/merge.mbt:95:52-95:59 Type Array[Int] has no method to_json.
+error /work/m0/merge.mbt:97:47-97:54 Type Array[Int] has no method to_json.
+error /work/m0/merge.mbt:107:44-107:51 Type Array[Array[Array[Int]]] has no method to_json.
+warning /work/m0/mesh.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/mesh.mbt:65:62-65:69 Type Array[Array[Int]] has no method to_json.
+warning /work/m0/model.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/model.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/prune.mbt:4:48-4:55 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/prune.mbt:8:40-8:47 Type Int has no method to_json.
+error /work/m0/prune.mbt:24:12-24:19 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/prune.mbt:65:22-65:29 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/prune.mbt:70:51-70:58 Type Array[Double] has no method to_json.
+error /work/m0/quantize.mbt:24:68-24:75 Type Array[Double] has no method to_json.
+error /work/m0/quantize.mbt:36:14-36:21 Type Array[Array[Double]] has no method to_json.
+error /work/m0/quantize.mbt:46:70-46:77 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+error /work/m0/quantize.mbt:72:25-72:32 Type String has no method to_json.
+error /work/m0/quantize.mbt:74:19-74:26 Type Array[Array[Array[Double]]] has no method to_json.
+error /work/m0/quantize.mbt:77:26-77:33 Type Array[Double] has no method to_json.
+error /work/m0/quantize.mbt:77:62-77:69 Type Array[Double] has no method to_json.
+error /work/m0/quantize.mbt:130:55-130:62 Type Array[Double] has no method to_json.
+error /work/m0/request.mbt:26:22-26:29 Type Array[Double] has no method to_json.
+error /work/m0/request.mbt:29:47-29:54 Type Array[Array[Int]] has no method to_json.
+error /work/m0/request.mbt:30:68-30:75 Type Array[Array[Int]] has no method to_json.
+error /work/m0/request.mbt:40:27-40:34 Type String has no method to_json.
+warning /work/m0/stats.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/stitch.mbt:25:26-25:33 Type Array[Double] has no method to_json.
+error /work/m0/stitch.mbt:26:26-26:33 Type Array[Double] has no method to_json.
+error /work/m0/transform.mbt:40:20-40:27 Type Array[Double] has no method to_json.
+warning /work/m0/untransform.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/untransform.mbt:35:20-35:27 Type Array[Double] has no method to_json.
+
+[stderr]
+[build failed] chenliyi-cly/moontopo@Source@BuildCore:0
+Failed with 6 warnings, 39 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

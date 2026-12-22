@@ -1,0 +1,589 @@
+[stdout]
+warning /work/m0/examples/tui_example/moon.pkg:6:3-6:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/oniguruma/bench_test.mbt:9:43-9:51 Warning (test_unqualified_package): `tokenize` is implicitly imported in test. Use `@oniguruma.tokenize` instead.
+warning /work/m0/oniguruma/bench_test.mbt:10:43-10:54 Warning (test_unqualified_package): `tokenize_v2` is implicitly imported in test. Use `@oniguruma.tokenize_v2` instead.
+warning /work/m0/oniguruma/bench_test.mbt:16:44-16:52 Warning (test_unqualified_package): `tokenize` is implicitly imported in test. Use `@oniguruma.tokenize` instead.
+warning /work/m0/oniguruma/bench_test.mbt:17:44-17:55 Warning (test_unqualified_package): `tokenize_v2` is implicitly imported in test. Use `@oniguruma.tokenize_v2` instead.
+warning /work/m0/oniguruma/bench_test.mbt:23:44-23:52 Warning (test_unqualified_package): `tokenize` is implicitly imported in test. Use `@oniguruma.tokenize` instead.
+warning /work/m0/oniguruma/bench_test.mbt:24:44-24:55 Warning (test_unqualified_package): `tokenize_v2` is implicitly imported in test. Use `@oniguruma.tokenize_v2` instead.
+warning /work/m0/oniguruma/bench_test.mbt:30:46-30:54 Warning (test_unqualified_package): `tokenize` is implicitly imported in test. Use `@oniguruma.tokenize` instead.
+warning /work/m0/oniguruma/bench_test.mbt:31:46-31:57 Warning (test_unqualified_package): `tokenize_v2` is implicitly imported in test. Use `@oniguruma.tokenize_v2` instead.
+warning /work/m0/oniguruma/bench_test.mbt:37:43-37:51 Warning (test_unqualified_package): `tokenize` is implicitly imported in test. Use `@oniguruma.tokenize` instead.
+warning /work/m0/oniguruma/bench_test.mbt:38:43-38:54 Warning (test_unqualified_package): `tokenize_v2` is implicitly imported in test. Use `@oniguruma.tokenize_v2` instead.
+warning /work/m0/oniguruma/bench_test.mbt:47:40-47:50 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/bench_test.mbt:53:12-53:22 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/bench_test.mbt:60:12-60:22 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/bench_test.mbt:67:12-67:22 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/bench_test.mbt:74:44-74:54 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/bench_test.mbt:80:12-80:22 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/bench_test.mbt:86:48-86:58 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/bench_test.mbt:88:12-88:22 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/bench_test.mbt:91:12-91:22 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/bench_test.mbt:94:12-94:22 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/experimental_tokenizer_v2.mbt:44:3-44:23 Warning (deprecated_syntax): The syntax loop ... { ... } for functional loop is deprecated. Use rewrite this as a `for` loop with explicit loop binders (for example, `for state = init { ... }`), destructure composite state explicitly inside the loop body, and use an explicit `break` to return the final result. instead.
+warning /work/m0/oniguruma/experimental_tokenizer_v2.mbt:44:15-44:19 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/oniguruma/experimental_tokenizer_v2.mbt:587:13-587:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/oniguruma/experimental_tokenizer_v2.mbt:588:3-588:14 Warning (deprecated_syntax): The syntax loop ... { ... } for functional loop is deprecated. Use rewrite this as a `for` loop with explicit loop binders (for example, `for state = init { ... }`), destructure composite state explicitly inside the loop body, and use an explicit `break` to return the final result. instead.
+warning /work/m0/oniguruma/experimental_tokenizer_v2.mbt:647:13-647:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/oniguruma/experimental_tokenizer_v2.mbt:649:3-649:14 Warning (deprecated_syntax): The syntax loop ... { ... } for functional loop is deprecated. Use rewrite this as a `for` loop with explicit loop binders (for example, `for state = init { ... }`), destructure composite state explicitly inside the loop body, and use an explicit `break` to return the final result. instead.
+warning /work/m0/oniguruma/experimental_tokenizer_v2.mbt:681:40-681:43 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/generator.mbt:7:13-7:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/oniguruma/generator.mbt:325:13-325:16 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/generator.mbt:333:13-333:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/oniguruma/grammar.mbt:135:39-135:41 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/oniguruma/oniguruma_test.mbt:4:16-4:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:10:16-10:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:16:16-16:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:22:16-22:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:28:16-28:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:34:16-34:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:40:16-40:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:46:16-46:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:52:16-52:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:58:16-58:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:64:16-64:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:70:16-70:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:76:16-76:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:82:16-82:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:88:16-88:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:94:16-94:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:100:16-100:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:106:16-106:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/oniguruma_test.mbt:112:16-112:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/parser.mbt:198:9-198:12 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:303:24-303:33 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/oniguruma/parser.mbt:304:24-304:33 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/oniguruma/parser.mbt:348:10-348:13 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:360:14-360:17 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:369:10-369:13 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:379:26-379:29 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:404:14-404:17 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:406:19-406:22 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:406:41-406:44 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:425:9-425:12 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:425:31-425:34 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:431:6-431:9 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:454:28-454:31 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:522:13-522:16 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:522:35-522:38 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:528:10-528:13 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:551:10-551:13 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:568:10-568:13 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/parser.mbt:582:10-582:13 Warning (deprecated): Use !expr instead
+warning /work/m0/oniguruma/tmlanguage_test.mbt:21:16-21:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:27:16-27:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:38:16-38:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:47:16-47:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:57:16-57:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:63:16-63:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:69:16-69:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:75:16-75:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:81:16-81:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:90:16-90:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:102:16-102:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:115:16-115:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:122:16-122:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:129:16-129:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:141:16-141:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:151:16-151:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:157:16-157:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:163:16-163:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:169:16-169:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:176:16-176:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:186:16-186:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:192:16-192:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:203:16-203:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:213:16-213:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:222:16-222:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:228:16-228:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:234:16-234:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:244:16-244:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:253:16-253:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:269:16-269:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:280:16-280:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:294:16-294:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:308:16-308:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:320:16-320:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tmlanguage_test.mbt:337:16-337:26 Warning (test_unqualified_package): `to_pattern` is implicitly imported in test. Use `@oniguruma.to_pattern` instead.
+warning /work/m0/oniguruma/tokenizer.mbt:468:9-468:12 Warning (deprecated): Use !expr instead
+warning /work/m0/shiki/shiki.mbt:147:13-147:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/shiki/shiki.mbt:284:13-284:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/shiki/shiki.mbt:348:23-348:41 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/shiki/shiki_test.mbt:5:13-5:24 Warning (test_unqualified_package): `escape_html` is implicitly imported in test. Use `@shiki.escape_html` instead.
+warning /work/m0/shiki/shiki_test.mbt:6:13-6:24 Warning (test_unqualified_package): `escape_html` is implicitly imported in test. Use `@shiki.escape_html` instead.
+warning /work/m0/shiki/shiki_test.mbt:7:13-7:24 Warning (test_unqualified_package): `escape_html` is implicitly imported in test. Use `@shiki.escape_html` instead.
+warning /work/m0/shiki/shiki_test.mbt:8:13-8:24 Warning (test_unqualified_package): `escape_html` is implicitly imported in test. Use `@shiki.escape_html` instead.
+warning /work/m0/shiki/shiki_test.mbt:13:15-13:29 Warning (test_unqualified_package): `tokenize_plain` is implicitly imported in test. Use `@shiki.tokenize_plain` instead.
+warning /work/m0/shiki/shiki_test.mbt:21:15-21:29 Warning (test_unqualified_package): `tokenize_plain` is implicitly imported in test. Use `@shiki.tokenize_plain` instead.
+warning /work/m0/shiki/shiki_test.mbt:28:15-28:20 Warning (test_unqualified_package): `Theme` is implicitly imported in test. Use `@shiki.Theme` instead.
+warning /work/m0/shiki/shiki_test.mbt:29:5-29:14 Warning (test_unqualified_package): `ThemeRule` is implicitly imported in test. Use `@shiki.ThemeRule` instead.
+warning /work/m0/shiki/shiki_test.mbt:29:31-29:41 Warning (test_unqualified_package): `ThemeColor` is implicitly imported in test. Use `@shiki.ThemeColor` instead.
+warning /work/m0/shiki/shiki_test.mbt:30:5-30:14 Warning (test_unqualified_package): `ThemeRule` is implicitly imported in test. Use `@shiki.ThemeRule` instead.
+warning /work/m0/shiki/shiki_test.mbt:30:39-30:49 Warning (test_unqualified_package): `ThemeColor` is implicitly imported in test. Use `@shiki.ThemeColor` instead.
+warning /work/m0/shiki/shiki_test.mbt:49:5-49:20 Warning (test_unqualified_package): `HighlightedLine` is implicitly imported in test. Use `@shiki.HighlightedLine` instead.
+warning /work/m0/shiki/shiki_test.mbt:50:7-50:21 Warning (test_unqualified_package): `HighlightToken` is implicitly imported in test. Use `@shiki.HighlightToken` instead.
+warning /work/m0/shiki/shiki_test.mbt:51:7-51:21 Warning (test_unqualified_package): `HighlightToken` is implicitly imported in test. Use `@shiki.HighlightToken` instead.
+warning /work/m0/shiki/shiki_test.mbt:52:7-52:21 Warning (test_unqualified_package): `HighlightToken` is implicitly imported in test. Use `@shiki.HighlightToken` instead.
+warning /work/m0/shiki/shiki_test.mbt:55:15-55:20 Warning (test_unqualified_package): `Theme` is implicitly imported in test. Use `@shiki.Theme` instead.
+warning /work/m0/shiki/shiki_test.mbt:60:7-60:16 Warning (test_unqualified_package): `ThemeRule` is implicitly imported in test. Use `@shiki.ThemeRule` instead.
+warning /work/m0/shiki/shiki_test.mbt:60:33-60:43 Warning (test_unqualified_package): `ThemeColor` is implicitly imported in test. Use `@shiki.ThemeColor` instead.
+warning /work/m0/shiki/shiki_test.mbt:61:7-61:16 Warning (test_unqualified_package): `ThemeRule` is implicitly imported in test. Use `@shiki.ThemeRule` instead.
+warning /work/m0/shiki/shiki_test.mbt:61:34-61:44 Warning (test_unqualified_package): `ThemeColor` is implicitly imported in test. Use `@shiki.ThemeColor` instead.
+warning /work/m0/shiki/shiki_test.mbt:64:14-64:28 Warning (test_unqualified_package): `render_to_html` is implicitly imported in test. Use `@shiki.render_to_html` instead.
+warning /work/m0/shiki/shiki_test.mbt:77:5-77:20 Warning (test_unqualified_package): `HighlightedLine` is implicitly imported in test. Use `@shiki.HighlightedLine` instead.
+warning /work/m0/shiki/shiki_test.mbt:77:27-77:41 Warning (test_unqualified_package): `HighlightToken` is implicitly imported in test. Use `@shiki.HighlightToken` instead.
+warning /work/m0/shiki/shiki_test.mbt:79:15-79:30 Warning (test_unqualified_package): `dark_plus_theme` is implicitly imported in test. Use `@shiki.dark_plus_theme` instead.
+warning /work/m0/shiki/shiki_test.mbt:80:14-80:28 Warning (test_unqualified_package): `render_to_html` is implicitly imported in test. Use `@shiki.render_to_html` instead.
+warning /work/m0/shiki/shiki_test.mbt:88:5-88:20 Warning (test_unqualified_package): `HighlightedLine` is implicitly imported in test. Use `@shiki.HighlightedLine` instead.
+warning /work/m0/shiki/shiki_test.mbt:88:27-88:41 Warning (test_unqualified_package): `HighlightToken` is implicitly imported in test. Use `@shiki.HighlightToken` instead.
+warning /work/m0/shiki/shiki_test.mbt:89:5-89:20 Warning (test_unqualified_package): `HighlightedLine` is implicitly imported in test. Use `@shiki.HighlightedLine` instead.
+warning /work/m0/shiki/shiki_test.mbt:89:27-89:41 Warning (test_unqualified_package): `HighlightToken` is implicitly imported in test. Use `@shiki.HighlightToken` instead.
+warning /work/m0/shiki/shiki_test.mbt:91:15-91:30 Warning (test_unqualified_package): `dark_plus_theme` is implicitly imported in test. Use `@shiki.dark_plus_theme` instead.
+warning /work/m0/shiki/shiki_test.mbt:92:17-92:30 Warning (test_unqualified_package): `RenderOptions` is implicitly imported in test. Use `@shiki.RenderOptions` instead.
+warning /work/m0/shiki/shiki_test.mbt:93:14-93:28 Warning (test_unqualified_package): `render_to_html` is implicitly imported in test. Use `@shiki.render_to_html` instead.
+warning /work/m0/shiki/shiki_test.mbt:100:16-100:31 Warning (test_unqualified_package): `HighlightedLine` is implicitly imported in test. Use `@shiki.HighlightedLine` instead.
+warning /work/m0/shiki/shiki_test.mbt:100:38-100:52 Warning (test_unqualified_package): `HighlightToken` is implicitly imported in test. Use `@shiki.HighlightToken` instead.
+warning /work/m0/shiki/shiki_test.mbt:101:15-101:30 Warning (test_unqualified_package): `dark_plus_theme` is implicitly imported in test. Use `@shiki.dark_plus_theme` instead.
+warning /work/m0/shiki/shiki_test.mbt:102:17-102:30 Warning (test_unqualified_package): `RenderOptions` is implicitly imported in test. Use `@shiki.RenderOptions` instead.
+warning /work/m0/shiki/shiki_test.mbt:103:14-103:28 Warning (test_unqualified_package): `render_to_html` is implicitly imported in test. Use `@shiki.render_to_html` instead.
+warning /work/m0/shiki/shiki_test.mbt:109:15-109:30 Warning (test_unqualified_package): `dark_plus_theme` is implicitly imported in test. Use `@shiki.dark_plus_theme` instead.
+warning /work/m0/shiki/shiki_test.mbt:118:15-118:31 Warning (test_unqualified_package): `light_plus_theme` is implicitly imported in test. Use `@shiki.light_plus_theme` instead.
+warning /work/m0/tui/tui.mbt:241:13-241:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/tui/tui.mbt:288:22-288:25 Warning (deprecated): Use !expr instead
+warning /work/m0/tui/tui.mbt:296:12-296:15 Warning (deprecated): Use !expr instead
+warning /work/m0/tui/tui.mbt:306:12-306:15 Warning (deprecated): Use !expr instead
+warning /work/m0/tui/tui.mbt:329:13-329:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/tui/tui.mbt:333:17-333:20 Warning (deprecated): Use !expr instead
+warning /work/m0/tui/tui.mbt:341:10-341:13 Warning (deprecated): Use !expr instead
+warning /work/m0/tui/tui.mbt:351:10-351:13 Warning (deprecated): Use !expr instead
+warning /work/m0/tui/tui.mbt:462:23-462:41 Warning (deprecated): Use `StringBuilder()` instead
+Pattern: [\t ]*+([^\t\n "$\&-);<>\\`|]+(?!>))
+Pattern: (((?:\s*+/\*(?:[^*]++|\*+(?!/))*+\*/\s*+)+)|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)((p(?:rotected|rivate|ublic))\s+{0,1}(:))
+Error: Invalid character class range
+Error: Unexpected token
+Pattern: \b(__asm__|asm)\b\s+{0,1}((?:volatile)?)
+Error: Unexpected token
+Pattern: (?:(?<=}|%>|\?\?>)\s+{0,1}(;)|(;))|(?=[];=>\[])
+Error: Unexpected token
+Pattern: ([^\x00- "'/<=>\x7F-\x{9F}﷐-﷯￾￿🿾🿿𯿾𯿿𿿾𿿿\x{4FFFE}\x{4FFFF}\x{5FFFE}\x{5FFFF}\x{6FFFE}\x{6FFFF}\x{7FFFE}\x{7FFFF}\x{8FFFE}\x{8FFFF}\x{9FFFE}\x{9FFFF}\x{AFFFE}\x{AFFFF}\x{BFFFE}\x{BFFFF}\x{CFFFE}\x{CFFFF}\x{DFFFE}\x{DFFFF}\x{EFFFE}\x{EFFFF}\x{FFFFE}\x{FFFFF}\x{10FFFE}\x{10FFFF}]+)
+Error: Invalid hex escape
+Pattern: ^\s+{1,0}(//[!/]+)
+Error: Unexpected token
+Pattern: \b(make)\b(\()((?:(?:[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+(?:\([^)]+\))?)?[]*\[]+{0,1}(?:(?!\bmap\b)[.\w]+)?(\[(?:\S+(?:,\s*\S+)*)?])?,?)?
+Error: Unexpected token
+Pattern: (?<=\bconst\b)\s*\b([.\w]+(?:,\s*[.\w]+)*)\s*((?:(?:[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+(?:\([^)]+\))?)?(?![]*\[]+{0,1}\b(?:struct|func|map)\b)(?:[]*.\[\w]+(?:,\s*[]*.\[\w]+)*)?\s*=?)?
+Error: Unexpected token
+Pattern: ((?<=[!*/\s])[@\\]param)(?:\s*\[((?:,?\s+{0,1}(?:in|out)\s+{0,1})+)])?(\s+((?<!\w)(?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*(?!\w))(?:(,)\s+{0,1}((?<!\w)(?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*(?!\w)))*)
+Pattern: (?i)(?:^|(?<=<\?php))\s*(namespace)\s+([0-9\\_a-z\x7F-\x{10FFFF}]+)(?=\s*;)
+Pattern: ^\s*\b([.\w]+(?:,\s*[.\w]+)*)\s*((?:(?:[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+(?:\([^)]+\))?)?(?![]*\[]+{0,1}\b(?:struct|func|map)\b)(?:[]*.\[\w]+(?:,\s*[]*.\[\w]+)*)?\s*=?)?
+Error: Unexpected token
+Pattern: (?<!\w)(\([]*\[]+{0,1}[.\w]+(?:\[(?:[]*.\[{}\w]+(?:,\s*[]*.\[{}\w]+)*)?])?\))(?=\()
+Error: Unexpected token
+Pattern: (?<=\))\s*((?:[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}(?![]*\[]+{0,1}\b(?:struct|interface)\b)[-\]*.\[\w]+)?\s*(?=\{)
+Error: Unexpected token
+Error: Unexpected token
+Error: Invalid hex escape
+Pattern: (\w+\s+)?([*.\w]+(?:\[(?:[*.\w]+(?:,\s+)?)+{0,1}])?)
+Pattern: \s+{1,0}/\*[!*]+(?:(?:\n|$)|(?=\s))
+Error: Unexpected token
+Error: Unexpected token
+Pattern: (?<=\))\s*((?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}[-\]*.<>\[\w]+\s*(?:/[*/].*)?)$
+Error: Unexpected token
+Pattern: ((?:\b\w+,\s*)+{0,1}\b\w+)\s+(?=(?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}[]*\[]+{0,1}\b(?:struct|interface)\b\s*\{)
+Error: Unexpected token
+Pattern: ((?:\b\w+,\s*)+{0,1}\b\w+)\s+((?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}(?:[]*.\[\w]+{0,1}(?:\bfunc\b\([^)]+{0,1}\)(?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}\s*)+(?:[]*.\[\w]+|\([^)]+{0,1}\))?|(?:[]*\[]+{0,1}[*.\w]+(?:\[[^]]+])?[*.\w]+{0,1})+))
+Error: Unexpected token
+Pattern: (?<=\))(\s*(?:[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+)?(\s*(?:[]*\[]+{0,1}[*.\w]+)?(?:\[(?:[*.\w]+{0,1}(?:\[[^]]+{0,1}])?(?:,\s+)?)+]|\([^)]+{0,1}\))?[*.\w]+{0,1}\s*(?=\{)|\s*(?:[]*\[]+{0,1}(?!\bfunc\b)[*.\w]+(?:\[(?:[*.\w]+{0,1}(?:\[[^]]+{0,1}])?(?:,\s+)?)+])?[*.\w]+{0,1}|\([^)]+{0,1}\)))?
+Error: Unexpected token
+Pattern: ((?:\b\w+,\s*)+{0,1}\b\w+)\s+((?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}(?:[]*.\[\w]+{0,1}(?:\bfunc\b\([^)]+{0,1}\)(?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}\s*)+(?:[*.\w]+|\([^)]+{0,1}\))?|(?:(?:[*.~\w]+|\[(?:[*.\w]+{0,1}(?:\[[^]]+{0,1}])?(?:,\s+)?)+])[*.\w]+{0,1})+))
+Error: Unexpected token
+Pattern: ([*.\w]+)(\[[^]]+{0,1}])
+Pattern: (\$)([!\&'+@`]|\d+|["$*,./:-?\\_~]|-[0FIadilpv])
+Pattern: (?i)[0-9\\_a-z\x7F-\x{10FFFF}]+
+Error: Unexpected token
+Error: Invalid character class range
+Error: Invalid hex escape
+Pattern: (])((?:[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}(?![]*\[]+{0,1}\b(?:func|struct|map)\b)[]*\[]+{0,1}[.\w]+(?:\[(?:[]*.\[{}\w]+(?:,\s*[]*.\[{}\w]+)*)?])?)?
+Error: Unexpected token
+Pattern: (?i)\b(as)\s+(final|abstract|public|private|protected|static)\s+([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)
+Error: Invalid hex escape
+Pattern: (?i)\b(as)\s+([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)
+Error: Invalid hex escape
+Pattern: (?i)\b(insteadof)\s+([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)
+Error: Invalid hex escape
+Pattern: (?i)\b(trait)\s+([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)
+Pattern: ^(((?:\s*+(/\*)((?:[^*]++|\*+(?!/))*+(\*/))\s*+)+|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)(#)\s+{0,1}(error|warning))\b\s+{0,1}
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: (?i)\b(interface)\s+([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)
+Pattern: ^(?:(\s+{0,1}((//)\s+{0,1}([#*/;=C~]++(?![#*/;=C~]))\s+{0,1}.+\s+{0,1}\4\s+{0,1}(?:\n|$)))|(\s+{0,1}((/\*)\s+{0,1}([#*/;=C~]++(?![#*/;=C~]))\s+{0,1}.+\s+{0,1}\8\s+{0,1}\*/)))
+Pattern: (>>?)[\t ]*+([^\t\n "$\&-);<>\\`|]+)
+Pattern: (<)([A-Za-z][.0-9A-Z_a-z·À-ÖØ-öø-ͽͿ-῿‌‍‿⁀⁰-↏Ⰰ-⿯、-퟿豈-﷏ﷰ-�𐀀-\x{EFFFF}]*-[-.0-9A-Z_a-z·À-ÖØ-öø-ͽͿ-῿‌‍‿⁀⁰-↏Ⰰ-⿯、-퟿豈-﷏ﷰ-�𐀀-\x{EFFFF}]*)(?=\s|/?>)
+Error: Invalid hex escape
+Error: Unexpected token
+Error: Invalid character class range
+Error: Invalid hex escape
+Pattern: (?i)\b(enum)\s+([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)(?:\s*(:)\s*(int|string)\b)?
+Pattern: (?<!delete)\[\s+{0,1}]
+Pattern: (</)([A-Za-z][.0-9A-Z_a-z·À-ÖØ-öø-ͽͿ-῿‌‍‿⁀⁰-↏Ⰰ-⿯、-퟿豈-﷏ﷰ-�𐀀-\x{EFFFF}]*-[-.0-9A-Z_a-z·À-ÖØ-öø-ͽͿ-῿‌‍‿⁀⁰-↏Ⰰ-⿯、-퟿豈-﷏ﷰ-�𐀀-\x{EFFFF}]*)(?=\s|/?>)
+Error: Invalid hex escape
+Error: Unexpected token
+Error: Invalid hex escape
+Pattern: (?i)\b(case)\s*([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)
+Pattern: ((?<!\w)(?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*(?!\w))\s+{0,1}((?:(?:(?:\[\[.*?]]|__attribute(?:__)?\s*\(\s*\(.*?\)\s*\))|__declspec\(.*?\))|alignas\(.*?\))(?!\)))?\s+{0,1}(?:(=)\s+{0,1}(.+?)\s+{0,1})?(?:(?:([,;](?!')|\n)|(?=}[^']))|(?=/[*/]))
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: (?i)\b(?:((?:(?:final|abstract|readonly)\s+)*)(class)\s+([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)|(new)\b\s*(#\[.*])?\s*(?:(readonly)\s+)?\b(class)\b)
+Pattern: (?:(?<=\S|^)(?<![]"\&)*>\[\w])|(?<=(?:\W|^)return))\s+{0,1}(\[(?!\[| *+"| *+\d))((?:[^]\[]|((?<!\[)\[(?!\[)(?:[^]\[]*+\g<3>?)++]))*+)(](?!((?:\s*+(/\*)((?:[^*]++|\*+(?!/))*+(\*/))\s*+)+|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)[];=\[]))
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: (?i)([0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*\|\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)*)\s*((\$+)[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)?
+Error: Invalid hex escape
+Pattern: (?i)(?=[\\_a-z\x7F-\x{10FFFF}])
+Error: Invalid hex escape
+Pattern: (?i)([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)(?![0-9\\_a-z\x7F-\x{10FFFF}])
+Pattern: [^\t\n "$\&-);<>\\`|]
+Pattern: ^\s*\b(type)\b\s*([*.\w]+)\s+(?!(?:=\s*)?[]*\[]+{0,1}\b(?:struct|interface)\b)([\s\S]+)
+Error: Invalid hex escape
+Error: Invalid character class range
+Error: Unexpected token
+Pattern: (?i)((?:(&)\s*)?(\$+)[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)\s*(?=[),])
+Error: Invalid hex escape
+Pattern: (?<=])(\s+(?:=\s*)?(?:[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}(?![]*\[]+{0,1}\b(?:struct|interface|func)\b)[-\]*.\[\w]+(?:,\s*[]*.\[\w]+)*)?
+Pattern: (?i)(:)\s*((?:\?\s*)?[0-9\\_a-z\x7F-\x{10FFFF}]+|(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\))(?:\s*[\&|]\s*(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\)))+)(?=\s*(?:\{|/[*/]|#|$))
+Error: Unexpected token
+Error: Invalid hex escape
+Pattern: (?i)(:)\s*((?:\?\s*)?[0-9\\_a-z\x7F-\x{10FFFF}]+|(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\))(?:\s*[\&|]\s*(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\)))+)(?=\s*(?:=>|/[*/]|#|$))
+Error: Invalid hex escape
+Pattern: (?i)(\))\s*(:\s*(?:\?\s*)?(?!\s)[\&()0-9\\_a-z|\x7F-\x{10FFFF}\s]+(?<!\s))?(?=\s*(?:\{|/[*/]|#|$|;))
+Error: Invalid hex escape
+Pattern: ^((?:\s*+(/\*)((?:[^*]++|\*+(?!/))*+(\*/))\s*+)+|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)(#)\s+{0,1}line\b
+Pattern: (?<![-@\w])([#.])((?:-?[0-9]|-(?=$|[#)+,.:>\[{|~\s]|/\*)|(?:[-0-9A-Z_a-z[^\x00-\x7F]]|\\(?:\h{1,6}|.))*(?:[]!"%-(*;<?@^`|}]|/(?!\*))+)(?:[-0-9A-Z_a-z[^\x00-\x7F]]|\\(?:\h{1,6}|.))*)
+Pattern: \b(\w+(?:,\s*\b\w+)*(?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}\s*[]*\[]+{0,1})\b(struct)\b\s*(\{)
+Pattern: (?i)((?:(?:p(?:ublic|rivate|rotected)(?:\(set\))?|readonly)(?:\s+|(?=\?)))++)(?:((?:\?\s*)?[0-9\\_a-z\x7F-\x{10FFFF}]+|(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\))(?:\s*[\&|]\s*(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\)))+)\s+)?((?:(&)\s*)?(\$)[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)
+Error: Unexpected token
+Error: Unexpected token
+Error: Invalid character class range
+Error: Invalid hex escape
+Pattern: ^(((?:\s*+(/\*)((?:[^*]++|\*+(?!/))*+(\*/))\s*+)+|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)(#)\s+{0,1}define)\b\s+{0,1}((?<!\w)(?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*(?!\w))
+Pattern: ((?:(?:final|abstract|public|private|protected|static)\s+)*)(function)\s+(?i:(__(?:call|construct|debugInfo|destruct|get|set|isset|unset|toString|clone|set_state|sleep|wakeup|autoload|invoke|callStatic|serialize|unserialize))|(&)?\s*([A-Z_a-z\x7F-\x{10FFFF}][0-9A-Z_a-z\x7F-\x{10FFFF}]*))\s*(\()
+Pattern: \b(\w+(?:,\s*\b\w+)*(?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}\s*[]*\[]+{0,1})\b(interface)\b\s*(\{)
+Error: Unexpected token
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: \G\s+{0,1}(\()([^(]*)(\))
+Pattern: (?i)(\))(?:\s*(:)\s*((?:\?\s*)?[0-9\\_a-z\x7F-\x{10FFFF}]+|(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\))(?:\s*[\&|]\s*(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\)))+))?(?=\s*(?:\{|/[*/]|#|$|;))
+Pattern: \b(\w+(?:,\s*\b\w+)*(?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}\s*[]*\[]+{0,1})\b(func)\b\s*(\()
+Error: Unexpected token
+Error: Unexpected token
+Error: Invalid hex escape
+Pattern: (?<=[(,])\s+{0,1}((?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*)\s+{0,1}
+Pattern: (?<=\{)\s*((?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}[]*.\[\w]+)\s*(?=})
+Pattern: (?i)((?:(?:p(?:ublic|rivate|rotected)(?:\(set\))?|static|readonly)(?:\s+|(?=\?)))++)((?:\?\s*)?[0-9\\_a-z\x7F-\x{10FFFF}]+|(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\))(?:\s*[\&|]\s*(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\)))+)?\s+((\$)[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)
+Error: Unexpected token
+Pattern: \G!(?:<(?:%\h{2}|[]!#$\&-;=?-\[_a-z~])+>|(?:[-0-9A-Za-z]*!)?(?:%\h{2}|[#$\&-+\--;=?-Z_a-z~])+|)(?=[\t ]|$)
+Error: Unexpected token
+Error: Invalid hex escape
+Pattern: (?<=\.\*?|->\*??)\s+{0,1}(?:((?:\s*+(/\*)((?:[^*]++|\*+(?!/))*+(\*/))\s*+)+|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)((?<!\w)this(?!\w))|((?:(?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*|(?<=[])]))\s+{0,1}))(?:(\.\*?)|(->\*?))
+Error: Invalid character class range
+Pattern: (?<=\{)\s*((?:\w+,\s*)+{0,1}\w+\s+)((?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}[]*.\[\w]+)\s*(?=})
+Pattern: (?i)(?=[^$0-9\\_a-z\x7F-\x{10FFFF}])
+Error: Unexpected token
+Error: Unexpected token
+Pattern: (?:((?:\s*+(/\*)((?:[^*]++|\*+(?!/))*+(\*/))\s*+)+|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)((?<!\w)this(?!\w))|((?:(?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*|(?<=[])]))\s+{0,1}))(?:(\.\*?)|(->\*?))
+Error: Invalid hex escape
+Pattern: (?<=\{)((?:\s*(?:(?:\w+,\s*)+{0,1}\w+\s+)?(?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}[^/\s]+;?)+)\s*(?=})
+Error: Unexpected token
+Pattern: (?i)(goto)\s+([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)
+Error: Invalid hex escape
+Pattern: (?i)^\s*([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*(?<!default|else))\s*:(?!:)
+Error: Unexpected token
+Pattern: (((?:\s*+/\*(?:[^*]++|\*+(?!/))*+\*/\s*+)+)|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)((?:(?:(delete)\s+{0,1}(\[])|(delete))|(new))(?!\w))
+Error: Invalid hex escape
+Pattern: ((?:\w+,\s*)+{0,1}\w+\s+)?((?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}[^/\s]+;?)
+Error: Unexpected token
+Pattern: ([0-9A-Z\\_a-z\x7F-\x{10FFFF}]+)\s*(\()
+Pattern: (?:((?:\s*+(/\*)((?:[^*]++|\*+(?!/))*+(\*/))\s*+)+|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)((?<!\w)this(?!\w))|((?:(?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*|(?<=[])]))\s+{0,1}))(?:(\.\*?)|(->\*?))((?:(?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*\s+{0,1}(?:\.\*?|->\*?)\s+{0,1})*)\s+{0,1}(~?(?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*)\s+{0,1}(\()
+Error: Unexpected token
+Error: Unexpected token
+Error: Invalid hex escape
+Pattern: ((?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}[*.\w]+\s*)(?:(?=["/`])|$)
+Pattern: (?i)(?=\\?[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*\\)
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: (?i)([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)?(?![0-9\\_a-z\x7F-\x{10FFFF}])
+Pattern: (?<=\bswitch\b)\s*((?:[.\w]+(?:\s*[-!%\&+,/:<=>|]+\s*[.\w]+)*\s*[-!%\&+,/:<=>|]+)?\s*[-\]%\&(-+./<>\[|\w]+{0,1}\s*(?:;\s*[-\]%\&(-+./<>\[|\w]+\s*)?)(\{)
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: (?i)\b(const)\s+(?:((?:\?\s*)?[0-9\\_a-z\x7F-\x{10FFFF}]+|(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\))(?:\s*[\&|]\s*(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\)))+)\s+)?([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)
+Pattern: (?<=\.\()(?:\b(type)\b|((?:\s*[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+{0,1}[]*\[]+{0,1}[.\w]+(?:\[(?:[]*.\[{}\w]+(?:,\s*[]*.\[{}\w]+)*)?])?))(?=\))
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: (?i)(?=[^0-9A-Z\\_a-z\x7F-\x{10FFFF}])
+Pattern: (?<=\bvar\b)\s*\b([.\w]+(?:,\s*[.\w]+)*)\s*((?:(?:[]*\[]+{0,1}(?:<-\s*)?\bchan\b(?:\s*<-)?\s*)+(?:\([^)]+\))?)?(?![]*\[]+{0,1}\b(?:struct|func|map)\b)(?:[]*.\[\w]+(?:,\s*[]*.\[\w]+)*)?\s*=?)?
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: (?i)[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*
+Error: Invalid hex escape
+Pattern: (\\?(?<![0-9A-Z_a-z\x7F-\x{10FFFF}])[A-Z_a-z\x7F-\x{10FFFF}][0-9A-Z_a-z\x7F-\x{10FFFF}]*(?:\\[A-Z_a-z\x7F-\x{10FFFF}][0-9A-Z_a-z\x7F-\x{10FFFF}]*)+)\s*(\()
+Error: Invalid hex escape
+Pattern: (\\)?(?<![0-9A-Z_a-z\x7F-\x{10FFFF}])([A-Z_a-z\x7F-\x{10FFFF}][0-9A-Z_a-z\x7F-\x{10FFFF}]*)\s*(\()
+Error: Invalid hex escape
+Pattern: (?i)(?:((?:\?\s*)?[0-9\\_a-z\x7F-\x{10FFFF}]+|(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\))(?:\s*[\&|]\s*(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\)))+)\s+)?((?:(&)\s*)?(\.\.\.)(\$)[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)(?=\s*(?:[),]|/[*/]|#|$))
+Error: Invalid hex escape
+Pattern: (?i)((?:\?\s*)?[0-9\\_a-z\x7F-\x{10FFFF}]+|(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\))(?:\s*[\&|]\s*(?:[0-9\\_a-z\x7F-\x{10FFFF}]+|\(\s*[0-9\\_a-z\x7F-\x{10FFFF}]+(?:\s*&\s*[0-9\\_a-z\x7F-\x{10FFFF}]+)+\s*\)))+)\s+((?:(&)\s*)?(\$)[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)
+Pattern: ^((?:\s*+(/\*)((?:[^*]++|\*+(?!/))*+(\*/))\s*+)+|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)(#)\s+{0,1}pragma\b
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: ^((((?:\s*+/\*(?:[^*]++|\*+(?!/))*+\*/\s*+)+)|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)(#)\s+{0,1}pragma\s+mark)\s+(.*)
+Pattern: (?i)((?:(&)\s*)?(\$)[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)(?=\s*(?:[),]|/[*/]|#|$))
+Error: Unexpected token
+Error: Invalid hex escape
+Pattern: ^((?:\s*+(/\*)((?:[^*]++|\*+(?!/))*+(\*/))\s*+)+|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)(#)\s+{0,1}(if(?:n?def|))
+Error: Unexpected token
+Pattern: (?i)((?:(&)\s*)?(\$)[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)\s*(=)\s*
+Error: Invalid hex escape
+Pattern: ^(((?:\s*+/\*(?:[^*]++|\*+(?!/))*+\*/\s*+)+)|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)(#)\s+{0,1}((?<!\w)e(?:ndif|lse|lif)(?!\w))
+Pattern: (?i)(?=<<<\s*("?)([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)(\1)\s*$)
+Error: Unexpected token
+Pattern: (,)\s+{0,1}(?=(?:L|u8?|U\s+{0,1}")?)
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: ^\s*(\3)(?![0-9A-Z_a-z\x7F-\x{10FFFF}])
+Error: Invalid hex escape
+Pattern: (?i)(?<=^|\s)(#)\s(?=[-\t !,.0-9?_a-z\x7F-\x{10FFFF}[^\x00-\x7F]]*$)
+Error: Invalid hex escape
+Pattern: (?i)(<<<)\s*("?)([_a-z\x7F-\x{10FFFF}]+[0-9_a-z\x7F-\x{10FFFF}]*)(\2)(\s*)
+Error: Invalid hex escape
+Pattern: (?i)([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)?(?=[^0-9\\_a-z\x7F-\x{10FFFF}])
+Error: Invalid hex escape
+Pattern: (?i)(new)\s+(?!class\b)([$0-9\\_a-z\x7F-\x{10FFFF}]+)(?![(0-9\\_a-z\x7F-\x{10FFFF}])
+Pattern: (?<=[,<])\s+{0,1}((?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*)\s+((?:(?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*)?)\s+{0,1}(=)
+Error: Invalid hex escape
+Pattern: (?i)(parent|static|self)(?![0-9_a-z\x7F-\x{10FFFF}])
+Error: Unexpected token
+Pattern: (?<!\w)(template)\s+{0,1}(<)
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: (?i)(new)\s+(?!class\b)([$0-9\\_a-z\x7F-\x{10FFFF}]+)\s*(\()
+Error: Invalid hex escape
+Pattern: (?<=\w)\s+{0,1}<
+Pattern: (?i)((\$+)[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)(?=\s*\()
+Error: Unexpected token
+Pattern: (?<!\w)(template)\s+{0,1}(<)(.*)(>)\s+{0,1}$
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: (?i)(?<=^|[(,])\s*([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)\s*(:)(?!:)
+Pattern: ((?<!\w)typedef(?!\w))\s+{0,1}(?=(?<!\w)class(?!\w))
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: (?i)(?:(namespace)|[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)?(\\)
+Pattern: ((?<!\w)typedef(?!\w))\s+{0,1}(?=.*\(\*\s*(?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*\s*\))
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: (?i)(?![0-9_a-z\x7F-\x{10FFFF}]*\\)
+Pattern: ((?<!\w)typedef(?!\w))\s+{0,1}(?=(?<!\w)struct(?!\w))
+Error: Invalid hex escape
+Error: Unexpected token
+Pattern: ^\s*(\2)(?![0-9A-Z_a-z\x7F-\x{10FFFF}])
+Error: Invalid hex escape
+Pattern: ((?<!\w)typedef(?!\w))\s+{0,1}(?=(?<!\w)union(?!\w))
+Pattern: (?i)(<<<)\s*'([_a-z\x7F-\x{10FFFF}]+[0-9_a-z\x7F-\x{10FFFF}]*)'(\s*)
+Error: Unexpected token
+Error: Invalid hex escape
+Pattern: ^((((?:\s*+/\*(?:[^*]++|\*+(?!/))*+\*/\s*+)+)|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)(#)\s+{0,1}undef)\b(((?:\s*+/\*(?:[^*]++|\*+(?!/))*+\*/\s*+)+)|\s++|(?<=\W)|(?=\W)|^|\n?$|\A|\Z)((?<!\w)(?:[A-Z_a-z]|\\(?:u\h{4}|U\h{8}))(?:[0-9A-Z_a-z]|\\(?:u\h{4}|U\h{8}))*(?!\w))
+Error: Unexpected token
+Pattern: (?i)(\??->)\s*([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)\s*(\()
+Pattern: \b(func)\s+((?<q>`?)[_\p{L}][_\p{L}\p{N}\p{M}]*(\k<q>)|(?:((?<oph>[-!%\&*+/<-?^|~¡-§©«¬®°±¶»¿×÷‖‗†-‧‰-‾⁁-⁓⁕-⁞←-⏿─-❵➔-⯿⸀-⹿、。〃〈-〰])(\g<oph>|(?<opc>[̀-ͯ᷀-᷿⃐-⃿︀-️︠-︯\x{E0100}-\x{E01EF}]))*)|(\.(\g<oph>|\g<opc>|\.)+)))\s*(?=[(<])
+Error: Invalid hex escape
+Error: Invalid hex escape
+Pattern: (?i)(\??->)\s*((\$+)?[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)?
+Error: Invalid hex escape
+Pattern: (?i)(?=[0-9\\_a-z\x7F-\x{10FFFF}]+(::)\s*([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)?)
+Error: Invalid hex escape
+Pattern: (?i)(::)\s*([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)?
+Error: Invalid hex escape
+Pattern: (@(?:global|param|property(-(read|write))?|return|throws|var))\s+(?=[(?A-Z\\_a-z\x7F-\x{10FFFF}])
+Error: Unknown group type
+Pattern: (?i)\??[0-9\\_a-z\x7F-\x{10FFFF}]+([\&|]\??[0-9\\_a-z\x7F-\x{10FFFF}]+)*
+Error: Invalid hex escape
+Pattern: (?<=\G|\.)(?:((?<oph>[-!%\&*+/<-?^|~¡-§©«¬®°±¶»¿×÷‖‗†-‧‰-‾⁁-⁓⁕-⁞←-⏿─-❵➔-⯿⸀-⹿、。〃〈-〰])(\g<oph>|(?<opc>[̀-ͯ᷀-᷿⃐-⃿︀-️︠-︯\x{E0100}-\x{E01EF}]))*)|(\.(\g<oph>|\g<opc>|\.)+))(?=[.;]|$|//|/\*|\s)
+Pattern: (?i)([0-9\\_a-z\x7F-\x{10FFFF}]+)(\[])
+Error: Invalid hex escape
+Error: Invalid hex escape
+Pattern: ([A-Z\\_a-z\x7F-\x{10FFFF}][0-9A-Z\\_a-z\x7F-\x{10FFFF}]*)(?=\s*::)
+Error: Invalid hex escape
+Pattern: (?i)(::)\s*([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)\s*(\()
+Pattern: (?:\b((?:pre|in|post)fix)\s+)?\b(operator)\s+(((?<oph>[-!%\&*+/<-?^|~¡-§©«¬®°±¶»¿×÷‖‗†-‧‰-‾⁁-⁓⁕-⁞←-⏿─-❵➔-⯿⸀-⹿、。〃〈-〰])(\g<oph>|\.|(?<opc>[̀-ͯ᷀-᷿⃐-⃿︀-️︠-︯\x{E0100}-\x{E01EF}]))*+)|(\.(\g<oph>|\g<opc>|\.)++))\s*
+Error: Invalid hex escape
+Error: Invalid hex escape
+Pattern: (?i)(::)\s*(?:((\$+)[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)|([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*))?
+Error: Invalid hex escape
+Pattern: (?i)^\s*([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)\s*(?=:(?!:))
+Error: Invalid hex escape
+Pattern: (?i)(\$+)[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*
+Error: Invalid hex escape
+Pattern: (?i)((\$)(?<name>[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*))\s*(?:(\??->)\s*(\g<name>)|(\[)(?:(\d+)|((\$)\g<name>)|([_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*))(]))?
+Error: Invalid hex escape
+Pattern: (?i)((\$\{)(?<name>[_a-z\x7F-\x{10FFFF}][0-9_a-z\x7F-\x{10FFFF}]*)(}))
+Error: Invalid hex escape
+Pattern: (?=(?<oph>[-!%\&*+/<-?^|~¡-§©«¬®°±¶»¿×÷‖‗†-‧‰-‾⁁-⁓⁕-⁞←-⏿─-❵➔-⯿⸀-⹿、。〃〈-〰])|\.(\g<oph>|[.̀-ͯ᷀-᷿⃐-⃿︀-️︠-︯\x{E0100}-\x{E01EF}]))
+Error: Invalid hex escape
+Pattern: \G(?<=^|[(,:;\[{\s])((?!(//|/\*|\*/))([-!%\&*+/<-?^|~¡-§©«¬®°±¶»¿×÷̀-ͯ᷀-᷿‖‗†-‧‰-‾⁁-⁓⁕-⁞⃐-⃿←-⏿─-❵➔-⯿⸀-⹿、。〃〈-〰︀-️︠-︯\x{E0100}-\x{E01EF}]))++(?![]),:;}\s]|\z)
+Error: Invalid hex escape
+Pattern: \G(?<!^|[(,:;\[{\s])((?!(//|/\*|\*/))([-!%\&*+/<-?^|~¡-§©«¬®°±¶»¿×÷̀-ͯ᷀-᷿‖‗†-‧‰-‾⁁-⁓⁕-⁞⃐-⃿←-⏿─-❵➔-⯿⸀-⹿、。〃〈-〰︀-️︠-︯\x{E0100}-\x{E01EF}]))++(?=[]),:;}\s]|\z)
+Error: Invalid hex escape
+Pattern: \G((?!(//|/\*|\*/))([-!%\&*+/<-?^|~¡-§©«¬®°±¶»¿×÷̀-ͯ᷀-᷿‖‗†-‧‰-‾⁁-⁓⁕-⁞⃐-⃿←-⏿─-❵➔-⯿⸀-⹿、。〃〈-〰︀-️︠-︯\x{E0100}-\x{E01EF}]))++
+Error: Invalid hex escape
+Pattern: \G(?<=^|[(,:;\[{\s])\.((?!(//|/\*|\*/))([-!%\&*+./<-?^|~¡-§©«¬®°±¶»¿×÷̀-ͯ᷀-᷿‖‗†-‧‰-‾⁁-⁓⁕-⁞⃐-⃿←-⏿─-❵➔-⯿⸀-⹿、。〃〈-〰︀-️︠-︯\x{E0100}-\x{E01EF}]))++(?![]),:;}\s]|\z)
+Error: Invalid hex escape
+Pattern: \G(?<!^|[(,:;\[{\s])\.((?!(//|/\*|\*/))([-!%\&*+./<-?^|~¡-§©«¬®°±¶»¿×÷̀-ͯ᷀-᷿‖‗†-‧‰-‾⁁-⁓⁕-⁞⃐-⃿←-⏿─-❵➔-⯿⸀-⹿、。〃〈-〰︀-️︠-︯\x{E0100}-\x{E01EF}]))++(?=[]),:;}\s]|\z)
+Error: Invalid hex escape
+Pattern: \G\.((?!(//|/\*|\*/))([-!%\&*+./<-?^|~¡-§©«¬®°±¶»¿×÷̀-ͯ᷀-᷿‖‗†-‧‰-‾⁁-⁓⁕-⁞⃐-⃿←-⏿─-❵➔-⯿⸀-⹿、。〃〈-〰︀-️︠-︯\x{E0100}-\x{E01EF}]))++
+Error: Invalid hex escape
+{"package":"mizchi/tmgrammar/grammars/bash","filename":"bash_test.mbt","index":"5","test_name":"bash: pattern_5___t________t_n________________","message":"grammars/bash/bash_test.mbt:82:7-82:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/bash","filename":"bash_test.mbt","index":"117","test_name":"bash: pattern_117________t________t_n___________","message":"grammars/bash/bash_test.mbt:1650:7-1650:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/bash","filename":"bash_test.mbt","index":"125","test_name":"bash: pattern_125____t_n_______________","message":"grammars/bash/bash_test.mbt:1762:7-1762:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"0","test_name":"cpp: pattern_0_______s_______________________","message":"grammars/cpp/cpp_test.mbt:12:7-12:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"12","test_name":"cpp: pattern_12__b___asm___asm__b_s__0_1_____v","message":"grammars/cpp/cpp_test.mbt:180:7-180:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"26","test_name":"cpp: pattern_26____________________s__0_1_____","message":"grammars/cpp/cpp_test.mbt:376:7-376:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"40","test_name":"cpp: pattern_40___s__1_0__________","message":"grammars/cpp/cpp_test.mbt:572:7-572:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"48","test_name":"cpp: pattern_48___________s_______param_____s_","message":"grammars/cpp/cpp_test.mbt:684:7-684:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"54","test_name":"cpp: pattern_54__s__1_0________________n______","message":"grammars/cpp/cpp_test.mbt:768:7-768:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"86","test_name":"cpp: pattern_86________s______________________","message":"grammars/cpp/cpp_test.mbt:1216:7-1216:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"92","test_name":"cpp: pattern_92_______s__0_1_______s__0_1_____","message":"grammars/cpp/cpp_test.mbt:1300:7-1300:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"93","test_name":"cpp: pattern_93_____delete____s__0_1__","message":"grammars/cpp/cpp_test.mbt:1314:7-1314:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"94","test_name":"cpp: pattern_94_______w_____A_Z_a_z_______u_h_","message":"grammars/cpp/cpp_test.mbt:1328:7-1328:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"107","test_name":"cpp: pattern_107_________S__________________w__","message":"grammars/cpp/cpp_test.mbt:1510:7-1510:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"114","test_name":"cpp: pattern_114_______s_______________________","message":"grammars/cpp/cpp_test.mbt:1608:7-1608:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"117","test_name":"cpp: pattern_117________s______________________","message":"grammars/cpp/cpp_test.mbt:1650:7-1650:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"118","test_name":"cpp: pattern_118__G_s__0_1________________","message":"grammars/cpp/cpp_test.mbt:1664:7-1664:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"119","test_name":"cpp: pattern_119___________s__0_1______A_Z_a_z_","message":"grammars/cpp/cpp_test.mbt:1678:7-1678:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"122","test_name":"cpp: pattern_122___________________s__0_1______","message":"grammars/cpp/cpp_test.mbt:1720:7-1720:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"123","test_name":"cpp: pattern_123_________s_____________________","message":"grammars/cpp/cpp_test.mbt:1734:7-1734:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"124","test_name":"cpp: pattern_124_______s_______________________","message":"grammars/cpp/cpp_test.mbt:1748:7-1748:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"125","test_name":"cpp: pattern_125_________s_____________________","message":"grammars/cpp/cpp_test.mbt:1762:7-1762:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"159","test_name":"cpp: pattern_159_______s_______________________","message":"grammars/cpp/cpp_test.mbt:2238:7-2238:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"161","test_name":"cpp: pattern_161_________s_____________________","message":"grammars/cpp/cpp_test.mbt:2266:7-2266:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"165","test_name":"cpp: pattern_165_______s_______________________","message":"grammars/cpp/cpp_test.mbt:2322:7-2322:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"166","test_name":"cpp: pattern_166________s______________________","message":"grammars/cpp/cpp_test.mbt:2336:7-2336:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"173","test_name":"cpp: pattern_173_____s__0_1_______L_u8__U_s__0_","message":"grammars/cpp/cpp_test.mbt:2434:7-2434:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"197","test_name":"cpp: pattern_197___________s__0_1______A_Z_a_z_","message":"grammars/cpp/cpp_test.mbt:2770:7-2770:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"199","test_name":"cpp: pattern_199______w__template__s__0_1____","message":"grammars/cpp/cpp_test.mbt:2798:7-2798:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"200","test_name":"cpp: pattern_200______w__s__0_1__","message":"grammars/cpp/cpp_test.mbt:2812:7-2812:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"202","test_name":"cpp: pattern_202______w__template__s__0_1______","message":"grammars/cpp/cpp_test.mbt:2840:7-2840:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"206","test_name":"cpp: pattern_206_______w_typedef____w___s__0_1_","message":"grammars/cpp/cpp_test.mbt:2896:7-2896:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"209","test_name":"cpp: pattern_209_______w_typedef____w___s__0_1_","message":"grammars/cpp/cpp_test.mbt:2938:7-2938:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"210","test_name":"cpp: pattern_210_______w_typedef____w___s__0_1_","message":"grammars/cpp/cpp_test.mbt:2952:7-2952:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"211","test_name":"cpp: pattern_211_______w_typedef____w___s__0_1_","message":"grammars/cpp/cpp_test.mbt:2966:7-2966:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/cpp","filename":"cpp_test.mbt","index":"212","test_name":"cpp: pattern_212_________s_____________________","message":"grammars/cpp/cpp_test.mbt:2980:7-2980:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/css","filename":"css_test.mbt","index":"118","test_name":"css: pattern_118_________w_______________0_9___","message":"grammars/css/css_test.mbt:1664:7-1664:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"10","test_name":"go: pattern_10__b_make__b___________________0","message":"grammars/go/go_test.mbt:152:7-152:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"15","test_name":"go: pattern_15______bconst_b__s__b____w______","message":"grammars/go/go_test.mbt:222:7-222:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"17","test_name":"go: pattern_17___s__b____w_______s____w______","message":"grammars/go/go_test.mbt:250:7-250:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"21","test_name":"go: pattern_21______w____________0_1____w____","message":"grammars/go/go_test.mbt:306:7-306:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"23","test_name":"go: pattern_23_________s_____________0_1_____","message":"grammars/go/go_test.mbt:334:7-334:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"24","test_name":"go: pattern_24___w__s________w______________w","message":"grammars/go/go_test.mbt:348:7-348:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"27","test_name":"go: pattern_27_________s______s_________0_1__","message":"grammars/go/go_test.mbt:390:7-390:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"28","test_name":"go: pattern_28______b_w___s____0_1__b_w___s__","message":"grammars/go/go_test.mbt:404:7-404:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"30","test_name":"go: pattern_30______b_w___s____0_1__b_w___s__","message":"grammars/go/go_test.mbt:432:7-432:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"33","test_name":"go: pattern_33__________s____________0_1_____","message":"grammars/go/go_test.mbt:474:7-474:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"35","test_name":"go: pattern_35______b_w___s____0_1__b_w___s__","message":"grammars/go/go_test.mbt:502:7-502:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"37","test_name":"go: pattern_37______w____________0_1___","message":"grammars/go/go_test.mbt:530:7-530:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"58","test_name":"go: pattern_58________________0_1_______s____","message":"grammars/go/go_test.mbt:824:7-824:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"82","test_name":"go: pattern_82___s__b_type__b_s______w____s__","message":"grammars/go/go_test.mbt:1160:7-1160:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"84","test_name":"go: pattern_84_________s______s______________","message":"grammars/go/go_test.mbt:1188:7-1188:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"100","test_name":"go: pattern_100__b__w______s__b_w_______s_____","message":"grammars/go/go_test.mbt:1412:7-1412:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"101","test_name":"go: pattern_101__b__w______s__b_w_______s_____","message":"grammars/go/go_test.mbt:1426:7-1426:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"102","test_name":"go: pattern_102__b__w______s__b_w_______s_____","message":"grammars/go/go_test.mbt:1440:7-1440:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"104","test_name":"go: pattern_104_________s______s_________0_1__","message":"grammars/go/go_test.mbt:1468:7-1468:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"105","test_name":"go: pattern_105_________s______w___s____0_1__w","message":"grammars/go/go_test.mbt:1482:7-1482:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"106","test_name":"go: pattern_106_____________s________w___s____","message":"grammars/go/go_test.mbt:1496:7-1496:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"107","test_name":"go: pattern_107______w___s____0_1__w__s_______","message":"grammars/go/go_test.mbt:1510:7-1510:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"108","test_name":"go: pattern_108______s_________0_1_______s____","message":"grammars/go/go_test.mbt:1524:7-1524:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"116","test_name":"go: pattern_116______bswitch_b__s________w____","message":"grammars/go/go_test.mbt:1636:7-1636:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"120","test_name":"go: pattern_120______________b_type__b______s_","message":"grammars/go/go_test.mbt:1692:7-1692:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/go","filename":"go_test.mbt","index":"121","test_name":"go: pattern_121______bvar_b__s__b____w_______s","message":"grammars/go/go_test.mbt:1706:7-1706:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/html","filename":"html_test.mbt","index":"23","test_name":"html: pattern_23_____x00_________x7F__x_9F_____","message":"grammars/html/html_test.mbt:334:7-334:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/html","filename":"html_test.mbt","index":"108","test_name":"html: pattern_108______A_Za_z___0_9A_Z_a_z______","message":"grammars/html/html_test.mbt:1524:7-1524:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/html","filename":"html_test.mbt","index":"109","test_name":"html: pattern_109_______A_Za_z___0_9A_Z_a_z_____","message":"grammars/html/html_test.mbt:1538:7-1538:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"0","test_name":"php: pattern_0___i_____________php___s__names","message":"grammars/php/php_test.mbt:12:7-12:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"4","test_name":"php: pattern_4___i__0_9___a_z_x7F__x_10FFFF__","message":"grammars/php/php_test.mbt:68:7-68:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"13","test_name":"php: pattern_13___i__b_as__s__final_abstract_p","message":"grammars/php/php_test.mbt:194:7-194:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"14","test_name":"php: pattern_14___i__b_as__s____a_z_x7F__x_10F","message":"grammars/php/php_test.mbt:208:7-208:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"17","test_name":"php: pattern_17___i__b_insteadof__s____a_z_x7F","message":"grammars/php/php_test.mbt:250:7-250:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"19","test_name":"php: pattern_19___i__b_trait__s____a_z_x7F__x_","message":"grammars/php/php_test.mbt:278:7-278:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"21","test_name":"php: pattern_21___i__b_interface__s____a_z_x7F","message":"grammars/php/php_test.mbt:306:7-306:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"22","test_name":"php: pattern_22___i__b_enum__s____a_z_x7F__x_1","message":"grammars/php/php_test.mbt:320:7-320:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"23","test_name":"php: pattern_23___i__b_case__s____a_z_x7F__x_1","message":"grammars/php/php_test.mbt:334:7-334:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"24","test_name":"php: pattern_24___i__b__________final_abstract","message":"grammars/php/php_test.mbt:348:7-348:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"35","test_name":"php: pattern_35___i___0_9___a_z_x7F__x_10FFFF_","message":"grammars/php/php_test.mbt:502:7-502:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"37","test_name":"php: pattern_37___i________a_z_x7F__x_10FFFF__","message":"grammars/php/php_test.mbt:530:7-530:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"38","test_name":"php: pattern_38___i____a_z_x7F__x_10FFFF___0_9","message":"grammars/php/php_test.mbt:544:7-544:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"45","test_name":"php: pattern_45___i_________s__________a_z_x7F","message":"grammars/php/php_test.mbt:642:7-642:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"46","test_name":"php: pattern_46___i_____s________s____0_9___a_","message":"grammars/php/php_test.mbt:656:7-656:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"50","test_name":"php: pattern_50___i_____s________s____0_9___a_","message":"grammars/php/php_test.mbt:712:7-712:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"52","test_name":"php: pattern_52___i______s____s_______s_______","message":"grammars/php/php_test.mbt:740:7-740:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"54","test_name":"php: pattern_54___i________p___ublic_rivate_ro","message":"grammars/php/php_test.mbt:768:7-768:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"58","test_name":"php: pattern_58________final_abstract_public_p","message":"grammars/php/php_test.mbt:824:7-824:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"59","test_name":"php: pattern_59___i_________s_____s________s__","message":"grammars/php/php_test.mbt:838:7-838:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"63","test_name":"php: pattern_63___i________p___ublic_rivate_ro","message":"grammars/php/php_test.mbt:894:7-894:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"85","test_name":"php: pattern_85___i_______0_9___a_z_x7F__x_10F","message":"grammars/php/php_test.mbt:1202:7-1202:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"86","test_name":"php: pattern_86___i__goto__s____a_z_x7F__x_10F","message":"grammars/php/php_test.mbt:1216:7-1216:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"87","test_name":"php: pattern_87___i___s____a_z_x7F__x_10FFFF__","message":"grammars/php/php_test.mbt:1230:7-1230:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"93","test_name":"php: pattern_93___0_9A_Z___a_z_x7F__x_10FFFF__","message":"grammars/php/php_test.mbt:1314:7-1314:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"94","test_name":"php: pattern_94___i_________a_z_x7F__x_10FFFF_","message":"grammars/php/php_test.mbt:1328:7-1328:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"95","test_name":"php: pattern_95___i____a_z_x7F__x_10FFFF___0_9","message":"grammars/php/php_test.mbt:1342:7-1342:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"97","test_name":"php: pattern_97___i__b_const__s___________s___","message":"grammars/php/php_test.mbt:1370:7-1370:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"99","test_name":"php: pattern_99___i______0_9A_Z___a_z_x7F__x_1","message":"grammars/php/php_test.mbt:1398:7-1398:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"112","test_name":"php: pattern_112___i___a_z_x7F__x_10FFFF___0_9_","message":"grammars/php/php_test.mbt:1580:7-1580:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"113","test_name":"php: pattern_113__________0_9A_Z_a_z_x7F__x_10F","message":"grammars/php/php_test.mbt:1594:7-1594:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"114","test_name":"php: pattern_114___________0_9A_Z_a_z_x7F__x_10","message":"grammars/php/php_test.mbt:1608:7-1608:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"116","test_name":"php: pattern_116___i___________s____0_9___a_z_x","message":"grammars/php/php_test.mbt:1636:7-1636:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"117","test_name":"php: pattern_117___i________s____0_9___a_z_x7F_","message":"grammars/php/php_test.mbt:1650:7-1650:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"118","test_name":"php: pattern_118___i_________s_________a_z_x7F_","message":"grammars/php/php_test.mbt:1664:7-1664:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"119","test_name":"php: pattern_119___i_________s_________a_z_x7F_","message":"grammars/php/php_test.mbt:1678:7-1678:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"120","test_name":"php: pattern_120___i________s________a_z_x7F__x","message":"grammars/php/php_test.mbt:1692:7-1692:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"123","test_name":"php: pattern_123___s___3_____0_9A_Z_a_z_x7F__x_","message":"grammars/php/php_test.mbt:1734:7-1734:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"135","test_name":"php: pattern_135___i________s_____s______t____0","message":"grammars/php/php_test.mbt:1902:7-1902:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"138","test_name":"php: pattern_138___i_______s________a_z_x7F__x_","message":"grammars/php/php_test.mbt:1944:7-1944:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"139","test_name":"php: pattern_139___i____a_z_x7F__x_10FFFF___0_9","message":"grammars/php/php_test.mbt:1958:7-1958:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"140","test_name":"php: pattern_140___i__new__s____class_b____0_9_","message":"grammars/php/php_test.mbt:1972:7-1972:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"141","test_name":"php: pattern_141___i__parent_static_self_____0_","message":"grammars/php/php_test.mbt:1986:7-1986:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"142","test_name":"php: pattern_142___i__new__s____class_b____0_9_","message":"grammars/php/php_test.mbt:2000:7-2000:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"149","test_name":"php: pattern_149___i_________a_z_x7F__x_10FFFF_","message":"grammars/php/php_test.mbt:2098:7-2098:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"152","test_name":"php: pattern_152___i_____________s____a_z_x7F__","message":"grammars/php/php_test.mbt:2140:7-2140:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"153","test_name":"php: pattern_153___i_____namespace____a_z_x7F__","message":"grammars/php/php_test.mbt:2154:7-2154:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"154","test_name":"php: pattern_154___i_____0_9_a_z_x7F__x_10FFFF_","message":"grammars/php/php_test.mbt:2168:7-2168:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"156","test_name":"php: pattern_156___s___2_____0_9A_Z_a_z_x7F__x_","message":"grammars/php/php_test.mbt:2196:7-2196:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"164","test_name":"php: pattern_164___i_______s_____a_z_x7F__x_10F","message":"grammars/php/php_test.mbt:2308:7-2308:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"173","test_name":"php: pattern_173___i_________s____a_z_x7F__x_10","message":"grammars/php/php_test.mbt:2434:7-2434:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"174","test_name":"php: pattern_174___i_________s__________a_z_x7F","message":"grammars/php/php_test.mbt:2448:7-2448:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"176","test_name":"php: pattern_176___i_____0_9___a_z_x7F__x_10FFF","message":"grammars/php/php_test.mbt:2476:7-2476:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"177","test_name":"php: pattern_177___i______s____a_z_x7F__x_10FFF","message":"grammars/php/php_test.mbt:2490:7-2490:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"185","test_name":"php: pattern_185______global_param_property___r","message":"grammars/php/php_test.mbt:2602:7-2602:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"189","test_name":"php: pattern_189___i_____0_9___a_z_x7F__x_10FFF","message":"grammars/php/php_test.mbt:2658:7-2658:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"192","test_name":"php: pattern_192___i___0_9___a_z_x7F__x_10FFFF_","message":"grammars/php/php_test.mbt:2700:7-2700:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"197","test_name":"php: pattern_197___A_Z___a_z_x7F__x_10FFFF___0_","message":"grammars/php/php_test.mbt:2770:7-2770:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"199","test_name":"php: pattern_199___i______s____a_z_x7F__x_10FFF","message":"grammars/php/php_test.mbt:2798:7-2798:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"201","test_name":"php: pattern_201___i______s____________a_z_x7F_","message":"grammars/php/php_test.mbt:2826:7-2826:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"310","test_name":"php: pattern_310___i___s____a_z_x7F__x_10FFFF__","message":"grammars/php/php_test.mbt:4352:7-4352:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"313","test_name":"php: pattern_313___i________a_z_x7F__x_10FFFF__","message":"grammars/php/php_test.mbt:4394:7-4394:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"317","test_name":"php: pattern_317___i_________name___a_z_x7F__x_","message":"grammars/php/php_test.mbt:4450:7-4450:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/php","filename":"php_test.mbt","index":"318","test_name":"php: pattern_318___i___________name___a_z_x7F__","message":"grammars/php/php_test.mbt:4464:7-4464:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/ruby","filename":"ruby_test.mbt","index":"26","test_name":"ruby: pattern_26_________________d_____________","message":"grammars/ruby/ruby_test.mbt:376:7-376:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/swift","filename":"swift_test.mbt","index":"91","test_name":"swift: pattern_91__b_func__s_____q_______p_L____","message":"grammars/swift/swift_test.mbt:1286:7-1286:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/swift","filename":"swift_test.mbt","index":"124","test_name":"swift: pattern_124______G___________oph__________","message":"grammars/swift/swift_test.mbt:1748:7-1748:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/swift","filename":"swift_test.mbt","index":"137","test_name":"swift: pattern_137_____b____pre_in_post_fix__s___","message":"grammars/swift/swift_test.mbt:1930:7-1930:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/swift","filename":"swift_test.mbt","index":"305","test_name":"swift: pattern_305_______oph_____________________","message":"grammars/swift/swift_test.mbt:4282:7-4282:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/swift","filename":"swift_test.mbt","index":"306","test_name":"swift: pattern_306__G_______________s____________","message":"grammars/swift/swift_test.mbt:4296:7-4296:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/swift","filename":"swift_test.mbt","index":"312","test_name":"swift: pattern_312__G_______________s____________","message":"grammars/swift/swift_test.mbt:4380:7-4380:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/swift","filename":"swift_test.mbt","index":"313","test_name":"swift: pattern_313__G____________________________","message":"grammars/swift/swift_test.mbt:4394:7-4394:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/swift","filename":"swift_test.mbt","index":"325","test_name":"swift: pattern_325__G_______________s____________","message":"grammars/swift/swift_test.mbt:4562:7-4562:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/swift","filename":"swift_test.mbt","index":"326","test_name":"swift: pattern_326__G_______________s____________","message":"grammars/swift/swift_test.mbt:4576:7-4576:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/swift","filename":"swift_test.mbt","index":"327","test_name":"swift: pattern_327__G____________________________","message":"grammars/swift/swift_test.mbt:4590:7-4590:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+{"package":"mizchi/tmgrammar/grammars/yaml","filename":"yaml_test.mbt","index":"44","test_name":"yaml: pattern_44__G__________h_2_______________","message":"grammars/yaml/yaml_test.mbt:628:7-628:40@mizchi/tmgrammar FAILED: Failed to convert pattern"}
+Total tests: 4178, passed: 4036, failed: 142.
+
+[stderr]
+

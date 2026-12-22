@@ -1,0 +1,11 @@
+[stdout]
+warning /work/m0/README.mbt.md:43:5-43:8 Warning (todo): unfinished code
+warning /work/m0/README.mbt.md:72:10-72:17 Warning (unused_trait_bound): This trait bound is unused.
+warning /work/m0/README.mbt.md:72:58-72:74 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+error /work/m0/README.mbt.md:73:5-73:9 `try?` has been removed. Replace `try? expr` with `try Ok(expr) catch { e => Err(e) }`, or with `try Some(expr) catch { _ => None }` if the error value is not needed.
+error /work/m0/README.mbt.md:73:10-73:26 Type Result[T, Error] does not implement trait @moonbitlang/core/string.FromStr: no `impl` is defined
+error /work/m0/README.mbt.md:73:10-73:29 Function with error can only be used inside a function with error types in its signature. Please fix the return type of this function.
+
+[stderr]
+[build failed] Yoorkin/proxy@BlackboxTest@BuildCore:0
+

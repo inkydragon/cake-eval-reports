@@ -1,0 +1,94 @@
+[stdout]
+warning /work/m3/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m3/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/bench/moon.pkg:2:3-2:27 Blackbox tests implicitly import `QUHONGYE-gif/modelhub/bench` as `@bench`. Give `moonbitlang/core/bench` a different alias.
+warning /work/m0/cache.mbt:38:5-38:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cache.mbt:39:3-39:12 Value mkdir not found in package `fs`.
+warning /work/m0/cache.mbt:39:3-39:34 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/cache.mbt:55:5-55:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cache.mbt:56:3-56:13 Value exists not found in package `fs`.
+warning /work/m0/cache.mbt:56:3-56:19 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/cache.mbt:63:5-63:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/cache.mbt:64:3-64:35 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/cache.mbt:64:8-64:21 Value read_file not found in package `fs`.
+warning /work/m0/cache.mbt:71:5-71:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cache.mbt:72:3-72:16 Value read_file not found in package `fs`.
+warning /work/m0/cache.mbt:72:3-72:40 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/cache.mbt:79:5-79:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cache.mbt:80:3-80:16 Value read_file not found in package `fs`.
+warning /work/m0/cache.mbt:80:3-80:40 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/cache.mbt:87:5-87:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cache.mbt:88:3-88:13 Value remove not found in package `fs`.
+warning /work/m0/cache.mbt:88:3-88:19 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/cache.mbt:94:5-94:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cache.mbt:95:3-95:13 Value rename not found in package `fs`.
+warning /work/m0/cache.mbt:95:3-95:23 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/cache.mbt:115:5-115:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cache.mbt:119:3-119:17 Value write_file not found in package `fs`.
+warning /work/m0/cache.mbt:119:3-119:32 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/cache.mbt:126:5-126:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cache.mbt:130:3-130:14 Value symlink not found in package `fs`.
+warning /work/m0/cache.mbt:130:3-130:29 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/http_client.mbt:20:13-20:26 The type @http.Headers is undefined.
+error /work/m0/http_client.mbt:22:12-22:25 The type @http.Headers is undefined.
+warning /work/m0/http_client.mbt:41:1-41:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/http_client.mbt:43:13-43:26 The type @http.Headers is undefined.
+error /work/m0/http_client.mbt:45:12-45:25 The type @http.Headers is undefined.
+error /work/m0/http_client.mbt:49:24-49:33 Value get not found in package `http`.
+warning /work/m0/http_client.mbt:49:24-49:52 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/http_client.mbt:71:13-71:26 The type @http.Headers is undefined.
+error /work/m0/http_client.mbt:73:21-73:33 The type @http.Client is undefined.
+warning /work/m0/http_client.mbt:80:1-80:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/http_client.mbt:82:13-82:26 The type @http.Headers is undefined.
+error /work/m0/http_client.mbt:84:21-84:33 The type @http.Client is undefined.
+error /work/m0/http_client.mbt:89:26-89:42 Value get_stream not found in package `http`.
+warning /work/m0/http_client.mbt:89:26-89:61 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/info.mbt:11:10-11:22 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/modelhub.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/modelhub.mbt:164:37-164:50 The type @http.Headers is undefined.
+warning /work/m0/modelhub.mbt:166:17-166:19 Warning (unresolved_type_variable): The type of this expression is Array[_/0], which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/modelhub.mbt:252:20-252:33 The type @http.Headers is undefined.
+warning /work/m0/modelhub.mbt:277:5-277:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/modelhub.mbt:278:12-278:24 The type @http.Client is undefined.
+error /work/m0/modelhub.mbt:284:5-284:19 The type/trait @fs.CreateMode is not found.
+error /work/m0/modelhub.mbt:286:5-286:19 The type/trait @fs.CreateMode is not found.
+error /work/m0/modelhub.mbt:288:14-288:22 Value open not found in package `fs`.
+warning /work/m0/modelhub.mbt:288:14-293:4 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/modelhub.mbt:290:10-290:18 The type/trait @fs.Mode is not found.
+warning /work/m0/modelhub.mbt:296:3-296:6 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/nn/tensor.mbt:6:10-6:22 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/nn/tensor.mbt:21:10-21:22 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/onnx/proto.mbt:6:10-6:22 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/onnx/proto.mbt:163:10-163:22 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/onnx/proto.mbt:171:10-171:22 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/onnx/proto.mbt:178:10-178:22 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/onnx/proto.mbt:186:10-186:22 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/onnx/proto.mbt:193:10-193:22 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/snapshot.mbt:144:22-144:34 Value realpath not found in package `fs`.
+warning /work/m0/snapshot.mbt:144:22-144:40 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m2/src/aqueue/aqueue.mbt:277:40-277:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/async.mbt:50:34-50:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/http/case_insensitive_string.mbt:18:54-18:60 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/http/moon.pkg:3:3-3:28 Warning (unused_package): Unused package 'moonbitlang/core/string'
+warning /work/m2/src/internal/coroutine/coroutine.mbt:66:36-66:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/internal/coroutine/coroutine.mbt:132:23-132:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:154:21-154:24 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/gzip_internal/metadata.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/io/pipe.mbt:139:32-139:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/js_async/unimplemented.mbt:38:1-38:60 Warning (invalid_attribute): `#internal` is unsupported on individual `impl` methods. Add a dedicated `impl Trait for Type` declaration to mark the whole `impl` relation as `#internal`.
+warning /work/m2/src/lazy_init.mbt:69:16-69:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'moonbitlang/core/set'
+warning /work/m2/src/task_group.mbt:93:17-93:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] QUHONGYE-gif/modelhub@Source@BuildCore:0
+Failed with 53 warnings, 27 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

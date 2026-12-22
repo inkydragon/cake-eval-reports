@@ -1,0 +1,17 @@
+[stdout]
+warning /work/m0/ignore_parse.mbt:66:27-66:36 Warning (deprecated): Use capacity= instead
+warning /work/m0/ignore_path.mbt:3:27-3:36 Warning (deprecated): Use capacity= instead
+warning /work/m0/ignore_path.mbt:53:27-53:36 Warning (deprecated): Use capacity= instead
+warning /work/m0/ignore_types.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ignore_types.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ignore_types.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/fs/fs_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/fs/fs_wasm.mbt:115:13-115:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/fs/fs_wasm.mbt:148:13-148:23 Warning (deprecated): Use `Array(capacity=...)` instead
+{"package":"moonbit-community/ignore","filename":"ignore_test.mbt","index":"9","test_name":"add file with x fs","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonbit-community/ignore","filename":"ignore_compat_test.mbt","index":"14","test_name":"add file with bom","message":"moonbitlang/x/fs.IOError.IOError"}
+Total tests: 80, passed: 78, failed: 2.
+
+[stderr]
+

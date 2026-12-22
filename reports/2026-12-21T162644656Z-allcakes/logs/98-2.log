@@ -1,0 +1,22 @@
+[stdout]
+warning /work/m1/crypto/unused.mbt:23:48-23:65 Warning (deprecated): use `@simd.i32x4_const` instead
+warning /work/m1/decimal/decimal.mbt:807:35-807:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m1/decimal/decimal.mbt:807:42-807:47 Warning (deprecated): Use Compare::le instead
+warning /work/m1/decimal/decimal.mbt:807:49-807:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m1/decimal/decimal.mbt:807:65-807:70 Warning (deprecated): Use Compare::gt instead
+{"package":"moonrockz/ion/hash","filename":"conformance_test.mbt","index":"0","test_name":"Ion Hash conformance: identity serialization","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonrockz/ion/schema","filename":"cookbook_test.mbt","index":"0","test_name":"fields type accepts every listed field and rejects a wrong type","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonrockz/ion/schema","filename":"cookbook_test.mbt","index":"1","test_name":"any_of and nothing express propositional logic","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonrockz/ion/schema","filename":"cookbook_test.mbt","index":"2","test_name":"contains requires a matching value","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonrockz/ion/schema","filename":"cookbook_test.mbt","index":"3","test_name":"sql-decimals: the three ways to model DECIMAL(5,2)","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonrockz/ion/schema","filename":"cookbook_test.mbt","index":"4","test_name":"ignore-occurs-requirements: field types with and without occurs","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonrockz/ion/schema","filename":"cookbook_test.mbt","index":"5","test_name":"versioned-types: the page's valid and invalid examples","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonrockz/ion/testkit","filename":"golden_test.mbt","index":"0","test_name":"walker goldens","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonrockz/ion/text","filename":"fixture_test.mbt","index":"0","test_name":"golden: scalars round-trip","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonrockz/ion/text","filename":"fixture_test.mbt","index":"1","test_name":"golden: containers round-trip","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonrockz/ion/text","filename":"fixture_test.mbt","index":"2","test_name":"golden: sample event stream","message":"moonbitlang/x/fs.IOError.IOError"}
+{"package":"moonrockz/ion/text","filename":"fixture_test.mbt","index":"3","test_name":"golden: sample token stream","message":"moonbitlang/x/fs.IOError.IOError"}
+Total tests: 658, passed: 587, failed: 12, unsupported: 59.
+
+[stderr]
+

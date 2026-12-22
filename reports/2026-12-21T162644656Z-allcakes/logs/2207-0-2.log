@@ -1,0 +1,8 @@
+[stdout]
+archive: 0 bytes
+[stderr]
+curl: (22) The requested URL returned error: 404
+
+bzy-debug/hello@0.1.20240510+81e045f4e sha256 8b8f5bed8489bc7b272f1ad8071ab9a5af42587e86586f6477eb07a82c43517f
+Download /user/bzy-debug/hello/0.1.20240510+81e045f4e.zip · exit 22
+curl: (22) The requested URL returned error: 404

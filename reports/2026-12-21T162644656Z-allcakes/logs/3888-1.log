@@ -1,0 +1,55 @@
+[stdout]
+warning /work/m0/cmd/bench/moon.pkg:7:3-7:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/cmd/main/moon.pkg:6:3-6:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/graph_components.mbt:33:14-33:17 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_components.mbt:68:15-68:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_components.mbt:90:14-90:17 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_components.mbt:96:20-96:23 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_core.mbt:8:42-8:52 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/graph_core.mbt:19:42-19:52 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/graph_search.mbt:31:11-31:14 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_search.mbt:45:17-45:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_search.mbt:109:26-109:29 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_search.mbt:153:27-153:30 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_search.mbt:243:26-243:29 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_search.mbt:287:27-287:30 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_search.mbt:476:13-476:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_search.mbt:513:13-513:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_search.mbt:701:10-701:13 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_search.mbt:724:13-724:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_traversal.mbt:12:11-12:14 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_traversal.mbt:19:17-19:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_traversal.mbt:62:11-62:14 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_traversal.mbt:69:17-69:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_traversal.mbt:86:12-86:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_traversal.mbt:105:13-105:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/graph_traversal.mbt:147:13-147:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/grid.mbt:144:16-144:19 Warning (deprecated): Use `insert` instead
+warning /work/m0/grid.mbt:622:11-622:14 Warning (deprecated): Use `insert` instead
+warning /work/m0/grid.mbt:629:17-629:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/grid.mbt:650:12-650:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/serialization.mbt:5:10-5:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/serialization.mbt:5:10-5:16 Warning (unused_value): Unused trait implementation
+warning /work/m0/serialization.mbt:13:10-13:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/serialization.mbt:13:10-13:16 Warning (unused_value): Unused trait implementation
+error /work/m0/serialization.mbt:20:5-20:12 Type StringGraphData has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/serialization.mbt:45:27-45:34 Type String has no method to_json.
+error /work/m0/serialization.mbt:50:31-50:38 Type String has no method to_json.
+error /work/m0/serialization.mbt:52:29-52:36 Type String has no method to_json.
+error /work/m0/serialization.mbt:99:5-99:12 Type GridData has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/types.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:35:10-35:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:42:10-42:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] wzx2007/moonpath@Source@BuildCore:0
+Failed with 36 warnings, 5 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

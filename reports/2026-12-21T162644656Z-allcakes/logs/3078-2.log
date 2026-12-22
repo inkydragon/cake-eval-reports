@@ -1,0 +1,64 @@
+[stdout]
+warning /work/m0/src/diagrams/architecture/model.mbt:231:10-231:13 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/block/db.mbt:218:20-218:23 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/block/render.mbt:724:11-724:14 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/block/render.mbt:1052:16-1052:19 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/class/render_test.mbt:649:32-649:36 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/diagrams/class/render_test.mbt:650:32-650:36 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/diagrams/common/fit.mbt:40:27-40:36 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/diagrams/common/values.mbt:37:27-37:36 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/diagrams/er/db.mbt:195:14-195:17 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/er/db.mbt:204:18-204:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/er/graph.mbt:58:18-58:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/flowchart/parser.mbt:194:27-194:36 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/diagrams/flowchart/render_test.mbt:61:18-61:22 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/diagrams/flowchart/render_test.mbt:64:8-64:12 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/diagrams/gantt/axis.mbt:432:27-432:36 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/diagrams/gantt/db.mbt:165:14-165:17 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/gantt/render.mbt:67:27-67:36 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/diagrams/journey/model.mbt:147:14-147:17 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/pie/model.mbt:59:12-59:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/quadrant/parser.mbt:122:28-122:37 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/diagrams/railroad/layout.mbt:75:27-75:36 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/diagrams/sankey/parser.mbt:88:27-88:36 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/diagrams/sequence/render.mbt:465:12-465:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/sequence/render.mbt:466:12-466:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/usecase/db.mbt:59:12-59:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/usecase/db.mbt:818:27-818:30 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/usecase/render.mbt:53:10-53:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/diagrams/usecase/render.mbt:107:27-107:36 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/diagrams/venn/layout.mbt:38:13-38:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/venn/layout.mbt:57:17-57:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/venn/layout.mbt:334:18-334:21 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/venn/model.mbt:89:16-89:19 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/venn/render.mbt:35:12-35:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/venn/render.mbt:122:14-122:17 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/diagrams/xychart/lexer.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/diagrams/xychart/tokens.mbt:38:10-38:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/errors/errors.mbt:151:18-151:22 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/errors/errors.mbt:155:31-155:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/errors/errors.mbt:181:5-181:14 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/layout/compound.mbt:83:13-83:16 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/layout/compound_test.mbt:32:8-32:11 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/layout/lanes.mbt:223:10-223:13 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/layout/layered.mbt:204:12-204:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/layout/spread_test.mbt:113:12-113:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/layout/tracks.mbt:259:17-259:20 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/layout/tracks.mbt:361:15-361:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/layout/tracks.mbt:385:15-385:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/layout/tracks.mbt:386:15-386:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/layout/tracks.mbt:414:16-414:19 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/layout/tracks.mbt:415:16-415:19 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/svg/markup.mbt:109:15-109:18 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/svg/markup.mbt:146:17-146:26 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/svg/root.mbt:17:14-17:17 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/svg/theme_test.mbt:5:9-5:13 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/util/strings.mbt:62:14-62:18 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/util/strings.mbt:76:14-76:18 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m0/src/util/strings.mbt:151:25-151:29 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+{"package":"Omochice/pele/svg","filename":"markup_test.mbt","index":"2","test_name":"markup longer than a doubling StringBuilder can grow to turns into a string","message":"RuntimeError: requested new array is too large\n    at @moonbitlang/core/builtin.StringBuilder::StringBuilder.inner /moon/lib/core/builtin/stringbuilder_buffer.mbt:40 (wasm://wasm/003945e2:wasm-function[1503]:0x42286)\n    at @Omochice/pele/svg.exact_builder /work/m0/src/svg/markup.mbt:146 (wasm://wasm/003945e2:wasm-function[550]:0x1fb8d)\n    at @Omochice/pele/svg.Markup::to_string /work/m0/src/svg/markup.mbt:154 (wasm://wasm/003945e2:wasm-function[549]:0x1fb62)\n    at @Omochice/pele/svg_blackbox_test.__test_6d61726b75705f746573742e6d6274_2 /work/m0/src/svg/markup_test.mbt:55 (wasm://wasm/003945e2:wasm-function[356]:0xe571)\n    at @Omochice/pele/svg_blackbox_test.__test_6d61726b75705f746573742e6d6274_2.dyncall (wasm://wasm/003945e2:wasm-function[48]:0x4b36)\n    at @Omochice/pele/svg_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/src/svg/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/003945e2:wasm-function[211]:0x54d0)\n    at impl @Omochice/pele/svg_blackbox_test.MoonBit_Test_Driver for @Omochice/pele/svg_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/src/svg/__generated_driver_for_blackbox_test.mbt:750 (wasm://wasm/003945e2:wasm-function[209]:0x5482)\n    at @Omochice/pele/svg_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/src/svg/__generated_driver_for_blackbox_test.mbt:928 (wasm://wasm/003945e2:wasm-function[201]:0x4fa6)\n    at @Omochice/pele/svg_blackbox_test.moonbit_test_driver_internal_execute /work/m0/src/svg/__generated_driver_for_blackbox_test.mbt:855 (wasm://wasm/003945e2:wasm-function[200]:0x4f30)\n    at @Omochice/pele/svg_blackbox_test.moonbit_test_driver_internal_execute.wrapper /work/m0/src/svg/__generated_driver_for_blackbox_test.mbt:873 (wasm://wasm/003945e2:wasm-function[199]:0x4f12)"}
+{"package":"Omochice/pele/svg","filename":"markup_test.mbt","index":"3","test_name":"a document up to the port's hold limit turns into a string","message":"RuntimeError: requested new array is too large\n    at @moonbitlang/core/builtin.StringBuilder::StringBuilder.inner /moon/lib/core/builtin/stringbuilder_buffer.mbt:40 (wasm://wasm/003945e2:wasm-function[1503]:0x42286)\n    at @Omochice/pele/svg.exact_builder /work/m0/src/svg/markup.mbt:146 (wasm://wasm/003945e2:wasm-function[550]:0x1fb8d)\n    at @Omochice/pele/svg.markup_document /work/m0/src/svg/markup.mbt:238 (wasm://wasm/003945e2:wasm-function[545]:0x1fa81)\n    at @Omochice/pele/svg_blackbox_test.__test_6d61726b75705f746573742e6d6274_3 /work/m0/src/svg/markup_test.mbt:70 (wasm://wasm/003945e2:wasm-function[355]:0xe471)\n    at @Omochice/pele/svg_blackbox_test.__test_6d61726b75705f746573742e6d6274_3.dyncall (wasm://wasm/003945e2:wasm-function[16]:0x4a74)\n    at @Omochice/pele/svg_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/src/svg/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/003945e2:wasm-function[211]:0x54d0)\n    at impl @Omochice/pele/svg_blackbox_test.MoonBit_Test_Driver for @Omochice/pele/svg_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/src/svg/__generated_driver_for_blackbox_test.mbt:750 (wasm://wasm/003945e2:wasm-function[209]:0x5482)\n    at @Omochice/pele/svg_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/src/svg/__generated_driver_for_blackbox_test.mbt:928 (wasm://wasm/003945e2:wasm-function[201]:0x4fa6)\n    at @Omochice/pele/svg_blackbox_test.moonbit_test_driver_internal_execute /work/m0/src/svg/__generated_driver_for_blackbox_test.mbt:855 (wasm://wasm/003945e2:wasm-function[200]:0x4f30)\n    at @Omochice/pele/svg_blackbox_test.moonbit_test_driver_internal_execute.wrapper /work/m0/src/svg/__generated_driver_for_blackbox_test.mbt:873 (wasm://wasm/003945e2:wasm-function[199]:0x4f12)"}
+Total tests: 3426, passed: 3335, failed: 2, skipped: 89.
+
+[stderr]
+

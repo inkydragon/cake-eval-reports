@@ -1,0 +1,274 @@
+[stdout]
+warning /work/m0/analysis.mbt:41:22-41:38 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/analysis.mbt:42:5-42:21 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/analysis.mbt:76:5-76:21 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/analysis.mbt:76:38-76:54 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/analysis.mbt:106:17-106:33 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/analysis.mbt:109:9-109:25 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/analysis_test.mbt:6:14-6:27 Warning (test_unqualified_package): `make_wav_info` is implicitly imported in test. Use `@moon-wav.make_wav_info` instead.
+warning /work/m0/analysis_test.mbt:7:15-7:30 Warning (test_unqualified_package): `make_audio_data` is implicitly imported in test. Use `@moon-wav.make_audio_data` instead.
+warning /work/m0/analysis_test.mbt:8:16-8:23 Warning (test_unqualified_package): `analyze` is implicitly imported in test. Use `@moon-wav.analyze` instead.
+warning /work/m0/analysis_test.mbt:18:12-18:31 Warning (test_unqualified_package): `calculate_dc_offset` is implicitly imported in test. Use `@moon-wav.calculate_dc_offset` instead.
+warning /work/m0/analysis_test.mbt:26:12-26:31 Warning (test_unqualified_package): `calculate_dc_offset` is implicitly imported in test. Use `@moon-wav.calculate_dc_offset` instead.
+warning /work/m0/analysis_test.mbt:34:12-34:31 Warning (test_unqualified_package): `calculate_dc_offset` is implicitly imported in test. Use `@moon-wav.calculate_dc_offset` instead.
+warning /work/m0/analysis_test.mbt:43:19-43:39 Warning (test_unqualified_package): `count_zero_crossings` is implicitly imported in test. Use `@moon-wav.count_zero_crossings` instead.
+warning /work/m0/analysis_test.mbt:52:19-52:39 Warning (test_unqualified_package): `count_zero_crossings` is implicitly imported in test. Use `@moon-wav.count_zero_crossings` instead.
+warning /work/m0/analysis_test.mbt:60:17-60:38 Warning (test_unqualified_package): `count_clipped_samples` is implicitly imported in test. Use `@moon-wav.count_clipped_samples` instead.
+warning /work/m0/analysis_test.mbt:68:16-68:36 Warning (test_unqualified_package): `count_silent_samples` is implicitly imported in test. Use `@moon-wav.count_silent_samples` instead.
+warning /work/m0/analysis_test.mbt:76:14-76:27 Warning (test_unqualified_package): `make_wav_info` is implicitly imported in test. Use `@moon-wav.make_wav_info` instead.
+warning /work/m0/analysis_test.mbt:77:15-77:30 Warning (test_unqualified_package): `make_audio_data` is implicitly imported in test. Use `@moon-wav.make_audio_data` instead.
+warning /work/m0/analysis_test.mbt:78:16-78:23 Warning (test_unqualified_package): `analyze` is implicitly imported in test. Use `@moon-wav.analyze` instead.
+warning /work/m0/convert.mbt:84:15-84:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/convert.mbt:84:45-84:61 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/convert.mbt:86:21-86:37 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/convert.mbt:90:19-90:35 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/convert.mbt:92:26-92:42 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/convert.mbt:100:18-100:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/convert.mbt:101:18-101:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/convert.mbt:129:28-129:44 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/convert_test.mbt:6:16-6:33 Warning (test_unqualified_package): `convert_bit_depth` is implicitly imported in test. Use `@moon-wav.convert_bit_depth` instead.
+warning /work/m0/convert_test.mbt:26:16-26:33 Warning (test_unqualified_package): `convert_bit_depth` is implicitly imported in test. Use `@moon-wav.convert_bit_depth` instead.
+warning /work/m0/convert_test.mbt:46:16-46:33 Warning (test_unqualified_package): `convert_bit_depth` is implicitly imported in test. Use `@moon-wav.convert_bit_depth` instead.
+warning /work/m0/convert_test.mbt:65:16-65:32 Warning (test_unqualified_package): `convert_channels` is implicitly imported in test. Use `@moon-wav.convert_channels` instead.
+warning /work/m0/convert_test.mbt:86:16-86:32 Warning (test_unqualified_package): `convert_channels` is implicitly imported in test. Use `@moon-wav.convert_channels` instead.
+warning /work/m0/convert_test.mbt:103:16-103:32 Warning (test_unqualified_package): `convert_channels` is implicitly imported in test. Use `@moon-wav.convert_channels` instead.
+warning /work/m0/convert_test.mbt:122:16-122:24 Warning (test_unqualified_package): `resample` is implicitly imported in test. Use `@moon-wav.resample` instead.
+warning /work/m0/convert_test.mbt:134:16-134:24 Warning (test_unqualified_package): `resample` is implicitly imported in test. Use `@moon-wav.resample` instead.
+warning /work/m0/convert_test.mbt:143:16-143:24 Warning (test_unqualified_package): `resample` is implicitly imported in test. Use `@moon-wav.resample` instead.
+warning /work/m0/convert_test.mbt:152:16-152:33 Warning (test_unqualified_package): `convert_bit_depth` is implicitly imported in test. Use `@moon-wav.convert_bit_depth` instead.
+warning /work/m0/edge_cases_test.mbt:5:20-5:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/edge_cases_test.mbt:6:7-6:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/edge_cases_test.mbt:8:7-8:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/edge_cases_test.mbt:9:7-9:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/edge_cases_test.mbt:17:7-17:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/edge_cases_test.mbt:20:16-20:22 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/edge_cases_test.mbt:36:16-36:22 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/edge_cases_test.mbt:58:16-58:24 Warning (test_unqualified_package): `get_info` is implicitly imported in test. Use `@moon-wav.get_info` instead.
+warning /work/m0/edge_cases_test.mbt:73:14-73:27 Warning (test_unqualified_package): `make_wav_info` is implicitly imported in test. Use `@moon-wav.make_wav_info` instead.
+warning /work/m0/edge_cases_test.mbt:75:17-75:23 Warning (test_unqualified_package): `encode` is implicitly imported in test. Use `@moon-wav.encode` instead.
+warning /work/m0/edge_cases_test.mbt:75:24-75:39 Warning (test_unqualified_package): `make_audio_data` is implicitly imported in test. Use `@moon-wav.make_audio_data` instead.
+warning /work/m0/edge_cases_test.mbt:76:17-76:23 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/edge_cases_test.mbt:94:16-94:24 Warning (test_unqualified_package): `resample` is implicitly imported in test. Use `@moon-wav.resample` instead.
+warning /work/m0/edge_cases_test.mbt:103:16-103:33 Warning (test_unqualified_package): `convert_bit_depth` is implicitly imported in test. Use `@moon-wav.convert_bit_depth` instead.
+warning /work/m0/edge_cases_test.mbt:121:17-121:21 Warning (test_unqualified_package): `trim` is implicitly imported in test. Use `@moon-wav.trim` instead.
+warning /work/m0/edge_cases_test.mbt:131:12-131:18 Warning (test_unqualified_package): `concat` is implicitly imported in test. Use `@moon-wav.concat` instead.
+warning /work/m0/edge_cases_test.mbt:132:13-132:19 Warning (test_unqualified_package): `concat` is implicitly imported in test. Use `@moon-wav.concat` instead.
+warning /work/m0/edge_cases_test.mbt:142:16-142:23 Warning (test_unqualified_package): `fade_in` is implicitly imported in test. Use `@moon-wav.fade_in` instead.
+warning /work/m0/edge_cases_test.mbt:153:16-153:24 Warning (test_unqualified_package): `fade_out` is implicitly imported in test. Use `@moon-wav.fade_out` instead.
+warning /work/m0/edge_cases_test.mbt:165:16-165:19 Warning (test_unqualified_package): `mix` is implicitly imported in test. Use `@moon-wav.mix` instead.
+warning /work/m0/edge_cases_test.mbt:176:16-176:23 Warning (test_unqualified_package): `reverse` is implicitly imported in test. Use `@moon-wav.reverse` instead.
+warning /work/m0/edge_cases_test.mbt:184:13-184:26 Warning (test_unqualified_package): `get_rms_level` is implicitly imported in test. Use `@moon-wav.get_rms_level` instead.
+warning /work/m0/edge_cases_test.mbt:198:20-198:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/edge_cases_test.mbt:201:16-201:24 Warning (test_unqualified_package): `validate` is implicitly imported in test. Use `@moon-wav.validate` instead.
+warning /work/m0/edge_cases_test.mbt:210:14-210:27 Warning (test_unqualified_package): `make_wav_info` is implicitly imported in test. Use `@moon-wav.make_wav_info` instead.
+warning /work/m0/edge_cases_test.mbt:211:15-211:30 Warning (test_unqualified_package): `make_audio_data` is implicitly imported in test. Use `@moon-wav.make_audio_data` instead.
+warning /work/m0/edge_cases_test.mbt:212:16-212:23 Warning (test_unqualified_package): `analyze` is implicitly imported in test. Use `@moon-wav.analyze` instead.
+warning /work/m0/edge_cases_test.mbt:221:17-221:30 Warning (test_unqualified_package): `generate_sine` is implicitly imported in test. Use `@moon-wav.generate_sine` instead.
+warning /work/m0/edge_cases_test.mbt:224:19-224:39 Warning (test_unqualified_package): `count_zero_crossings` is implicitly imported in test. Use `@moon-wav.count_zero_crossings` instead.
+warning /work/m0/edge_cases_test.mbt:233:16-233:25 Warning (test_unqualified_package): `normalize` is implicitly imported in test. Use `@moon-wav.normalize` instead.
+warning /work/m0/edge_cases_test.mbt:238:17-238:33 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/edge_cases_test.mbt:238:47-238:63 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/edge_cases_test.mbt:246:16-246:20 Warning (test_unqualified_package): `echo` is implicitly imported in test. Use `@moon-wav.echo` instead.
+warning /work/m0/edge_cases_test.mbt:258:16-258:31 Warning (test_unqualified_package): `low_pass_filter` is implicitly imported in test. Use `@moon-wav.low_pass_filter` instead.
+warning /work/m0/effects.mbt:23:20-23:36 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/effects.mbt:25:7-25:23 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/effects.mbt:58:20-58:36 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/effects.mbt:60:7-60:23 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/effects.mbt:87:16-87:32 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/effects.mbt:87:48-87:64 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/effects.mbt:103:11-103:27 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/effects.mbt:107:13-107:29 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/effects.mbt:137:21-137:37 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/effects_test.mbt:6:16-6:20 Warning (test_unqualified_package): `echo` is implicitly imported in test. Use `@moon-wav.echo` instead.
+warning /work/m0/effects_test.mbt:19:16-19:21 Warning (test_unqualified_package): `delay` is implicitly imported in test. Use `@moon-wav.delay` instead.
+warning /work/m0/effects_test.mbt:30:16-30:25 Warning (test_unqualified_package): `normalize` is implicitly imported in test. Use `@moon-wav.normalize` instead.
+warning /work/m0/effects_test.mbt:32:14-32:32 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/effects_test.mbt:40:16-40:25 Warning (test_unqualified_package): `normalize` is implicitly imported in test. Use `@moon-wav.normalize` instead.
+warning /work/m0/effects_test.mbt:51:16-51:25 Warning (test_unqualified_package): `soft_clip` is implicitly imported in test. Use `@moon-wav.soft_clip` instead.
+warning /work/m0/effects_test.mbt:65:16-65:32 Warning (test_unqualified_package): `remove_dc_offset` is implicitly imported in test. Use `@moon-wav.remove_dc_offset` instead.
+warning /work/m0/effects_test.mbt:67:12-67:31 Warning (test_unqualified_package): `calculate_dc_offset` is implicitly imported in test. Use `@moon-wav.calculate_dc_offset` instead.
+warning /work/m0/effects_test.mbt:75:16-75:31 Warning (test_unqualified_package): `low_pass_filter` is implicitly imported in test. Use `@moon-wav.low_pass_filter` instead.
+warning /work/m0/effects_test.mbt:79:23-79:41 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/effects_test.mbt:80:23-80:41 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/effects_test.mbt:87:16-87:32 Warning (test_unqualified_package): `high_pass_filter` is implicitly imported in test. Use `@moon-wav.high_pass_filter` instead.
+warning /work/m0/effects_test.mbt:91:14-91:32 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/effects_test.mbt:98:16-98:30 Warning (test_unqualified_package): `reverse_reverb` is implicitly imported in test. Use `@moon-wav.reverse_reverb` instead.
+warning /work/m0/encode.mbt:18:20-18:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/encode.mbt:21:7-21:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/encode.mbt:23:7-23:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/encode.mbt:26:7-26:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/encode.mbt:36:7-36:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/encode_test.mbt:8:17-8:23 Warning (test_unqualified_package): `encode` is implicitly imported in test. Use `@moon-wav.encode` instead.
+warning /work/m0/encode_test.mbt:8:24-8:39 Warning (test_unqualified_package): `make_audio_data` is implicitly imported in test. Use `@moon-wav.make_audio_data` instead.
+warning /work/m0/encode_test.mbt:9:17-9:23 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/encode_test.mbt:31:14-31:27 Warning (test_unqualified_package): `make_wav_info` is implicitly imported in test. Use `@moon-wav.make_wav_info` instead.
+warning /work/m0/encode_test.mbt:33:17-33:23 Warning (test_unqualified_package): `encode` is implicitly imported in test. Use `@moon-wav.encode` instead.
+warning /work/m0/encode_test.mbt:33:24-33:39 Warning (test_unqualified_package): `make_audio_data` is implicitly imported in test. Use `@moon-wav.make_audio_data` instead.
+warning /work/m0/encode_test.mbt:34:17-34:23 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/encode_test.mbt:54:14-54:27 Warning (test_unqualified_package): `make_wav_info` is implicitly imported in test. Use `@moon-wav.make_wav_info` instead.
+warning /work/m0/encode_test.mbt:56:17-56:23 Warning (test_unqualified_package): `encode` is implicitly imported in test. Use `@moon-wav.encode` instead.
+warning /work/m0/encode_test.mbt:56:24-56:39 Warning (test_unqualified_package): `make_audio_data` is implicitly imported in test. Use `@moon-wav.make_audio_data` instead.
+warning /work/m0/encode_test.mbt:57:17-57:23 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/encode_test.mbt:77:17-77:35 Warning (test_unqualified_package): `encode_with_format` is implicitly imported in test. Use `@moon-wav.encode_with_format` instead.
+warning /work/m0/encode_test.mbt:78:17-78:23 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/encode_test.mbt:100:14-100:27 Warning (test_unqualified_package): `make_wav_info` is implicitly imported in test. Use `@moon-wav.make_wav_info` instead.
+warning /work/m0/encode_test.mbt:102:17-102:23 Warning (test_unqualified_package): `encode` is implicitly imported in test. Use `@moon-wav.encode` instead.
+warning /work/m0/encode_test.mbt:102:24-102:39 Warning (test_unqualified_package): `make_audio_data` is implicitly imported in test. Use `@moon-wav.make_audio_data` instead.
+warning /work/m0/encode_test.mbt:103:17-103:23 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/generators.mbt:20:22-20:38 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:26:13-26:29 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:26:35-26:51 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:57:22-57:38 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:59:16-59:32 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:63:18-63:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:89:22-89:38 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:91:16-91:32 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:95:18-95:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:121:22-121:38 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:123:16-123:32 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:127:18-127:34 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:157:22-157:38 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:168:23-168:39 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:195:22-195:38 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:202:13-202:29 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:202:35-202:51 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators.mbt:229:22-229:38 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/generators_test.mbt:5:17-5:30 Warning (test_unqualified_package): `generate_sine` is implicitly imported in test. Use `@moon-wav.generate_sine` instead.
+warning /work/m0/generators_test.mbt:10:14-10:32 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/generators_test.mbt:16:17-16:32 Warning (test_unqualified_package): `generate_square` is implicitly imported in test. Use `@moon-wav.generate_square` instead.
+warning /work/m0/generators_test.mbt:20:14-20:32 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/generators_test.mbt:26:17-26:34 Warning (test_unqualified_package): `generate_sawtooth` is implicitly imported in test. Use `@moon-wav.generate_sawtooth` instead.
+warning /work/m0/generators_test.mbt:29:14-29:32 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/generators_test.mbt:35:17-35:34 Warning (test_unqualified_package): `generate_triangle` is implicitly imported in test. Use `@moon-wav.generate_triangle` instead.
+warning /work/m0/generators_test.mbt:38:14-38:32 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/generators_test.mbt:44:17-44:31 Warning (test_unqualified_package): `generate_noise` is implicitly imported in test. Use `@moon-wav.generate_noise` instead.
+warning /work/m0/generators_test.mbt:48:14-48:32 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/generators_test.mbt:54:18-54:32 Warning (test_unqualified_package): `generate_noise` is implicitly imported in test. Use `@moon-wav.generate_noise` instead.
+warning /work/m0/generators_test.mbt:55:18-55:32 Warning (test_unqualified_package): `generate_noise` is implicitly imported in test. Use `@moon-wav.generate_noise` instead.
+warning /work/m0/generators_test.mbt:65:17-65:31 Warning (test_unqualified_package): `generate_chirp` is implicitly imported in test. Use `@moon-wav.generate_chirp` instead.
+warning /work/m0/generators_test.mbt:68:14-68:32 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/generators_test.mbt:74:17-74:33 Warning (test_unqualified_package): `generate_silence` is implicitly imported in test. Use `@moon-wav.generate_silence` instead.
+warning /work/m0/generators_test.mbt:77:14-77:32 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/generators_test.mbt:83:15-83:32 Warning (test_unqualified_package): `generate_sine_wav` is implicitly imported in test. Use `@moon-wav.generate_sine_wav` instead.
+warning /work/m0/generators_test.mbt:93:15-93:32 Warning (test_unqualified_package): `generate_sine_wav` is implicitly imported in test. Use `@moon-wav.generate_sine_wav` instead.
+warning /work/m0/generators_test.mbt:94:17-94:23 Warning (test_unqualified_package): `encode` is implicitly imported in test. Use `@moon-wav.encode` instead.
+warning /work/m0/generators_test.mbt:95:17-95:23 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/moon-wav.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moon-wav.mbt:35:10-35:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moon-wav.mbt:48:10-48:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moon-wav.mbt:192:24-192:33 Warning (deprecated): Use capacity= instead
+warning /work/m0/moon-wav.mbt:401:14-401:30 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/moon-wav.mbt:412:32-412:48 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/moon-wav.mbt:438:5-438:21 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/moon-wav.mbt:440:11-440:27 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/moon-wav_test.mbt:11:20-11:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/moon-wav_test.mbt:14:7-14:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/moon-wav_test.mbt:18:7-18:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/moon-wav_test.mbt:21:7-21:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/moon-wav_test.mbt:33:7-33:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/moon-wav_test.mbt:83:16-83:22 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/moon-wav_test.mbt:108:16-108:22 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/moon-wav_test.mbt:133:16-133:22 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/moon-wav_test.mbt:156:16-156:24 Warning (test_unqualified_package): `get_info` is implicitly imported in test. Use `@moon-wav.get_info` instead.
+warning /work/m0/moon-wav_test.mbt:172:16-172:22 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/moon-wav_test.mbt:178:20-178:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/moon-wav_test.mbt:179:7-179:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/moon-wav_test.mbt:181:7-181:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/moon-wav_test.mbt:182:7-182:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/moon-wav_test.mbt:190:7-190:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/moon-wav_test.mbt:193:16-193:22 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/moon-wav_test.mbt:202:16-202:22 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/moon-wav_test.mbt:223:20-223:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/moon-wav_test.mbt:229:7-229:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/moon-wav_test.mbt:233:7-233:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/moon-wav_test.mbt:236:7-236:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/moon-wav_test.mbt:247:7-247:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/moon-wav_test.mbt:264:16-264:22 Warning (test_unqualified_package): `decode` is implicitly imported in test. Use `@moon-wav.decode` instead.
+warning /work/m0/ops.mbt:72:21-72:37 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/ops.mbt:124:20-124:36 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/ops.mbt:124:42-124:58 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/ops.mbt:125:20-125:36 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/ops.mbt:157:20-157:36 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/ops.mbt:158:9-158:25 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/ops.mbt:159:20-159:36 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/ops.mbt:228:13-228:29 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/ops.mbt:233:28-233:44 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/ops_test.mbt:6:17-6:21 Warning (test_unqualified_package): `trim` is implicitly imported in test. Use `@moon-wav.trim` instead.
+warning /work/m0/ops_test.mbt:17:17-17:21 Warning (test_unqualified_package): `trim` is implicitly imported in test. Use `@moon-wav.trim` instead.
+warning /work/m0/ops_test.mbt:29:16-29:22 Warning (test_unqualified_package): `concat` is implicitly imported in test. Use `@moon-wav.concat` instead.
+warning /work/m0/ops_test.mbt:43:16-43:22 Warning (test_unqualified_package): `concat` is implicitly imported in test. Use `@moon-wav.concat` instead.
+warning /work/m0/ops_test.mbt:53:16-53:29 Warning (test_unqualified_package): `adjust_volume` is implicitly imported in test. Use `@moon-wav.adjust_volume` instead.
+warning /work/m0/ops_test.mbt:65:16-65:29 Warning (test_unqualified_package): `adjust_volume` is implicitly imported in test. Use `@moon-wav.adjust_volume` instead.
+warning /work/m0/ops_test.mbt:75:16-75:29 Warning (test_unqualified_package): `adjust_volume` is implicitly imported in test. Use `@moon-wav.adjust_volume` instead.
+warning /work/m0/ops_test.mbt:87:16-87:19 Warning (test_unqualified_package): `mix` is implicitly imported in test. Use `@moon-wav.mix` instead.
+warning /work/m0/ops_test.mbt:99:16-99:19 Warning (test_unqualified_package): `mix` is implicitly imported in test. Use `@moon-wav.mix` instead.
+warning /work/m0/ops_test.mbt:111:16-111:23 Warning (test_unqualified_package): `fade_in` is implicitly imported in test. Use `@moon-wav.fade_in` instead.
+warning /work/m0/ops_test.mbt:123:16-123:24 Warning (test_unqualified_package): `fade_out` is implicitly imported in test. Use `@moon-wav.fade_out` instead.
+warning /work/m0/ops_test.mbt:135:16-135:23 Warning (test_unqualified_package): `reverse` is implicitly imported in test. Use `@moon-wav.reverse` instead.
+warning /work/m0/ops_test.mbt:148:16-148:23 Warning (test_unqualified_package): `reverse` is implicitly imported in test. Use `@moon-wav.reverse` instead.
+warning /work/m0/ops_test.mbt:157:14-157:32 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/ops_test.mbt:165:14-165:32 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/ops_test.mbt:173:14-173:32 Warning (test_unqualified_package): `get_peak_amplitude` is implicitly imported in test. Use `@moon-wav.get_peak_amplitude` instead.
+warning /work/m0/ops_test.mbt:181:13-181:26 Warning (test_unqualified_package): `get_rms_level` is implicitly imported in test. Use `@moon-wav.get_rms_level` instead.
+warning /work/m0/ops_test.mbt:190:13-190:26 Warning (test_unqualified_package): `get_rms_level` is implicitly imported in test. Use `@moon-wav.get_rms_level` instead.
+warning /work/m0/utils.mbt:17:5-17:21 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/utils.mbt:17:40-17:56 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/utils.mbt:86:5-86:21 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/utils.mbt:86:46-86:62 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/utils.mbt:152:15-152:31 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/utils.mbt:160:21-160:37 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/utils.mbt:236:17-236:33 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/utils.mbt:236:42-236:58 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/utils.mbt:240:9-240:25 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/utils_test.mbt:5:14-5:27 Warning (test_unqualified_package): `make_wav_info` is implicitly imported in test. Use `@moon-wav.make_wav_info` instead.
+warning /work/m0/utils_test.mbt:6:19-6:34 Warning (test_unqualified_package): `format_wav_info` is implicitly imported in test. Use `@moon-wav.format_wav_info` instead.
+warning /work/m0/utils_test.mbt:17:23-17:35 Warning (test_unqualified_package): `split_stereo` is implicitly imported in test. Use `@moon-wav.split_stereo` instead.
+warning /work/m0/utils_test.mbt:33:16-33:30 Warning (test_unqualified_package): `combine_stereo` is implicitly imported in test. Use `@moon-wav.combine_stereo` instead.
+warning /work/m0/utils_test.mbt:47:23-47:35 Warning (test_unqualified_package): `split_stereo` is implicitly imported in test. Use `@moon-wav.split_stereo` instead.
+warning /work/m0/utils_test.mbt:48:18-48:32 Warning (test_unqualified_package): `combine_stereo` is implicitly imported in test. Use `@moon-wav.combine_stereo` instead.
+warning /work/m0/utils_test.mbt:60:14-60:27 Warning (test_unqualified_package): `make_wav_info` is implicitly imported in test. Use `@moon-wav.make_wav_info` instead.
+warning /work/m0/utils_test.mbt:61:15-61:30 Warning (test_unqualified_package): `make_audio_data` is implicitly imported in test. Use `@moon-wav.make_audio_data` instead.
+warning /work/m0/utils_test.mbt:62:18-62:30 Warning (test_unqualified_package): `get_duration` is implicitly imported in test. Use `@moon-wav.get_duration` instead.
+warning /work/m0/utils_test.mbt:70:14-70:27 Warning (test_unqualified_package): `make_wav_info` is implicitly imported in test. Use `@moon-wav.make_wav_info` instead.
+warning /work/m0/utils_test.mbt:71:15-71:30 Warning (test_unqualified_package): `make_audio_data` is implicitly imported in test. Use `@moon-wav.make_audio_data` instead.
+warning /work/m0/utils_test.mbt:72:16-72:31 Warning (test_unqualified_package): `get_frame_count` is implicitly imported in test. Use `@moon-wav.get_frame_count` instead.
+warning /work/m0/utils_test.mbt:79:14-79:27 Warning (test_unqualified_package): `make_wav_info` is implicitly imported in test. Use `@moon-wav.make_wav_info` instead.
+warning /work/m0/utils_test.mbt:80:15-80:30 Warning (test_unqualified_package): `make_audio_data` is implicitly imported in test. Use `@moon-wav.make_audio_data` instead.
+warning /work/m0/utils_test.mbt:81:16-81:31 Warning (test_unqualified_package): `get_frame_count` is implicitly imported in test. Use `@moon-wav.get_frame_count` instead.
+warning /work/m0/utils_test.mbt:89:14-89:29 Warning (test_unqualified_package): `extract_channel` is implicitly imported in test. Use `@moon-wav.extract_channel` instead.
+warning /work/m0/utils_test.mbt:100:15-100:30 Warning (test_unqualified_package): `extract_channel` is implicitly imported in test. Use `@moon-wav.extract_channel` instead.
+warning /work/m0/utils_test.mbt:114:16-114:28 Warning (test_unqualified_package): `mix_multiple` is implicitly imported in test. Use `@moon-wav.mix_multiple` instead.
+warning /work/m0/utils_test.mbt:125:16-125:22 Warning (test_unqualified_package): `repeat` is implicitly imported in test. Use `@moon-wav.repeat` instead.
+warning /work/m0/utils_test.mbt:138:16-138:29 Warning (test_unqualified_package): `pad_to_length` is implicitly imported in test. Use `@moon-wav.pad_to_length` instead.
+warning /work/m0/utils_test.mbt:151:16-151:29 Warning (test_unqualified_package): `pad_to_length` is implicitly imported in test. Use `@moon-wav.pad_to_length` instead.
+warning /work/m0/utils_test.mbt:163:14-163:40 Warning (test_unqualified_package): `cross_correlation_zero_lag` is implicitly imported in test. Use `@moon-wav.cross_correlation_zero_lag` instead.
+warning /work/m0/utils_test.mbt:173:14-173:40 Warning (test_unqualified_package): `cross_correlation_zero_lag` is implicitly imported in test. Use `@moon-wav.cross_correlation_zero_lag` instead.
+warning /work/m0/validator.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/validator_test.mbt:7:16-7:24 Warning (test_unqualified_package): `validate` is implicitly imported in test. Use `@moon-wav.validate` instead.
+warning /work/m0/validator_test.mbt:17:16-17:24 Warning (test_unqualified_package): `validate` is implicitly imported in test. Use `@moon-wav.validate` instead.
+warning /work/m0/validator_test.mbt:27:16-27:24 Warning (test_unqualified_package): `validate` is implicitly imported in test. Use `@moon-wav.validate` instead.
+warning /work/m0/validator_test.mbt:36:16-36:24 Warning (test_unqualified_package): `validate` is implicitly imported in test. Use `@moon-wav.validate` instead.
+warning /work/m0/validator_test.mbt:45:16-45:24 Warning (test_unqualified_package): `validate` is implicitly imported in test. Use `@moon-wav.validate` instead.
+warning /work/m0/validator_test.mbt:52:20-52:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/validator_test.mbt:53:7-53:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/validator_test.mbt:55:7-55:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/validator_test.mbt:56:7-56:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/validator_test.mbt:64:7-64:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/validator_test.mbt:67:16-67:24 Warning (test_unqualified_package): `validate` is implicitly imported in test. Use `@moon-wav.validate` instead.
+warning /work/m0/validator_test.mbt:76:20-76:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/validator_test.mbt:77:7-77:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/validator_test.mbt:79:7-79:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/validator_test.mbt:80:7-80:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/validator_test.mbt:88:7-88:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/validator_test.mbt:91:16-91:24 Warning (test_unqualified_package): `validate` is implicitly imported in test. Use `@moon-wav.validate` instead.
+{"package":"bw448/moon-wav","filename":"moon-wav_test.mbt","index":"5","test_name":"non-PCM format returns error","message":"moon-wav_test.mbt:194:3-194:48@bw448/moon-wav FAILED: `false` is not true"}
+{"package":"bw448/moon-wav","filename":"generators_test.mbt","index":"0","test_name":"generate_sine basic","message":"generators_test.mbt:11:3-11:29@bw448/moon-wav FAILED: `false` is not true"}
+{"package":"bw448/moon-wav","filename":"effects_test.mbt","index":"0","test_name":"echo basic","message":"effects_test.mbt:13:3-13:26@bw448/moon-wav FAILED: `250 != 0`\ndiff:\n-250 +0"}
+{"package":"bw448/moon-wav","filename":"edge_cases_test.mbt","index":"8","test_name":"fade_in full length","message":"edge_cases_test.mbt:147:3-147:29@bw448/moon-wav FAILED: `666 != 1000`\ndiff:\n-666 +1000"}
+{"package":"bw448/moon-wav","filename":"edge_cases_test.mbt","index":"9","test_name":"fade_out full length","message":"edge_cases_test.mbt:156:3-156:29@bw448/moon-wav FAILED: `666 != 1000`\ndiff:\n-666 +1000"}
+{"package":"bw448/moon-wav","filename":"edge_cases_test.mbt","index":"15","test_name":"generate_sine frequency accuracy","message":"edge_cases_test.mbt:227:3-227:50@bw448/moon-wav FAILED: `false` is not true"}
+{"package":"bw448/moon-wav","filename":"convert_test.mbt","index":"1","test_name":"convert_bit_depth 8 to 16","message":"convert_test.mbt:34:7-34:44@bw448/moon-wav FAILED: `false` is not true"}
+Total tests: 118, passed: 111, failed: 7.
+
+[stderr]
+

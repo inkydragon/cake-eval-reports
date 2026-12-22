@@ -1,0 +1,21 @@
+[stdout]
+warning /work/m0/backend_wasm.mbt:76:1-76:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/moon.pkg:2:3-2:22 Warning (unused_package): Unused package 'moonbitlang/async'
+warning /work/m0/moon.pkg:5:3-5:31 Warning (unused_package): Unused package 'moonbitlang/async/js_async'
+warning /work/m0/moon.pkg:9:3-9:25 Warning (unused_package): Unused package 'moonbitlang/core/env'
+warning /work/m0/wasm_bridge.mbt:44:17-44:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/js_async/unimplemented.mbt:38:1-38:60 Warning (invalid_attribute): `#internal` is unsupported on individual `impl` methods. Add a dedicated `impl Trait for Type` declaration to mark the whole `impl` relation as `#internal`.
+warning /work/m2/encoding/types.mbt:114:6-114:17 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m2/encoding/types.mbt:116:6-116:17 Warning (deprecated): Use `write_bytesview` instead
+
+[stderr]
+Error: failed to instantiate `/work/_build/wasm-gc/debug/test/mizchi/libghostty/libghostty.whitebox_test.wasm`
+
+Caused by:
+    TypeError: WebAssembly.Instance(): Import #2 "ghostty_bridge": module is not an object or function
+Error: failed to run test for target WasmGC
+
+Caused by:
+    Failed to run the test: /work/_build/wasm-gc/debug/test/mizchi/libghostty/libghostty.whitebox_test.wasm
+    The test executable exited with exit status: 1
+

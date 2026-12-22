@@ -1,0 +1,53 @@
+[stdout]
+warning /work/m0/buildinfo/build_info.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/buildinfo/target.mbt:6:1-6:20 Warning (invalid_attribute): `#cfg(target="llvm")` is deprecated, use `target="native"` instead
+warning /work/m0/buildinfo/toolchain.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/gitinfo/git_info.mbt:34:10-34:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/gitx/gitz/repo/repo.mbt:363:10-363:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/gitx/gitz/repo/repo.mbt:383:10-383:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/gitx/gitz/repo/repo.mbt:412:10-412:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/mooninfo/module_info.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/mooninfo/module_info.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/basic/loc.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/basic/loc.mbt:66:10-66:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/basic/loc.mbt:73:10-73:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/basic/loc.mbt:158:35-158:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/basic/loc.mbt:158:42-158:47 Warning (deprecated): Use Compare::le instead
+warning /work/m2/basic/loc.mbt:158:49-158:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/basic/loc.mbt:158:65-158:70 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/basic/loc.mbt:178:36-178:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/basic/loc.mbt:178:43-178:48 Warning (deprecated): Use Compare::le instead
+warning /work/m2/basic/loc.mbt:178:50-178:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/basic/loc.mbt:178:66-178:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/basic/loc.mbt:208:36-208:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/basic/loc.mbt:208:43-208:48 Warning (deprecated): Use Compare::le instead
+warning /work/m2/basic/loc.mbt:208:50-208:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/basic/loc.mbt:208:66-208:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/basic/report.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/tokens/comment.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/tokens/comment.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/tokens/literal.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/tokens/literal.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/tokens/tokens.mbt:136:10-136:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/tokens/tokens.mbt:417:10-417:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/tokens/tokens.mbt:432:46-432:51 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/tokens/tokens.mbt:432:53-432:58 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/tokens/tokens.mbt:432:60-432:65 Warning (deprecated): Use Compare::le instead
+warning /work/m2/tokens/tokens.mbt:432:67-432:72 Warning (deprecated): Use Compare::lt instead
+warning /work/m3/ast.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] PaiGack/moon_shadow/shadow@RunPrebuild_0:0
+Error: failed to run script PaiGack/moon_shadow/shadow generated.mbt (prebuild): /moon/bin/moon tool exec --shell 'moon run --target native --target-dir _build/gen gen -- "./moon.mod" "./shadow/generated.mbt"'
+Error: failed to inspect MoonBit toolchain include directory /moon/include
+Caused by:
+    0: IO error for operation on /moon/include: No such file or directory (os error 2)
+    1: No such file or directory (os error 2)
+Failed with 37 warnings, 0 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+cake-eval:tool-ms=70
+

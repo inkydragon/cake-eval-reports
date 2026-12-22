@@ -1,0 +1,81 @@
+[stdout]
+warning /work/m0/src/moon.pkg:17:3-17:12 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/wasm_entropy/moon.pkg:8:3-8:12 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/datetime_iso.mbt:111:17-111:32 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/src/datetime_iso.mbt:112:5-112:20 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/src/datetime_iso.mbt:113:21-113:36 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/src/decimal128_text.mbt:15:43-15:62 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/src/decimal128_text.mbt:89:21-89:40 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/src/decimal128_text.mbt:125:18-125:37 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/src/encoder.mbt:26:10-26:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:43:10-43:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:61:31-61:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/encoder.mbt:66:34-66:43 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/encoder.mbt:68:34-68:43 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/encoder.mbt:71:13-71:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:72:12-72:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:99:14-99:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:103:14-103:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:112:14-112:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:130:14-130:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:159:14-159:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:182:31-182:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/encoder.mbt:187:34-187:43 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/encoder.mbt:191:12-191:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:217:10-217:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:246:31-246:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/encoder.mbt:249:10-249:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:250:10-250:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:267:10-267:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/encoder.mbt:283:10-283:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/error.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/error.mbt:32:10-32:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/error.mbt:38:10-38:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/extended_json.mbt:508:3-508:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/extended_json.mbt:508:7-508:24 Value from_str not found in package `strconv`.
+error /work/m0/src/extended_json.mbt:550:3-550:20 Value from_str not found in package `strconv`.
+warning /work/m0/src/extended_json.mbt:550:3-550:27 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/extended_json.mbt:557:3-557:20 Value from_str not found in package `strconv`.
+warning /work/m0/src/extended_json.mbt:557:3-557:27 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/extended_json.mbt:569:7-569:24 Value from_str not found in package `strconv`.
+warning /work/m0/src/extended_json.mbt:569:7-569:31 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/extended_json.mbt:606:3-606:21 Warning (deprecated): Use `Double::to_uint` instead; `trunc_double` is undefined for NaN and out-of-range inputs
+warning /work/m0/src/moon.pkg:2:3-2:28 Warning (unused_package): Unused package 'moonbitlang/core/bigint'
+warning /work/m0/src/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/bench'
+warning /work/m0/src/moon.pkg:10:3-10:28 Warning (unused_package): Unused package 'moonbitlang/core/random'
+warning /work/m0/src/moon.pkg:12:3-12:32 Warning (unused_package): Unused package 'moonbitlang/core/quickcheck'
+warning /work/m0/src/object_id.mbt:5:45-5:53 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/object_id_entropy_provider.mbt:8:61-8:69 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m0/src/raw_bson_ref.mbt:30:10-30:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/raw_bson_ref.mbt:47:10-47:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/raw_bson_ref.mbt:87:10-87:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/raw_bson_ref.mbt:104:10-104:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/raw_bson_ref.mbt:144:10-144:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/raw_bson_ref.mbt:150:10-150:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/raw_view.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/raw_view.mbt:61:10-61:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/stream.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/stream.mbt:64:10-64:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/stream.mbt:166:20-166:30 Warning (deprecated): Use capacity= instead
+warning /work/m0/src/stream.mbt:175:15-175:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/uuid.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/value.mbt:16:10-16:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/value.mbt:57:10-57:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/value.mbt:78:10-78:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/value.mbt:154:10-154:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/value.mbt:176:10-176:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/value.mbt:197:10-197:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/value.mbt:238:10-238:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/value.mbt:259:10-259:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/value.mbt:283:10-283:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/value.mbt:517:10-517:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/value.mbt:606:10-606:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] ZSeanYves/MoonbitBSON@Source@BuildCore:0
+Failed with 65 warnings, 4 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

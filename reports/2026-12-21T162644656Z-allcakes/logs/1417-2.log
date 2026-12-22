@@ -1,0 +1,158 @@
+[stdout]
+warning /work/m1/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m1/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/jwt/claims.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/errors.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/jwt/jwt.mbt:86:36-86:38 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+error /work/m0/jwt/jwt_wbtest.mbt:23:21-23:28 Type RegisteredClaims has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/jwt/jwt_wbtest.mbt:67:33-67:35 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m0/jwt/jwt_wbtest.mbt:86:20-86:23 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/jwt/jwt_wbtest.mbt:87:12-87:20 Type RegisteredClaims has no method validate.
+  (hint: did you mean `Claims::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/jwt/jwt_wbtest.mbt:99:20-99:23 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/jwt/jwt_wbtest.mbt:100:12-100:20 Type RegisteredClaims has no method validate.
+  (hint: did you mean `Claims::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/jwt/jwt_wbtest.mbt:111:18-111:21 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/jwt/jwt_wbtest.mbt:112:12-112:20 Type RegisteredClaims has no method validate.
+  (hint: did you mean `Claims::validate`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/url/README.mbt.md:12:13-12:18 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/README.mbt.md:24:13-24:18 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/README.mbt.md:35:13-35:18 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/README.mbt.md:46:13-46:18 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/README.mbt.md:57:13-57:18 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/README.mbt.md:70:13-70:18 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/README.mbt.md:87:13-87:18 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/README.mbt.md:98:13-98:18 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/README.mbt.md:109:13-109:18 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/README.mbt.md:116:13-116:18 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/README.mbt.md:124:13-124:18 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/README.mbt.md:132:13-132:18 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/README.mbt.md:145:17-145:29 Warning (test_unqualified_package): `query_escape` is implicitly imported in test. Use `@url.query_escape` instead.
+warning /work/m0/url/README.mbt.md:156:16-156:30 Warning (test_unqualified_package): `query_unescape` is implicitly imported in test. Use `@url.query_unescape` instead.
+warning /work/m0/url/README.mbt.md:163:16-163:30 Warning (test_unqualified_package): `query_unescape` is implicitly imported in test. Use `@url.query_unescape` instead.
+warning /work/m0/url/README.mbt.md:174:17-174:36 Warning (test_unqualified_package): `path_segment_escape` is implicitly imported in test. Use `@url.path_segment_escape` instead.
+warning /work/m0/url/README.mbt.md:185:16-185:37 Warning (test_unqualified_package): `path_segment_unescape` is implicitly imported in test. Use `@url.path_segment_unescape` instead.
+warning /work/m0/url/README.mbt.md:198:13-198:30 Warning (test_unqualified_package): `parse_request_uri` is implicitly imported in test. Use `@url.parse_request_uri` instead.
+warning /work/m0/url/README.mbt.md:210:13-210:30 Warning (test_unqualified_package): `parse_request_uri` is implicitly imported in test. Use `@url.parse_request_uri` instead.
+warning /work/m0/url/moon.pkg:2:3-2:28 Warning (unused_package): Unused package 'moonbitlang/core/buffer'
+warning /work/m0/url/url.mbt:58:10-58:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/url/url.mbt:62:17-62:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/url/url.mbt:112:10-112:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/url/url.mbt:116:17-116:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/url/url.mbt:127:10-127:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/url/url.mbt:142:25-142:28 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:144:11-144:14 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:150:26-150:29 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:156:11-156:14 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:189:18-189:21 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:278:11-278:14 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:278:41-278:44 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:283:29-283:32 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:284:25-284:28 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:305:32-305:35 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:315:25-315:28 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:318:32-318:35 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:319:32-319:35 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:327:33-327:36 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:343:33-343:36 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:344:33-344:36 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:378:28-378:31 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/url/url.mbt:405:10-405:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/url/url.mbt:531:11-531:29 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/url/url.mbt:531:30-531:39 Warning (deprecated): Use capacity= instead
+warning /work/m0/url/url.mbt:569:20-569:29 Warning (deprecated): Use capacity= instead
+warning /work/m0/url/url_test.mbt:4:15-4:20 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+error /work/m0/url/url_test.mbt:5:5-5:14 Type @jaredzhou/libs/url.URL does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+warning /work/m0/url/url_test.mbt:16:11-16:28 Warning (deprecated): Use `Rand()` instead
+warning /work/m0/url/url_test.mbt:20:15-20:20 Warning (test_unqualified_package): `parse` is implicitly imported in test. Use `@url.parse` instead.
+warning /work/m0/url/url_test.mbt:29:11-29:28 Warning (deprecated): Use `Rand()` instead
+error /work/m0/url/url_test.mbt:32:30-32:39 Type @jaredzhou/libs/url.URL has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/url/url_test.mbt:40:9-40:26 Warning (test_unqualified_package): `parse_request_uri` is implicitly imported in test. Use `@url.parse_request_uri` instead.
+warning /work/m0/url/url_test.mbt:51:11-51:25 Warning (test_unqualified_package): `query_unescape` is implicitly imported in test. Use `@url.query_unescape` instead.
+warning /work/m0/url/url_test.mbt:52:11-52:32 Warning (test_unqualified_package): `path_segment_unescape` is implicitly imported in test. Use `@url.path_segment_unescape` instead.
+warning /work/m0/url/url_test.mbt:57:11-57:23 Warning (test_unqualified_package): `query_escape` is implicitly imported in test. Use `@url.query_escape` instead.
+warning /work/m0/url/url_test.mbt:58:11-58:23 Warning (test_unqualified_package): `query_escape` is implicitly imported in test. Use `@url.query_escape` instead.
+warning /work/m0/url/url_test.mbt:59:11-59:23 Warning (test_unqualified_package): `query_escape` is implicitly imported in test. Use `@url.query_escape` instead.
+warning /work/m0/url/url_test.mbt:98:9-98:12 Warning (test_unqualified_package): `URL` is implicitly imported in test. Use `@url.URL` instead.
+warning /work/m0/url/url_test.mbt:108:14-108:23 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:115:9-115:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:126:9-126:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:137:9-137:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:149:9-149:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:151:23-151:31 Warning (test_unqualified_package): `UserInfo` is implicitly imported in test. Use `@url.UserInfo` instead.
+warning /work/m0/url/url_test.mbt:161:9-161:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:163:23-163:31 Warning (test_unqualified_package): `UserInfo` is implicitly imported in test. Use `@url.UserInfo` instead.
+warning /work/m0/url/url_test.mbt:173:9-173:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:184:9-184:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:196:9-196:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:208:9-208:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:220:9-220:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:232:9-232:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:243:9-243:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:254:9-254:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:264:9-264:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:273:14-273:23 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:277:30-277:39 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:282:9-282:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:283:23-283:31 Warning (test_unqualified_package): `UserInfo` is implicitly imported in test. Use `@url.UserInfo` instead.
+warning /work/m0/url/url_test.mbt:297:14-297:23 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:303:9-303:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:305:23-305:31 Warning (test_unqualified_package): `UserInfo` is implicitly imported in test. Use `@url.UserInfo` instead.
+warning /work/m0/url/url_test.mbt:314:9-314:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:316:23-316:31 Warning (test_unqualified_package): `UserInfo` is implicitly imported in test. Use `@url.UserInfo` instead.
+warning /work/m0/url/url_test.mbt:325:9-325:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:327:23-327:31 Warning (test_unqualified_package): `UserInfo` is implicitly imported in test. Use `@url.UserInfo` instead.
+warning /work/m0/url/url_test.mbt:338:9-338:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:340:23-340:31 Warning (test_unqualified_package): `UserInfo` is implicitly imported in test. Use `@url.UserInfo` instead.
+warning /work/m0/url/url_test.mbt:350:9-350:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:362:9-362:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:374:9-374:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:386:9-386:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:398:9-398:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:409:9-409:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:418:14-418:23 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:425:9-425:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:427:23-427:31 Warning (test_unqualified_package): `UserInfo` is implicitly imported in test. Use `@url.UserInfo` instead.
+warning /work/m0/url/url_test.mbt:436:9-436:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:447:9-447:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:458:9-458:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:469:9-469:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:480:9-480:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:491:9-491:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:502:9-502:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:513:9-513:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:524:9-524:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:536:9-536:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:547:9-547:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:558:9-558:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:569:9-569:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:580:9-580:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:590:9-590:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:601:9-601:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:612:9-612:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:622:9-622:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:632:9-632:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:643:9-643:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:653:9-653:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:663:9-663:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:674:9-674:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:685:9-685:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:698:9-698:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:709:9-709:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m0/url/url_test.mbt:719:9-719:18 Warning (test_unqualified_package): `empty_url` is implicitly imported in test. Use `@url.empty_url` instead.
+warning /work/m1/codec/base64/base64.mbt:109:17-109:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/codec/base64/base64.mbt:190:10-190:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/crypto/chacha.mbt:260:3-260:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m1/crypto/chacha.mbt:261:3-261:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m1/crypto/chacha.mbt:262:3-262:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m1/crypto/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/bench'
+warning /work/m1/crypto/sha256.mbt:53:3-53:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m1/crypto/sm3.mbt:100:3-100:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m1/crypto/utils.mbt:42:16-42:34 Warning (deprecated): Use `StringBuilder()` instead
+
+[stderr]
+[build failed] jaredzhou/libs/url@BlackboxTest@BuildCore:0
+[build failed] jaredzhou/libs/jwt@WhiteboxTest@BuildCore:0
+

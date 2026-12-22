@@ -1,0 +1,23 @@
+[stdout]
+warning /work/m0/src/bitset/bitset.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bitset/bitset_ops.mbt:213:3-213:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/deque/deque.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/deque/deque.mbt:127:3-127:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/deque/deque.mbt:153:14-153:20 Warning (unused_trait_bound): This trait bound is unused.
+error /work/m0/src/deque/deque.mbt:154:19-154:26 Type Array[T] has no method to_json.
+warning /work/m0/src/disjoint_set/disjoint_set.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/disjoint_set/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/test'
+warning /work/m0/src/graph/graph.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/graph/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/test'
+warning /work/m0/src/indexmap/indexmap.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/indexmap/indexmap.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/indexmap/indexmap.mbt:253:3-253:13 Warning (deprecated): Use `Iter2(Iter(f))` or `Iter2(Iter(f, size_hint=n))` instead
+
+[stderr]
+[build failed] Hhsqoo/moon-collections/src/deque@Source@BuildCore:0
+Failed with 12 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

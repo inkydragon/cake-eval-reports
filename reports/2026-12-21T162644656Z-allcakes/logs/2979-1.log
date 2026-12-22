@@ -1,0 +1,69 @@
+[stdout]
+warning /work/m1/types/moon.pkg:7:3-7:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/types/fpath/moon.pkg:6:3-6:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/file/moon.pkg:8:3-8:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/member/moon.pkg:7:3-7:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/deflate/moon.pkg:10:3-10:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/tar/moon.pkg:11:3-11:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/gzip/moon.pkg:12:3-12:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/deflate/internal/lz77/moon.pkg:9:3-9:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/deflate/internal/bitstream/moon.pkg:6:3-6:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/deflate/internal/bytebuf/moon.pkg:2:3-2:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/checksum/adler32/moon.pkg:5:3-5:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/deflate/internal/huffman/moon.pkg:5:3-5:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/checksum/crc32/moon.pkg:5:3-5:12 `is-main: false` is deprecated; remove it.
+error /work/m0/env_cmd.mbt:19:36-19:48 The value identifier mb_read_line is unbound.
+error /work/m0/interactive.mbt:10:3-10:18 The value identifier mb_isatty_stdin is unbound.
+error /work/m0/interactive.mbt:16:10-16:18 The value identifier mb_write is unbound.
+error /work/m0/interactive.mbt:75:6-75:16 The value identifier mb_tty_raw is unbound.
+error /work/m0/interactive.mbt:81:10-81:24 The value identifier mb_tty_restore is unbound.
+error /work/m0/interactive.mbt:97:15-97:27 The value identifier mb_read_byte is unbound.
+error /work/m0/interactive.mbt:103:18-103:30 The value identifier mb_read_byte is unbound.
+error /work/m0/interactive.mbt:105:20-105:32 The value identifier mb_read_byte is unbound.
+error /work/m0/run.mbt:46:3-46:10 The value identifier mb_exit is unbound.
+error /work/m0/util.mbt:260:10-260:23 The value identifier mb_chmod_exec is unbound.
+error /work/m0/util.mbt:270:14-270:26 The value identifier mb_read_head is unbound.
+error /work/m0/util.mbt:320:3-320:12 The value identifier mb_system is unbound.
+error /work/m0/util.mbt:326:22-326:30 The value identifier mb_popen is unbound.
+error /work/m0/util.mbt:368:10-368:26 The value identifier mb_chmod_private is unbound.
+error /work/m0/util.mbt:374:30-374:41 The value identifier mb_platform is unbound.
+error /work/m0/util.mbt:384:3-384:19 The value identifier mb_isatty_stdout is unbound.
+warning /work/m1/checksum/adler32/adler32.mbt:10:31-10:33 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/checksum/crc32/crc32.mbt:10:29-10:31 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/deflate/deflate.mbt:1387:10-1387:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types/compression.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types/filemode.mbt:5:40-5:42 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types/filemode.mbt:11:36-11:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m1/types/filemode.mbt:11:43-11:48 Warning (deprecated): Use Compare::le instead
+warning /work/m1/types/filemode.mbt:11:50-11:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m1/types/filemode.mbt:11:66-11:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m1/types/fpath/fpath.mbt:8:38-8:40 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types/fpath/fpath.mbt:14:33-14:38 Warning (deprecated): Use Compare::lt instead
+warning /work/m1/types/fpath/fpath.mbt:14:40-14:45 Warning (deprecated): Use Compare::le instead
+warning /work/m1/types/fpath/fpath.mbt:14:47-14:52 Warning (deprecated): Use Compare::ge instead
+warning /work/m1/types/fpath/fpath.mbt:14:63-14:68 Warning (deprecated): Use Compare::gt instead
+warning /work/m1/types/ptime.mbt:18:37-18:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/types/ptime.mbt:24:33-24:38 Warning (deprecated): Use Compare::lt instead
+warning /work/m1/types/ptime.mbt:24:40-24:45 Warning (deprecated): Use Compare::le instead
+warning /work/m1/types/ptime.mbt:24:47-24:52 Warning (deprecated): Use Compare::ge instead
+warning /work/m1/types/ptime.mbt:24:63-24:68 Warning (deprecated): Use Compare::gt instead
+warning /work/m1/zip_encode.mbt:70:11-70:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/zip_encode.mbt:84:11-84:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/zip_encode.mbt:144:11-144:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/zip_encode.mbt:163:11-163:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/zip_encode.mbt:201:20-201:29 Warning (deprecated): Use capacity= instead
+warning /work/m2/crypto/unused.mbt:23:48-23:65 Warning (deprecated): use `@simd.i32x4_const` instead
+warning /work/m2/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+warning /work/m2/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: Unknown configuration key `alert-list` in `/work/m1/moon.mod`.
+Warning: Unknown configuration key `bin-target` in `/work/m0/cmd/mb/moon.pkg`.
+Warning: Unknown configuration key `bin-name` in `/work/m0/cmd/mb/moon.pkg`.
+[build failed] kupas/mb@Source@BuildCore:0
+Failed with 27 warnings, 16 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

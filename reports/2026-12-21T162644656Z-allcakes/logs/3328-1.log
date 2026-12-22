@@ -1,0 +1,93 @@
+[stdout]
+warning /work/m0/admin.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/admin.mbt:139:10-139:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/batch.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/command.mbt:34:31-34:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/command.mbt:35:10-35:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/command.mbt:36:10-36:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/command.mbt:37:10-37:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/command.mbt:75:32-75:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/command.mbt:76:11-76:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/command.mbt:81:13-81:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/command.mbt:82:13-82:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/command.mbt:128:31-128:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/command.mbt:129:10-129:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/command.mbt:130:10-130:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/command.mbt:131:10-131:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/command.mbt:150:31-150:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/command.mbt:151:10-151:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/command.mbt:152:10-152:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/command.mbt:153:10-153:21 Warning (deprecated): Use `write_bytesview` instead
+error /work/m0/connection.mbt:4:14-4:25 The type @socket.Tcp is undefined.
+warning /work/m0/connection.mbt:17:10-17:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/connection.mbt:38:1-38:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/connection.mbt:38:27-38:38 The type @socket.Tcp is undefined.
+warning /work/m0/connection.mbt:45:31-45:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/connection.mbt:46:10-46:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/connection.mbt:47:10-47:21 Warning (deprecated): Use `write_bytesview` instead
+error /work/m0/connection.mbt:52:27-52:38 The type @socket.Tcp is undefined.
+error /work/m0/connection.mbt:64:26-64:37 The type @socket.Tcp is undefined.
+error /work/m0/connection.mbt:76:15-76:26 The type/trait @socket.Tcp is not found.
+warning /work/m0/connection.mbt:151:5-151:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/connection.mbt:168:5-168:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/connection.mbt:184:5-184:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/connection.mbt:190:5-190:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/connection.mbt:207:5-207:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/consumer.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/consumer.mbt:41:10-41:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/discovery.mbt:41:10-41:18 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/discovery.mbt:50:10-50:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/discovery.mbt:90:5-90:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/discovery.mbt:95:26-95:35 Value get not found in package `http`.
+warning /work/m0/discovery.mbt:104:5-104:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/discovery.mbt:105:3-105:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/discovery.mbt:106:28-106:37 Value get not found in package `http`.
+warning /work/m0/frame_stream.mbt:27:31-27:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/frame_stream.mbt:28:10-28:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/frame_stream.mbt:29:10-29:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/health.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/health.mbt:188:10-188:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/metrics.mbt:171:10-171:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/options.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/options.mbt:84:10-84:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/options.mbt:125:10-125:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pool.mbt:36:10-36:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pool.mbt:79:10-79:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/protocol.mbt:59:31-59:40 Warning (deprecated): Use capacity= instead
+warning /work/m0/protocol.mbt:60:10-60:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/protocol.mbt:61:10-61:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/protocol.mbt:62:10-62:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/retry.mbt:42:10-42:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/retry.mbt:63:10-63:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/retry.mbt:167:10-167:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/routing.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/routing.mbt:75:10-75:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/topology.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/topology.mbt:60:10-60:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/topology.mbt:108:10-108:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/aqueue/aqueue.mbt:279:40-279:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/http/case_insensitive_string.mbt:18:54-18:60 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:171:23-171:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:195:21-195:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/gzip_internal/metadata.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/io/pipe.mbt:141:32-141:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/js_async/unimplemented.mbt:38:1-38:60 Warning (invalid_attribute): `#internal` is unsupported on individual `impl` methods. Add a dedicated `impl Trait for Type` declaration to mark the whole `impl` relation as `#internal`.
+warning /work/m1/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/task.mbt:26:35-26:40 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] clhhhhhh/moon-nsq@Source@BuildCore:0
+Failed with 75 warnings, 7 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

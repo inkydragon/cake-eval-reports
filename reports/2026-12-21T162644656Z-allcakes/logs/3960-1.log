@@ -1,0 +1,101 @@
+[stdout]
+warning /work/m0/client.mbt:158:10-158:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:122:10-122:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:193:10-193:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:272:10-272:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:340:10-340:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:409:10-409:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:478:10-478:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:547:10-547:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:673:10-673:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:742:10-742:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:811:10-811:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:871:10-871:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/moonthrift_model/model.mbt:940:10-940:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/idl.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/idl.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/idl.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/idl.mbt:32:10-32:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/idl.mbt:43:10-43:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/idl.mbt:54:10-54:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/idl.mbt:63:10-63:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/idl.mbt:72:10-72:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/idl.mbt:442:5-442:9 Warning (deprecated): Use radix= instead
+warning /work/m0/message.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/schema_constants.mbt:67:53-67:60 Type Bool has no method to_json.
+error /work/m0/schema_constants.mbt:70:56-70:63 Type String has no method to_json.
+error /work/m0/schema_constants.mbt:76:15-76:22 Type String has no method to_json.
+error /work/m0/schema_constants.mbt:78:58-78:65 Type String has no method to_json.
+error /work/m0/schema_constants.mbt:80:11-80:18 Type Double has no method to_json.
+error /work/m0/schema_constants.mbt:82:46-82:53 Type String has no method to_json.
+error /work/m0/schema_constants.mbt:84:61-84:68 Type String has no method to_json.
+error /work/m0/schema_constants.mbt:87:20-87:27 Type String has no method to_json.
+error /work/m0/schema_description.mbt:9:62-9:69 Type String has no method to_json.
+error /work/m0/schema_description.mbt:30:35-30:42 Type String has no method to_json.
+error /work/m0/schema_description.mbt:30:66-30:73 Type String has no method to_json.
+error /work/m0/schema_description.mbt:34:65-34:72 Type String has no method to_json.
+error /work/m0/schema_description.mbt:71:39-71:46 Type Map[String, String] has no method to_json.
+error /work/m0/schema_description.mbt:84:25-84:32 Type Int has no method to_json.
+error /work/m0/schema_description.mbt:85:28-85:35 Type String has no method to_json.
+error /work/m0/schema_description.mbt:86:40-86:47 Type String has no method to_json.
+error /work/m0/schema_description.mbt:110:43-110:50 Type String has no method to_json.
+error /work/m0/schema_description.mbt:126:43-126:50 Type String has no method to_json.
+error /work/m0/schema_description.mbt:126:70-126:77 Type Int has no method to_json.
+error /work/m0/schema_description.mbt:133:55-133:62 Type Bool has no method to_json.
+error /work/m0/schema_description.mbt:134:47-134:54 Type Bool has no method to_json.
+error /work/m0/schema_description.mbt:147:34-147:41 Type String has no method to_json.
+error /work/m0/schema_description.mbt:153:38-153:45 Type String has no method to_json.
+error /work/m0/schema_description.mbt:154:42-154:49 Type Bool has no method to_json.
+error /work/m0/schema_description.mbt:176:33-176:40 Type String has no method to_json.
+error /work/m0/schema_description.mbt:177:38-177:45 Type Map[String, String] has no method to_json.
+error /work/m0/schema_description.mbt:181:6-181:13 Type Array[String] has no method to_json.
+warning /work/m0/schema_rpc.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/schema_values.mbt:456:23-456:30 Type Bool has no method to_json.
+error /work/m0/schema_values.mbt:457:41-457:48 Type Int has no method to_json.
+error /work/m0/schema_values.mbt:458:34-458:41 Type String has no method to_json.
+error /work/m0/schema_values.mbt:461:15-461:22 Type String has no method to_json.
+error /work/m0/schema_values.mbt:463:58-463:65 Type String has no method to_json.
+error /work/m0/schema_values.mbt:465:11-465:18 Type Double has no method to_json.
+error /work/m0/schema_values.mbt:471:12-471:19 Type String has no method to_json.
+error /work/m0/schema_values.mbt:473:69-473:76 Type String has no method to_json.
+error /work/m0/schema_values.mbt:487:28-487:35 Type String has no method to_json.
+warning /work/m0/value.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/value.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/value.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/value.mbt:42:10-42:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/protocol/binary.mbt:63:7-63:26 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/protocol/binary.mbt:199:14-199:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/protocol/compact.mbt:87:9-87:28 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/protocol/compact.mbt:89:14-89:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/protocol/compact.mbt:112:9-112:28 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/protocol/compact.mbt:144:11-144:30 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/protocol/compact.mbt:188:22-188:41 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/protocol/compact.mbt:220:9-220:28 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/protocol/message.mbt:20:10-20:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/protocol/message.mbt:74:5-74:24 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/protocol/message.mbt:79:5-79:24 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/protocol/message.mbt:81:10-81:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/protocol/value.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/protocol/value.mbt:60:10-60:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/protocol/value.mbt:80:10-80:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/protocol/value.mbt:88:10-88:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/protocol/value.mbt:118:10-118:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/protocol/value.mbt:304:10-304:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/rpc/frame.mbt:53:10-53:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/rpc/frame.mbt:154:17-154:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/rpc/runtime.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] zhaojun-coding/thrift@Source@BuildCore:0
+Failed with 50 warnings, 36 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

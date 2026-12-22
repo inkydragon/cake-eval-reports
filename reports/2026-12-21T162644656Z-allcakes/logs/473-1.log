@@ -1,0 +1,44 @@
+[stdout]
+warning /work/m0/src/bridge/mbti_js_link_config.mbt:152:5-152:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/bridge/mbti_typescript_decl.mbt:2675:1-2675:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/bridge/mbti_typescript_decl.mbt:6867:5-6867:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/bridge/module_semantics.mbt:292:22-292:42 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/bridge/moonbit_decl.mbt:458:1-458:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/bridge/oracle.mbt:19:5-19:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/bridge/typescript_decl.mbt:1212:5-1212:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/fs_readdir.mbt:30:1-30:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/main.mbt:140:1-140:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/main.mbt:332:1-332:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/main.mbt:360:1-360:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/main.mbt:539:1-539:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/main.mbt:543:11-543:27 Value rename not found in package `async_fs`.
+warning /work/m0/src/main.mbt:543:11-543:66 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/main.mbt:592:1-592:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/process_run.mbt:11:1-11:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/src/process_run.mbt:16:24-16:60 Value collect_output_merged not found in package `async_process`.
+warning /work/m0/src/unified_cli.mbt:277:1-277:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/unified_cli.mbt:397:1-397:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/unified_cli.mbt:672:1-672:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/src/vendor.mbt:629:1-629:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m1/src/fs/fs.mbt:26:10-26:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/io/reader.mbt:36:39-36:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/js_async/unimplemented.mbt:38:1-38:60 Warning (invalid_attribute): `#internal` is unsupported on individual `impl` methods. Add a dedicated `impl Trait for Type` declaration to mark the whole `impl` relation as `#internal`.
+warning /work/m2/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+[build failed] mizchi/ts@Source@BuildCore:0
+Failed with 32 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

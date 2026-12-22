@@ -1,0 +1,72 @@
+[stdout]
+warning /work/m0/src/bbtreemap.mbt:373:34-373:36 Warning (deprecated): Use labelled argument 'low' instead of positional argument (e.g. low~ or low=...).
+warning /work/m0/src/bbtreemap.mbt:373:38-373:40 Warning (deprecated): Use labelled argument 'high' instead of positional argument (e.g. high~ or high=...).
+warning /work/m0/src/bbtreemap.mbt:375:3-375:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/bbtreemap.mbt:393:3-393:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+error /work/m0/src/bbtreemap_test.mbt:707:21-707:30 Type @aurasuisui/bimap.BiBTreeMap[String, Int] has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/bbtreemap_test.mbt:715:21-715:28 Type @aurasuisui/bimap.BiBTreeMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/bimap_iter.mbt:17:3-17:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/bimap_iter.mbt:43:3-43:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/bimap_iter.mbt:68:3-68:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/src/bimap_wbtest.mbt:312:10-312:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/edge_test.mbt:521:21-521:30 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/edge_test.mbt:528:21-528:30 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/edge_test.mbt:535:21-535:28 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/edge_test.mbt:543:21-543:28 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/generics_test.mbt:18:10-18:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/generics_test.mbt:181:10-181:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/generics_test.mbt:188:10-188:17 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/json.mbt:45:10-45:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/json_test.mbt:434:27-434:34 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/json_test.mbt:458:27-458:34 Type @aurasuisui/bimap.BiBTreeMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/json_test.mbt:659:26-659:35 Warning (deprecated): Use capacity= instead
+error /work/m0/src/json_test.mbt:686:16-686:23 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/json_test.mbt:706:16-706:23 Type @aurasuisui/bimap.BiBTreeMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/json_test.mbt:721:21-721:28 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/json_test.mbt:723:22-723:29 Type @aurasuisui/bimap.BiBTreeMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/json_test.mbt:732:9-732:16 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/json_test.mbt:772:26-772:35 Warning (deprecated): Use capacity= instead
+error /work/m0/src/json_test.mbt:805:17-805:24 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/json_test.mbt:822:20-822:27 Type @aurasuisui/bimap.BiBTreeMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/lib.mbt:53:10-53:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/moon.pkg:2:3-2:26 Warning (unused_package): Unused package 'moonbitlang/core/test'
+warning /work/m0/src/moon.pkg:4:3-4:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/src/moon.pkg:7:3-7:28 Warning (unused_package): Unused package 'moonbitlang/core/string'
+error /work/m0/src/more_test.mbt:178:21-178:30 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/more_test.mbt:187:21-187:28 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/regression_wbtest.mbt:105:10-105:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/traits_test.mbt:118:21-118:30 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/traits_test.mbt:124:21-124:30 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/traits_test.mbt:163:21-163:28 Type @aurasuisui/bimap.BiMap[String, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/traits_test.mbt:172:21-172:28 Type @aurasuisui/bimap.BiMap[Int, String] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/traits_test.mbt:180:21-180:28 Type @aurasuisui/bimap.BiMap[String, Array[Int]] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/types_test.mbt:202:21-202:30 Type @aurasuisui/bimap.BiMap[Int, Int] has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/types_test.mbt:211:21-211:28 Type @aurasuisui/bimap.BiMap[Int, Int] has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+
+[stderr]
+[build failed] aurasuisui/bimap@BlackboxTest@BuildCore:0
+

@@ -1,0 +1,28 @@
+[stdout]
+warning /work/m0/cmd/main/moon.pkg:6:3-6:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/web/moon.pkg:7:3-7:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/main/moon.pkg:9:3-9:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/app/habit.mbt:4:3-4:6 Warning (redundant_modifier): The public modifier is redundant here since field completed is public by default
+warning /work/m0/app/habit.mbt:14:20-14:23 Warning (deprecated): Use !expr instead
+warning /work/m0/app/habit.mbt:19:3-19:6 Warning (redundant_modifier): The public modifier is redundant here since field habits is public by default
+warning /work/m0/app/habit.mbt:20:3-20:6 Warning (redundant_modifier): The public modifier is redundant here since field selected_index is public by default
+error /work/m0/app/ui.mbt:24:15-24:21 Type @zkazure/moonfocus/tui.Block has no method render.
+  (hint: did you mean `@zkazure/moonfocus/tui.Widget::render`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/app/ui.mbt:25:7-25:17 Warning (unused_value): Unused variable 'title_text'
+error /work/m0/app/ui.mbt:41:15-41:21 Type @zkazure/moonfocus/tui.Block has no method render.
+  (hint: did you mean `@zkazure/moonfocus/tui.Widget::render`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/app/ui.mbt:51:17-51:23 Type @zkazure/moonfocus/tui.TextWidget has no method render.
+  (hint: did you mean `@zkazure/moonfocus/tui.Widget::render`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/app/ui.mbt:63:15-63:21 Type @zkazure/moonfocus/tui.Block has no method render.
+  (hint: did you mean `@zkazure/moonfocus/tui.Widget::render`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/app/ui.mbt:73:17-73:23 Type @zkazure/moonfocus/tui.TextWidget has no method render.
+  (hint: did you mean `@zkazure/moonfocus/tui.Widget::render`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+
+[stderr]
+[build failed] zkazure/moonfocus/app@Source@BuildCore:0
+Failed with 5 warnings, 5 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

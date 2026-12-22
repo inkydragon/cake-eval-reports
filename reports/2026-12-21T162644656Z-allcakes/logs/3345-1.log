@@ -1,0 +1,68 @@
+[stdout]
+warning /work/m1/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m1/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/chip/chip.mbt:80:23-80:26 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/chip/chip.mbt:83:13-83:16 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/chip/chip.mbt:291:10-291:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/chip/chip.mbt:304:10-304:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/chip/chip.mbt:331:20-331:32 Warning (deprecated): Use `Default::default` instead
+warning /work/m0/chip/chip.mbt:340:10-340:22 Warning (deprecated): Use `Default::default` instead
+error /work/m0/chip/chip.mbt:347:28-347:45 Value from_str not found in package `strconv`.
+warning /work/m0/chip/chip.mbt:347:28-347:60 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/chip/chip.mbt:361:24-361:31 Type Map[String, String] has no method to_json.
+warning /work/m0/common/common.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/common/common.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/common/i18n.mbt:8:8-8:20 Warning (deprecated): Use `Default::default` instead
+warning /work/m0/common/i18n.mbt:14:13-14:25 Warning (deprecated): Use `Default::default` instead
+warning /work/m0/common/i18n.mbt:66:13-66:25 Warning (deprecated): Use `Default::default` instead
+warning /work/m0/common/lines.mbt:46:23-46:26 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/common/lines.mbt:50:23-50:26 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/common/lines.mbt:58:21-58:24 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/common/lines.mbt:130:12-130:15 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/common/lines.mbt:158:23-158:26 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/common/lines.mbt:165:19-165:22 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/common/parse_file_range.mbt:13:15-13:18 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/common/parse_file_range.mbt:14:15-14:18 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/common/parse_file_range.mbt:44:38-44:41 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/common/parse_file_range.mbt:46:18-46:21 Warning (deprecated): Use `exact_view` instead
+error /work/m0/common/parse_file_range.mbt:75:8-75:25 Value from_str not found in package `strconv`.
+warning /work/m0/common/parse_file_range.mbt:75:8-75:28 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/snapshot/snapshot.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/snapshot/snapshot.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/snapshot/snapshot.mbt:174:7-174:24 Value from_str not found in package `strconv`.
+warning /work/m0/snapshot/snapshot.mbt:174:7-174:39 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/testutil/with_temp.mbt:9:3-9:6 Warning (fragile_catch_all): 
+Found code that can be simplified:
+
+  try <expr> catch {
+    err => {
+      <cleanup code>
+      raise err
+    }
+  }
+
+If <cleanup code> does not mention `err` or perform `return`/`break`/`continue`, rewrite to:
+
+  errdefer <cleanup code>
+  <expr>
+
+Note: `try ... catch` will no longer capture async cancellation in the future, so using `catch` for cleanup is dangerous for async code.
+If your handler need to manipulate or inspect `err`, but contain cleanup code as well,
+it is still recommended to move the cleanup part to `errdefer` as well, leaving only the error inspecting part in `catch`.
+      
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/internal/ffi/byte_array_wasm.mbt:58:13-58:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/dir_wasm.mbt:34:13-34:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/string_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/sys/internal/ffi/sys_wasm.mbt:51:13-51:15 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+
+[stderr]
+[build failed] conglinyizhi/better-edit-tools-mcp/common@Source@BuildCore:0
+[build failed] conglinyizhi/better-edit-tools-mcp/snapshot@Source@BuildCore:0
+[build failed] conglinyizhi/better-edit-tools-mcp/chip@Source@BuildCore:0
+Failed with 32 warnings, 4 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

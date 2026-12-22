@@ -1,0 +1,18 @@
+[stdout]
+error /work/m0/core/event.mbt:22:28-22:35 Type Time has no method compare.
+  (hint: did you mean `Compare::compare`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/core/sim.mbt:113:21-113:28 Type Time has no method compare.
+  (hint: did you mean `Compare::compare`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/core/sim.mbt:149:23-149:30 Type Time has no method compare.
+  (hint: did you mean `Compare::compare`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/core/time.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/time.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] zhzh12345678/moon_tracekit/core@Source@BuildCore:0
+Failed with 2 warnings, 3 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

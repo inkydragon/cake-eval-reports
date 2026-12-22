@@ -1,0 +1,245 @@
+[stdout]
+warning /work/m0/atom_render_test.mbt:7:16-7:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:8:10-8:18 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:25:16-25:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:26:10-26:18 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:36:16-36:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:38:31-38:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:50:16-50:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:52:31-52:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:61:16-61:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:62:22-62:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:63:31-63:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:71:16-71:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:73:7-73:19 Warning (test_unqualified_package): `FeedCategory` is implicitly imported in test. Use `@feed_gen.FeedCategory` instead.
+warning /work/m0/atom_render_test.mbt:75:19-75:31 Warning (test_unqualified_package): `FeedCategory` is implicitly imported in test. Use `@feed_gen.FeedCategory` instead.
+warning /work/m0/atom_render_test.mbt:76:31-76:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:88:16-88:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:89:10-89:18 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:97:16-97:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:99:31-99:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:106:16-106:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:109:9-109:18 Warning (test_unqualified_package): `FeedImage` is implicitly imported in test. Use `@feed_gen.FeedImage` instead.
+warning /work/m0/atom_render_test.mbt:114:31-114:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:121:14-121:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:124:16-124:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:127:22-127:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:128:31-128:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:140:14-140:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:141:16-141:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:144:22-144:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:145:31-145:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:156:14-156:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:157:16-157:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:160:22-160:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:161:31-161:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:169:14-169:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:172:16-172:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:175:22-175:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:176:31-176:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:183:14-183:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:184:24-184:32 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:186:16-186:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:189:22-189:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:190:31-190:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:198:14-198:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:201:16-201:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:204:22-204:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:205:31-205:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:216:14-216:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:218:12-218:25 Warning (test_unqualified_package): `FeedEnclosure` is implicitly imported in test. Use `@feed_gen.FeedEnclosure` instead.
+warning /work/m0/atom_render_test.mbt:221:16-221:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:224:22-224:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:225:31-225:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:236:16-236:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:238:31-238:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:246:16-246:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:248:31-248:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:256:16-256:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:258:31-258:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:266:14-266:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:268:22-268:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:270:16-270:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:272:31-272:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:280:14-280:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:281:25-281:38 Warning (test_unqualified_package): `FeedEnclosure` is implicitly imported in test. Use `@feed_gen.FeedEnclosure` instead.
+warning /work/m0/atom_render_test.mbt:283:16-283:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:286:22-286:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:287:31-287:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:295:14-295:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:297:12-297:25 Warning (test_unqualified_package): `FeedEnclosure` is implicitly imported in test. Use `@feed_gen.FeedEnclosure` instead.
+warning /work/m0/atom_render_test.mbt:300:16-300:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:303:22-303:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:304:31-304:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:312:14-312:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:315:9-315:22 Warning (test_unqualified_package): `FeedEnclosure` is implicitly imported in test. Use `@feed_gen.FeedEnclosure` instead.
+warning /work/m0/atom_render_test.mbt:321:16-321:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:324:22-324:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:325:31-325:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:333:14-333:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:336:16-336:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:339:22-339:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:340:31-340:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:347:14-347:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:352:16-352:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:355:22-355:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:356:31-356:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:365:14-365:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:368:16-368:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:371:22-371:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:372:31-372:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:380:14-380:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:381:22-381:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:383:16-383:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:386:22-386:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:387:31-387:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:395:14-395:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:398:16-398:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:401:22-401:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:402:31-402:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:410:14-410:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:413:16-413:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:416:22-416:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:417:31-417:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:425:14-425:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:426:16-426:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:429:22-429:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:430:31-430:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:440:16-440:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:441:24-441:32 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:450:16-450:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:459:16-459:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:460:31-460:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:470:16-470:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:471:31-471:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:480:16-480:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:481:31-481:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:490:16-490:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:491:31-491:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:501:16-501:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:502:31-502:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:512:16-512:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:513:31-513:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:523:16-523:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:524:31-524:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:537:14-537:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:540:16-540:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:542:31-542:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:554:14-554:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:557:16-557:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:560:22-560:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:561:31-561:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:570:14-570:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:571:22-571:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:573:16-573:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:575:31-575:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:584:16-584:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:585:10-585:18 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:593:16-593:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:594:10-594:18 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:604:16-604:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:605:10-605:18 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:615:14-615:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/atom_render_test.mbt:616:22-616:28 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/atom_render_test.mbt:618:24-618:32 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/atom_render_test.mbt:619:16-619:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/atom_render_test.mbt:621:31-621:39 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/date.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/date_wbtest.mbt:107:17-107:24 Type FeedDate has no method compare.
+  (hint: did you mean `Compare::compare`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/date_wbtest.mbt:108:17-108:24 Type FeedDate has no method compare.
+  (hint: did you mean `Compare::compare`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/date_wbtest.mbt:109:15-109:22 Type FeedDate has no method compare.
+  (hint: did you mean `Compare::compare`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/feed.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/feed.mbt:31:10-31:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/feed.mbt:43:10-43:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/feed.mbt:67:10-67:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/feed.mbt:84:10-84:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/feed.mbt:91:10-91:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/feed.mbt:101:10-101:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/feed.mbt:126:10-126:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/feed_test.mbt:3:16-3:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:13:16-13:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:20:14-20:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/feed_test.mbt:21:16-21:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:33:16-33:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:43:16-43:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:53:16-53:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:63:16-63:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:64:5-64:13 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/feed_test.mbt:73:16-73:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:83:16-83:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:93:16-93:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:103:16-103:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:113:16-113:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:123:16-123:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:133:16-133:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:144:16-144:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:154:16-154:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:164:16-164:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:174:16-174:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:184:16-184:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:193:16-193:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:202:14-202:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/feed_test.mbt:203:16-203:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:213:14-213:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/feed_test.mbt:214:16-214:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:224:14-224:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/feed_test.mbt:227:16-227:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:240:14-240:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/feed_test.mbt:243:16-243:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:255:16-255:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:266:16-266:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:277:16-277:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:278:10-278:16 Warning (test_unqualified_package): `Author` is implicitly imported in test. Use `@feed_gen.Author` instead.
+warning /work/m0/feed_test.mbt:288:16-288:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:297:16-297:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:308:16-308:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:319:16-319:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:329:16-329:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:339:16-339:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:349:16-349:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:359:16-359:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:371:14-371:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/feed_test.mbt:372:16-372:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:383:14-383:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/feed_test.mbt:384:16-384:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:396:16-396:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:407:14-407:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/feed_test.mbt:408:16-408:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:418:16-418:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:427:14-427:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/feed_test.mbt:430:16-430:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:440:19-440:32 Warning (test_unqualified_package): `FeedEnclosure` is implicitly imported in test. Use `@feed_gen.FeedEnclosure` instead.
+warning /work/m0/feed_test.mbt:459:15-459:28 Warning (test_unqualified_package): `FeedEnclosure` is implicitly imported in test. Use `@feed_gen.FeedEnclosure` instead.
+warning /work/m0/feed_test.mbt:465:14-465:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/feed_test.mbt:467:7-467:20 Warning (test_unqualified_package): `FeedEnclosure` is implicitly imported in test. Use `@feed_gen.FeedEnclosure` instead.
+warning /work/m0/feed_test.mbt:472:16-472:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:482:16-482:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:483:10-483:18 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/feed_test.mbt:493:16-493:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:503:15-503:24 Warning (test_unqualified_package): `FeedImage` is implicitly imported in test. Use `@feed_gen.FeedImage` instead.
+warning /work/m0/feed_test.mbt:508:16-508:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:519:15-519:24 Warning (test_unqualified_package): `FeedImage` is implicitly imported in test. Use `@feed_gen.FeedImage` instead.
+warning /work/m0/feed_test.mbt:524:16-524:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:540:15-540:24 Warning (test_unqualified_package): `FeedImage` is implicitly imported in test. Use `@feed_gen.FeedImage` instead.
+warning /work/m0/feed_test.mbt:545:16-545:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:561:16-561:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+warning /work/m0/feed_test.mbt:562:10-562:18 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/feed_test.mbt:571:14-571:22 Warning (test_unqualified_package): `FeedItem` is implicitly imported in test. Use `@feed_gen.FeedItem` instead.
+warning /work/m0/feed_test.mbt:572:10-572:18 Warning (test_unqualified_package): `FeedDate` is implicitly imported in test. Use `@feed_gen.FeedDate` instead.
+warning /work/m0/feed_test.mbt:574:16-574:26 Warning (test_unqualified_package): `FeedConfig` is implicitly imported in test. Use `@feed_gen.FeedConfig` instead.
+error /work/m0/feed_wbtest.mbt:1065:34-1065:41 Type FeedDate has no method compare.
+  (hint: did you mean `Compare::compare`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/mime.mbt:12:23-12:26 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/xml.mbt:17:13-17:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/xml.mbt:30:13-30:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/xml.mbt:90:36-90:39 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/xml.mbt:93:36-93:39 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/xml.mbt:177:10-177:28 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/xml.mbt:192:10-192:28 Warning (deprecated): Use `StringBuilder()` instead
+
+[stderr]
+[build failed] tkancf/feed_gen@WhiteboxTest@BuildCore:0
+

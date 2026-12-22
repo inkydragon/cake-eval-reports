@@ -1,0 +1,75 @@
+[stdout]
+warning /work/m0/lib/amortize/amortize.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lib/amortize/amortize.mbt:33:10-33:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lib/amortize/amortize.mbt:43:10-43:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/lib/amortize/amortize_test.mbt:244:7-244:23 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/bond/bond_test.mbt:73:44-73:64 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/bond/bond_test.mbt:79:27-79:43 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+warning /work/m0/lib/capital/capital.mbt:61:10-61:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/lib/capital/capital_test.mbt:131:32-131:52 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/capital/capital_test.mbt:135:46-135:62 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/capital/capital_test.mbt:138:47-138:67 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/capital/capital_test.mbt:144:7-144:23 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/capital/capital_test.mbt:148:48-148:64 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+warning /work/m0/lib/currency/currency.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/lib/currency/currency_test.mbt:60:45-60:65 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/currency/currency_test.mbt:62:45-62:61 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/integration/integration.mbt:64:46-64:62 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+warning /work/m0/lib/money/money.mbt:15:10-15:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lib/money/money.mbt:48:10-48:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lib/money/money_test.mbt:137:24-137:29 Warning (test_unqualified_package): `Money` is implicitly imported in test. Use `@money.Money` instead.
+warning /work/m0/lib/money/money_test.mbt:386:13-386:18 Warning (test_unqualified_package): `Money` is implicitly imported in test. Use `@money.Money` instead.
+warning /work/m0/lib/money/money_test.mbt:387:29-387:42 Warning (test_unqualified_package): `round_half_up` is implicitly imported in test. Use `@money.round_half_up` instead.
+warning /work/m0/lib/money/money_test.mbt:387:47-387:52 Warning (test_unqualified_package): `Money` is implicitly imported in test. Use `@money.Money` instead.
+warning /work/m0/lib/money/money_test.mbt:388:29-388:42 Warning (test_unqualified_package): `round_half_up` is implicitly imported in test. Use `@money.round_half_up` instead.
+warning /work/m0/lib/money/money_test.mbt:388:47-388:52 Warning (test_unqualified_package): `Money` is implicitly imported in test. Use `@money.Money` instead.
+error /work/m0/lib/ratio/ratio_test.mbt:53:44-53:60 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/ratio/ratio_test.mbt:54:36-54:56 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/ratio/ratio_test.mbt:55:34-55:50 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/ratio/ratio_test.mbt:56:48-56:64 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+warning /work/m0/lib/tvm/tvm_test.mbt:52:12-52:33 Warning (test_unqualified_package): `present_value_annuity` is implicitly imported in test. Use `@tvm.present_value_annuity` instead.
+warning /work/m0/lib/tvm/tvm_test.mbt:54:22-54:46 Warning (test_unqualified_package): `future_value_annuity_due` is implicitly imported in test. Use `@tvm.future_value_annuity_due` instead.
+warning /work/m0/lib/tvm/tvm_test.mbt:55:22-55:47 Warning (test_unqualified_package): `present_value_annuity_due` is implicitly imported in test. Use `@tvm.present_value_annuity_due` instead.
+warning /work/m0/lib/tvm/tvm_test.mbt:57:12-57:32 Warning (test_unqualified_package): `future_value_annuity` is implicitly imported in test. Use `@tvm.future_value_annuity` instead.
+error /work/m0/lib/tvm/tvm_test.mbt:93:33-93:53 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/tvm/tvm_test.mbt:94:41-94:57 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/tvm/tvm_test.mbt:95:41-95:57 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/tvm/tvm_test.mbt:97:39-97:59 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/tvm/tvm_test.mbt:99:45-99:61 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/tvm/tvm_test.mbt:101:55-101:75 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/tvm/tvm_test.mbt:140:42-140:58 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+error /work/m0/lib/tvm/tvm_test.mbt:144:45-144:65 Cannot use @double: package double is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/double`.
+
+[stderr]
+[build failed] Lyllyl789/aurum/lib/ratio@BlackboxTest@BuildCore:0
+[build failed] Lyllyl789/aurum/lib/tvm@BlackboxTest@BuildCore:0
+[build failed] Lyllyl789/aurum/lib/bond@BlackboxTest@BuildCore:0
+[build failed] Lyllyl789/aurum/lib/capital@BlackboxTest@BuildCore:0
+[build failed] Lyllyl789/aurum/lib/currency@BlackboxTest@BuildCore:0
+[build failed] Lyllyl789/aurum/lib/integration@InlineTest@BuildCore:0
+[build failed] Lyllyl789/aurum/lib/integration@Source@BuildCore:0
+[build failed] Lyllyl789/aurum/lib/amortize@BlackboxTest@BuildCore:0
+

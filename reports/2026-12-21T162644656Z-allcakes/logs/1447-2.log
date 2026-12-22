@@ -1,0 +1,39 @@
+[stdout]
+warning /work/m0/src/moon.pkg:12:3-12:7 Package manifest `/work/m0/src/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m2/src/native/moon.pkg:6:3-6:7 Package manifest `/work/m2/src/native/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/src/e2e/moon.pkg:8:3-8:7 Package manifest `/work/m0/src/e2e/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+error /work/m1/src/png_color.mbt:79:20-79:29 Type ColorType has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m1/src/png_decode.mbt:95:7-95:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_decode.mbt:172:22-172:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_encode.mbt:79:22-79:32 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_encode.mbt:101:5-101:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_encode.mbt:171:54-171:64 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_encode.mbt:183:54-183:64 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_filter.mbt:169:14-169:24 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_filter.mbt:180:14-180:24 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_filter.mbt:202:14-202:24 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_filter.mbt:214:14-214:24 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_filter.mbt:222:14-222:24 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_filter.mbt:231:14-231:24 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_filter.mbt:257:14-257:24 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/png_filter.mbt:276:14-276:24 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/src/types.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:22:10-22:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:33:10-33:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:39:10-39:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:46:10-46:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m1/src/types.mbt:91:21-91:30 Type ColorType has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m1/src/types.mbt:114:17-114:26 Type ImageFormat has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m2/src/zlib.mbt:15:10-15:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: Unknown configuration key `cc-flags` in `/work/m0/src/moon.pkg`.
+Warning: Unknown configuration key `link.native.stub-cc-link-flags` in `/work/m2/src/native/moon.pkg`.
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] mizchi/image@Source@BuildCore:0
+

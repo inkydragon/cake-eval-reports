@@ -1,0 +1,13 @@
+[stdout]
+warning /work/m0/web/bridge/moon.pkg:6:3-6:7 Package manifest `/work/m0/web/bridge/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+error /work/m0/moonmentor/report.mbt:3:22-3:29 Type String has no method to_json.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] code3055/moonmentor/moonmentor@Source@BuildCore:0
+Failed with 0 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,35 @@
+[stdout]
+warning /work/m0/src/local/moon.pkg:2:3-2:28 Warning (unused_package): Unused package 'moonbitlang/core/buffer'
+warning /work/m0/src/local/moon.pkg:3:3-3:25 Warning (unused_package): Unused package 'moonbitlang/core/cmp'
+warning /work/m0/src/local/moon.pkg:4:3-4:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m0/src/match.mbt:129:22-129:25 Warning (deprecated): Use `insert` instead
+error /work/m0/src/notice.mbt:191:18-191:29 The type/trait @local.Root is not found.
+error /work/m0/src/notice.mbt:199:14-199:25 The type @local.Root is undefined.
+error /work/m0/src/scan.mbt:105:18-105:29 The type/trait @local.Root is not found.
+error /work/m0/src/scan.mbt:113:14-113:25 The type @local.Root is undefined.
+error /work/m0/src/scan.mbt:119:17-119:29 The type @local.Entry is undefined.
+error /work/m0/src/scan.mbt:120:5-120:37 There is no record definition with the fields: path, kind.
+error /work/m0/src/scan.mbt:122:5-122:50 There is no record definition with the fields: path, kind.
+error /work/m0/src/scan.mbt:124:21-124:33 The type @local.Entry is undefined.
+warning /work/m0/src/scan.mbt:160:22-160:55 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/src/scan.mbt:163:22-163:29 Warning (unresolved_type_variable): The type of this expression is ((Unit, _/0) -> Int) -> Unit, which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/src/scan.mbt:163:22-163:29 Warning (unresolved_type_variable): The type of this expression is ((_/0, _/1) -> Int) -> Unit, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/src/scan.mbt:163:40-163:46 This expression has type _/0, which is a unknown type and not a struct.
+error /work/m0/src/scan.mbt:163:55-163:61 This expression has type _/0, which is a unknown type and not a struct.
+warning /work/m0/src/scan.mbt:195:18-202:8 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/src/scan.mbt:296:14-296:25 The type @local.Root is undefined.
+error /work/m0/src/scan.mbt:342:18-342:29 The type/trait @local.Root is not found.
+error /work/m0/src/scan.mbt:350:14-350:25 The type @local.Root is undefined.
+error /work/m0/src/session.mbt:5:19-5:30 The type @local.Root is undefined.
+error /work/m0/src/session.mbt:13:18-13:29 The type/trait @local.Root is not found.
+warning /work/m2/crypto/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/v128'
+warning /work/m2/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+
+[stderr]
+[build failed] Delthin/moon_license_scan@Source@BuildCore:0
+Failed with 10 warnings, 15 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

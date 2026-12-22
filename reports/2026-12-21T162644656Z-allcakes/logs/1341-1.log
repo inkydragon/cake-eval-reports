@@ -1,0 +1,14 @@
+[stdout]
+error /work/m0/cmd/main/host.mbt:39:13-39:21 Value kind not found in package `fs`.
+warning /work/m0/cmd/main/host.mbt:39:13-39:67 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/cmd/main/host.mbt:46:11-46:19 Value kind not found in package `fs`.
+warning /work/m0/cmd/main/host.mbt:46:11-46:63 Warning (unused_try): The body of this try expression never raises any error.
+
+[stderr]
+[build failed] babyuki944/moonnix/cmd/main@Source@BuildCore:0
+Failed with 2 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

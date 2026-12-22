@@ -1,0 +1,56 @@
+[stdout]
+warning /work/m1/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m1/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/cmd/main/moon.pkg:7:3-7:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/cli_command.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cookbook.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cookbook.mbt:203:13-203:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/explain.mbt:54:13-54:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/explain.mbt:75:13-75:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/moonjsonpath.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjsonpath.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjsonpath.mbt:36:21-36:39 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/moonjsonpath.mbt:43:17-43:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/moonjsonpath.mbt:90:13-90:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/moonjsonpath.mbt:190:13-190:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/moonjsonpath.mbt:396:10-396:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjsonpath.mbt:406:10-406:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjsonpath.mbt:413:10-413:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjsonpath.mbt:421:10-421:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjsonpath.mbt:432:10-432:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjsonpath.mbt:438:10-438:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjsonpath.mbt:444:10-444:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjsonpath.mbt:449:10-449:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjsonpath.mbt:665:13-665:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/moonjsonpath.mbt:675:13-675:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/moonjsonpath.mbt:799:13-799:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/moonjsonpath.mbt:1704:10-1704:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/moonjsonpath.mbt:1710:10-1710:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/moonjsonpath.mbt:1770:64-1770:71 Type String has no method to_json.
+warning /work/m0/moonjsonpath.mbt:1788:10-1788:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/operator_reference.mbt:217:13-217:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/patch.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/patch.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/pointer_uri.mbt:4:13-4:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/pointer_uri.mbt:99:13-99:31 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/query_helpers.mbt:21:68-21:75 Type String has no method to_json.
+warning /work/m0/readiness_matrix.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/readiness_matrix.mbt:266:13-266:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/scenario_catalog.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/scenario_catalog.mbt:240:13-240:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/submission_evidence.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/submission_evidence.mbt:223:13-223:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/internal/ffi/byte_array_wasm.mbt:58:13-58:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/dir_wasm.mbt:34:13-34:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/string_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/sys/internal/ffi/sys_wasm.mbt:51:13-51:15 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+
+[stderr]
+[build failed] Freesia666/moonjsonpath@Source@BuildCore:0
+Failed with 41 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

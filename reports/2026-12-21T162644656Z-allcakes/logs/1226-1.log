@@ -1,0 +1,117 @@
+[stdout]
+error /work/m0/internal/linux/input.mbt:4:8-4:16 The type @fs.File is undefined.
+warning /work/m0/internal/linux/input.mbt:8:1-8:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/internal/linux/input.mbt:34:36-34:44 The type @fs.File is undefined.
+warning /work/m1/msf.mbt:162:31-162:40 Warning (deprecated): Use capacity= instead
+warning /work/m1/msf.mbt:173:12-173:23 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/msf.mbt:220:34-220:43 Warning (deprecated): Use capacity= instead
+warning /work/m1/msf.mbt:234:15-234:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m5/src/binary_reader/binary_writer.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/binary_reader/binary_writer.mbt:14:13-14:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/binary_reader/cstring.mbt:19:13-19:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m5/src/binary_reader/cstring.mbt:19:32-19:41 Warning (deprecated): Use capacity= instead
+warning /work/m5/src/binary_reader/cstring.mbt:45:13-45:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m5/src/binary_reader/cstring.mbt:45:32-45:41 Warning (deprecated): Use capacity= instead
+warning /work/m5/src/binary_reader/endian.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/binary_reader/reader.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/binary_reader/reader.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/abbrev.mbt:24:10-24:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/abbrev.mbt:29:19-29:29 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/abbrev.mbt:40:22-40:32 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/abbrev.mbt:53:22-53:32 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/attr.mbt:79:10-79:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/attr.mbt:122:10-122:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/die.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/die_builder.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/die_formatter.mbt:37:12-37:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m5/src/dwarf_die/die_formatter.mbt:37:31-37:40 Warning (deprecated): Use capacity= instead
+warning /work/m5/src/dwarf_die/die_formatter.mbt:38:16-38:34 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m5/src/dwarf_die/die_search.mbt:7:17-7:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/die_search.mbt:33:17-33:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/dwarf_loc_list.mbt:16:10-16:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/dwarf_loc_list.mbt:26:17-26:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/macro_table.mbt:19:17-19:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/parser.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/parser.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/parser.mbt:126:20-126:30 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/parser.mbt:142:18-142:28 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/parser.mbt:198:21-198:31 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/parser.mbt:199:19-199:29 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/ranges.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/ranges.mbt:15:10-15:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/ranges.mbt:25:17-25:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/tags.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/types.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/types.mbt:44:10-44:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/types.mbt:51:10-51:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/types.mbt:67:10-67:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/types.mbt:74:10-74:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/types.mbt:124:21-124:31 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_die/variables.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/variables.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_die/variables.mbt:28:14-28:24 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_line/header.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_line/header.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_line/header.mbt:59:33-59:43 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_line/header.mbt:67:29-67:39 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_line/header.mbt:77:20-77:30 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_line/header_v5.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_line/header_v5.mbt:31:10-31:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_line/header_v5.mbt:39:21-39:31 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_line/line_table_builder.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_line/line_table_printer.mbt:18:12-18:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m5/src/dwarf_line/line_table_printer.mbt:18:31-18:40 Warning (deprecated): Use capacity= instead
+warning /work/m5/src/dwarf_line/opcodes.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_line/opcodes.mbt:50:10-50:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_line/parser.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_line/parser.mbt:19:16-19:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/dwarf_line/state_machine.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/dwarf_line/state_machine.mbt:37:10-37:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/demangle_itanium.mbt:91:20-91:30 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/demangle_itanium.mbt:126:19-126:37 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m5/src/elf/demangle_itanium.mbt:136:19-136:29 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/demangle_itanium.mbt:149:18-149:36 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m5/src/elf/demangle_itanium.mbt:175:20-175:30 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/demangle_itanium.mbt:199:13-199:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m5/src/elf/dynamic_sec.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/dynamic_sec.mbt:28:10-28:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/dynamic_sec.mbt:37:17-37:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/elf_header_builder.mbt:27:15-27:25 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/elf_header_builder.mbt:28:14-28:24 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/elf_note_builder.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/elf_notes.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/elf_notes.mbt:20:15-20:25 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/elf_notes.mbt:71:12-71:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m5/src/elf/elf_notes.mbt:71:31-71:40 Warning (deprecated): Use capacity= instead
+warning /work/m5/src/elf/elf_reloc_apply.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/header.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/header.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/header.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/header.mbt:51:10-51:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/parser.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/parser.mbt:21:10-21:20 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/parser.mbt:46:14-46:24 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/parser.mbt:48:10-48:20 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/parser.mbt:54:14-54:24 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/parser.mbt:56:13-56:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/program_header.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/program_header.mbt:52:10-52:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/program_header.mbt:111:15-111:25 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/reloc.mbt:21:16-21:26 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/reloc_table.mbt:15:10-15:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/section.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/section.mbt:68:10-68:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/section.mbt:159:38-159:48 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m5/src/elf/symbol.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/symbol.mbt:24:10-24:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/symbol.mbt:38:10-38:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/src/elf/symbol.mbt:60:17-60:27 Warning (deprecated): Use `Array(capacity=...)` instead
+
+[stderr]
+[build failed] Nanaloveyuki/moonbit-native-crash/internal/linux@Source@BuildCore:0
+Failed with 105 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

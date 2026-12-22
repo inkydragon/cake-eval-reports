@@ -1,0 +1,18 @@
+[stdout]
+warning /work/m0/cmd/tlsprobe/main.mbt:2:1-2:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/cmd/tlsprobe/main.mbt:3:13-3:24 The type/trait @socket.Tcp is not found.
+error /work/m0/cmd/tlsprobe/main.mbt:3:34-3:46 The type/trait @socket.Addr is not found.
+error /work/m0/cmd/tlsprobe/main.mbt:5:13-5:21 The type/trait @tls.Tls is not found.
+warning /work/m0/cmd/tlsprobe/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/async'
+error /work/m0/src/runtime/runtime.mbt:6:15-6:29 Value spawn not found in package `process`.
+warning /work/m0/src/runtime/runtime.mbt:27:11-27:14 Warning (unused_try): The body of this try expression never raises any error.
+
+[stderr]
+[build failed] 001-Elsa/moonweavefed/cmd/tlsprobe@Source@BuildCore:0
+[build failed] 001-Elsa/moonweavefed/src/runtime@Source@BuildCore:0
+Failed with 3 warnings, 4 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

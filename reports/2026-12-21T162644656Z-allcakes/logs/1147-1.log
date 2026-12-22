@@ -1,0 +1,106 @@
+[stdout]
+warning /work/m9/src/js/moon.pkg:8:3-8:7 Package manifest `/work/m9/src/js/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m20/src/moon.pkg:11:3-11:7 Package manifest `/work/m20/src/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m20/src/e2e/moon.pkg:8:3-8:7 Package manifest `/work/m20/src/e2e/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m26/src/native/moon.pkg:6:3-6:7 Package manifest `/work/m26/src/native/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/cmd/diagnostics/moon.pkg:7:3-7:7 Package manifest `/work/m0/cmd/diagnostics/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m0/cmd/inspect3d/moon.pkg:7:3-7:7 Package manifest `/work/m0/cmd/inspect3d/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+error /work/m0/cmd/kagura/moon.pkg:11:15-11:27 Executable packages must define a `fn main` entry point.
+warning /work/m11/src/backend_contracts.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/backend_contracts.mbt:18:23-18:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/backend_contracts.mbt:30:23-30:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/backend_contracts.mbt:49:10-49:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/backend_contracts.mbt:59:10-59:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/backend_contracts.mbt:63:23-63:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/backend_contracts.mbt:106:51-106:59 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m11/src/backend_native_hooks_stub.mbt:114:56-114:64 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m11/src/backend_web_hooks_stub.mbt:108:50-108:58 Warning (deprecated): Use `Ref(x)` instead
+warning /work/m11/src/blend.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/blend.mbt:27:23-27:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/blend.mbt:38:10-38:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/blend.mbt:42:23-42:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/blend.mbt:58:23-58:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/blend.mbt:72:23-72:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/contracts.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/contracts.mbt:52:10-52:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/contracts.mbt:56:23-56:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/contracts.mbt:69:10-69:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/contracts.mbt:73:23-73:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/contracts.mbt:140:10-140:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/contracts.mbt:210:10-210:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/contracts.mbt:214:23-214:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/driver.mbt:78:10-78:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/driver.mbt:82:23-82:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/driver.mbt:120:10-120:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/driver.mbt:124:23-124:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/handle.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/handle.mbt:23:23-23:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/handle.mbt:54:10-54:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/handle.mbt:76:10-76:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/handle.mbt:80:23-80:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/handle.mbt:95:10-95:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/handle.mbt:99:23-99:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/queue.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:21:23-21:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:28:10-28:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:32:23-32:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:42:10-42:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:46:23-46:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:58:10-58:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:62:23-62:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:68:10-68:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:83:10-83:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:87:23-87:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:94:10-94:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:98:23-98:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:106:10-106:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:110:23-110:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:117:10-117:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:121:23-121:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:130:10-130:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:134:23-134:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:143:10-143:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:147:23-147:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:153:10-153:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:157:23-157:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:165:10-165:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:169:23-169:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:179:10-179:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:183:23-183:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:192:10-192:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:196:23-196:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:222:10-222:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:226:23-226:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:234:10-234:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:238:23-238:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:343:42-343:47 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:346:48-346:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:353:10-353:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:360:10-360:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:366:10-366:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/shader_contracts.mbt:370:23-370:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/shader_contracts.mbt:381:10-381:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/surface.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/surface.mbt:24:23-24:30 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m11/src/surface.mbt:34:10-34:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m11/src/surface.mbt:38:23-38:30 Warning (deprecated): Use `Repr(x)` instead
+
+[stderr]
+Warning: Legacy stdin JSON for prebuild script `scripts/moon-prebuild-native-link-flags.cjs` in module `mizchi/kagura` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Warning: Legacy stdin JSON for prebuild script `scripts/native-link.mbtx` in module `mizchi/glfw` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Warning: Legacy stdin JSON for prebuild script `scripts/moon-prebuild-native-link-flags.cjs` in module `mizchi/kagura_engine` is deprecated and will be removed; read `MOON_MOD`, `MOON_BUILD_DIR`, and the other `MOON_*` environment variables instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: Unknown configuration key `cc-flags` in `/work/m20/src/moon.pkg`.
+Warning: Unknown configuration key `link.native.stub-cc-link-flags` in `/work/m26/src/native/moon.pkg`.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] mizchi/kagura/cmd/kagura@Source@BuildCore:0
+Failed with 79 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

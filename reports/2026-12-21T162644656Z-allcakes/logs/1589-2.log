@@ -1,0 +1,30 @@
+[stdout]
+warning /work/m0/internal/css/types.mbt:15:39-15:44 Warning (deprecated): Use Compare::lt instead
+warning /work/m0/internal/css/types.mbt:15:46-15:51 Warning (deprecated): Use Compare::le instead
+warning /work/m0/internal/css/types.mbt:15:53-15:58 Warning (deprecated): Use Compare::ge instead
+warning /work/m0/internal/css/types.mbt:15:60-15:65 Warning (deprecated): Use Compare::gt instead
+<svg> -> unclosed element <svg> at offset 5
+<svg></g> -> mismatched closing tag </g> for <svg> at offset 8
+<svg a=1/> -> expected quoted attribute value at offset 7
+<svg><!-- x</svg> -> expected '-->' at offset 17
+<svg/><svg/> -> document must have exactly one root element at offset 0
+
+[stderr]
+Error: failed to instantiate `/work/_build/wasm-gc/debug/test/path/path.blackbox_test.wasm`
+
+Caused by:
+    TypeError: WebAssembly.Instance(): Import #4 "Math": module is not an object or function
+Error: failed to instantiate `/work/_build/wasm-gc/debug/test/svgo.blackbox_test.wasm`
+
+Caused by:
+    TypeError: WebAssembly.Instance(): Import #2 "Math": module is not an object or function
+Error: failed to instantiate `/work/_build/wasm-gc/debug/test/plugins/plugins.blackbox_test.wasm`
+
+Caused by:
+    TypeError: WebAssembly.Instance(): Import #2 "Math": module is not an object or function
+Error: failed to run test for target WasmGC
+
+Caused by:
+    Failed to run the test: /work/_build/wasm-gc/debug/test/path/path.blackbox_test.wasm
+    The test executable exited with exit status: 1
+

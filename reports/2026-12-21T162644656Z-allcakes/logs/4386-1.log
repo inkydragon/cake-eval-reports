@@ -1,0 +1,47 @@
+[stdout]
+warning /work/m7/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m7/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/src/core/core_spec.mbt:36:10-36:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/fractal/fractal_spec.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/fractal/fractal_spec.mbt:180:10-180:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/fractal/modifier_spec.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/fractal/moon.pkg:5:3-5:28 Warning (unused_package): Unused package 'moonbitlang/core/double'
+warning /work/m1/bytes-2-str.mbt:10:20-10:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/bytes-2-str.mbt:40:20-40:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/moon.pkg:2:3-2:28 Warning (unused_package): Unused package 'moonbitlang/core/buffer'
+error /work/m5/buffer.mbt:70:8-70:13 Type Buffer has no method write.
+  (hint: did you mean `Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m5/buffer.mbt:75:8-75:13 Type Buffer has no method write.
+  (hint: did you mean `Writer::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m5/buffer.mbt:135:28-135:37 Type Buffer has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m5/buffer.mbt:162:16-162:22 Warning (deprecated_syntax): The syntax `fn Buffer::op_get` for declaring custom `_[_]` operator is deprecated. Use a normal method name with a `#alias("_[_]")` attribute instead.
+warning /work/m5/copy-json.mbt:31:10-31:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m5/copy-json.mbt:56:18-56:25 Type Bool has no method to_json.
+error /work/m5/copy-json.mbt:57:20-57:27 Type Bool has no method to_json.
+error /work/m5/copy-json.mbt:58:20-58:27 Type Double has no method to_json.
+error /work/m5/copy-json.mbt:59:20-59:27 Type String has no method to_json.
+error /work/m5/copy-json.mbt:74:27-74:34 Type Map[_/0, _/1] has no method to_json.
+error /work/m5/copy-json.mbt:80:31-80:38 Type Map[String, @moonbitlang/core/json.Json] has no method to_json.
+error /work/m5/copy-json.mbt:100:29-100:36 Type Array[_/0] has no method to_json.
+error /work/m5/copy-json.mbt:106:33-106:40 Type Array[@moonbitlang/core/json.Json] has no method to_json.
+warning /work/m5/copy-json.mbt:622:13-622:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m5/io.mbt:32:10-32:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/slice.mbt:28:10-28:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m5/slice.mbt:37:18-37:24 Warning (deprecated_syntax): The syntax `fn Slice::op_get` for declaring custom `_[_]` operator is deprecated. Use a normal method name with a `#alias("_[_]")` attribute instead.
+warning /work/m5/slice.mbt:47:18-47:24 Warning (deprecated_syntax): The syntax `fn Slice::op_set` for declaring custom `_[_]=_` operator is deprecated. Use a normal method name with a `#alias("_[_]=_")` attribute instead.
+warning /work/m5/slice.mbt:88:18-88:28 Warning (deprecated_syntax): The syntax `fn Slice::op_as_view` for declaring custom `_[_:_]` operator is deprecated. Use a normal method name with a `#alias("_[_:_]")` attribute instead.
+warning /work/m5/slice.mbt:124:13-124:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m7/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/internal/ffi/byte_array_wasm.mbt:58:13-58:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m7/internal/ffi/dir_wasm.mbt:34:13-34:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m7/internal/ffi/string_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+
+[stderr]
+[build failed] gmlewis/io@Source@BuildCore:0
+Failed with 21 warnings, 11 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,66 @@
+[stdout]
+warning /work/m0/src/demo/moon.pkg:8:3-8:12 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/generator/moon.pkg:7:3-7:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/src/main/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/src/generator/moon.pkg:2:3-2:29 Warning (unused_package): Unused package 'moonbitlang/core/hashmap'
+warning /work/m0/src/lib/alert.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/core.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/core.mbt:16:29-16:38 Warning (unused_value): Unused trait implementation
+error /work/m0/src/lib/limiter_tests.mbt:26:20-26:25 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:37:16-37:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:38:16-38:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:39:16-39:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:56:16-56:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:57:16-57:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:59:16-59:22 Type Result[String, String] has no method is_err.
+error /work/m0/src/lib/limiter_tests.mbt:73:16-73:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:75:16-75:22 Type Result[String, String] has no method is_err.
+error /work/m0/src/lib/limiter_tests.mbt:78:16-78:22 Type Result[String, String] has no method is_err.
+error /work/m0/src/lib/limiter_tests.mbt:93:16-93:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:94:16-94:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:96:16-96:22 Type Result[String, String] has no method is_err.
+error /work/m0/src/lib/limiter_tests.mbt:111:16-111:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:112:16-112:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:114:16-114:22 Type Result[String, String] has no method is_err.
+error /work/m0/src/lib/limiter_tests.mbt:140:16-140:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:142:16-142:22 Type Result[String, String] has no method is_err.
+error /work/m0/src/lib/limiter_tests.mbt:145:16-145:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:155:16-155:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:156:16-156:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:157:16-157:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:159:16-159:22 Type Result[String, String] has no method is_err.
+error /work/m0/src/lib/limiter_tests.mbt:199:16-199:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:200:16-200:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:201:16-201:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:216:16-216:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:217:16-217:21 Type Result[String, String] has no method is_ok.
+error /work/m0/src/lib/limiter_tests.mbt:218:16-218:21 Type Result[String, String] has no method is_ok.
+warning /work/m0/src/lib/monitor.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/monitor.mbt:12:14-12:18 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+error /work/m0/src/lib/monitor_tests.mbt:8:3-8:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:22:3-22:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:23:3-23:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:24:3-24:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:25:3-25:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:26:3-26:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:27:3-27:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:28:3-28:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:29:3-29:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:36:3-36:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:44:3-44:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:52:3-52:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:100:3-100:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:102:3-102:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:104:3-104:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:190:3-190:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:192:3-192:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/monitor_tests.mbt:194:3-194:12 Type MonitorLevel does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+
+[stderr]
+[build failed] tuya-me/aegisrun/lib@Source@BuildCore:0
+Failed with 6 warnings, 47 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

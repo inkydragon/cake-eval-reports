@@ -1,0 +1,27 @@
+[stdout]
+warning /work/m0/src/main/moon.pkg:6:3-6:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/src/lib/fuse.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/fuse.mbt:20:14-20:18 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+error /work/m0/src/lib/fuse.mbt:211:3-211:12 Type FuseState does not implement trait @moonbitlang/core/debug.Debug: no `impl` is defined
+error /work/m0/src/lib/fuse.mbt:211:12-211:13 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/fuse.mbt:216:12-216:13 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/fuse.mbt:225:12-225:13 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/fuse.mbt:232:12-232:13 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/fuse.mbt:235:23-235:24 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/fuse.mbt:236:24-236:25 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/fuse.mbt:244:12-244:13 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/fuse.mbt:248:23-248:24 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/fuse.mbt:249:24-249:25 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/fuse.mbt:262:12-262:13 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/fuse.mbt:267:12-267:13 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+error /work/m0/src/lib/fuse.mbt:268:12-268:13 Parse error, unexpected `f!(..)`, you may expect `f(..)`.
+warning /work/m0/src/lib/moon.pkg:2:3-2:29 Warning (unused_package): Unused package 'moonbitlang/core/hashmap'
+
+[stderr]
+[build failed] tuya-me/fuse/lib@Source@BuildCore:0
+Failed with 3 warnings, 13 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

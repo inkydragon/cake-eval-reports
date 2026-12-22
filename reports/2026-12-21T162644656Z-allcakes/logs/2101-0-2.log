@@ -1,0 +1,8 @@
+[stdout]
+archive: 0 bytes
+[stderr]
+curl: (63) Maximum file size exceeded
+
+PaiGack/heic@0.3.24 sha256 e4a2fd6ff918a95d0688afa8d03105445f57560074176178c5a1c5dadf619f25
+Download /user/PaiGack/heic/0.3.24.zip · exit 63
+curl: (63) Maximum file size exceeded

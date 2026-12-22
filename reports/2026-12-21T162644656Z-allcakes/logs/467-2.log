@@ -1,0 +1,26 @@
+[stdout]
+error /work/m0/src/internal/runtime_bridge/runtime_wbtest.mbt:102:5-102:24 The error type is mismatched:
+    wanted: @colmugx/posoco/error.RuntimeError
+    has   : Error.
+error /work/m0/src/internal/tests/agent/projection_wbtest.mbt:155:3-155:20 The error type is mismatched:
+    wanted: @colmugx/posoco/error.MemoryError
+    has   : Error.
+error /work/m0/src/internal/tests/ui/ui_operation_bound_test.mbt:640:5-640:26 The error type is mismatched:
+    wanted: @colmugx/posoco/error.ModelError
+    has   : Error.
+warning /work/m8/internal/ast/compile.mbt:30:10-30:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/internal/parse/parse.mbt:86:10-86:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/internal/parse/parse.mbt:96:10-96:17 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/internal/parse/parse.mbt:117:10-117:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/internal/parse/parse.mbt:128:10-128:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/internal/parse/parse.mbt:368:38-368:41 Warning (deprecated): Use `insert` instead
+warning /work/m8/internal/parse/parse.mbt:411:34-411:37 Warning (deprecated): Use `insert` instead
+warning /work/m8/internal/vm/impl.mbt:51:10-51:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/top.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/top.mbt:76:10-76:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] colmugx/posoco/internal/runtime_bridge@WhiteboxTest@BuildCore:0
+[build failed] colmugx/posoco/internal/tests/ui@BlackboxTest@BuildCore:0
+[build failed] colmugx/posoco/internal/tests/agent@WhiteboxTest@BuildCore:0
+

@@ -1,0 +1,13 @@
+[stdout]
+error /work/m0/src/complex/complex-test.mbt:77:13-77:22 Type Complex has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/complex/complex.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] justjoheinz/complex/complex@Source@BuildCore:0
+Failed with 1 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

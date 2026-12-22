@@ -1,0 +1,98 @@
+[stdout]
+warning /work/m0/internal/elf_vendor/compression.mbt:15:10-15:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/compression.mbt:18:41-18:49 Warning (unused_value): Unused trait implementation
+error /work/m0/internal/elf_vendor/dynamic.mbt:22:7-22:20 Type Dyn has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/dynamic.mbt:64:10-64:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/dynamic.mbt:79:27-79:35 Warning (unused_value): Unused trait implementation
+error /work/m0/internal/elf_vendor/elf_bytes.mbt:56:22-56:45 Type SectionHeader has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/elf_vendor/elf_bytes.mbt:94:22-94:45 Type SectionHeader has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/elf_vendor/elf_bytes.mbt:218:26-218:53 Type CompressionHeader has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/error.mbt:34:10-34:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/file.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/file.mbt:55:10-55:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/internal/elf_vendor/gnu_symver.mbt:23:7-23:29 Type VersionIndex has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:71:10-71:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:87:10-87:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:212:45-212:50 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:239:36-239:44 Warning (unused_value): Unused trait implementation
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:281:10-281:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:284:30-284:38 Warning (unused_value): Unused trait implementation
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:398:3-398:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/internal/elf_vendor/gnu_symver.mbt:398:7-398:23 Type VerDef has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:458:10-458:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:461:33-461:41 Warning (unused_value): Unused trait implementation
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:518:3-518:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/internal/elf_vendor/gnu_symver.mbt:519:5-519:24 Type VerDefAux has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:565:10-565:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:568:31-568:39 Warning (unused_value): Unused trait implementation
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:664:3-664:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/internal/elf_vendor/gnu_symver.mbt:664:7-664:24 Type VerNeed has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:726:10-726:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:729:34-729:42 Warning (unused_value): Unused trait implementation
+warning /work/m0/internal/elf_vendor/gnu_symver.mbt:812:3-812:6 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/internal/elf_vendor/gnu_symver.mbt:813:5-813:25 Type VerNeedAux has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/hash.mbt:106:10-106:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/hash.mbt:109:38-109:46 Warning (unused_value): Unused trait implementation
+error /work/m0/internal/elf_vendor/hash.mbt:164:24-164:48 Type SysVHashHeader has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/hash.mbt:237:10-237:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/hash.mbt:240:37-240:45 Warning (unused_value): Unused trait implementation
+error /work/m0/internal/elf_vendor/hash.mbt:287:24-287:47 Type GnuHashHeader has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/note.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/note.mbt:30:10-30:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/note.mbt:37:50-37:55 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/note.mbt:48:10-48:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/note.mbt:66:10-66:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/note.mbt:69:34-69:42 Warning (unused_value): Unused trait implementation
+warning /work/m0/internal/elf_vendor/note.mbt:114:37-114:45 Warning (unused_value): Unused trait implementation
+error /work/m0/internal/elf_vendor/note.mbt:158:22-158:42 Type NoteHeader has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/elf_vendor/note.mbt:172:24-172:47 Type NoteGnuAbiTag has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/elf_vendor/relocation.mbt:25:7-25:20 Type Rel has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/elf_vendor/relocation.mbt:42:7-42:21 Type Rela has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/relocation.mbt:113:10-113:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/relocation.mbt:116:27-116:35 Warning (unused_value): Unused trait implementation
+warning /work/m0/internal/elf_vendor/relocation.mbt:186:10-186:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/relocation.mbt:189:28-189:36 Warning (unused_value): Unused trait implementation
+error /work/m0/internal/elf_vendor/section.mbt:22:7-22:30 Type SectionHeader has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/section.mbt:82:10-82:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/section.mbt:85:37-85:45 Warning (unused_value): Unused trait implementation
+error /work/m0/internal/elf_vendor/segment.mbt:22:7-22:30 Type ProgramHeader has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/segment.mbt:76:10-76:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/segment.mbt:79:37-79:45 Warning (unused_value): Unused trait implementation
+warning /work/m0/internal/elf_vendor/string_table.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/internal/elf_vendor/symbol.mbt:22:7-22:23 Type Symbol has no method parse_at.
+  (hint: did you mean `ParseAt::parse_at`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/internal/elf_vendor/symbol.mbt:72:10-72:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/internal/elf_vendor/symbol.mbt:102:30-102:38 Warning (unused_value): Unused trait implementation
+warning /work/m0/model/elf.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/snapshot/manifest.mbt:27:10-27:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/snapshot/manifest.mbt:42:10-42:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/snapshot/manifest.mbt:55:10-55:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/crypto/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/v128'
+warning /work/m1/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] Xpeng/moonloadcheck/internal/elf_vendor@Source@BuildCore:0
+Failed with 52 warnings, 18 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

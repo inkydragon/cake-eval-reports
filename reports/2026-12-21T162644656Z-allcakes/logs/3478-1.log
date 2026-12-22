@@ -1,0 +1,98 @@
+[stdout]
+warning /work/m0/wasm/moon.pkg:7:3-7:7 Package manifest `/work/m0/wasm/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+warning /work/m1/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m1/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/option.mbt:34:19-34:35 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/internal/ffi/byte_array_wasm.mbt:58:13-58:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/dir_wasm.mbt:34:13-34:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/internal/ffi/string_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m1/json5/lex_main.mbt:24:9-24:93 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:25:9-25:13 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:26:7-26:8 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:27:22-27:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:30:8-30:12 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:30:13-30:35 Parse error, unexpected token string, you may expect `,`.
+error /work/m1/json5/lex_main.mbt:31:22-31:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:34:8-34:14 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:34:15-34:33 Parse error, unexpected token string, you may expect `,`.
+error /work/m1/json5/lex_main.mbt:35:22-35:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:38:8-38:14 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:38:15-38:33 Parse error, unexpected token string, you may expect `)`.
+error /work/m1/json5/lex_main.mbt:39:8-39:13 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:39:15-39:19 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:39:19-39:20 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:40:22-40:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:43:8-43:12 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:43:14-43:18 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:43:18-43:19 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:44:22-44:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:47:8-47:12 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:47:14-47:18 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:47:18-47:19 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:49:24-49:28 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:54:8-54:14 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:54:16-54:20 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:54:20-54:21 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:55:22-55:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:58:8-58:14 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:58:16-58:20 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:58:20-58:21 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:59:22-59:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:62:8-62:15 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:62:17-62:21 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:62:21-62:22 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:63:22-63:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:66:8-66:18 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:66:20-66:24 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:66:24-66:25 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:67:22-67:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:71:8-71:16 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:71:18-71:22 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:71:22-71:23 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:72:22-72:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:77:9-77:73 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:78:9-78:13 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:79:7-79:8 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:80:22-80:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:88:8-88:21 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:88:23-88:27 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:88:27-88:28 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:89:22-89:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:92:8-92:19 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:92:21-92:25 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:92:25-92:26 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:93:22-93:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:96:8-96:19 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:96:21-96:25 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:96:25-96:26 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:97:22-97:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:100:8-100:12 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:100:14-100:18 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:100:18-100:19 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:101:22-101:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:105:8-105:11 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:105:13-105:17 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:105:17-105:18 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:106:22-106:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:110:8-110:11 Parse error, unexpected token string, you may expect regex.
+error /work/m1/json5/lex_main.mbt:110:13-110:17 Unknown regex match binding 'rest'. Only `before` and `after` are supported.
+error /work/m1/json5/lex_main.mbt:110:17-110:18 Parse error, unexpected token `)`, you may expect `=`.
+error /work/m1/json5/lex_main.mbt:111:22-111:26 The value identifier rest is unbound.
+error /work/m1/json5/lex_main.mbt:114:7-114:9 Parse error, unexpected token string, you may expect regex.
+warning /work/m1/json5/lex_prop.mbt:34:22-34:40 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/json5/lex_prop.mbt:60:29-60:47 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/json5/lex_string.mbt:17:13-17:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/json5/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m1/json5/types.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/json5/types.mbt:28:10-28:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] moonbitlang/x/json5@Source@BuildCore:0
+Failed with 11 warnings, 73 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

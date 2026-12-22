@@ -1,0 +1,72 @@
+[stdout]
+warning /work/m2/decimal/decimal.mbt:51:10-51:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/decimal/decimal.mbt:142:12-142:16 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:144:11-144:15 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:146:11-146:15 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:155:19-155:23 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:155:41-155:45 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:156:20-156:24 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:176:5-176:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/decimal/decimal.mbt:187:5-187:32 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m2/decimal/decimal.mbt:315:17-315:21 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:317:17-317:21 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:325:37-325:41 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:328:40-328:44 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:339:36-339:40 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:342:39-342:43 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:375:74-375:78 Warning (deprecated): Use `clamped_view(start~, end~)` or `exact_view(start~, end~)` instead
+warning /work/m2/decimal/decimal.mbt:806:35-806:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/decimal/decimal.mbt:806:42-806:47 Warning (deprecated): Use Compare::le instead
+warning /work/m2/decimal/decimal.mbt:806:49-806:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/decimal/decimal.mbt:806:65-806:70 Warning (deprecated): Use Compare::gt instead
+warning /work/m4/pkgs/ion/decimal.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/decimal.mbt:229:48-229:52 Warning (deprecated): Use radix= instead
+warning /work/m4/pkgs/ion/fold.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/fuel.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/fuel.mbt:29:10-29:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/fuel.mbt:43:10-43:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/fuel.mbt:57:10-57:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/ion_type.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/symbol.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/symbol.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/timestamp.mbt:19:10-19:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/timestamp.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/timestamp.mbt:42:10-42:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/value.mbt:25:10-25:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/value.mbt:34:10-34:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/value.mbt:41:10-41:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/walker.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/pkgs/ion/walker.mbt:153:3-153:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m5/functions.mbt:417:15-417:34 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m5/numbers.mbt:60:18-60:37 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m5/numbers.mbt:83:21-83:40 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m5/numbers.mbt:126:25-126:44 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m5/numbers.mbt:129:25-129:44 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m5/numbers.mbt:161:19-161:38 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m6/internal/regex_engine/symbol_map/symbol_map.mbt:32:12-32:15 Warning (deprecated): Use `insert` instead
+warning /work/m6/internal/regex_engine/symbol_map/symbol_map.mbt:34:14-34:17 Warning (deprecated): Use `insert` instead
+warning /work/m6/internal/regex_parser/parser.mbt:347:23-347:26 Warning (deprecated): Use `insert` instead
+warning /work/m6/internal/shared_types/rechar_set/rechar_set.mbt:323:3-323:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+error /work/m8/src/parser/file.mbt:324:54-324:63 Type @moonrockz/smithy-syntax/ast.ShapeId has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m8/src/parser/file.mbt:356:56-356:65 Type @moonrockz/smithy-syntax/ast.ShapeId has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m8/src/parser/file.mbt:461:32-461:39 Type @moonrockz/smithy-syntax/span.Offset has no method compare.
+  (hint: did you mean `Compare::compare`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m8/src/parser/file.mbt:475:45-475:54 Type @moonrockz/smithy-syntax/ast.ShapeId has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m8/src/parser/values.mbt:120:25-120:44 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m8/src/parser/values.mbt:150:13-150:32 Warning (deprecated): Use `@string.parse_bigint` instead
+error /work/m8/src/report/render.mbt:189:26-189:33 Type @moonrockz/smithy-syntax/span.Line has no method compare.
+  (hint: did you mean `Compare::compare`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] moonrockz/smithy-syntax/report@Source@BuildCore:0
+[build failed] moonrockz/smithy-syntax/parser@Source@BuildCore:0
+Failed with 50 warnings, 5 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

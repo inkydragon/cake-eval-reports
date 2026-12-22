@@ -1,0 +1,175 @@
+[stdout]
+warning /work/m0/moon.pkg:15:3-15:7 Package manifest `/work/m0/moon.pkg` configures `link` without declaring `pkgtype`. Declare the intended package kind explicitly.
+error /work/m0/core.mbt:12:28-12:38 The type CoreResult is undefined.
+error /work/m0/core.mbt:13:25-13:50 The value identifier core_result_error_message is unbound.
+error /work/m0/core.mbt:17:25-17:35 The type CoreResult is undefined.
+error /work/m0/core.mbt:18:6-18:23 The value identifier core_result_is_ok is unbound.
+error /work/m0/core.mbt:30:8-30:15 The type/trait Runtime is not found.
+error /work/m0/core.mbt:32:13-32:20 The type Runtime is undefined.
+error /work/m0/core.mbt:33:16-33:31 The value identifier runtime_new_ffi is unbound.
+error /work/m0/core.mbt:34:6-34:23 The value identifier core_result_is_ok is unbound.
+error /work/m0/core.mbt:35:8-35:32 The value identifier core_result_take_runtime is unbound.
+error /work/m0/core.mbt:44:8-44:18 The type/trait Connection is not found.
+error /work/m0/core.mbt:45:13-45:20 The type Runtime is undefined.
+error /work/m0/core.mbt:47:13-47:23 The type Connection is undefined.
+error /work/m0/core.mbt:48:16-48:38 The value identifier connection_connect_ffi is unbound.
+error /work/m0/core.mbt:58:6-58:23 The value identifier core_result_is_ok is unbound.
+error /work/m0/core.mbt:59:8-59:35 The value identifier core_result_take_connection is unbound.
+error /work/m0/core.mbt:70:8-70:18 The type/trait Connection is not found.
+error /work/m0/core.mbt:71:13-71:20 The type Runtime is undefined.
+error /work/m0/core.mbt:73:22-73:32 The type Connection is undefined.
+error /work/m0/core.mbt:75:12-75:22 The type/trait Connection is not found.
+error /work/m0/core.mbt:80:8-80:18 The type/trait Connection is not found.
+error /work/m0/core.mbt:80:42-80:52 The type Connection is undefined.
+error /work/m0/core.mbt:81:3-81:32 The value identifier connection_update_api_key_ffi is unbound.
+error /work/m0/core.mbt:88:8-88:18 The type/trait Connection is not found.
+error /work/m0/core.mbt:88:43-88:53 The type Connection is undefined.
+error /work/m0/core.mbt:89:3-89:33 The value identifier connection_update_metadata_ffi is unbound.
+error /work/m0/core.mbt:96:8-96:18 The type/trait Connection is not found.
+error /work/m0/core.mbt:97:10-97:20 The type Connection is undefined.
+error /work/m0/core.mbt:100:3-100:40 The value identifier connection_update_binary_metadata_ffi is unbound.
+error /work/m0/core.mbt:106:8-106:18 The type/trait Connection is not found.
+error /work/m0/core.mbt:107:10-107:20 The type Connection is undefined.
+error /work/m0/core.mbt:113:7-113:42 The value identifier connection_rpc_call_with_cancel_ffi is unbound.
+error /work/m0/core.mbt:125:7-125:30 The value identifier connection_rpc_call_ffi is unbound.
+error /work/m0/core.mbt:136:6-136:23 The value identifier core_result_is_ok is unbound.
+error /work/m0/core.mbt:137:8-137:33 The value identifier core_result_success_bytes is unbound.
+error /work/m0/core.mbt:140:20-140:43 The value identifier core_result_status_code is unbound.
+error /work/m0/core.mbt:141:27-141:52 The value identifier core_result_error_message is unbound.
+error /work/m0/core.mbt:142:16-142:43 The value identifier core_result_failure_details is unbound.
+error /work/m0/core.mbt:152:8-152:18 The type/trait Connection is not found.
+error /work/m0/core.mbt:153:10-153:20 The type Connection is undefined.
+error /work/m0/core.mbt:162:8-162:25 The type/trait CancellationToken is not found.
+error /work/m0/core.mbt:162:36-162:53 The type CancellationToken is undefined.
+error /work/m0/core.mbt:163:3-163:29 The value identifier cancellation_token_new_ffi is unbound.
+error /work/m0/core.mbt:168:8-168:25 The type/trait CancellationToken is not found.
+error /work/m0/core.mbt:168:41-168:58 The type CancellationToken is undefined.
+error /work/m0/core.mbt:169:3-169:32 The value identifier cancellation_token_cancel_ffi is unbound.
+error /work/m0/core.mbt:174:8-174:14 The type/trait Random is not found.
+error /work/m0/core.mbt:174:38-174:44 The type Random is undefined.
+error /work/m0/core.mbt:175:3-175:17 The value identifier random_new_ffi is unbound.
+error /work/m0/core.mbt:182:8-182:14 The type/trait Random is not found.
+error /work/m0/core.mbt:183:10-183:16 The type Random is undefined.
+error /work/m0/core.mbt:188:3-188:25 The value identifier random_int32_range_ffi is unbound.
+error /work/m0/core.mbt:195:8-195:14 The type/trait Random is not found.
+error /work/m0/core.mbt:196:10-196:16 The type Random is undefined.
+error /work/m0/core.mbt:201:3-201:26 The value identifier random_double_range_ffi is unbound.
+error /work/m0/core.mbt:206:8-206:14 The type/trait Random is not found.
+error /work/m0/core.mbt:206:34-206:40 The type Random is undefined.
+error /work/m0/core.mbt:207:3-207:24 The value identifier random_fill_bytes_ffi is unbound.
+error /work/m0/core.mbt:212:8-212:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:213:16-213:26 The type Connection is undefined.
+error /work/m0/core.mbt:215:13-215:19 The type Worker is undefined.
+error /work/m0/core.mbt:217:16-217:30 The value identifier worker_new_ffi is unbound.
+error /work/m0/core.mbt:244:6-244:23 The value identifier core_result_is_ok is unbound.
+error /work/m0/core.mbt:245:8-245:31 The value identifier core_result_take_worker is unbound.
+error /work/m0/core.mbt:253:8-253:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:253:41-253:47 The type Worker is undefined.
+error /work/m0/core.mbt:254:15-254:34 The value identifier worker_validate_ffi is unbound.
+error /work/m0/core.mbt:262:8-262:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:263:10-263:16 The type Worker is undefined.
+error /work/m0/core.mbt:271:8-271:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:272:10-272:16 The type Worker is undefined.
+error /work/m0/core.mbt:273:16-273:26 The type Connection is undefined.
+error /work/m0/core.mbt:275:15-275:40 The value identifier worker_replace_client_ffi is unbound.
+error /work/m0/core.mbt:283:8-283:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:284:10-284:16 The type Worker is undefined.
+error /work/m0/core.mbt:286:16-286:51 The value identifier worker_poll_workflow_activation_ffi is unbound.
+error /work/m0/core.mbt:287:6-287:23 The value identifier core_result_is_ok is unbound.
+error /work/m0/core.mbt:288:8-288:31 The value identifier core_result_is_shutdown is unbound.
+error /work/m0/core.mbt:291:15-291:40 The value identifier core_result_success_bytes is unbound.
+error /work/m0/core.mbt:303:8-303:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:304:10-304:16 The type Worker is undefined.
+error /work/m0/core.mbt:315:8-315:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:316:10-316:16 The type Worker is undefined.
+error /work/m0/core.mbt:318:16-318:45 The value identifier worker_poll_activity_task_ffi is unbound.
+error /work/m0/core.mbt:319:6-319:23 The value identifier core_result_is_ok is unbound.
+error /work/m0/core.mbt:320:8-320:31 The value identifier core_result_is_shutdown is unbound.
+error /work/m0/core.mbt:323:15-323:40 The value identifier core_result_success_bytes is unbound.
+error /work/m0/core.mbt:335:8-335:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:336:10-336:16 The type Worker is undefined.
+error /work/m0/core.mbt:347:8-347:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:348:10-348:16 The type Worker is undefined.
+error /work/m0/core.mbt:350:16-350:42 The value identifier worker_poll_nexus_task_ffi is unbound.
+error /work/m0/core.mbt:351:6-351:23 The value identifier core_result_is_ok is unbound.
+error /work/m0/core.mbt:352:8-352:31 The value identifier core_result_is_shutdown is unbound.
+error /work/m0/core.mbt:355:15-355:40 The value identifier core_result_success_bytes is unbound.
+error /work/m0/core.mbt:367:8-367:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:368:10-368:16 The type Worker is undefined.
+error /work/m0/core.mbt:376:8-376:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:377:10-377:16 The type Worker is undefined.
+error /work/m0/core.mbt:380:15-380:54 The value identifier worker_complete_workflow_activation_ffi is unbound.
+error /work/m0/core.mbt:388:8-388:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:389:10-389:16 The type Worker is undefined.
+error /work/m0/core.mbt:398:8-398:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:399:10-399:16 The type Worker is undefined.
+error /work/m0/core.mbt:402:15-402:48 The value identifier worker_complete_activity_task_ffi is unbound.
+error /work/m0/core.mbt:410:8-410:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:411:10-411:16 The type Worker is undefined.
+error /work/m0/core.mbt:420:8-420:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:421:10-421:16 The type Worker is undefined.
+error /work/m0/core.mbt:424:15-424:45 The value identifier worker_complete_nexus_task_ffi is unbound.
+error /work/m0/core.mbt:432:8-432:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:433:10-433:16 The type Worker is undefined.
+error /work/m0/core.mbt:442:8-442:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:443:10-443:16 The type Worker is undefined.
+error /work/m0/core.mbt:446:15-446:51 The value identifier worker_record_activity_heartbeat_ffi is unbound.
+error /work/m0/core.mbt:451:8-451:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:452:10-452:16 The type Worker is undefined.
+error /work/m0/core.mbt:455:3-455:39 The value identifier worker_request_workflow_eviction_ffi is unbound.
+error /work/m0/core.mbt:460:8-460:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:460:41-460:47 The type Worker is undefined.
+error /work/m0/core.mbt:461:3-461:31 The value identifier worker_initiate_shutdown_ffi is unbound.
+error /work/m0/core.mbt:466:8-466:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:467:10-467:16 The type Worker is undefined.
+error /work/m0/core.mbt:469:15-469:43 The value identifier worker_finalize_shutdown_ffi is unbound.
+error /work/m0/core.mbt:477:8-477:14 The type/trait Worker is not found.
+error /work/m0/core.mbt:478:10-478:16 The type Worker is undefined.
+error /work/m0/core.mbt:486:8-486:23 The type/trait EphemeralServer is not found.
+error /work/m0/core.mbt:487:13-487:20 The type Runtime is undefined.
+error /work/m0/core.mbt:489:14-489:29 The type EphemeralServer is undefined.
+error /work/m0/core.mbt:490:16-490:47 The value identifier ephemeral_start_test_server_ffi is unbound.
+error /work/m0/core.mbt:501:6-501:23 The value identifier core_result_is_ok is unbound.
+error /work/m0/core.mbt:504:9-504:42 The value identifier core_result_take_ephemeral_server is unbound.
+error /work/m0/core.mbt:505:20-505:38 The value identifier core_result_target is unbound.
+error /work/m0/core.mbt:518:8-518:23 The type/trait EphemeralServer is not found.
+error /work/m0/core.mbt:519:13-519:20 The type Runtime is undefined.
+error /work/m0/core.mbt:521:23-521:38 The type EphemeralServer is undefined.
+error /work/m0/core.mbt:523:12-523:27 The type/trait EphemeralServer is not found.
+error /work/m0/core.mbt:529:8-529:23 The type/trait EphemeralServer is not found.
+error /work/m0/core.mbt:530:13-530:20 The type Runtime is undefined.
+error /work/m0/core.mbt:532:14-532:29 The type EphemeralServer is undefined.
+error /work/m0/core.mbt:534:16-534:46 The value identifier ephemeral_start_dev_server_ffi is unbound.
+error /work/m0/core.mbt:552:6-552:23 The value identifier core_result_is_ok is unbound.
+error /work/m0/core.mbt:555:9-555:42 The value identifier core_result_take_ephemeral_server is unbound.
+error /work/m0/core.mbt:556:20-556:38 The value identifier core_result_target is unbound.
+error /work/m0/core.mbt:569:8-569:23 The type/trait EphemeralServer is not found.
+error /work/m0/core.mbt:570:13-570:20 The type Runtime is undefined.
+error /work/m0/core.mbt:572:23-572:38 The type EphemeralServer is undefined.
+error /work/m0/core.mbt:574:12-574:27 The type/trait EphemeralServer is not found.
+error /work/m0/core.mbt:579:8-579:23 The type/trait EphemeralServer is not found.
+error /work/m0/core.mbt:580:10-580:25 The type EphemeralServer is undefined.
+error /work/m0/core.mbt:582:15-582:44 The value identifier ephemeral_server_shutdown_ffi is unbound.
+error /work/m0/core.mbt:590:8-590:23 The type/trait EphemeralServer is not found.
+error /work/m0/core.mbt:591:10-591:25 The type EphemeralServer is undefined.
+warning /work/m0/types.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:30:10-30:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:51:10-51:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:90:10-90:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/types.mbt:117:24-117:41 The type CancellationToken is undefined.
+error /work/m0/types.mbt:131:25-131:42 The type CancellationToken is undefined.
+warning /work/m0/types.mbt:152:10-152:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/types.mbt:172:10-172:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] moonbit-community/temporal.mbt@RunPrebuild_0:0
+[build failed] moonbit-community/temporal.mbt@Source@BuildCore:0
+Error: failed to run script moonbit-community/temporal.mbt libtemporalio_sdk_core_c_bridge.a (prebuild): /moon/bin/moon tool exec --shell 'cargo build --manifest-path /work/m0/vendor/temporal-sdk-core/Cargo.toml -p temporalio-sdk-core-c-bridge --release'
+/bin/sh: 1: cargo: not found
+Failed with 7 warnings, 154 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

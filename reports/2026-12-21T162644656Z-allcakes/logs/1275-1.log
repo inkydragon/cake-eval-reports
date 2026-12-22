@@ -1,0 +1,58 @@
+[stdout]
+warning /work/m0/codec/binary.mbt:10:10-10:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/codec/binary.mbt:58:10-58:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/codec/binary.mbt:103:15-103:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/codec/binary.mbt:134:19-134:34 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/codec/binary.mbt:158:19-158:34 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/codec/binary.mbt:176:10-176:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/codec/binary.mbt:228:46-228:61 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/codec/binary.mbt:247:8-247:27 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m0/codec/binary.mbt:265:6-265:21 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/codec/binary.mbt:291:9-291:28 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m0/codec/binary.mbt:302:29-302:44 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/codec/codec.mbt:59:13-59:28 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/codec/codec.mbt:80:23-80:38 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/codec/codec.mbt:212:32-212:47 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/codec/codec.mbt:231:32-231:47 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/codec/codec.mbt:250:30-250:45 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/codec/datum.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/codec/datum.mbt:30:10-30:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/json/json.mbt:71:7-71:24 Value from_str not found in package `strconv`.
+warning /work/m0/json/json.mbt:71:7-71:30 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/json/json.mbt:88:7-88:24 Value from_str not found in package `strconv`.
+warning /work/m0/json/json.mbt:88:7-88:30 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/json/types.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/json/types.mbt:63:10-63:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocf/block_config.mbt:11:10-11:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocf/container.mbt:77:24-77:39 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/ocf/container.mbt:120:21-120:36 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/ocf/container.mbt:127:23-127:38 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/ocf/container.mbt:137:18-137:33 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/ocf/container.mbt:223:13-223:28 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/ocf/container.mbt:240:22-240:37 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/ocf/container.mbt:243:22-243:37 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/ocf/container.mbt:356:13-356:28 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/ocf/container.mbt:399:31-399:46 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/ocf/container.mbt:403:32-403:47 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m0/ocf/container.mbt:445:10-445:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocf/container.mbt:492:10-492:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocf/errors.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocf/header.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocf/header.mbt:35:10-35:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ocf/limits.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/schema/types.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/schema/types.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/schema/types.mbt:49:10-49:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/schema/types.mbt:80:10-80:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/schema/types.mbt:89:10-89:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/single_object/single_object.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/bytes'
+
+[stderr]
+[build failed] yugonlian/moon-avro/json@Source@BuildCore:0
+Failed with 46 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

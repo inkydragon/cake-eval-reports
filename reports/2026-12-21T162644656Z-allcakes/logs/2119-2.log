@@ -1,0 +1,152 @@
+[stdout]
+warning /work/m0/src/infer/infer.mbt:38:6-38:50 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/src/infer/infer_wbtest.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pipeline/pipeline.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pipeline/pipeline.mbt:31:10-31:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pipeline/pipeline.mbt:105:55-105:79 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/src/pipeline/pipeline.mbt:165:50-165:81 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/src/pipeline/pipeline.mbt:206:6-206:37 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/src/pipeline/stages.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pipeline/stages.mbt:23:6-23:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/src/pipeline/stages.mbt:67:10-67:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/pipeline/stages.mbt:84:6-84:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/src/sink/sink.mbt:131:34-131:50 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/src/sink/sink.mbt:136:40-136:56 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/src/sink/sink.mbt:137:42-137:58 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m0/src/source/source_test.mbt:3:15-3:28 Warning (test_unqualified_package): `memory_source` is implicitly imported in test. Use `@source.memory_source` instead.
+warning /work/m0/src/source/utf8.mbt:109:10-109:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/source/utf8.mbt:124:26-124:30 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/source/utf8.mbt:126:37-126:41 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/source/utf8.mbt:131:38-131:42 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/source/utf8_test.mbt:11:15-11:28 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:12:15-12:28 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:13:15-13:28 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:14:15-14:28 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:15:15-15:28 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:16:15-16:28 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:17:15-17:28 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:18:15-18:28 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:24:16-24:29 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:26:16-26:29 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:28:16-28:29 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:29:16-29:29 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:31:16-31:29 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:33:16-33:29 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:34:16-34:29 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:36:16-36:29 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:38:16-38:29 Warning (test_unqualified_package): `is_valid_utf8` is implicitly imported in test. Use `@source.is_valid_utf8` instead.
+warning /work/m0/src/source/utf8_test.mbt:43:14-43:25 Warning (test_unqualified_package): `decode_text` is implicitly imported in test. Use `@source.decode_text` instead.
+warning /work/m0/src/source/utf8_test.mbt:47:13-47:24 Warning (test_unqualified_package): `decode_text` is implicitly imported in test. Use `@source.decode_text` instead.
+warning /work/m0/src/transform/chunk.mbt:15:10-15:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/transform/chunk.mbt:35:6-35:57 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/src/transform/chunk.mbt:123:6-123:57 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/src/transform/chunk.mbt:212:12-212:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/src/transform/dedup.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/transform/dedup.mbt:44:6-44:57 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/src/transform/dedup.mbt:50:18-50:31 Warning (deprecated): Use `insert_and_check` instead
+warning /work/m0/src/transform/stats.mbt:31:6-31:50 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/src/transform/text.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/transform/text.mbt:23:6-23:50 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m0/src/transform/text.mbt:53:12-53:30 Warning (deprecated): Use `StringBuilder()` instead
+error /work/m0/src/transform/transform_test.mbt:55:36-55:39 Type @soehi/edgeflow/transform.TextStage has no method run.
+  (hint: did you mean `@soehi/edgeflow/pipeline.Stage::run`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/transform/transform_test.mbt:58:35-58:38 Type @soehi/edgeflow/transform.TextStage has no method run.
+  (hint: did you mean `@soehi/edgeflow/pipeline.Stage::run`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/transform/transform_test.mbt:181:58-181:64 Warning (deprecated): Use `count` instead
+error /work/m0/src/transform/transform_test.mbt:218:55-218:58 Type @soehi/edgeflow/transform.TokenStats has no method run.
+  (hint: did you mean `@soehi/edgeflow/pipeline.Stage::run`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m1/src/cursor.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/cursor.mbt:47:56-47:79 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:58:60-58:83 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:69:58-69:81 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:84:6-84:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:89:19-89:23 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/src/cursor.mbt:97:50-97:72 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:110:51-110:73 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:123:51-123:74 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:136:51-136:76 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:149:50-149:72 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:158:51-158:73 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:167:51-167:75 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:176:51-176:76 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:191:6-191:40 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/cursor.mbt:213:26-213:30 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/src/error.mbt:44:10-44:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/error.mbt:88:12-88:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/file.mbt:48:10-48:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/file.mbt:191:10-191:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/file.mbt:201:6-201:35 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/file.mbt:229:6-229:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/file.mbt:235:27-235:31 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/src/file.mbt:250:6-250:37 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/file.mbt:300:6-300:51 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/file.mbt:331:6-331:42 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/file.mbt:410:30-410:57 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/file.mbt:423:6-423:33 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/file.mbt:428:52-428:79 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/file.mbt:506:61-506:84 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/meta.mbt:33:10-33:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/meta.mbt:42:10-42:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/meta.mbt:50:10-50:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/meta.mbt:114:6-114:34 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/meta.mbt:155:6-155:34 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/meta.mbt:223:6-223:29 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/meta.mbt:253:6-253:34 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/meta.mbt:359:12-359:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/tensor/dequant.mbt:290:6-290:31 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/tensor/dequant.mbt:360:6-360:39 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/tensor/dequant.mbt:381:6-381:39 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m1/src/tensor/error.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/tensor/types.mbt:25:10-25:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/tensor/types.mbt:147:62-147:88 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/engine/engine.mbt:49:10-49:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/engine/engine.mbt:58:5-58:21 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m2/src/engine/engine.mbt:78:10-78:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/engine/moon.pkg:6:3-6:35 Warning (unused_package): Unused package 'moonbitlang/core/encoding/utf8'
+warning /work/m2/src/model/config.mbt:23:10-23:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/model/config.mbt:59:10-59:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/model/config.mbt:84:10-84:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/model/config.mbt:113:49-113:72 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/model/config.mbt:182:6-182:34 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/model/config.mbt:273:6-273:37 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/model/forward.mbt:34:10-34:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/model/forward.mbt:56:10-56:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/model/forward.mbt:85:10-85:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/model/forward.mbt:204:10-204:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/model/forward.mbt:234:43-234:68 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/model/forward.mbt:374:6-374:33 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/model/forward.mbt:426:6-426:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/model/forward.mbt:554:31-554:47 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m2/src/model/forward.mbt:555:11-555:27 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m2/src/model/forward.mbt:557:21-557:37 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m2/src/model/forward.mbt:573:31-573:47 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m2/src/model/forward.mbt:574:11-574:27 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m2/src/model/forward.mbt:576:21-576:37 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m2/src/model/forward.mbt:600:64-600:88 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/model/forward.mbt:677:42-677:58 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m2/src/model/matrix.mbt:76:10-76:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/model/matrix.mbt:93:6-93:32 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/model/matrix.mbt:155:6-155:32 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/model/matrix.mbt:168:6-168:30 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/model/matrix.mbt:459:12-459:28 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m2/src/model/matrix.mbt:738:10-738:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/model/matrix.mbt:745:58-745:84 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/sampler/sampler.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/sampler/sampler.mbt:63:10-63:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/sampler/sampler.mbt:76:10-76:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/sampler/sampler.mbt:102:6-102:31 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/tokenizer/bpe.mbt:27:10-27:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/tokenizer/byte_encoder.mbt:49:12-49:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m2/src/tokenizer/pretokenizer.mbt:133:12-133:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m2/src/tokenizer/pretokenizer.mbt:150:10-150:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/tokenizer/tokenizer.mbt:19:10-19:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/tokenizer/tokenizer.mbt:35:10-35:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/tokenizer/tokenizer.mbt:54:10-54:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/tokenizer/tokenizer.mbt:82:52-82:82 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/tokenizer/tokenizer.mbt:103:6-103:43 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/tokenizer/tokenizer.mbt:127:36-127:69 Warning (result_error_return): Prefer `T raise E` for failable APIs. Return `Result[T, E]` only when success/failure must be represented as ordinary data.
+warning /work/m2/src/tokenizer/tokenizer.mbt:355:32-355:36 Warning (deprecated): Use `exact_view` instead
+
+[stderr]
+[build failed] soehi/edgeflow/transform@BlackboxTest@BuildCore:0
+

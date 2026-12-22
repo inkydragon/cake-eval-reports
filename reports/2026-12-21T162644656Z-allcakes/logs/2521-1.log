@@ -1,0 +1,31 @@
+[stdout]
+warning /work/m1/bytes-2-str.mbt:10:20-10:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/bytes-2-str.mbt:40:20-40:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/moon.pkg:2:3-2:28 Warning (unused_package): Unused package 'moonbitlang/core/buffer'
+error /work/m2/hmac.mbt:15:13-15:18 Type Digest has no method write.
+  (hint: did you mean `HashFunc::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m2/hmac.mbt:41:16-41:21 Type Digest has no method write.
+  (hint: did you mean `HashFunc::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m2/hmac.mbt:52:14-52:19 Type Digest has no method write.
+  (hint: did you mean `HashFunc::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m2/hmac.mbt:65:16-65:21 Type Digest has no method write.
+  (hint: did you mean `HashFunc::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m2/hmac.mbt:68:16-68:21 Type Digest has no method write.
+  (hint: did you mean `HashFunc::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m2/moon.pkg:3:3-3:28 Warning (unused_package): Unused package 'moonbitlang/core/buffer'
+warning /work/m2/sha256.mbt:82:23-82:32 Warning (deprecated): Use capacity= instead
+error /work/m2/sha256.mbt:106:10-106:15 Type Digest has no method write.
+  (hint: did you mean `HashFunc::write`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m3/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/internal/ffi/byte_array_wasm.mbt:58:13-58:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m3/internal/ffi/dir_wasm.mbt:34:13-34:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m3/internal/ffi/string_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+
+[stderr]
+[build failed] gmlewis/sha256@Source@BuildCore:0
+Failed with 9 warnings, 6 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

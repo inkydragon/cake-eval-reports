@@ -1,0 +1,56 @@
+[stdout]
+warning /work/m1/src/core/amino_acid.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/core/codon.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/core/nucleotide.mbt:112:10-112:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/core/types.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/core/types.mbt:54:10-54:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/sequence/alignment_utils.mbt:8:13-8:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/alignment_utils.mbt:8:32-8:41 Warning (deprecated): Use capacity= instead
+warning /work/m1/src/sequence/alignment_utils.mbt:36:13-36:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/coordinates.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/sequence/distance_ext.mbt:73:12-73:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/distance_ext.mbt:74:12-74:30 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/kmer_profile.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/sequence/kmer_profile.mbt:31:13-31:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/kmer_profile.mbt:31:32-31:41 Warning (deprecated): Use capacity= instead
+warning /work/m1/src/sequence/kmers.mbt:11:15-11:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/kmers.mbt:11:34-11:43 Warning (deprecated): Use capacity= instead
+warning /work/m1/src/sequence/kmers.mbt:27:15-27:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/kmers.mbt:27:34-27:43 Warning (deprecated): Use capacity= instead
+warning /work/m1/src/sequence/local_alignment.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/sequence/local_alignment.mbt:87:15-87:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/local_alignment.mbt:88:16-88:34 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/motifs.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/sequence/profile.mbt:16:10-16:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/sequence/profile.mbt:115:10-115:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/sequence/quality.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/sequence/quality.mbt:34:10-34:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/sequence/quality.mbt:42:10-42:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/sequence/quality.mbt:52:10-52:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/sequence/reverse_comp.mbt:5:13-5:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/reverse_comp.mbt:5:32-5:41 Warning (deprecated): Use capacity= instead
+warning /work/m1/src/sequence/reverse_comp.mbt:37:13-37:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/reverse_comp.mbt:37:32-37:41 Warning (deprecated): Use capacity= instead
+warning /work/m1/src/sequence/reverse_comp.mbt:53:13-53:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/reverse_comp.mbt:53:32-53:41 Warning (deprecated): Use capacity= instead
+warning /work/m1/src/sequence/sequence_utils.mbt:15:13-15:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/src/sequence/sequence_utils.mbt:15:32-15:41 Warning (deprecated): Use capacity= instead
+warning /work/m1/src/tables/codon_groups.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m1/src/tables/codon_groups.mbt:11:39-11:48 Type @ziju-max/genetic_code/src/core.AminoAcid has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m1/src/tables/codon_groups.mbt:67:10-67:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/tables/comparison_ext.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/tables/comparison_ext.mbt:25:10-25:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/tables/genetic_code.mbt:14:10-14:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/tables/tables_meta.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/tables/validation.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/tables/validation.mbt:27:10-27:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] ziju-max/genetic_code/src/tables@Source@BuildCore:0
+Failed with 44 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

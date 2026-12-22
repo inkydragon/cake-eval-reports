@@ -1,0 +1,53 @@
+[stdout]
+error /work/m0/sink/sink.mbt:19:3-19:16 Value stdout not found in package `stdio`.
+error /work/m0/sink/sink.mbt:42:3-42:17 Value write_file not found in package `fs`.
+error /work/m0/sink/sink.mbt:46:17-46:33 Value OpenOrCreate not found in package `fs`.
+error /work/m0/sink/spool.mbt:33:3-33:12 Value mkdir not found in package `fs`.
+error /work/m0/sink/spool.mbt:34:14-34:22 Value open not found in package `fs`.
+error /work/m0/sink/spool.mbt:36:10-36:23 Value ReadWrite not found in package `fs`.
+error /work/m0/sink/spool.mbt:38:17-38:33 Value OpenOrCreate not found in package `fs`.
+error /work/m0/sink/spool.mbt:41:13-41:26 Value Exclusive not found in package `fs`.
+warning /work/m0/sink/spool.mbt:47:1-47:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/sink/spool.mbt:48:19-48:30 Value opendir not found in package `fs`.
+warning /work/m0/sink/spool.mbt:73:1-73:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/sink/spool.mbt:75:19-75:31 Value realpath not found in package `fs`.
+error /work/m0/sink/spool.mbt:84:24-84:34 Value exists not found in package `fs`.
+error /work/m0/sink/spool.mbt:85:5-85:17 Value realpath not found in package `fs`.
+error /work/m0/sink/spool.mbt:87:5-87:17 Value realpath not found in package `fs`.
+error /work/m0/sink/spool.mbt:96:16-96:24 Value open not found in package `fs`.
+error /work/m0/sink/spool.mbt:98:10-98:23 Value WriteOnly not found in package `fs`.
+error /work/m0/sink/spool.mbt:100:17-100:33 Value OpenOrCreate not found in package `fs`.
+error /work/m0/sink/spool.mbt:106:10-106:18 Value kind not found in package `fs`.
+error /work/m0/sink/spool.mbt:106:53-106:64 Value Regular not found in package `fs`.
+error /work/m0/sink/spool.mbt:109:18-109:26 Value open not found in package `fs`.
+error /work/m0/sink/spool.mbt:109:41-109:53 Value ReadOnly not found in package `fs`.
+error /work/m0/sink/spool.mbt:123:5-123:15 Value remove not found in package `fs`.
+error /work/m0/sink/spool.mbt:167:16-167:24 Value open not found in package `fs`.
+error /work/m0/sink/spool.mbt:169:12-169:25 Value WriteOnly not found in package `fs`.
+error /work/m0/sink/spool.mbt:171:19-171:39 Value CreateOrTruncate not found in package `fs`.
+error /work/m0/sink/spool.mbt:178:5-178:15 Value rename not found in package `fs`.
+error /work/m0/transport/transport.mbt:13:6-13:17 The type @socket.Tcp is undefined.
+error /work/m0/transport/transport.mbt:18:5-18:16 The type/trait @socket.Tcp is not found.
+error /work/m0/transport/transport.mbt:24:9-24:20 The type @socket.Tcp is undefined.
+error /work/m0/transport/transport.mbt:35:26-35:37 The type @socket.Tcp is undefined.
+warning /work/m3/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m3/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m3/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/io/reader.mbt:36:39-36:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m3/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m3/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+[build failed] mik1e80/moonedge/transport@Source@BuildCore:0
+[build failed] mik1e80/moonedge/sink@Source@BuildCore:0
+Failed with 13 warnings, 29 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

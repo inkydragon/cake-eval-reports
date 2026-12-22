@@ -1,0 +1,44 @@
+[stdout]
+warning /work/m0/src/error/error.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/error/path.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/json/choice_test.mbt:3:19-3:24 Warning (test_unqualified_package): `Value` is implicitly imported in test. Use `@json.Value` instead.
+warning /work/m0/src/json/choice_test.mbt:4:5-4:13 Warning (test_unqualified_package): `first_of` is implicitly imported in test. Use `@json.first_of` instead.
+warning /work/m0/src/json/choice_test.mbt:7:22-7:31 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/choice_test.mbt:8:22-8:31 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/choice_test.mbt:9:33-9:42 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/choice_test.mbt:14:25-14:30 Warning (test_unqualified_package): `Value` is implicitly imported in test. Use `@json.Value` instead.
+warning /work/m0/src/json/choice_test.mbt:15:5-15:13 Warning (test_unqualified_package): `first_of` is implicitly imported in test. Use `@json.first_of` instead.
+warning /work/m0/src/json/choice_test.mbt:24:28-24:37 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/choice_test.mbt:25:28-25:37 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/convert_test.mbt:3:13-3:22 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/convert_test.mbt:4:13-4:22 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/convert_test.mbt:5:13-5:22 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/convert_test.mbt:6:13-6:22 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/convert_test.mbt:7:13-7:22 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/convert_test.mbt:8:13-8:22 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/convert_test.mbt:9:3-9:12 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/convert_test.mbt:15:11-15:20 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/convert_test.mbt:18:24-18:33 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/convert_test.mbt:20:11-20:20 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/convert_test.mbt:24:11-24:20 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/convert_test.mbt:27:24-27:33 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/moon.pkg:7:3-7:23 Warning (unused_package): Unused package 'kosei28/maru/typed'
+warning /work/m0/src/json/object_test.mbt:3:15-3:24 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/object_test.mbt:5:5-5:14 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/object_test.mbt:17:7-17:16 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/object_test.mbt:29:11-29:20 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/object_test.mbt:36:24-36:33 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/json/value_test.mbt:16:13-16:22 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@json.from_json` instead.
+warning /work/m0/src/maru_test.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/maru_test.mbt:24:24-24:29 Warning (test_unqualified_package): `Value` is implicitly imported in test. Use `@maru.Value` instead.
+warning /work/m0/src/maru_test.mbt:40:13-40:22 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@maru.from_json` instead.
+warning /work/m0/src/maru_test.mbt:55:25-55:34 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@maru.from_json` instead.
+warning /work/m0/src/maru_test.mbt:73:25-73:34 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@maru.from_json` instead.
+warning /work/m0/src/maru_test.mbt:87:7-87:16 Warning (test_unqualified_package): `from_json` is implicitly imported in test. Use `@maru.from_json` instead.
+warning /work/m0/src/typed/typed_test.mbt:20:8-20:21 Warning (test_unqualified_package): `Typed` is implicitly imported in test. Use `@typed.Typed` instead.
+warning /work/m0/src/typed/typed_test.mbt:20:26-20:39 Warning (test_unqualified_package): `Typed` is implicitly imported in test. Use `@typed.Typed` instead.
+error /work/m0/src/typed/typed_test.mbt:22:27-22:34 Type String has no method to_json.
+
+[stderr]
+[build failed] kosei28/maru/typed@BlackboxTest@BuildCore:0
+

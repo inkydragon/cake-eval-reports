@@ -1,0 +1,26 @@
+[stdout]
+warning /work/m1/escape.mbt:102:27-102:36 Warning (deprecated): Use capacity= instead
+warning /work/m1/unescape.mbt:132:27-132:36 Warning (deprecated): Use capacity= instead
+warning /work/m5/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: Unknown configuration key `name` in `/work/m2/moon.pkg`.
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+Error: failed to compile `/work/_build/wasm-gc/debug/test/Arcelyth/aitne/src/reactive/reactive.blackbox_test.wasm`
+
+Caused by:
+Error: failed to compile `/work/_build/wasm-gc/debug/test/Arcelyth/aitne/src/internal/any/any.blackbox_test.wasm`
+
+Caused by:
+Error: failed to instantiate `/work/_build/wasm-gc/debug/test/Arcelyth/aitne/src/dom/dom.blackbox_test.wasm`
+
+Caused by:
+    Uncaught CompileError: WebAssembly.Module(): Compiling function #214:"_M0MP58Arcelyth5aitne3src8internal3any3Any7try_..." failed: local.set[0] expected type (ref 164), found call of type (ref 101) @+23444
+    Uncaught CompileError: WebAssembly.Module(): Compiling function #58:"_M0MP58Arcelyth5aitne3src8internal3any3Any3mapG..." failed: local.set[0] expected type (ref 147), found struct.get of type anyref @+9928
+    TypeError: WebAssembly.Instance(): Import #2 "aitne": module is not an object or function
+Error: failed to run test for target WasmGC
+
+Caused by:
+    Failed to run the test: /work/_build/wasm-gc/debug/test/Arcelyth/aitne/src/dom/dom.blackbox_test.wasm
+    The test executable exited with exit status: 1
+

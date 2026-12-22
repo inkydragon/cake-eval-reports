@@ -1,0 +1,59 @@
+[stdout]
+warning /work/m0/src/moon.pkg:2:3-2:28 Warning (unused_package): Unused package 'moonbitlang/core/string'
+warning /work/m0/src/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/src/moon.pkg:4:3-4:26 Warning (unused_package): Unused package 'moonbitlang/core/json'
+warning /work/m0/src/uri_authority_test.mbt:9:9-9:17 Warning (test_unqualified_package): `HostType` is implicitly imported in test. Use `@uri.HostType` instead.
+warning /work/m0/src/uri_authority_test.mbt:25:9-25:17 Warning (test_unqualified_package): `HostType` is implicitly imported in test. Use `@uri.HostType` instead.
+warning /work/m0/src/uri_authority_test.mbt:41:9-41:17 Warning (test_unqualified_package): `HostType` is implicitly imported in test. Use `@uri.HostType` instead.
+warning /work/m0/src/uri_authority_test.mbt:57:9-57:17 Warning (test_unqualified_package): `HostType` is implicitly imported in test. Use `@uri.HostType` instead.
+warning /work/m0/src/uri_builder.mbt:81:10-81:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/uri_builder_test.mbt:18:13-18:21 Warning (test_unqualified_package): `HostType` is implicitly imported in test. Use `@uri.HostType` instead.
+warning /work/m0/src/uri_builder_test.mbt:204:9-204:20 Warning (test_unqualified_package): `new_builder` is implicitly imported in test. Use `@uri.new_builder` instead.
+warning /work/m0/src/uri_builder_test.mbt:205:26-205:39 Warning (test_unqualified_package): `uri_to_string` is implicitly imported in test. Use `@uri.uri_to_string` instead.
+warning /work/m0/src/uri_builder_test.mbt:209:5-209:16 Warning (test_unqualified_package): `new_builder` is implicitly imported in test. Use `@uri.new_builder` instead.
+warning /work/m0/src/uri_builder_test.mbt:211:17-211:30 Warning (test_unqualified_package): `uri_to_string` is implicitly imported in test. Use `@uri.uri_to_string` instead.
+warning /work/m0/src/uri_builder_test.mbt:214:9-214:24 Warning (test_unqualified_package): `create_http_uri` is implicitly imported in test. Use `@uri.create_http_uri` instead.
+warning /work/m0/src/uri_builder_test.mbt:215:26-215:39 Warning (test_unqualified_package): `uri_to_string` is implicitly imported in test. Use `@uri.uri_to_string` instead.
+warning /work/m0/src/uri_builder_test.mbt:219:9-219:20 Warning (test_unqualified_package): `new_builder` is implicitly imported in test. Use `@uri.new_builder` instead.
+warning /work/m0/src/uri_builder_test.mbt:220:26-220:39 Warning (test_unqualified_package): `uri_to_string` is implicitly imported in test. Use `@uri.uri_to_string` instead.
+warning /work/m0/src/uri_builder_test.mbt:223:9-223:20 Warning (test_unqualified_package): `new_builder` is implicitly imported in test. Use `@uri.new_builder` instead.
+warning /work/m0/src/uri_builder_test.mbt:224:26-224:39 Warning (test_unqualified_package): `uri_to_string` is implicitly imported in test. Use `@uri.uri_to_string` instead.
+warning /work/m0/src/uri_components_test.mbt:132:26-132:29 Warning (test_unqualified_package): `URI` is implicitly imported in test. Use `@uri.URI` instead.
+warning /work/m0/src/uri_components_test.mbt:138:26-138:29 Warning (test_unqualified_package): `URI` is implicitly imported in test. Use `@uri.URI` instead.
+warning /work/m0/src/uri_components_test.mbt:144:26-144:29 Warning (test_unqualified_package): `URI` is implicitly imported in test. Use `@uri.URI` instead.
+warning /work/m0/src/uri_components_test.mbt:150:26-150:29 Warning (test_unqualified_package): `URI` is implicitly imported in test. Use `@uri.URI` instead.
+warning /work/m0/src/uri_components_test.mbt:158:15-158:33 Warning (test_unqualified_package): `build_query_string` is implicitly imported in test. Use `@uri.build_query_string` instead.
+warning /work/m0/src/uri_components_test.mbt:162:9-162:27 Warning (test_unqualified_package): `parse_query_params` is implicitly imported in test. Use `@uri.parse_query_params` instead.
+warning /work/m0/src/uri_components_test.mbt:177:15-177:33 Warning (test_unqualified_package): `build_query_string` is implicitly imported in test. Use `@uri.build_query_string` instead.
+warning /work/m0/src/uri_components_test.mbt:179:9-179:27 Warning (test_unqualified_package): `parse_query_params` is implicitly imported in test. Use `@uri.parse_query_params` instead.
+warning /work/m0/src/uri_encoding.mbt:103:46-103:50 Warning (deprecated): Use `exact_view` instead
+warning /work/m0/src/uri_encoding_test.mbt:163:15-163:27 Warning (test_unqualified_package): `encode_query` is implicitly imported in test. Use `@uri.encode_query` instead.
+warning /work/m0/src/uri_encoding_test.mbt:166:13-166:25 Warning (test_unqualified_package): `encode_query` is implicitly imported in test. Use `@uri.encode_query` instead.
+warning /work/m0/src/uri_encoding_test.mbt:167:13-167:28 Warning (test_unqualified_package): `encode_reg_name` is implicitly imported in test. Use `@uri.encode_reg_name` instead.
+warning /work/m0/src/uri_encoding_test.mbt:169:9-169:23 Warning (test_unqualified_package): `percent_decode` is implicitly imported in test. Use `@uri.percent_decode` instead.
+warning /work/m0/src/uri_encoding_test.mbt:169:24-169:36 Warning (test_unqualified_package): `encode_query` is implicitly imported in test. Use `@uri.encode_query` instead.
+warning /work/m0/src/uri_ip_test.mbt:147:8-147:16 Warning (test_unqualified_package): `HostType` is implicitly imported in test. Use `@uri.HostType` instead.
+error /work/m0/src/uri_test.mbt:78:22-78:29 Type @kaashyapan/uri.URI has no method to_json.
+  (hint: did you mean `@moonbitlang/core/json.ToJson::to_json`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/uri_types.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/uri_types.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/uri_types.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/uri_types.mbt:40:10-40:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/uri_types.mbt:54:10-54:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/encoding/decoding.mbt:116:17-116:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/encoding/decoding.mbt:116:36-116:45 Warning (deprecated): Use capacity= instead
+warning /work/m1/encoding/encoding.mbt:51:24-51:33 Warning (deprecated): Use capacity= instead
+warning /work/m1/encoding/encoding.mbt:103:20-103:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/encoding/encoding.mbt:126:20-126:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/encoding/encoding.mbt:137:20-137:29 Warning (deprecated): Use capacity= instead
+warning /work/m1/encoding/types.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/encoding/types.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/encoding/types.mbt:31:10-31:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/encoding/types.mbt:69:10-69:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/encoding/types.mbt:104:19-104:28 Warning (deprecated): Use capacity= instead
+warning /work/m1/encoding/types.mbt:106:6-106:17 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/encoding/types.mbt:108:6-108:17 Warning (deprecated): Use `write_bytesview` instead
+
+[stderr]
+[build failed] kaashyapan/uri@BlackboxTest@BuildCore:0
+

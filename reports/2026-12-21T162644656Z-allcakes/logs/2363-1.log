@@ -1,0 +1,92 @@
+[stdout]
+warning :0:0-0:0 Warning (unresolved_type_variable): The type of this expression is Iter[_/0], which contains unresolved type variables. The type variable is default to Unit.
+warning /work/m0/cli/cli.mbt:17:10-17:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cli/cli.mbt:24:10-24:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cli/cli.mbt:32:10-32:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cli/cli.mbt:40:10-40:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cli/cli.mbt:47:10-47:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cli/cli.mbt:53:10-53:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cli/cli.mbt:61:10-61:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cli/cli.mbt:73:10-73:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cli/cli.mbt:99:10-99:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/codec.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/dir.mbt:27:10-27:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/glob.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/import.mbt:103:10-103:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/import.mbt:150:10-150:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/core/plaintext.mbt:31:10-31:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/platform/atomic_write.mbt:12:18-12:29 Value create not found in package `afs`.
+warning /work/m0/platform/atomic_write.mbt:12:18-12:56 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/platform/atomic_write.mbt:18:12-18:29 Warning (cancellable_defer): This `defer`/`errdefer` contain cancellable `async` code. If this block is triggered by cancellation, async operations inside it would be immediately cancelled as well. Consider protecting code inside `defer`/`errdefer` with `@async.protect_from_cancel`.
+warning /work/m0/platform/atomic_write.mbt:18:12-18:29 Warning (unused_errdefer): This `errdefer` is useless
+error /work/m0/platform/atomic_write.mbt:22:3-22:14 Value rename not found in package `afs`.
+warning /work/m0/platform/atomic_write.mbt:27:1-27:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/platform/atomic_write.mbt:28:3-28:14 Value remove not found in package `afs`.
+warning /work/m0/platform/atomic_write.mbt:28:3-28:20 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/platform/atomic_write.mbt:36:14-36:31 Warning (deprecated): Use `Rand()` instead
+warning /work/m0/platform/editor.mbt:27:10-27:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/platform/editor.mbt:46:5-46:17 Value run not found in package `process`.
+warning /work/m0/platform/editor.mbt:46:5-46:65 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/platform/editor.mbt:50:5-50:17 Value run not found in package `process`.
+warning /work/m0/platform/editor.mbt:50:5-50:33 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/platform/fzf.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/platform/fzf.mbt:88:1-88:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/platform/fzf.mbt:89:4-89:13 Value kind not found in package `afs`.
+warning /work/m0/platform/fzf.mbt:89:4-89:19 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/platform/fzf.mbt:90:4-90:20 Value can_execute not found in package `afs`.
+warning /work/m0/platform/fzf.mbt:90:4-90:26 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/platform/fzf.mbt:113:30-113:55 Value write_to_process not found in package `process`.
+error /work/m0/platform/fzf.mbt:114:32-114:58 Value read_from_process not found in package `process`.
+error /work/m0/platform/fzf.mbt:123:16-123:30 Value spawn not found in package `process`.
+warning /work/m0/platform/fzf.mbt:123:16-130:6 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/platform/fzf.mbt:139:9-139:28 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/platform/import.mbt:14:5-14:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/platform/import.mbt:18:14-18:28 Value read_file not found in package `afs`.
+warning /work/m0/platform/import.mbt:18:14-18:34 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/platform/import.mbt:56:1-56:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/platform/import.mbt:60:33-60:56 Value collect_output not found in package `process`.
+warning /work/m0/platform/import.mbt:60:33-60:67 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/platform/import.mbt:63:27-63:40 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/platform/store.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/platform/store.mbt:38:5-38:22 Value OSError not found in package `os_error`.
+error /work/m0/platform/store.mbt:39:27-39:36 Type Error has no method is_ENOENT.
+error /work/m0/platform/store.mbt:41:21-41:30 Type Error has no method is_EACCES.
+error /work/m0/platform/store.mbt:43:21-43:31 Type Error has no method is_ENOTDIR.
+error /work/m0/platform/store.mbt:45:21-45:30 Type Error has no method is_EEXIST.
+warning /work/m0/platform/store.mbt:61:10-61:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/platform/store.mbt:80:1-80:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/platform/store.mbt:82:7-82:18 Value exists not found in package `afs`.
+error /work/m0/platform/store.mbt:85:14-85:28 Value read_file not found in package `afs`.
+warning /work/m0/platform/store.mbt:85:14-85:34 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/platform/store.mbt:90:16-90:20 Warning (unresolved_type_variable): The type of this expression is _/0, which contains unresolved type variables. The type variable is default to Unit.
+error /work/m0/platform/store.mbt:90:21-90:29 Type _/0 has no method to_owned.
+error /work/m0/platform/store.mbt:122:6-122:17 Value exists not found in package `afs`.
+error /work/m0/platform/store.mbt:123:16-123:30 Value read_file not found in package `afs`.
+warning /work/m0/platform/store.mbt:123:16-123:40 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/platform/store.mbt:133:13-133:24 Value exists not found in package `afs`.
+error /work/m0/platform/store.mbt:134:16-134:30 Value read_file not found in package `afs`.
+warning /work/m0/platform/store.mbt:134:16-134:39 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/platform/store.mbt:150:5-150:15 Value mkdir not found in package `afs`.
+warning /work/m0/platform/store.mbt:150:5-150:59 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/templates/hook.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:171:23-171:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:195:21-195:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] superbigcup325/jumbit/platform@Source@BuildCore:0
+Failed with 56 warnings, 25 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

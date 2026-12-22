@@ -1,0 +1,35 @@
+[stdout]
+warning /work/m0/bpf.mbt:45:18-45:27 Warning (deprecated): Use `reinterpret_as_uint64` instead
+warning /work/m0/bpf.mbt:132:30-132:40 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/bpf.mbt:138:28-138:38 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/bpf.mbt:142:32-142:42 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/bpf.mbt:143:34-143:44 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/bpf.mbt:162:34-162:44 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/bpf.mbt:163:36-163:46 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/bpf.mbt:484:26-484:36 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/disasm.mbt:230:29-230:39 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/disasm.mbt:262:29-262:39 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/elf.mbt:82:27-82:37 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/elf.mbt:97:8-97:15 Warning (missing_priv): The type 'Section' does not occur in public signature of current package, consider marking it as `priv`.
+warning /work/m0/elf.mbt:128:20-128:34 Warning (deprecated): Use `Int::unsafe_to_char` instead, and use `Int::to_char` for safe conversion
+warning /work/m0/elf.mbt:138:26-138:36 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/elf.mbt:175:38-175:48 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/elf.mbt:200:36-200:46 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/machine.mbt:52:18-52:28 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/machine.mbt:53:17-53:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/machine.mbt:54:17-54:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/machine.mbt:55:17-55:27 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/machine.mbt:56:15-56:25 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/machine.mbt:105:4-105:17 Warning (unused_value): Unused function 'is_breakpoint'
+warning /work/m0/machine.mbt:120:30-120:40 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/machine.mbt:134:26-134:36 Warning (deprecated): Use `Array(capacity=...)` instead
+error /work/m0/machine.mbt:437:29-437:42 Type Machine has no method is_breakpoint.
+
+[stderr]
+[build failed] btlqql/moon_bpflab@Source@BuildCore:0
+Failed with 24 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

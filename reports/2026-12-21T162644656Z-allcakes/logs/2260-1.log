@@ -1,0 +1,20 @@
+[stdout]
+warning /work/m0/exec/exec.mbt:31:51-31:56 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/exec/exec.mbt:32:5-32:17 Value run not found in package `process`.
+error /work/m0/exec/exec.mbt:36:14-36:36 The type/trait @process.ProcessOutput is not found.
+error /work/m0/exec/exec.mbt:37:14-37:36 The type/trait @process.ProcessOutput is not found.
+error /work/m0/exec/exec.mbt:38:22-38:42 Value hard_cancel not found in package `process`.
+warning /work/m0/exec/exec.mbt:45:17-45:34 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/exec/exec.mbt:46:17-46:34 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m1/crypto/unused.mbt:23:48-23:65 Warning (deprecated): use `@simd.i32x4_const` instead
+warning /work/m1/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] I3eg1nner/mbtfuzz/exec@Source@BuildCore:0
+Failed with 6 warnings, 4 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

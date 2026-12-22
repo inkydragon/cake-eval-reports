@@ -1,0 +1,169 @@
+[stdout]
+warning /work/m0/internal/taint/domain/paths.mbt:57:46-57:51 Warning (deprecated): Use Compare::lt instead
+warning /work/m0/internal/taint/domain/paths.mbt:57:53-57:58 Warning (deprecated): Use Compare::le instead
+warning /work/m0/internal/taint/domain/paths.mbt:57:60-57:65 Warning (deprecated): Use Compare::gt instead
+warning /work/m0/internal/taint/domain/paths.mbt:57:67-57:72 Warning (deprecated): Use Compare::ge instead
+warning /work/m3/src/error.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/lexer.mbt:49:10-49:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/lexer.mbt:56:10-56:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/lexer.mbt:677:27-677:36 Warning (deprecated): Use capacity= instead
+warning /work/m3/src/lexer.mbt:678:37-678:46 Warning (deprecated): Use capacity= instead
+warning /work/m3/src/lexer.mbt:679:39-679:48 Warning (deprecated): Use capacity= instead
+warning /work/m3/src/lexer.mbt:680:35-680:44 Warning (deprecated): Use capacity= instead
+warning /work/m3/src/lexer.mbt:1226:35-1226:44 Warning (deprecated): Use capacity= instead
+warning /work/m3/src/lexer.mbt:2435:10-2435:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/lexer.mbt:2464:10-2464:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/marker.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/parser.mbt:28:10-28:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/scalar_style.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/tag.mbt:7:10-7:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/yaml.mbt:26:10-26:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/yaml.mbt:61:49-61:53 Warning (deprecated): Use radix= instead
+warning /work/m3/src/yaml.mbt:65:49-65:53 Warning (deprecated): Use radix= instead
+warning /work/m5/basic/loc.mbt:161:35-161:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m5/basic/loc.mbt:161:42-161:47 Warning (deprecated): Use Compare::le instead
+warning /work/m5/basic/loc.mbt:161:49-161:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m5/basic/loc.mbt:161:65-161:70 Warning (deprecated): Use Compare::gt instead
+warning /work/m5/basic/loc.mbt:181:36-181:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m5/basic/loc.mbt:181:43-181:48 Warning (deprecated): Use Compare::le instead
+warning /work/m5/basic/loc.mbt:181:50-181:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m5/basic/loc.mbt:181:66-181:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m5/basic/loc.mbt:211:36-211:41 Warning (deprecated): Use Compare::lt instead
+warning /work/m5/basic/loc.mbt:211:43-211:48 Warning (deprecated): Use Compare::le instead
+warning /work/m5/basic/loc.mbt:211:50-211:55 Warning (deprecated): Use Compare::ge instead
+warning /work/m5/basic/loc.mbt:211:66-211:71 Warning (deprecated): Use Compare::gt instead
+warning /work/m8/path/path.mbt:26:37-26:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/path/posix/path.mbt:17:37-17:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/path/posix/unix_path.mbt:22:10-22:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/path/posix/unix_path.mbt:30:10-30:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/path/win32/path.mbt:17:37-17:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/path/win32/win_path.mbt:28:10-28:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/path/win32/win_path.mbt:87:10-87:16 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] moonbit-community/moongrep/internal/rule/lintrules/moonbitlang@RunPrebuild_0:0
+[build failed] moonbit-community/moongrep/internal/rule/lintrules/moonbitlang@RunPrebuild_3:0
+[build failed] moonbit-community/moongrep/internal/rule/lintrules/moonbitlang@RunPrebuild_2:0
+[build failed] moonbit-community/moongrep/internal/rule/lintrules/moonbitlang@RunPrebuild_5:0
+[build failed] moonbit-community/moongrep/internal/rule/lintrules/moonbitlang@RunPrebuild_10:0
+[build failed] moonbit-community/moongrep/internal/rule/lintrules/moonbitlang@RunPrebuild_11:0
+[build failed] moonbit-community/moongrep/internal/rule/lintrules/moonbitlang@RunPrebuild_1:0
+[build failed] moonbit-community/moongrep/internal/rule/lintrules/moonbitlang@RunPrebuild_7:0
+[build failed] moonbit-community/moongrep/internal/rule/lintrules/moonbitlang@RunPrebuild_4:0
+[build failed] moonbit-community/moongrep/internal/rule/lintrules/moonbitlang@RunPrebuild_13:0
+Error: failed to run script moonbit-community/moongrep/internal/rule/lintrules/moonbitlang catch_all.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbit-community/embed ./internal/rule/lintrules/moonbitlang/catch_all.yaml -o ./internal/rule/lintrules/moonbitlang/catch_all.mbt'
+Error: failed to run script moonbit-community/moongrep/internal/rule/lintrules/moonbitlang match_option.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbit-community/embed ./internal/rule/lintrules/moonbitlang/match_option.yaml -o ./internal/rule/lintrules/moonbitlang/match_option.mbt'
+Error: failed to run script moonbit-community/moongrep/internal/rule/lintrules/moonbitlang inspect_number.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbit-community/embed ./internal/rule/lintrules/moonbitlang/inspect_number.yaml -o ./internal/rule/lintrules/moonbitlang/inspect_number.mbt'
+Error: failed to run script moonbit-community/moongrep/internal/rule/lintrules/moonbitlang boolean_match.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbit-community/embed ./internal/rule/lintrules/moonbitlang/boolean_match.yaml -o ./internal/rule/lintrules/moonbitlang/boolean_match.mbt'
+Error: failed to run script moonbit-community/moongrep/internal/rule/lintrules/moonbitlang cstyle_forward_simple_forloop.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbit-community/embed ./internal/rule/lintrules/moonbitlang/cstyle_forward_simple_forloop.yaml -o ./internal/rule/lintrules/moonbitlang/cstyle_forward_simple_forloop.mbt'
+Error: failed to run script moonbit-community/moongrep/internal/rule/lintrules/moonbitlang cstyle_backward_simple_forloop.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbit-community/embed ./internal/rule/lintrules/moonbitlang/cstyle_backward_simple_forloop.yaml -o ./internal/rule/lintrules/moonbitlang/cstyle_backward_simple_forloop.mbt'
+Error: failed to run script moonbit-community/moongrep/internal/rule/lintrules/moonbitlang inspect_boolean.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbit-community/embed ./internal/rule/lintrules/moonbitlang/inspect_boolean.yaml -o ./internal/rule/lintrules/moonbitlang/inspect_boolean.mbt'
+Error: failed to run script moonbit-community/moongrep/internal/rule/lintrules/moonbitlang match_single_case.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbit-community/embed ./internal/rule/lintrules/moonbitlang/match_single_case.yaml -o ./internal/rule/lintrules/moonbitlang/match_single_case.mbt'
+Error: failed to run script moonbit-community/moongrep/internal/rule/lintrules/moonbitlang boolean_if.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbit-community/embed ./internal/rule/lintrules/moonbitlang/boolean_if.yaml -o ./internal/rule/lintrules/moonbitlang/boolean_if.mbt'
+Error: failed to run script moonbit-community/moongrep/internal/rule/lintrules/moonbitlang cstyle_backward_array_iteration.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx moonbit-community/embed ./internal/rule/lintrules/moonbitlang/cstyle_backward_array_iteration.yaml -o ./internal/rule/lintrules/moonbitlang/cstyle_backward_array_iteration.mbt'
+wrote ./internal/docs/rule_spec.mbt with 1 file
+wrote ./internal/docs/cli_spec.mbt with 1 file
+Error: Failed to update registry index
+Caused by:
+    0: update failed
+    1: failed to clone registry index
+    2: non-zero exit code: exit status: 128
+       git stderr:
+       Cloning into '/moon/registry/index'...
+       fatal: unable to access 'https://mooncakes.io/git/index/': Could not resolve host: mooncakes.io
+Error: Failed to update registry index
+Caused by:
+    0: update failed
+    1: failed to clone registry index
+    2: non-zero exit code: exit status: 128
+       git stderr:
+       Cloning into '/moon/registry/index'...
+       fatal: unable to access 'https://mooncakes.io/git/index/': Could not resolve host: mooncakes.io
+Error: Failed to update registry index
+Caused by:
+    0: update failed
+    1: failed to clone registry index
+    2: non-zero exit code: exit status: 128
+       git stderr:
+       Cloning into '/moon/registry/index'...
+       fatal: unable to access 'https://mooncakes.io/git/index/': Could not resolve host: mooncakes.io
+Error: Failed to update registry index
+Caused by:
+    0: update failed
+    1: failed to clone registry index
+    2: non-zero exit code: exit status: 128
+       git stderr:
+       Cloning into '/moon/registry/index'...
+       fatal: unable to access 'https://mooncakes.io/git/index/': Could not resolve host: mooncakes.io
+Error: Failed to update registry index
+Caused by:
+    0: update failed
+    1: failed to clone registry index
+    2: non-zero exit code: exit status: 128
+       git stderr:
+       Cloning into '/moon/registry/index'...
+       fatal: unable to access 'https://mooncakes.io/git/index/': Could not resolve host: mooncakes.io
+Error: Failed to update registry index
+Caused by:
+    0: update failed
+    1: failed to clone registry index
+    2: non-zero exit code: exit status: 128
+       git stderr:
+       Cloning into '/moon/registry/index'...
+       fatal: unable to access 'https://mooncakes.io/git/index/': Could not resolve host: mooncakes.io
+Error: Failed to update registry index
+Caused by:
+    0: update failed
+    1: failed to clone registry index
+    2: non-zero exit code: exit status: 128
+       git stderr:
+       Cloning into '/moon/registry/index'...
+       fatal: unable to access 'https://mooncakes.io/git/index/': Could not resolve host: mooncakes.io
+Error: Failed to update registry index
+Caused by:
+    0: update failed
+    1: failed to clone registry index
+    2: non-zero exit code: exit status: 128
+       git stderr:
+       Cloning into '/moon/registry/index'...
+       fatal: unable to access 'https://mooncakes.io/git/index/': Could not resolve host: mooncakes.io
+Error: Failed to update registry index
+Caused by:
+    0: update failed
+    1: failed to clone registry index
+    2: non-zero exit code: exit status: 128
+       git stderr:
+       Cloning into '/moon/registry/index'...
+       fatal: unable to access 'https://mooncakes.io/git/index/': Could not resolve host: mooncakes.io
+Error: Failed to update registry index
+Caused by:
+    0: update failed
+    1: failed to clone registry index
+    2: non-zero exit code: exit status: 128
+       git stderr:
+       Cloning into '/moon/registry/index'...
+       fatal: unable to access 'https://mooncakes.io/git/index/': Could not resolve host: mooncakes.io
+Failed with 40 warnings, 0 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+cake-eval:tool-ms=10
+cake-eval:tool-ms=10
+cake-eval:tool-ms=40
+cake-eval:tool-ms=40
+cake-eval:tool-ms=50
+cake-eval:tool-ms=50
+cake-eval:tool-ms=60
+cake-eval:tool-ms=60
+cake-eval:tool-ms=70
+cake-eval:tool-ms=70
+cake-eval:tool-ms=80
+cake-eval:tool-ms=80
+cake-eval:tool-ms=80
+cake-eval:tool-ms=90
+cake-eval:tool-ms=100
+cake-eval:tool-ms=100
+cake-eval:tool-ms=110
+cake-eval:tool-ms=110
+

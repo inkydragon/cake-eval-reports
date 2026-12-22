@@ -1,0 +1,121 @@
+[stdout]
+warning /work/m2/encoding/internal/benchmark/decoding_batch/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m2/encoding/internal/benchmark/decoding_streaming/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+error /work/m0/multipart.mbt:148:10-148:18 The type @fs.File is undefined.
+error /work/m0/multipart.mbt:153:38-153:46 The type @fs.File is undefined.
+error /work/m0/multipart.mbt:158:1-158:41 Type FileWriter does not implement trait @moonbitlang/core/async/io.BinaryWriterImpl, although an `impl` is defined. hint:
+  method name is missing
+  method flush_partial_data is missing.
+warning /work/m0/multipart.mbt:294:19-294:30 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:311:17-311:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:318:22-318:33 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:363:19-363:30 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:378:17-378:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:429:5-429:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/multipart.mbt:432:19-432:34 Value read_binary not found in package `fs`.
+warning /work/m0/multipart.mbt:452:5-452:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/multipart.mbt:455:19-455:34 Value read_binary not found in package `fs`.
+warning /work/m0/multipart.mbt:503:1-503:6 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/multipart.mbt:507:23-507:33 Value remove not found in package `fs`.
+warning /work/m0/multipart.mbt:507:23-507:39 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/multipart.mbt:719:14-719:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:732:19-732:30 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:742:21-742:32 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:746:37-746:48 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:771:17-771:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:777:17-777:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:797:23-797:34 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:802:31-802:42 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:914:22-914:33 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:942:19-942:30 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:949:19-949:30 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:958:31-958:42 Warning (deprecated): Use `write_bytesview` instead
+error /work/m0/multipart.mbt:975:19-975:27 The type @fs.File is undefined.
+error /work/m0/multipart.mbt:996:1-996:41 Type BodyWriter does not implement trait @moonbitlang/core/async/io.BinaryWriterImpl, although an `impl` is defined. hint:
+  method name is missing
+  method flush_partial_data is missing.
+error /work/m0/multipart.mbt:1015:9-1015:19 Value create not found in package `fs`.
+warning /work/m0/multipart.mbt:1015:9-1015:25 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/multipart.mbt:1017:22-1017:33 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/multipart.mbt:1031:14-1031:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/pony.mbt:96:38-96:43 Warning (deprecated): Use Compare::lt instead
+warning /work/m0/pony.mbt:96:45-96:50 Warning (deprecated): Use Compare::le instead
+warning /work/m0/pony.mbt:96:52-96:57 Warning (deprecated): Use Compare::ge instead
+warning /work/m0/pony.mbt:96:68-96:73 Warning (deprecated): Use Compare::gt instead
+error /work/m0/pony.mbt:125:36-125:55 The type @http.RequestMethod is undefined.
+error /work/m0/pony.mbt:127:5-127:14 Value Get not found in package `http`.
+error /work/m0/pony.mbt:128:5-128:15 Value Head not found in package `http`.
+error /work/m0/pony.mbt:129:5-129:15 Value Post not found in package `http`.
+error /work/m0/pony.mbt:130:5-130:14 Value Put not found in package `http`.
+error /work/m0/pony.mbt:131:5-131:17 Value Delete not found in package `http`.
+error /work/m0/pony.mbt:132:5-132:18 Value Connect not found in package `http`.
+error /work/m0/pony.mbt:133:5-133:18 Value Options not found in package `http`.
+error /work/m0/pony.mbt:134:5-134:16 Value Trace not found in package `http`.
+error /work/m0/pony.mbt:135:5-135:16 Value Patch not found in package `http`.
+error /work/m0/pony.mbt:136:5-136:20 Value Extension not found in package `http`.
+error /work/m0/pony.mbt:235:17-235:39 The type @http.ServerConnection is undefined.
+error /work/m0/pony.mbt:438:18-438:28 Value tmpdir not found in package `fs`.
+warning /work/m0/pony.mbt:519:1-519:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/pony.mbt:559:5-559:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/pony.mbt:580:5-580:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/pony.mbt:607:5-607:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/pony.mbt:627:5-627:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/pony.mbt:638:5-638:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/pony.mbt:842:5-842:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/pony.mbt:843:16-843:28 The type/trait @http.Server is not found.
+error /work/m0/pony.mbt:843:37-843:49 The type/trait @socket.Addr is not found.
+error /work/m0/pony.mbt:886:9-886:28 The type @http.RequestHeader is undefined.
+error /work/m0/pony.mbt:888:17-888:39 The type @http.ServerConnection is undefined.
+error /work/m0/pony.mbt:897:40-897:51 Expr Type Mismatch
+        has type : PartHeaders
+        wanted   : Map[@moonbitlang/core/async/http.CaseInsensitiveString, String]
+error /work/m0/pony.mbt:938:9-938:28 The type @http.RequestHeader is undefined.
+error /work/m0/pony.mbt:940:17-940:39 The type @http.ServerConnection is undefined.
+warning /work/m1/jwt/claims.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/jwt/errors.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/jwt/jwt.mbt:86:36-86:38 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+warning /work/m1/url/moon.pkg:2:3-2:28 Warning (unused_package): Unused package 'moonbitlang/core/buffer'
+warning /work/m1/url/url.mbt:58:10-58:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/url/url.mbt:62:17-62:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/url/url.mbt:112:10-112:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/url/url.mbt:116:17-116:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/url/url.mbt:127:10-127:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/url/url.mbt:142:25-142:28 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:144:11-144:14 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:150:26-150:29 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:156:11-156:14 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:189:18-189:21 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:278:11-278:14 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:278:41-278:44 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:283:29-283:32 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:284:25-284:28 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:305:32-305:35 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:315:25-315:28 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:318:32-318:35 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:319:32-319:35 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:327:33-327:36 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:343:33-343:36 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:344:33-344:36 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:378:28-378:31 Warning (deprecated): Use `exact_view` instead
+warning /work/m1/url/url.mbt:405:10-405:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/url/url.mbt:531:11-531:29 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/url/url.mbt:531:30-531:39 Warning (deprecated): Use capacity= instead
+warning /work/m1/url/url.mbt:569:20-569:29 Warning (deprecated): Use capacity= instead
+warning /work/m2/codec/base64/base64.mbt:109:17-109:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m2/codec/base64/base64.mbt:190:10-190:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/crypto/chacha.mbt:260:3-260:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m2/crypto/chacha.mbt:261:3-261:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m2/crypto/chacha.mbt:262:3-262:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m2/crypto/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/bench'
+warning /work/m2/crypto/sha256.mbt:53:3-53:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m2/crypto/sm3.mbt:100:3-100:8 Warning (guard_inexhaustive): The compiler cannot prove that this `guard` condition always succeeds, so it will panic when the condition is false. To fix: add an `else { ... }` clause after the condition to handle that case, or write `guard!` if the panic is intended.
+warning /work/m2/crypto/utils.mbt:42:16-42:34 Warning (deprecated): Use `StringBuilder()` instead
+
+[stderr]
+[build failed] jaredzhou/pony@Source@BuildCore:0
+Failed with 74 warnings, 29 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

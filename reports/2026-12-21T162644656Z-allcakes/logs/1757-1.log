@@ -1,0 +1,69 @@
+[stdout]
+warning /work/m0/core/auth.mbt:155:5-155:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/core/auth.mbt:167:9-167:33 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/core/auth.mbt:171:9-171:33 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/core/authenticate.mbt:90:15-90:30 Value rand_bytes not found in package `tls`.
+warning /work/m0/core/authenticate.mbt:90:15-90:34 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/core/authenticate.mbt:164:7-164:33 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/core/starttls.mbt:42:16-42:32 The type/trait @tls.TrustedRoot is not found.
+error /work/m0/core/starttls.mbt:45:9-45:25 The type/trait @tls.TrustedRoot is not found.
+error /work/m0/core/starttls.mbt:47:9-47:25 The type/trait @tls.TrustedRoot is not found.
+error /work/m0/core/starttls.mbt:50:13-50:21 The type/trait @tls.Tls is not found.
+warning /work/m0/core/starttls.mbt:50:13-50:55 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/core/transport.mbt:3:7-3:18 The type @socket.Tcp is undefined.
+error /work/m0/core/transport.mbt:4:7-4:15 The type @tls.Tls is undefined.
+error /work/m0/core/transport.mbt:4:17-4:28 The type @socket.Tcp is undefined.
+warning /work/m0/core/transport.mbt:27:5-27:10 Warning (unused_async): This `async` annotation is useless.
+error /work/m0/core/transport.mbt:31:13-31:24 The type/trait @socket.Tcp is not found.
+warning /work/m0/core/transport.mbt:31:13-31:54 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/core/transport.mbt:86:5-86:10 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/core/transport.mbt:92:7-92:19 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/core/transport.mbt:96:7-96:19 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/core/transport.mbt:122:1-122:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/core/transport.mbt:128:9-128:24 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/core/transport.mbt:132:9-132:24 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m1/src/spec.mbt:35:10-35:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:42:10-42:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:54:10-54:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:61:10-61:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:69:10-69:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:156:10-156:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:167:10-167:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:177:10-177:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:186:10-186:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:201:10-201:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:208:10-208:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/spec.mbt:275:10-275:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:26:10-26:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:62:10-62:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/types.mbt:72:10-72:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/normalization.mbt:17:10-17:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m6/general_category.mbt:12:10-12:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m6/general_category.mbt:77:10-77:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/normalization/facade.mbt:10:10-10:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/ucd.mbt:22:10-22:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m7/ucd.mbt:78:10-78:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/src/internal/coroutine/coroutine.mbt:171:23-171:26 Warning (deprecated): Use `insert` instead
+warning /work/m8/src/internal/coroutine/coroutine.mbt:195:21-195:24 Warning (deprecated): Use `insert` instead
+warning /work/m8/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m8/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m8/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m8/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+warning /work/m9/crypto/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/v128'
+warning /work/m9/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] daqing/moon-xmpp/core@Source@BuildCore:0
+Failed with 49 warnings, 9 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

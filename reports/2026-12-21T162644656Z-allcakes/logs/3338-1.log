@@ -1,0 +1,15 @@
+[stdout]
+error /work/m0/cmd/moonpulse/main.mbt:2:21-2:37 Cannot use @env: package env is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/env`.
+error /work/m0/cmd/moonpulse/main.mbt:7:9-7:25 Cannot use @env: package env is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/env`.
+warning /work/m0/moonpulse/analyzer.mbt:144:30-144:36 Warning (deprecated): Use `count` instead
+
+[stderr]
+[build failed] code3055/moonpulse/cmd/moonpulse@Source@BuildCore:0
+Failed with 1 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

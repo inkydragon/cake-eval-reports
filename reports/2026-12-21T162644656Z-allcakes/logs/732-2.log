@@ -1,0 +1,52 @@
+[stdout]
+warning /work/m1/src/hom.mbt:154:10-154:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+=== 医院病区 SIR 传播模拟 ===
+初始感染分布: [1, 0, 0, 0]
+第 1 天模拟完成
+第 2 天模拟完成
+第 3 天模拟完成
+第 4 天模拟完成
+第 5 天模拟完成
+skip real benchmark: test_data/real/thermomech_dM.mtx not downloaded (run tools/fetch_real_matrices.py)
+Final PageRank after 20 iterations: [0.38777626659975784, 0.21479839439841172, 0.3973865794707458]
+=== 医疗病区患者流转稀疏矩阵示例 ===
+本次模拟包含 4 个病区。
+矩阵健康度诊断结果：健康：矩阵对角占优，病区流转网络具有稳定收敛趋势。
+当前患者分布：
+心内科：120 人
+呼吸科：80 人
+康复科：60 人
+急诊观察区：40 人
+下一轮病区患者预测：
+心内科：109 人
+呼吸科：80 人
+康复科：64 人
+急诊观察区：52 人
+PCG 线性方程组求解成功，解向量如下：
+x[0] = 0.2222222222222222
+x[1] = 0.11111111111111113
+x[2] = 1.4444444444444444
+=== 示例执行结束 ===
+=========== 医疗稀疏矩阵演示 ===========
+1. 原始数据已输入 (4x4矩阵)
+2. 数据已极限压缩为 CSR 格式！
+提取出的非零数值: [5, 1, 1, 6, 2, 2, 7, 1, 1, 8]
+对应的列索引: [0, 1, 0, 1, 2, 1, 2, 3, 2, 3]
+3. 智能诊断结果: Good
+4. 今天的各病区人数: [10, 20, 30, 40]
+   第二天的预测人数: [70, 190, 290, 350]
+========================================
+{"package":"hp0200/moonbit-sparse-math/test","filename":"real_bench_test.mbt","index":"0","test_name":"real benchmark harness runs committed bcsstk01 smoke check","message":"test/real_bench_test.mbt:43:21-43:68@hp0200/moonbit-sparse-math FAILED: real benchmark smoke failed: bcsstk01: read_mtx failed: Matrix Market file I/O is unavailable on this target"}
+{"package":"hp0200/moonbit-sparse-math/test","filename":"io_test.mbt","index":"0","test_name":"mtx write read round trip","message":"test/io_test.mbt:12:21-12:57@hp0200/moonbit-sparse-math FAILED: write_mtx failed: Matrix Market file I/O is unavailable on this target"}
+{"package":"hp0200/moonbit-sparse-math/test","filename":"csv_test.mbt","index":"0","test_name":"csv write read round trip","message":"test/csv_test.mbt:52:19-52:77@hp0200/moonbit-sparse-math FAILED: write_csv_matrix failed: NumericalBreakdown"}
+{"package":"hp0200/moonbit-sparse-math/test","filename":"csv_test.mbt","index":"1","test_name":"csv read supports semicolon comments whitespace and empty cells","message":"test/csv_test.mbt:70:21-70:69@hp0200/moonbit-sparse-math FAILED: failed to create CSV fixture: file I/O is unavailable on this target"}
+{"package":"hp0200/moonbit-sparse-math/test","filename":"csv_test.mbt","index":"2","test_name":"csv read supports whitespace separated rows","message":"test/csv_test.mbt:88:21-88:69@hp0200/moonbit-sparse-math FAILED: failed to create CSV fixture: file I/O is unavailable on this target"}
+{"package":"hp0200/moonbit-sparse-math/test","filename":"csv_test.mbt","index":"3","test_name":"csv read rejects ragged rows","message":"test/csv_test.mbt:105:21-105:69@hp0200/moonbit-sparse-math FAILED: failed to create CSV fixture: file I/O is unavailable on this target"}
+{"package":"hp0200/moonbit-sparse-math/test","filename":"csv_test.mbt","index":"4","test_name":"csv read rejects non-numeric and NaN tokens","message":"test/csv_test.mbt:120:21-120:69@hp0200/moonbit-sparse-math FAILED: failed to create CSV fixture: file I/O is unavailable on this target"}
+{"package":"hp0200/moonbit-sparse-math/test","filename":"csv_test.mbt","index":"5","test_name":"csv read rejects empty input and write rejects all-zero matrix","message":"test/csv_test.mbt:145:21-145:75@hp0200/moonbit-sparse-math FAILED: failed to create empty CSV fixture: file I/O is unavailable on this target"}
+Total tests: 165, passed: 157, failed: 8.
+
+[stderr]
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+Warning: `link.wasm-gc.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+

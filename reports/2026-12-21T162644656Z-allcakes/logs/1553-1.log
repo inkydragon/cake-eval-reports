@@ -1,0 +1,68 @@
+[stdout]
+warning /work/m0/src/ole2/cfb.mbt:341:11-341:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/ole2/cfb.mbt:344:11-344:22 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/ole2/cfb.mbt:380:9-380:20 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:4:5-4:20 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:5:5-5:20 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:6:5-6:20 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:7:5-7:20 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:8:5-8:20 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:14:14-14:29 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:33:18-33:33 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:34:8-34:23 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:35:8-35:23 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:36:7-36:22 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:37:35-37:50 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:69:21-69:36 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/codec/pdfcodec/ascii85.mbt:72:23-72:38 Warning (deprecated): Use `x.to_int64()` (`Int::to_int64`) instead
+warning /work/m1/core/pdf/geometry.mbt:6:19-6:35 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/core/pdf/name.mbt:123:35-123:40 Warning (deprecated): Use Compare::lt instead
+warning /work/m1/core/pdf/name.mbt:123:42-123:47 Warning (deprecated): Use Compare::le instead
+warning /work/m1/core/pdf/name.mbt:123:49-123:54 Warning (deprecated): Use Compare::ge instead
+warning /work/m1/core/pdf/name.mbt:123:65-123:70 Warning (deprecated): Use Compare::gt instead
+warning /work/m1/core/pdfcryptprimitives/aes.mbt:373:42-373:59 Warning (deprecated): Use `Rand()` instead
+warning /work/m1/core/pdfcryptprimitives/md5.mbt:49:29-49:48 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/core/pdfcryptprimitives/sha2.mbt:72:33-72:52 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/core/pdfcryptprimitives/sha2.mbt:81:29-81:48 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/core/pdfcryptprimitives/sha2.mbt:104:29-104:48 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/crypto/pdfcrypt/aesv3.mbt:244:5-244:24 Warning (deprecated): Use `x.to_uint64()` (`UInt::to_uint64`) instead
+warning /work/m1/crypto/pdfcrypt/common.mbt:86:42-86:59 Warning (deprecated): Use `Rand()` instead
+warning /work/m1/font/pdfafm/pdfafm.mbt:36:28-36:32 Warning (deprecated): Use radix= instead
+warning /work/m1/font/pdfcmap/pdfcmap.mbt:150:44-150:48 Warning (deprecated): Use radix= instead
+warning /work/m1/font/pdfcmap/pdfcmap.mbt:375:57-375:61 Warning (deprecated): Use radix= instead
+warning /work/m1/font/pdfglyphlist/pdfglyphlist.mbt:3650:52-3650:56 Warning (deprecated): Use radix= instead
+warning /work/m1/graphics/pdfops/lexer.mbt:52:34-52:50 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/graphics/pdfops/parse_helpers.mbt:22:32-22:48 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/graphics/pdfops/parse_helpers.mbt:138:52-138:68 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/text/pdftext/read.mbt:203:29-203:45 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/text/pdftext/read.mbt:217:25-217:41 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/text/pdftext/read.mbt:517:33-517:49 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+warning /work/m1/text/pdftext/read.mbt:530:31-530:47 Warning (deprecated): Use `x.to_double()` (`Int::to_double`) instead
+error /work/m1/text/pdftext/write.mbt:139:3-141:50 This expression has type StringBuilder, its value cannot be implicitly ignored (hint: use `ignore(...)` or `let _ = ...` to explicitly ignore it).
+warning /work/m2/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/http/case_insensitive_string.mbt:18:54-18:60 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/http/deprecated_alltarget.mbt:29:3-29:8 Warning (deprecated): Use Compare::lt instead
+warning /work/m2/src/http/deprecated_alltarget.mbt:30:3-30:8 Warning (deprecated): Use Compare::le instead
+warning /work/m2/src/http/deprecated_alltarget.mbt:31:3-31:8 Warning (deprecated): Use Compare::ge instead
+warning /work/m2/src/http/deprecated_alltarget.mbt:33:3-33:8 Warning (deprecated): Use Compare::gt instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/internal/gzip_internal/metadata.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/io/reader.mbt:36:39-36:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/js_async/unimplemented.mbt:38:1-38:60 Warning (invalid_attribute): `#internal` is unsupported on individual `impl` methods. Add a dedicated `impl Trait for Type` declaration to mark the whole `impl` relation as `#internal`.
+warning /work/m2/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m2/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m2/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+[build failed] bobzhang/mbtpdf/text/pdftext@Source@BuildCore:0
+Failed with 57 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

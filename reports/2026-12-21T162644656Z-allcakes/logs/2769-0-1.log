@@ -1,0 +1,6 @@
+[stdout]
+{"version":1,"status":"failure","error":"Failed to read registry dependency `Yoorkin/example/list@0.1.4` for module `Yoorkin/hello`: Module `Yoorkin/example/list` not found or access denied","root":null,"modules":[],"edges":[],"logs":[]}
+
+[stderr]
+
+{"version":1,"status":"failure","error":"Failed to read registry dependency `Yoorkin/example/list@0.1.4` for module `Yoorkin/hello`: Module `Yoorkin/example/list` not found or access denied","root":null,"modules":[],"edges":[],"logs":[]}

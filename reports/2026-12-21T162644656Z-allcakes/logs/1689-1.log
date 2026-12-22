@@ -1,0 +1,73 @@
+[stdout]
+warning /work/m0/codegen.mbt:351:6-351:9 Warning (deprecated): Use !expr instead
+warning /work/m0/codegen.mbt:438:6-438:9 Warning (deprecated): Use !expr instead
+warning /work/m0/codegen.mbt:488:6-488:9 Warning (deprecated): Use !expr instead
+warning /work/m0/codegen.mbt:516:6-516:9 Warning (deprecated): Use !expr instead
+warning /work/m0/codegen.mbt:540:6-540:9 Warning (deprecated): Use !expr instead
+warning /work/m0/codegen.mbt:563:6-563:9 Warning (deprecated): Use !expr instead
+warning /work/m0/codegen.mbt:1252:10-1252:13 Warning (deprecated): Use !expr instead
+warning /work/m0/codegen.mbt:1257:19-1257:22 Warning (deprecated): Use !expr instead
+error /work/m0/flatbuffers.mbt:333:20-333:32 Cannot use @cmp: package cmp is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/cmp`.
+warning /work/m0/flatbuffers.mbt:607:9-607:12 Warning (deprecated): Use !expr instead
+warning /work/m0/flatbuffers.mbt:2010:6-2010:9 Warning (deprecated): Use !expr instead
+warning /work/m0/flatbuffers.mbt:2015:6-2015:9 Warning (deprecated): Use !expr instead
+warning /work/m0/flatbuffers.mbt:2030:6-2030:9 Warning (deprecated): Use !expr instead
+warning /work/m0/flatbuffers.mbt:2050:6-2050:9 Warning (deprecated): Use !expr instead
+warning /work/m0/flatbuffers.mbt:2060:6-2060:9 Warning (deprecated): Use !expr instead
+warning /work/m0/flatbuffers.mbt:2065:6-2065:9 Warning (deprecated): Use !expr instead
+warning /work/m0/flatbuffers.mbt:2092:6-2092:9 Warning (deprecated): Use !expr instead
+warning /work/m0/flatbuffers.mbt:2108:6-2108:9 Warning (deprecated): Use !expr instead
+warning /work/m0/flatbuffers.mbt:2112:6-2112:9 Warning (deprecated): Use !expr instead
+warning /work/m0/flatbuffers.mbt:2123:6-2123:9 Warning (deprecated): Use !expr instead
+warning /work/m0/flatbuffers.mbt:2132:6-2132:9 Warning (deprecated): Use !expr instead
+warning /work/m0/flatbuffers.mbt:2246:10-2246:13 Warning (deprecated): Use !expr instead
+error /work/m0/flatbuffers.mbt:2344:13-2344:24 Cannot use @buffer: package buffer is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/buffer`.
+error /work/m0/flatbuffers.mbt:2351:31-2351:45 Cannot use `@buffer`: package buffer is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/buffer`.
+error /work/m0/flatbuffers.mbt:2394:39-2394:53 Cannot use `@buffer`: package buffer is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/buffer`.
+warning /work/m0/flatbuffers.mbt:2749:38-2749:40 Warning (ambiguous_braces): The `{}` is ambiguous among empty map literal, block expression, empty struct literal and empty JSON object. Use `Map([])` for an empty map, `TypeName::{}` for an empty struct literal, `Json::empty_object()` for an empty JSON object, or `{ () }` for an empty block.
+error /work/m0/flatbuffers_bench.mbt:6:25-6:33 Cannot use `@bench`: package bench is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/bench`.
+error /work/m0/flatbuffers_bench.mbt:116:24-116:32 Cannot use `@bench`: package bench is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/bench`.
+error /work/m0/flatbuffers_bench.mbt:193:26-193:34 Cannot use `@bench`: package bench is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/bench`.
+error /work/m0/flatbuffers_bench.mbt:203:24-203:32 Cannot use `@bench`: package bench is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/bench`.
+error /work/m0/flatbuffers_bench.mbt:239:30-239:38 Cannot use `@bench`: package bench is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/bench`.
+error /work/m0/flatbuffers_bench.mbt:266:27-266:35 Cannot use `@bench`: package bench is not imported.
+Hint: packages from `moonbitlang/core` need to be imported as well, e.g. `moonbitlang/core/bench`.
+warning /work/m0/flexbuffers.mbt:42:10-42:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/flexbuffers.mbt:42:10-42:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/grpc.mbt:32:10-32:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/grpc.mbt:32:10-32:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+error /work/m0/grpc.mbt:173:35-173:44 Type GrpcStatus has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/grpc.mbt:338:10-338:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/grpc.mbt:338:10-338:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/grpc.mbt:348:10-348:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/grpc.mbt:348:10-348:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/grpc.mbt:368:13-368:36 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/grpc.mbt:369:10-369:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/grpc.mbt:369:10-369:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/grpc.mbt:592:6-592:9 Warning (deprecated): Use !expr instead
+warning /work/m0/grpc.mbt:610:10-610:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/grpc.mbt:610:10-610:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/grpc.mbt:696:10-696:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/grpc.mbt:696:10-696:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/reflection.mbt:34:10-34:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/reflection.mbt:34:10-34:14 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] mizchi/flatbuffers@Source@BuildCore:0
+Failed with 41 warnings, 11 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

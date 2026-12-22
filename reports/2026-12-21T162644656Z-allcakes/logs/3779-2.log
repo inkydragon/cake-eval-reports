@@ -1,0 +1,45 @@
+[stdout]
+error /work/m0/epmd_test.mbt:6:10-6:21 The type @socket.Tcp is undefined.
+warning /work/m0/epmd_test.mbt:10:1-10:6 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/epmd_test.mbt:10:51-10:60 Warning (test_unqualified_package): `EpmdError` is implicitly imported in test. Use `@moonbit-epmd.EpmdError` instead.
+error /work/m0/epmd_test.mbt:11:14-11:26 The type/trait @socket.Addr is not found.
+warning /work/m0/epmd_test.mbt:11:14-11:51 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/epmd_test.mbt:14:14-14:25 The type/trait @socket.Tcp is not found.
+warning /work/m0/epmd_test.mbt:14:14-14:40 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/epmd_test.mbt:24:93-24:102 Warning (test_unqualified_package): `EpmdError` is implicitly imported in test. Use `@moonbit-epmd.EpmdError` instead.
+warning /work/m0/epmd_test.mbt:25:11-25:68 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/epmd_test.mbt:31:83-31:92 Warning (test_unqualified_package): `EpmdError` is implicitly imported in test. Use `@moonbit-epmd.EpmdError` instead.
+warning /work/m0/epmd_test.mbt:36:38-36:43 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/epmd_test.mbt:37:5-37:37 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/epmd_test.mbt:45:23-45:28 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/epmd_test.mbt:54:41-54:46 Warning (unused_async): This `async` annotation is useless.
+warning /work/m0/epmd_test.mbt:55:7-55:39 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/epmd_test.mbt:63:26-63:32 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/epmd_test.mbt:82:13-82:49 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/epmd_test.mbt:82:18-82:22 Type TcpEpmdPort has no method send.
+  (hint: did you mean `@thy1016/moonbit-epmd.EpmdPort::send`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/epmd_test.mbt:83:15-83:30 Warning (unused_try): The body of this try expression never raises any error.
+error /work/m0/epmd_test.mbt:83:20-83:28 Type TcpEpmdPort has no method recv_all.
+  (hint: did you mean `@thy1016/moonbit-epmd.EpmdPort::recv_all`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/epmd_test.mbt:84:13-84:30 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/epmd_test.mbt:88:49-88:54 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/epmd_test.mbt:124:11-124:28 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/epmd_test.mbt:131:11-131:28 Warning (unused_try): The body of this try expression never raises any error.
+warning /work/m0/epmd_test.mbt:142:88-142:97 Warning (test_unqualified_package): `EpmdError` is implicitly imported in test. Use `@moonbit-epmd.EpmdError` instead.
+warning /work/m0/epmd_test.mbt:147:77-147:86 Warning (test_unqualified_package): `EpmdError` is implicitly imported in test. Use `@moonbit-epmd.EpmdError` instead.
+warning /work/m1/src/aqueue/aqueue.mbt:327:40-327:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/async.mbt:83:34-83:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/internal/coroutine/coroutine.mbt:171:23-171:26 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/internal/coroutine/coroutine.mbt:195:21-195:24 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/io/reader.mbt:31:39-31:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/lazy_init.mbt:65:16-65:19 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/task.mbt:27:48-27:53 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/task_group.mbt:95:17-95:20 Warning (deprecated): Use `insert` instead
+warning /work/m1/src/timer.mbt:74:36-74:41 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/timer.mbt:108:17-108:20 Warning (deprecated): Use `insert` instead
+
+[stderr]
+Warning: Duplicate import of package `moonbitlang/async/internal/c_buffer` in `import`.
+[build failed] thy1016/moonbit-epmd@BlackboxTest@BuildCore:0
+

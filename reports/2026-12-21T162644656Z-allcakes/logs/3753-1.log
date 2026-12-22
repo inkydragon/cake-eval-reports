@@ -1,0 +1,11 @@
+[stdout]
+error /work/m0/internal/cli/cli.mbt:65:7-65:20 Value read_text not found in package `fs`.
+
+[stderr]
+[build failed] Sidney-sunny/desktop_entry/internal/cli@Source@BuildCore:0
+Failed with 0 warnings, 1 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

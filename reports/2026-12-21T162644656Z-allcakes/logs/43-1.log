@@ -1,0 +1,17 @@
+[stdout]
+warning /work/m4/case_folding.mbt:6:27-6:36 Warning (deprecated): Use capacity= instead
+warning /work/m4/normalized_folding.mbt:13:27-13:36 Warning (deprecated): Use capacity= instead
+warning /work/m7/quick_check.mbt:95:31-95:40 Warning (deprecated): Use capacity= instead
+
+[stderr]
+[build failed] moonbit-community/cmark/char@RunPrebuild_0:0
+Error: failed to run script moonbit-community/cmark/char entities.mbt (prebuild): /moon/bin/moon tool exec --shell 'moonx ./src/char/gen_entities.mbtx ./src/char/entities.json "./src/char/entities.mbt"'
+Error: Failed to resolve the module dependency graph
+Caused by:
+    Failed to resolve registry dependency `moonbit-community/unicode` for module `moon/test`: module was not found in the registry
+Failed with 3 warnings, 0 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

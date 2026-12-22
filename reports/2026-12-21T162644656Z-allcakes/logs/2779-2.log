@@ -1,0 +1,18 @@
+[stdout]
+warning /work/m0/cause/cause.mbt:21:10-21:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/cause/cause.mbt:51:3-51:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m0/cause/cause_test.mbt:2:58-2:63 Warning (test_unqualified_package): `Cause` is implicitly imported in test. Use `@cause.Cause` instead.
+warning /work/m0/cause/cause_test.mbt:3:3-3:9 Warning (test_unqualified_package): `passby` is implicitly imported in test. Use `@cause.passby` instead.
+warning /work/m0/cause/cause_test.mbt:7:22-7:26 Warning (test_unqualified_package): `bail` is implicitly imported in test. Use `@cause.bail` instead.
+warning /work/m0/cause/cause_test.mbt:8:21-8:25 Warning (test_unqualified_package): `bail` is implicitly imported in test. Use `@cause.bail` instead.
+warning /work/m0/cause/cause_test.mbt:16:47-16:52 Warning (test_unqualified_package): `Cause` is implicitly imported in test. Use `@cause.Cause` instead.
+warning /work/m0/cause/cause_test.mbt:17:3-17:9 Warning (test_unqualified_package): `passby` is implicitly imported in test. Use `@cause.passby` instead.
+error /work/m0/cause/cause_test.mbt:22:31-22:38 Type Map[String, String] has no method to_json.
+warning /work/m0/cause/types.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ensure/ensure.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/ensure/ensure_test.mbt:15:3-15:9 Warning (test_unqualified_package): `ensure` is implicitly imported in test. Use `@ensure.ensure` instead.
+warning /work/m0/ensure/ensured_test.mbt:6:10-6:17 Warning (test_unqualified_package): `ensured` is implicitly imported in test. Use `@ensure.ensured` instead.
+
+[stderr]
+[build failed] YumeXi/error/cause@BlackboxTest@BuildCore:0
+

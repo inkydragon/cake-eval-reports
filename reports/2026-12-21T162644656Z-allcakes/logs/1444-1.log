@@ -1,0 +1,50 @@
+[stdout]
+error /work/m0/image_analysis/analyze.mbt:145:30-145:60 Cannot use @image_analysis: package image_analysis is not imported.
+error /work/m0/image_analysis/analyze.mbt:159:28-159:58 Cannot use @image_analysis: package image_analysis is not imported.
+error /work/m0/image_analysis/analyze.mbt:170:28-170:58 Cannot use @image_analysis: package image_analysis is not imported.
+error /work/m0/image_analysis/effscore.mbt:148:20-148:50 Cannot use @image_analysis: package image_analysis is not imported.
+error /work/m0/image_analysis/effscore.mbt:154:17-154:47 Cannot use @image_analysis: package image_analysis is not imported.
+error /work/m0/image_analysis/effscore.mbt:155:24-155:54 Cannot use @image_analysis: package image_analysis is not imported.
+error /work/m0/image_analysis/effscore.mbt:168:22-168:52 Cannot use @image_analysis: package image_analysis is not imported.
+error /work/m0/image_analysis/effscore.mbt:172:23-172:53 Cannot use @image_analysis: package image_analysis is not imported.
+error /work/m0/image_analysis/effscore.mbt:177:7-177:39 Cannot use @image_analysis: package image_analysis is not imported.
+error /work/m0/image_analysis/hotspot.mbt:90:7-90:39 Cannot use @image_analysis: package image_analysis is not imported.
+error /work/m0/image_analysis/report.mbt:146:3-146:33 Cannot use @image_analysis: package image_analysis is not imported.
+error /work/m0/image_analysis/size.mbt:203:7-203:39 Cannot use @image_analysis: package image_analysis is not imported.
+warning /work/m0/layer_tree/fixture.mbt:340:10-340:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/layer_tree/fixture.mbt:355:14-355:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/layer_tree/gzip.mbt:658:78-658:84 Warning (deprecated): Use `reinterpret_as_int` instead
+warning /work/m0/layer_tree/gzip.mbt:827:28-827:37 Warning (deprecated): Use capacity= instead
+warning /work/m0/layer_tree/gzip.mbt:842:15-842:26 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/layer_tree/zstd.mbt:104:10-104:21 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/layer_tree/zstd.mbt:127:14-127:25 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m1/src/status.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/status.mbt:35:10-35:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/src/status.mbt:47:10-47:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/internal/coroutine/coroutine.mbt:174:23-174:26 Warning (deprecated): Use `insert` instead
+warning /work/m3/src/internal/coroutine/coroutine.mbt:198:21-198:24 Warning (deprecated): Use `insert` instead
+warning /work/m3/src/io/pipe.mbt:151:32-151:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m3/src/io/reader.mbt:36:39-36:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/crypto/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/v128'
+warning /work/m4/crypto/utils.mbt:25:30-25:39 Warning (deprecated): Use capacity= instead
+warning /work/m4/encoding/decoding.mbt:116:31-116:40 Warning (deprecated): Use capacity= instead
+warning /work/m4/encoding/encoding.mbt:51:24-51:33 Warning (deprecated): Use capacity= instead
+warning /work/m4/encoding/encoding.mbt:103:20-103:29 Warning (deprecated): Use capacity= instead
+warning /work/m4/encoding/encoding.mbt:126:20-126:29 Warning (deprecated): Use capacity= instead
+warning /work/m4/encoding/encoding.mbt:137:20-137:29 Warning (deprecated): Use capacity= instead
+warning /work/m4/encoding/types.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/encoding/types.mbt:23:10-23:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/encoding/types.mbt:31:10-31:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/encoding/types.mbt:69:10-69:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m4/encoding/types.mbt:104:19-104:28 Warning (deprecated): Use capacity= instead
+warning /work/m4/encoding/types.mbt:106:6-106:17 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m4/encoding/types.mbt:108:6-108:17 Warning (deprecated): Use `write_bytesview` instead
+
+[stderr]
+[build failed] PaiGack/dive/image_analysis@Source@BuildCore:0
+Failed with 28 warnings, 12 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

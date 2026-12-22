@@ -1,0 +1,89 @@
+[stdout]
+warning /work/m0/examples/embed_tcp/embed.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/embed_tcp/embed_test.mbt:3:16-3:24 Warning (test_unqualified_package): `transfer` is implicitly imported in test. Use `@embed_tcp.transfer` instead.
+warning /work/m0/examples/embed_tcp/embed_test.mbt:3:25-3:34 Warning (test_unqualified_package): `algorithm` is implicitly imported in test. Use `@embed_tcp.algorithm` instead.
+warning /work/m0/examples/embed_tcp/embed_test.mbt:13:15-13:23 Warning (test_unqualified_package): `transfer` is implicitly imported in test. Use `@embed_tcp.transfer` instead.
+warning /work/m0/examples/embed_tcp/embed_test.mbt:13:24-13:33 Warning (test_unqualified_package): `algorithm` is implicitly imported in test. Use `@embed_tcp.algorithm` instead.
+warning /work/m0/examples/embed_tcp/embed_test.mbt:14:16-14:24 Warning (test_unqualified_package): `transfer` is implicitly imported in test. Use `@embed_tcp.transfer` instead.
+warning /work/m0/examples/embed_tcp/embed_test.mbt:14:25-14:34 Warning (test_unqualified_package): `algorithm` is implicitly imported in test. Use `@embed_tcp.algorithm` instead.
+warning /work/m0/examples/embed_tcp/embed_test.mbt:21:14-21:22 Warning (test_unqualified_package): `transfer` is implicitly imported in test. Use `@embed_tcp.transfer` instead.
+warning /work/m0/examples/embed_tcp/embed_test.mbt:21:23-21:32 Warning (test_unqualified_package): `algorithm` is implicitly imported in test. Use `@embed_tcp.algorithm` instead.
+warning /work/m0/examples/embed_tcp/embed_test.mbt:22:15-22:23 Warning (test_unqualified_package): `transfer` is implicitly imported in test. Use `@embed_tcp.transfer` instead.
+warning /work/m0/examples/embed_tcp/embed_test.mbt:22:24-22:33 Warning (test_unqualified_package): `algorithm` is implicitly imported in test. Use `@embed_tcp.algorithm` instead.
+warning /work/m0/examples/rpc_retry/rpc.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/rpc_retry/rpc.mbt:28:10-28:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/rpc_retry/rpc.mbt:36:10-36:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/rpc_retry/rpc.mbt:167:10-167:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/rpc_retry/rpc_test.mbt:3:57-3:68 Warning (test_unqualified_package): `CallOutcome` is implicitly imported in test. Use `@rpc_retry.CallOutcome` instead.
+warning /work/m0/examples/rpc_retry/rpc_test.mbt:4:16-4:25 Warning (test_unqualified_package): `RpcPolicy` is implicitly imported in test. Use `@rpc_retry.RpcPolicy` instead.
+warning /work/m0/examples/rpc_retry/rpc_test.mbt:5:3-5:7 Warning (test_unqualified_package): `call` is implicitly imported in test. Use `@rpc_retry.call` instead.
+warning /work/m0/examples/rpc_retry/rpc_test.mbt:8:5-8:14 Warning (test_unqualified_package): `link_spec` is implicitly imported in test. Use `@rpc_retry.link_spec` instead.
+warning /work/m0/examples/rpc_retry/rpc_test.mbt:9:5-9:14 Warning (test_unqualified_package): `link_spec` is implicitly imported in test. Use `@rpc_retry.link_spec` instead.
+warning /work/m0/examples/rpc_retry/rpc_test.mbt:20:10-20:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/examples/rpc_retry/rpc_test.mbt:79:16-79:30 Warning (test_unqualified_package): `default_policy` is implicitly imported in test. Use `@rpc_retry.default_policy` instead.
+warning /work/m0/examples/rpc_retry/rpc_test.mbt:80:15-80:22 Warning (test_unqualified_package): `measure` is implicitly imported in test. Use `@rpc_retry.measure` instead.
+warning /work/m0/examples/rpc_retry/rpc_test.mbt:81:15-81:22 Warning (test_unqualified_package): `measure` is implicitly imported in test. Use `@rpc_retry.measure` instead.
+warning /work/m0/src/json/json.mbt:416:7-416:18 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/json/json.mbt:439:17-439:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/json/json.mbt:442:13-442:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/json/json.mbt:444:13-444:24 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/json/json.mbt:446:26-446:37 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/json/json.mbt:496:17-496:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/json/json.mbt:497:17-497:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/json/json.mbt:498:17-498:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/json/json.mbt:499:17-499:28 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/json/json.mbt:500:16-500:27 Warning (deprecated): Use `write_bytesview` instead
+warning /work/m0/src/lab/experiment.mbt:32:10-32:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lab/experiment.mbt:163:28-163:34 Warning (deprecated): Use `count` instead
+warning /work/m0/src/lab/experiment.mbt:163:64-163:70 Warning (deprecated): Use `count` instead
+warning /work/m0/src/lab/fairness.mbt:15:10-15:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lab/fairness.mbt:37:10-37:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lab/scenario.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lab/scenario.mbt:21:10-21:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lab/scenario.mbt:31:10-31:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lab/scenario.mbt:55:10-55:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lab/sweep.mbt:190:10-190:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/net/link.mbt:18:10-18:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/net/net_test.mbt:39:43-39:52 Type @Ljh684/moonnet-lab/src/net.Admission has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/net/net_test.mbt:40:43-40:52 Type @Ljh684/moonnet-lab/src/net.Admission has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/net/net_test.mbt:50:43-50:52 Type @Ljh684/moonnet-lab/src/net.Admission has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/net/net_test.mbt:51:43-51:52 Type @Ljh684/moonnet-lab/src/net.Admission has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/net/net_test.mbt:53:37-53:46 Type @Ljh684/moonnet-lab/src/net.Admission has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/net/net_test.mbt:63:44-63:53 Type @Ljh684/moonnet-lab/src/net.Admission has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/net/net_test.mbt:64:44-64:53 Type @Ljh684/moonnet-lab/src/net.Admission has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/net/net_test.mbt:66:38-66:47 Type @Ljh684/moonnet-lab/src/net.Admission has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/net/net_test.mbt:263:48-263:57 Type @Ljh684/moonnet-lab/src/net.Admission has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/net/net_test.mbt:264:48-264:57 Type @Ljh684/moonnet-lab/src/net.Admission has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/net/net_test.mbt:266:42-266:51 Type @Ljh684/moonnet-lab/src/net.Admission has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/net/queue.mbt:15:10-15:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/net/queue.mbt:60:10-60:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/net/queue.mbt:90:10-90:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/sim/time.mbt:13:10-13:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/tcp/segment.mbt:12:10-12:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/tcp/segment.mbt:60:10-60:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/tcp/segment.mbt:150:10-150:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/tcp/socket.mbt:15:10-15:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/tcp/socket.mbt:66:10-66:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/tcp/socket.mbt:258:17-258:27 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/src/tcp/socket.mbt:268:16-268:26 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/src/tcp/socket.mbt:1041:5-1041:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/src/tcp/socket.mbt:1047:14-1047:24 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/src/tcp/socket.mbt:1077:5-1077:15 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/src/tcp/tcp_test.mbt:841:7-841:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m0/src/tcp/tcp_test.mbt:891:7-891:17 Warning (deprecated): Use `Bytes::make(len, b'\x00')` instead
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] Ljh684/moonnet-lab/src/net@BlackboxTest@BuildCore:0
+

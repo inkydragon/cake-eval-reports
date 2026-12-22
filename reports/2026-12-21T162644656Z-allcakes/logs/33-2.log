@@ -1,0 +1,115 @@
+[stdout]
+warning /work/m2/iter.mbt:31:7-31:16 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m4/rle.mbt:150:3-150:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m4/rle_cursor.mbt:262:3-262:12 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m6/src/internal/rose/rose.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m6/src/internal/rose/rose.mbt:131:38-131:47 Warning (deprecated): Use `Iter(f, size_hint=...)` instead
+warning /work/m6/src/property/testable.mbt:30:26-30:33 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [500/0/500] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [300/0/300] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [100/0/100] Ok, passed!
++++ [200/0/200] Ok, passed!
++++ [100/0/100] Ok, passed!
+{"package":"dowdiness/event-graph-walker/container","filename":"document_wbtest.mbt","index":"12","test_name":"panic Document: create node with missing parent","message":"dowdiness/event-graph-walker/container.DocumentError.ParentNotFound"}
+{"package":"dowdiness/event-graph-walker/container","filename":"document_wbtest.mbt","index":"13","test_name":"panic Document: move missing target","message":"dowdiness/event-graph-walker/container.DocumentError.TargetNotFound"}
+{"package":"dowdiness/event-graph-walker/container","filename":"document_wbtest.mbt","index":"14","test_name":"panic Document: move to missing parent","message":"dowdiness/event-graph-walker/container.DocumentError.ParentNotFound"}
+{"package":"dowdiness/event-graph-walker/container","filename":"document_wbtest.mbt","index":"15","test_name":"panic Document: move would create a cycle","message":"dowdiness/event-graph-walker/container.DocumentError.CycleDetected"}
+{"package":"dowdiness/event-graph-walker/container","filename":"document_wbtest.mbt","index":"16","test_name":"panic Document: empty replica_id","message":"dowdiness/event-graph-walker/container.DocumentError.EmptyReplicaId"}
+{"package":"dowdiness/event-graph-walker/container","filename":"document_wbtest.mbt","index":"17","test_name":"panic Document: create node under deleted parent","message":"dowdiness/event-graph-walker/container.DocumentError.ParentNotFound"}
+{"package":"dowdiness/event-graph-walker/container","filename":"document_wbtest.mbt","index":"18","test_name":"panic Document: move node to deleted parent","message":"dowdiness/event-graph-walker/container.DocumentError.ParentNotFound"}
+Total tests: 1119, passed: 1112, failed: 7.
+
+[stderr]
+

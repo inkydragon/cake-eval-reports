@@ -1,0 +1,39 @@
+[stdout]
+warning /work/m0/comparison.mbt:49:10-49:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/configuration.mbt:81:24-81:31 Type String has no method to_json.
+error /work/m0/configuration.mbt:82:22-82:29 Type Int has no method to_json.
+error /work/m0/configuration.mbt:83:22-83:29 Type String has no method to_json.
+error /work/m0/configuration.mbt:84:28-84:35 Type String has no method to_json.
+error /work/m0/configuration.mbt:85:62-85:69 Type String has no method to_json.
+error /work/m0/configuration.mbt:87:11-87:18 Type Array[Map[String, _/0]] has no method to_json.
+error /work/m0/configuration.mbt:110:42-110:49 Type Array[VariableScope] has no method to_json.
+warning /work/m0/context.mbt:27:10-27:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/context.mbt:36:10-36:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/context.mbt:48:10-48:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/image_metadata.mbt:39:10-39:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/impact.mbt:7:10-7:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/impact.mbt:13:10-13:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/impact.mbt:20:10-20:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/impact.mbt:32:10-32:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lint.mbt:6:10-6:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/parser.mbt:14:10-14:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/shell_tokens.mbt:9:10-9:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/stages.mbt:8:10-8:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/usability.mbt:103:22-103:29 Type String has no method to_json.
+error /work/m0/usability.mbt:104:20-104:27 Type Int has no method to_json.
+error /work/m0/usability.mbt:105:20-105:27 Type String has no method to_json.
+error /work/m0/usability.mbt:106:26-106:33 Type String has no method to_json.
+error /work/m0/usability.mbt:107:27-107:34 Type String has no method to_json.
+error /work/m0/usability.mbt:109:11-109:18 Type Array[Map[String, _/0]] has no method to_json.
+warning /work/m0/variables.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/variables.mbt:197:10-197:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+Warning: `link.js.exports` is deprecated; use `#export_name` attributes in MoonBit source instead.
+[build failed] tanglong2001/dockerlint@Source@BuildCore:0
+Failed with 15 warnings, 13 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

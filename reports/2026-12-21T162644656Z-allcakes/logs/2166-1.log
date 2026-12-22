@@ -1,0 +1,42 @@
+[stdout]
+warning /work/m0/dirty_retention_probe/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/leak_stress/moon.pkg:8:3-8:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+error /work/m0/duplix.mbt:104:14-104:24 Type Node[T] has no method dirty_flag.
+  (hint: to apply record field as function, write `(x.dirty_flag)(...)` instead)
+error /work/m0/duplix.mbt:106:25-106:35 Type Node[T] has no method dirty_flag.
+  (hint: to apply record field as function, write `(x.dirty_flag)(...)` instead)
+error /work/m0/duplix.mbt:116:14-116:24 Type Node[T] has no method dirty_flag.
+  (hint: to apply record field as function, write `(x.dirty_flag)(...)` instead)
+error /work/m0/duplix.mbt:190:49-190:67 Expr Type Mismatch
+        has type : @Yoorkin/slotmap.Id
+        wanted   : Int
+error /work/m0/duplix.mbt:190:52-190:62 Type Node[B] has no method dirty_flag.
+  (hint: to apply record field as function, write `(x.dirty_flag)(...)` instead)
+error /work/m0/duplix.mbt:195:47-195:64 Expr Type Mismatch
+        has type : @Yoorkin/slotmap.Id
+        wanted   : Int
+error /work/m0/duplix.mbt:195:49-195:59 Type Node[A] has no method dirty_flag.
+  (hint: to apply record field as function, write `(x.dirty_flag)(...)` instead)
+error /work/m0/duplix.mbt:204:13-204:23 Type Node[B] has no method dirty_flag.
+  (hint: to apply record field as function, write `(x.dirty_flag)(...)` instead)
+error /work/m0/duplix.mbt:204:34-204:44 Type Node[A] has no method dirty_flag.
+  (hint: to apply record field as function, write `(x.dirty_flag)(...)` instead)
+error /work/m0/duplix.mbt:205:12-205:22 Type Node[B] has no method dirty_flag.
+  (hint: to apply record field as function, write `(x.dirty_flag)(...)` instead)
+error /work/m0/duplix.mbt:208:30-208:40 Type Node[B] has no method dirty_flag.
+  (hint: to apply record field as function, write `(x.dirty_flag)(...)` instead)
+warning /work/m0/duplix.mbt:242:21-242:24 Warning (type_param_method): Calling method via dot syntax on a type parameter with multiple trait bounds is deprecated. Use `Enumerate::tag` instead.
+warning /work/m0/duplix.mbt:272:21-272:24 Warning (type_param_method): Calling method via dot syntax on a type parameter with multiple trait bounds is deprecated. Use `Enumerate::tag` instead.
+warning /work/m0/duplix.mbt:399:12-399:15 Warning (deprecated): Use `insert` instead
+warning /work/m0/duplix_scope.mbt:38:22-38:25 Warning (deprecated): Use `insert` instead
+warning /work/m1/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/queue'
+warning /work/m1/slotmap.mbt:39:10-39:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+
+[stderr]
+[build failed] Yoorkin/duplix@Source@BuildCore:0
+Failed with 6 warnings, 11 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

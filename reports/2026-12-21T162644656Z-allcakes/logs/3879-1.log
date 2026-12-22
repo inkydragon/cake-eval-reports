@@ -1,0 +1,53 @@
+[stdout]
+warning /work/m0/cmd/main/moon.pkg:9:3-9:12 `is-main: true` is deprecated; use `pkgtype(kind: "executable")` instead.
+warning /work/m0/fingerprint/fingerprint.mbt:103:10-103:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/fingerprint/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'moonbitlang/core/int'
+warning /work/m0/fingerprint/moon.pkg:3:3-3:28 Warning (unused_package): Unused package 'moonbitlang/core/uint64'
+warning /work/m0/fingerprint/moon.pkg:4:3-4:28 Warning (unused_package): Unused package 'moonbitlang/core/string'
+warning /work/m0/fingerprint/moon.pkg:5:3-5:27 Warning (unused_package): Unused package 'moonbitlang/core/array'
+warning /work/m0/indexmap/indexmap.mbt:5:10-5:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/indexmap/indexmap.mbt:17:45-17:52 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/indexmap/indexmap.mbt:297:36-297:42 Warning (deprecated_syntax): The syntax `fn IndexMap::op_set` for declaring custom `_[_]=_` operator is deprecated. Use a normal method name with a `#alias("_[_]=_")` attribute instead.
+warning /work/m0/indexmap/indexmap.mbt:595:11-595:18 Warning (type_param_method): Calling method via dot syntax on a type parameter with multiple trait bounds is deprecated. Use `Compare::compare` instead.
+warning /work/m0/indexmap/indexmap.mbt:703:50-703:54 Warning (type_param_method): Calling method via dot syntax on a type parameter with multiple trait bounds is deprecated. Use `Hash::hash` instead.
+warning /work/m0/indexmap/indexmap.mbt:704:52-704:56 Warning (type_param_method): Calling method via dot syntax on a type parameter with multiple trait bounds is deprecated. Use `Hash::hash` instead.
+warning /work/m0/indexmap/indexset.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/indexmap/indexset.mbt:158:12-158:23 Type IndexMap[K, Unit] has no method fingerprint.
+  (hint: did you mean `@wqbcs/moon_collections/traits.Deterministic::fingerprint`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/indexmap/indexset.mbt:166:12-166:22 Type IndexMap[K, Unit] has no method ordered_eq.
+  (hint: did you mean `@wqbcs/moon_collections/traits.Deterministic::ordered_eq`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/indexmap/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/array'
+warning /work/m0/indexmap/moon.pkg:4:3-4:28 Warning (unused_package): Unused package 'moonbitlang/core/option'
+warning /work/m0/indexmap/moon.pkg:5:3-5:25 Warning (unused_package): Unused package 'moonbitlang/core/int'
+warning /work/m0/indexmap/moon.pkg:6:3-6:26 Warning (unused_package): Unused package 'moonbitlang/core/bool'
+warning /work/m0/indexmap/moon.pkg:7:3-7:28 Warning (unused_package): Unused package 'moonbitlang/core/uint64'
+warning /work/m0/ringbuffer/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/array'
+warning /work/m0/ringbuffer/moon.pkg:3:3-3:25 Warning (unused_package): Unused package 'moonbitlang/core/int'
+warning /work/m0/ringbuffer/moon.pkg:4:3-4:28 Warning (unused_package): Unused package 'moonbitlang/core/option'
+warning /work/m0/ringbuffer/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/bool'
+warning /work/m0/ringbuffer/ringbuffer.mbt:15:20-15:27 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/ringbuffer/ringbuffer.mbt:16:20-16:27 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/ringbuffer/ringbuffer.mbt:17:20-17:27 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/ringbuffer/ringbuffer.mbt:18:21-18:28 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/ringbuffer/ringbuffer.mbt:19:24-19:31 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/ringbuffer/ringbuffer.mbt:335:45-335:49 Warning (type_param_method): Calling method via dot syntax on a type parameter with multiple trait bounds is deprecated. Use `Hash::hash` instead.
+warning /work/m0/sparseset/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/array'
+warning /work/m0/sparseset/moon.pkg:3:3-3:25 Warning (unused_package): Unused package 'moonbitlang/core/int'
+warning /work/m0/sparseset/moon.pkg:4:3-4:28 Warning (unused_package): Unused package 'moonbitlang/core/option'
+warning /work/m0/sparseset/moon.pkg:5:3-5:26 Warning (unused_package): Unused package 'moonbitlang/core/bool'
+warning /work/m0/sparseset/sparseset.mbt:15:21-15:28 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/sparseset/sparseset.mbt:16:22-16:29 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/sparseset/sparseset.mbt:17:21-17:28 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/sparseset/sparseset.mbt:18:24-18:31 Warning (deprecated): Use `Repr(x)` instead
+warning /work/m0/sparseset/sparseset.mbt:217:43-217:47 Warning (type_param_method): Calling method via dot syntax on a type parameter with multiple trait bounds is deprecated. Use `Hash::hash` instead.
+warning /work/m0/traits/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'moonbitlang/core/int'
+warning /work/m0/traits/moon.pkg:3:3-3:26 Warning (unused_package): Unused package 'moonbitlang/core/bool'
+
+[stderr]
+[build failed] wqbcs/moon_collections/indexmap@Source@BuildCore:0
+Failed with 38 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

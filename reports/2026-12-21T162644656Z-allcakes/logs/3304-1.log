@@ -1,0 +1,14 @@
+[stdout]
+error /work/m0/internal/vendor/checksum/xxh32.mbt:56:5-56:11 Type XXH32 has no method update.
+  (hint: did you mean `Hasher::update`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/internal/vendor/checksum/xxh32.mbt:57:5-57:13 Type XXH32 has no method checksum.
+  (hint: did you mean `Hasher::checksum`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+
+[stderr]
+[build failed] Charles67676767/moonvalve/internal/vendor/checksum@Source@BuildCore:0
+Failed with 0 warnings, 2 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

@@ -1,0 +1,358 @@
+[stdout]
+warning /work/m0/src/lib/pandas/moon.pkg:16:3-16:12 `is-main: false` is deprecated; remove it.
+warning /work/m1/moon.pkg:12:3-12:12 `is-main: false` is deprecated; remove it.
+warning /work/m0/src/lib/pandas/bit_map.mbt:5:16-5:27 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/data_frame.mbt:552:19-552:25 Warning (deprecated_syntax): The syntax `fn DataFrame::op_get` for declaring custom `_[_]` operator is deprecated. Use a normal method name with a `#alias("_[_]")` attribute instead.
+warning /work/m0/src/lib/pandas/data_frame.mbt:2289:11-2289:19 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:4:12-4:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:5:5-5:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:5:22-5:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:6:5-6:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:6:22-6:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:7:5-7:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:7:22-7:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:8:5-8:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:8:22-8:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:10:11-10:21 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:15:12-15:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:15:28-15:34 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:15:45-15:56 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:22:12-22:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:23:5-23:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:23:22-23:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:24:5-24:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:24:22-24:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:25:5-25:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:25:22-25:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:26:5-26:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:26:22-26:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:33:11-33:31 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:38:12-38:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:39:5-39:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:39:22-39:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:40:5-40:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:40:22-40:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:41:5-41:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:41:22-41:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:42:5-42:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:42:22-42:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:44:53-44:64 Warning (test_unqualified_package): `SeriesValue` is implicitly imported in test. Use `@pandas.SeriesValue` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:45:11-45:27 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:50:12-50:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:51:5-51:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:51:22-51:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:52:5-52:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:52:22-52:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:53:5-53:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:53:22-53:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:54:5-54:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:54:22-54:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:68:14-68:20 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:68:31-68:42 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:69:14-69:20 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:69:31-69:42 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:70:16-70:25 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:79:12-79:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:80:5-80:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:80:22-80:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:81:5-81:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:81:22-81:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:83:13-83:19 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:83:30-83:41 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:89:30-89:36 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:89:47-89:58 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:100:12-100:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:101:5-101:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:101:22-101:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:102:5-102:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:102:22-102:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:113:12-113:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:114:5-114:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:114:22-114:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:115:5-115:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:115:22-115:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:126:13-126:22 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:127:5-127:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:127:22-127:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:128:5-128:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:128:22-128:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:130:13-130:22 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:131:5-131:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:131:22-131:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:132:5-132:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:132:22-132:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:167:12-167:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:167:28-167:34 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:167:45-167:56 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:169:19-169:33 Warning (test_unqualified_package): `ColumnSelector` is implicitly imported in test. Use `@pandas.ColumnSelector` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:175:19-175:33 Warning (test_unqualified_package): `ColumnSelector` is implicitly imported in test. Use `@pandas.ColumnSelector` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:184:12-184:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:185:5-185:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:185:22-185:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:186:5-186:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:186:22-186:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:189:11-189:31 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:195:12-195:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:196:5-196:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:196:22-196:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:197:5-197:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:197:22-197:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:200:11-200:28 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:205:12-205:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:206:5-206:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:206:22-206:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:207:5-207:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:207:22-207:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:214:12-214:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:215:5-215:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:215:22-215:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:216:5-216:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:216:22-216:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:226:12-226:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:227:5-227:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:227:22-227:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:228:5-228:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:228:22-228:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:230:24-230:30 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:230:41-230:52 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:236:12-236:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:237:5-237:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:237:22-237:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:238:5-238:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:238:22-238:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:250:12-250:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:250:28-250:34 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:250:45-250:56 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:252:11-252:25 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:258:12-258:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:259:5-259:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:259:22-259:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:260:5-260:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:260:22-260:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:294:12-294:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:295:5-295:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:295:22-295:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:296:5-296:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:296:22-296:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:305:12-305:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:306:5-306:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:306:22-306:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:307:5-307:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:307:22-307:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:315:12-315:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:316:5-316:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:316:22-316:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:317:5-317:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:317:22-317:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:325:12-325:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:326:5-326:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:326:22-326:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:327:5-327:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:327:22-327:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:335:12-335:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:336:5-336:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:336:22-336:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:337:5-337:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:337:22-337:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:338:5-338:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:338:22-338:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:339:5-339:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:339:22-339:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:350:12-350:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:351:5-351:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:351:22-351:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:352:5-352:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:352:22-352:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:361:12-361:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:362:5-362:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:362:22-362:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:363:5-363:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:363:22-363:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:364:5-364:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:364:22-364:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:365:5-365:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:365:22-365:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:375:12-375:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:376:5-376:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:376:22-376:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:377:5-377:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:377:22-377:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:382:11-382:25 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:405:12-405:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:406:5-406:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:406:22-406:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:407:5-407:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:407:22-407:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:409:15-409:26 Warning (test_unqualified_package): `SeriesValue` is implicitly imported in test. Use `@pandas.SeriesValue` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:409:36-409:47 Warning (test_unqualified_package): `SeriesValue` is implicitly imported in test. Use `@pandas.SeriesValue` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:411:15-411:26 Warning (test_unqualified_package): `SeriesValue` is implicitly imported in test. Use `@pandas.SeriesValue` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:411:36-411:47 Warning (test_unqualified_package): `SeriesValue` is implicitly imported in test. Use `@pandas.SeriesValue` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:421:12-421:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:422:5-422:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:422:22-422:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:423:5-423:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:423:22-423:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:431:12-431:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:432:5-432:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:432:22-432:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:433:5-433:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:433:22-433:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:441:12-441:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:442:5-442:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:442:22-442:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:443:5-443:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:443:22-443:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:446:12-446:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:447:5-447:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:447:22-447:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:448:5-448:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:448:22-448:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:455:12-455:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:456:5-456:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:456:22-456:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:457:5-457:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:457:22-457:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:460:24-460:35 Warning (test_unqualified_package): `SeriesValue` is implicitly imported in test. Use `@pandas.SeriesValue` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:483:12-483:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:484:5-484:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:484:22-484:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:485:5-485:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:485:22-485:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:486:5-486:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:486:22-486:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:488:35-488:43 Warning (test_unqualified_package): `DataType` is implicitly imported in test. Use `@pandas.DataType` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:490:35-490:43 Warning (test_unqualified_package): `DataType` is implicitly imported in test. Use `@pandas.DataType` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:494:12-494:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:495:5-495:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:495:22-495:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:496:5-496:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:496:22-496:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:497:5-497:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:497:22-497:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:500:25-500:33 Warning (test_unqualified_package): `DataType` is implicitly imported in test. Use `@pandas.DataType` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:500:49-500:57 Warning (test_unqualified_package): `DataType` is implicitly imported in test. Use `@pandas.DataType` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:509:12-509:21 Warning (test_unqualified_package): `DataFrame` is implicitly imported in test. Use `@pandas.DataFrame` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:510:5-510:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:510:22-510:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:511:5-511:11 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/data_frame_test.mbt:511:22-511:33 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/error_type.mbt:2:9-2:13 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/lib/pandas/error_type.mbt:8:9-8:13 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/lib/pandas/error_type.mbt:14:9-14:13 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/lib/pandas/error_type.mbt:20:9-20:13 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/lib/pandas/error_type.mbt:26:9-26:13 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/lib/pandas/error_type.mbt:32:9-32:13 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/lib/pandas/error_type.mbt:44:9-44:13 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/lib/pandas/series.mbt:647:16-647:22 Warning (deprecated_syntax): The syntax `fn Series::op_get` for declaring custom `_[_]` operator is deprecated. Use a normal method name with a `#alias("_[_]")` attribute instead.
+warning /work/m0/src/lib/pandas/series.mbt:1205:37-1205:44 Warning (unused_value): Unused trait implementation
+warning /work/m0/src/lib/pandas/series.mbt:1552:10-1552:13 Warning (deprecated): Use `insert` instead
+warning /work/m0/src/lib/pandas/series.mbt:2179:5-2179:38 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/series.mbt:2243:5-2243:38 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/series_test.mbt:4:16-4:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:4:36-4:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:11:16-11:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:11:36-11:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:14:16-14:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:14:36-14:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:15:11-15:46 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/series_test.mbt:62:16-62:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:62:36-62:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:68:16-68:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:70:5-70:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:79:16-79:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:81:5-81:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:90:16-90:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:90:36-90:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:96:16-96:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:96:36-96:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:102:16-102:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:102:36-102:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:105:16-105:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:107:5-107:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:116:16-116:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:116:36-116:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:128:16-128:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:128:36-128:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:130:16-130:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:132:5-132:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:139:16-139:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:139:36-139:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:141:16-141:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:143:5-143:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:150:16-150:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:152:5-152:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:155:16-155:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:155:36-155:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:161:16-161:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:163:5-163:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:170:16-170:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:170:36-170:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:172:16-172:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:172:36-172:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:174:16-174:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:176:5-176:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:179:16-179:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:181:5-181:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:184:16-184:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:186:5-186:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:193:16-193:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:195:5-195:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:202:16-202:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:202:36-202:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:204:16-204:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:206:5-206:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:213:16-213:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:213:36-213:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:215:16-215:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:217:5-217:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:224:16-224:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:224:36-224:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:226:16-226:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:226:36-226:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:232:17-232:23 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:232:37-232:48 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:233:17-233:23 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:233:37-233:48 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:240:17-240:23 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:240:37-240:48 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:241:17-241:23 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:241:37-241:48 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:248:17-248:23 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:248:37-248:48 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:249:17-249:23 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:249:37-249:48 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:250:17-250:23 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:250:37-250:48 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:251:16-251:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:257:16-257:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:257:36-257:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:263:16-263:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:263:36-263:47 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:268:16-268:22 Warning (test_unqualified_package): `Series` is implicitly imported in test. Use `@pandas.Series` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:270:5-270:16 Warning (test_unqualified_package): `SeriesInput` is implicitly imported in test. Use `@pandas.SeriesInput` instead.
+warning /work/m0/src/lib/pandas/series_test.mbt:275:11-275:23 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/type_infer.mbt:145:11-145:31 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/types.mbt:10:9-10:13 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/lib/pandas/types.mbt:12:7-12:19 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/types.mbt:13:9-13:21 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/types.mbt:14:8-14:19 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/types.mbt:15:7-15:20 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/lib/pandas/types.mbt:19:9-19:13 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/lib/pandas/types.mbt:29:19-29:23 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/lib/pandas/types.mbt:38:9-38:13 Warning (deprecated_syntax): `derive(Show)` is deprecated. Use `derive(Debug)` or manually implement the `Show` trait instead.
+warning /work/m0/src/lib/pandas/types.mbt:71:14-71:23 Warning (unused_value): Unused function 'max_value'
+warning /work/m0/src/lib/pandas/types.mbt:81:14-81:23 Warning (unused_value): Unused function 'min_value'
+warning /work/m0/src/lib/pandas/utils.mbt:25:11-25:14 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+warning /work/m0/src/main/main.mbt:22:3-22:10 Warning (deprecated): Use Debug instead of Show for debugging purposes. See https://github.com/moonbitlang/core/blob/main/debug/README.mbt.md
+A,B,C
+1,1.5,true
+2,2.0,false
+3,2.5,true
+
+{"package":"smallbearrr/pandas/lib/pandas","filename":"series_test.mbt","index":"5","test_name":"panic Series::var/invalid_type","message":"InvalidType(unsupported type)"}
+{"package":"smallbearrr/pandas/lib/pandas","filename":"series_test.mbt","index":"6","test_name":"panic Series::var/empty_array","message":"EmptyArrayError(Not enough observations for specified ddof)"}
+{"package":"smallbearrr/pandas/lib/pandas","filename":"data_frame_test.mbt","index":"13","test_name":"panic unique/invalid_keep","message":"InvalidType(Invalid keep parameter. Must be one of: first, last, any, none)"}
+Total tests: 79, passed: 76, failed: 3.
+
+[stderr]
+

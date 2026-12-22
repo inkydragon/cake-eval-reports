@@ -1,0 +1,76 @@
+[stdout]
+warning /work/m0/dtc.mbt:21:29-21:39 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/dtc.mbt:97:26-97:36 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/frame.mbt:67:26-67:36 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/frame.mbt:107:29-107:39 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/frame.mbt:116:23-116:32 Warning (deprecated): Use `str[:]` or `str[:].to_string()` instead
+warning /work/m0/frame.mbt:128:23-128:33 Warning (deprecated): Use `trim` with default whitespace characters instead
+warning /work/m0/frame.mbt:128:36-128:45 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/frame.mbt:134:34-134:43 Warning (deprecated): Use `str[:]` or `str[:].to_string()` instead
+warning /work/m0/frame.mbt:134:61-134:71 Warning (deprecated): Use `trim` with default whitespace characters instead
+warning /work/m0/frame.mbt:134:74-134:83 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/frame.mbt:140:23-140:32 Warning (deprecated): Use `str[:]` or `str[:].to_string()` instead
+warning /work/m0/frame.mbt:140:52-140:62 Warning (deprecated): Use `trim` with default whitespace characters instead
+warning /work/m0/frame.mbt:140:65-140:74 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/frame.mbt:141:30-141:39 Warning (deprecated): Use `str[:]` or `str[:].to_string()` instead
+warning /work/m0/frame.mbt:141:56-141:66 Warning (deprecated): Use `trim` with default whitespace characters instead
+warning /work/m0/frame.mbt:141:69-141:78 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/frame.mbt:171:18-171:27 Warning (deprecated): Use `str[:]` or `str[:].to_string()` instead
+warning /work/m0/frame.mbt:176:31-176:41 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/frame.mbt:201:34-201:44 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/frame.mbt:203:35-203:44 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/isotp.mbt:31:14-31:24 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/isotp.mbt:46:4-46:16 Warning (unused_value): Unused function 'take_payload'
+warning /work/m0/isotp.mbt:48:18-48:28 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/isotp.mbt:83:28-83:38 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/isotp.mbt:104:20-104:30 Warning (deprecated): Use `Array(capacity=...)` instead
+error /work/m0/isotp.mbt:113:17-113:29 Type IsotpReassembler has no method take_payload.
+error /work/m0/isotp.mbt:136:17-136:29 Type IsotpReassembler has no method take_payload.
+error /work/m0/isotp.mbt:153:17-153:29 Type IsotpReassembler has no method take_payload.
+warning /work/m0/isotp.mbt:171:36-171:46 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/isotp.mbt:173:30-173:40 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/isotp.mbt:184:28-184:38 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/isotp.mbt:198:30-198:40 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/obd.mbt:205:29-205:39 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/obd.mbt:232:20-232:34 Warning (deprecated): Use `Int::unsafe_to_char` instead, and use `Int::to_char` for safe conversion
+warning /work/m0/report.mbt:19:26-19:36 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/report.mbt:30:22-30:36 Warning (deprecated): Use `Int::unsafe_to_char` instead, and use `Int::to_char` for safe conversion
+warning /work/m0/report.mbt:71:35-71:45 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/report.mbt:72:32-72:42 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/report.mbt:73:33-73:43 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/report.mbt:74:26-74:36 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/report.mbt:264:22-264:36 Warning (deprecated): Use `Int::unsafe_to_char` instead, and use `Int::to_char` for safe conversion
+warning /work/m0/report.mbt:279:31-279:41 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/report.mbt:373:32-373:42 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/report.mbt:386:36-386:46 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/report.mbt:390:32-390:42 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/report.mbt:410:22-410:36 Warning (deprecated): Use `Int::unsafe_to_char` instead, and use `Int::to_char` for safe conversion
+warning /work/m0/report.mbt:449:26-449:36 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/report.mbt:450:29-450:39 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/report.mbt:451:32-451:42 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/report.mbt:478:32-478:42 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/session_analysis.mbt:62:26-62:36 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/session_analysis.mbt:74:50-74:60 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/session_analysis.mbt:92:41-92:51 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/session_analysis.mbt:93:35-93:45 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/session_analysis.mbt:94:34-94:44 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/session_analysis.mbt:95:34-95:44 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/session_analysis.mbt:96:34-96:44 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/session_analysis.mbt:379:20-379:30 Warning (deprecated): Use `trim` with default whitespace characters instead
+warning /work/m0/session_analysis.mbt:379:33-379:42 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/session_analysis.mbt:447:20-447:30 Warning (deprecated): Use `trim` with default whitespace characters instead
+warning /work/m0/session_analysis.mbt:447:33-447:42 Warning (deprecated): Use `to_owned` to allocate an owned String from a StringView; use `Show::to_string` or format strings for display
+warning /work/m0/session_analysis.mbt:450:41-450:50 Warning (deprecated): Use `str[:]` or `str[:].to_string()` instead
+warning /work/m0/uds.mbt:225:29-225:39 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/uds.mbt:240:27-240:37 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/uds.mbt:251:26-251:36 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/uds.mbt:270:27-270:37 Warning (deprecated): Use `Array(capacity=...)` instead
+
+[stderr]
+[build failed] btlqql/moon_diag@Source@BuildCore:0
+Failed with 63 warnings, 3 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

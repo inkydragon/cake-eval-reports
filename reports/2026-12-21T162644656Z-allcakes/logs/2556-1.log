@@ -1,0 +1,302 @@
+[stdout]
+warning /work/m0/src/bitset/bitset.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/bitset/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/src/cli/cli.mbt:9:10-9:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cli/cli.mbt:31:10-31:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cli/cli.mbt:54:10-54:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cli/cli.mbt:83:10-83:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cli/cli.mbt:100:10-100:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cli/cli.mbt:130:10-130:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cli/cli.mbt:273:10-273:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/cli/moon.pkg:2:3-2:25 Warning (unused_package): Unused package 'moonbitlang/core/set'
+warning /work/m0/src/diff/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/src/diff/myers.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/diff/myers.mbt:29:10-29:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/diff/myers.mbt:47:10-47:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/fs/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/src/fs/moon.pkg:3:3-3:28 Warning (unused_package): Unused package 'moonbitlang/core/buffer'
+warning /work/m0/src/fs/moon.pkg:5:3-5:25 Warning (unused_package): Unused package 'moonbitlang/core/env'
+error /work/m0/src/lib/module.mbt:299:17-299:26 Type MemIdx has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/module.mbt:301:46-301:55 Type MemType has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/module.mbt:403:38-403:47 Type Expr has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/lib/moon.pkg:4:3-4:25 Warning (unused_package): Unused package 'moonbitlang/core/env'
+warning /work/m0/src/lib/pretty_print.mbt:5:10-5:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/pretty_print.mbt:24:10-24:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/lib/pretty_print_impls.mbt:67:49-67:58 Type PackType has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/pretty_print_impls.mbt:549:29-549:38 Type Mut has no method to_string.
+  (hint: did you mean `Show::to_string`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:668:17-668:23 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:975:9-975:15 Type TypeIdx has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:977:13-977:19 Type U32 has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:1829:37-1829:43 Type RefType has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:1834:37-1834:43 Type RefType has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:1839:37-1839:43 Type RefType has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:1844:37-1844:43 Type RefType has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:1851:38-1851:44 Type RefType has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:1853:38-1853:44 Type RefType has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:1860:38-1860:44 Type RefType has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:1862:38-1862:44 Type RefType has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2034:37-2034:43 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2035:37-2035:43 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2036:37-2036:43 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2037:37-2037:43 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2038:37-2038:43 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2039:37-2039:43 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2040:37-2040:43 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2041:37-2041:43 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2042:37-2042:43 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2043:37-2043:43 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2044:38-2044:44 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2045:38-2045:44 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2046:38-2046:44 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2047:38-2047:44 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2048:38-2048:44 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/show.mbt:2049:38-2049:44 Type String has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/lib/types.mbt:2:36-2:38 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:5:35-5:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:8:35-8:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:11:35-11:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:14:36-14:38 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:17:36-17:38 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:20:36-20:38 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:28:10-28:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:49:10-49:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:57:10-57:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:63:10-63:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:71:10-71:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:85:10-85:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:91:10-91:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:94:47-94:49 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:100:10-100:19 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:106:10-106:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:109:35-109:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:112:36-112:38 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:115:34-115:36 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:118:37-118:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:121:34-121:36 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:124:35-124:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:127:35-127:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:130:36-130:38 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:133:36-133:38 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:136:33-136:35 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:144:10-144:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:151:10-151:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:157:10-157:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:163:10-163:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:166:44-166:46 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:172:10-172:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:175:36-175:38 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:178:45-178:47 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:181:41-181:43 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:184:46-184:48 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:193:10-193:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:202:10-202:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:209:10-209:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:216:10-216:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:219:44-219:46 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:222:44-222:46 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:225:50-225:52 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:228:43-228:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:231:44-231:46 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:234:43-234:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:240:10-240:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:246:10-246:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:252:10-252:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:255:41-255:43 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:258:36-258:38 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:261:43-261:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:269:45-269:47 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:277:54-277:56 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:288:61-288:63 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:311:10-311:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:348:10-348:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:352:3-352:5 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:358:65-358:67 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:381:10-381:14 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:429:60-429:64 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:434:10-434:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:437:42-437:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:440:43-440:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:443:44-443:46 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:448:43-448:45 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:451:42-451:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:454:42-454:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:457:44-457:46 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:460:47-460:49 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/lib/types.mbt:465:10-465:16 Type Array[Bytes] has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/lib/types.mbt:475:44-475:46 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:478:37-478:39 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:481:40-481:42 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:484:35-484:37 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:487:42-487:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:490:45-490:49 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:497:10-497:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:522:10-522:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:559:10-559:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:567:10-567:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:573:10-573:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:589:10-589:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:602:40-602:42 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:605:40-605:42 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:612:50-612:52 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/lib/types.mbt:617:10-617:16 Type Bool has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/types.mbt:619:10-619:16 Type Bool has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/types.mbt:621:10-621:16 Type Bool has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+error /work/m0/src/lib/types.mbt:623:10-623:16 Type Bool has no method output.
+  (hint: did you mean `Show::output`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/lib/types.mbt:1227:10-1227:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:1707:10-1707:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:2081:10-2081:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:2330:10-2330:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:2395:10-2395:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:2464:10-2464:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:2523:10-2523:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:2549:10-2549:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:2574:10-2574:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:2603:10-2603:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:2636:10-2636:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:2662:10-2662:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/lib/types.mbt:2681:10-2681:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+error /work/m0/src/lib/types.mbt:8659:27-8659:31 Type Locals has no method hash.
+  (hint: did you mean `Hash::hash`? `impl` cannot be invoked directly as method unless explicitly promoted via `extend`)
+warning /work/m0/src/lib/util.mbt:342:1-342:20 Warning (invalid_attribute): `#cfg(target="llvm")` is deprecated, use `target="native"` instead
+warning /work/m0/src/lib/util.mbt:359:1-359:20 Warning (invalid_attribute): `#cfg(target="llvm")` is deprecated, use `target="native"` instead
+warning /work/m0/src/lib/util.mbt:383:1-383:20 Warning (invalid_attribute): `#cfg(target="llvm")` is deprecated, use `target="native"` instead
+warning /work/m0/src/lib/util.mbt:455:10-455:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:11:10-11:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:27:10-27:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:43:10-43:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:65:10-65:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:123:10-123:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:161:10-161:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:271:10-271:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:282:10-282:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:297:10-297:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:324:10-324:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:360:10-360:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:371:10-371:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:396:10-396:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:545:10-545:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:654:52-654:54 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:665:10-665:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:676:10-676:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:687:10-687:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:701:10-701:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:718:10-718:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:731:42-731:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:818:10-818:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:832:10-832:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:845:58-845:60 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:859:10-859:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:883:10-883:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:902:10-902:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:938:10-938:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:953:10-953:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:971:10-971:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1067:10-1067:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1078:10-1078:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1094:10-1094:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1121:10-1121:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1171:54-1171:56 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1200:10-1200:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1234:10-1234:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1251:10-1251:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1263:44-1263:46 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1337:42-1337:44 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1419:38-1419:40 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1638:50-1638:52 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1646:50-1646:52 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1654:49-1654:51 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1662:52-1662:54 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1670:52-1670:54 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1689:10-1689:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1723:10-1723:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1738:10-1738:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1752:10-1752:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1766:10-1766:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1777:10-1777:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1792:10-1792:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1816:10-1816:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1847:10-1847:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1866:10-1866:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1882:10-1882:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1898:10-1898:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1914:10-1914:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1960:10-1960:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1981:10-1981:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:1998:10-1998:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2016:10-2016:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2033:10-2033:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2050:10-2050:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2071:10-2071:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2093:10-2093:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2109:10-2109:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2148:10-2148:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2176:10-2176:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2208:10-2208:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2227:10-2227:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2246:10-2246:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2261:10-2261:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2276:10-2276:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2292:10-2292:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2308:10-2308:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2323:10-2323:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2345:10-2345:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2393:10-2393:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2410:10-2410:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2428:10-2428:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2447:10-2447:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2465:10-2465:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2488:10-2488:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2520:10-2520:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2541:10-2541:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/compiler_facts.mbt:2563:10-2563:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/src/representation/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m1/fs/fs.mbt:18:10-18:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m1/fs/fs_wasm.mbt:58:13-58:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m1/fs/fs_wasm.mbt:115:13-115:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m1/fs/fs_wasm.mbt:148:13-148:23 Warning (deprecated): Use `Array(capacity=...)` instead
+
+[stderr]
+[build failed] jtenner/starshine/lib@Source@BuildCore:0
+Failed with 216 warnings, 38 errors.
+Error: failed to run build for target WasmGC
+
+Caused by:
+    failed when building project
+

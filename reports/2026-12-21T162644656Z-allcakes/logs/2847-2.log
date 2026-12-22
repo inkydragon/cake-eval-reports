@@ -1,0 +1,133 @@
+[stdout]
+warning /work/m0/moon.pkg:13:3-13:12 `is-main: false` is deprecated; remove it.
+warning /work/m0/cmd/main/main.mbt:622:13-622:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/cmd/main/main.mbt:622:32-622:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/crypto/ed25519.mbt:62:30-62:40 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/lib/crypto/ed25519_test.mbt:59:11-59:38 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/lib/crypto/field.mbt:2:21-2:48 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/lib/crypto/field.mbt:8:21-8:48 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/lib/crypto/field.mbt:14:21-14:48 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/lib/crypto/field.mbt:20:22-20:49 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/lib/crypto/field.mbt:26:22-26:49 Warning (deprecated): Use `@string.parse_bigint` instead
+warning /work/m0/lib/crypto/sha512.mbt:70:30-70:40 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/lib/fs/fs.mbt:4:10-4:15 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lib/fs/fs_test.mbt:4:10-4:20 Warning (test_unqualified_package): `create_dir` is implicitly imported in test. Use `@fs.create_dir` instead.
+warning /work/m0/lib/fs/fs_test.mbt:6:3-6:23 Warning (test_unqualified_package): `write_string_to_file` is implicitly imported in test. Use `@fs.write_string_to_file` instead.
+warning /work/m0/lib/fs/fs_test.mbt:7:13-7:32 Warning (test_unqualified_package): `read_file_to_string` is implicitly imported in test. Use `@fs.read_file_to_string` instead.
+warning /work/m0/lib/fs/fs_test.mbt:8:16-8:24 Warning (test_unqualified_package): `read_dir` is implicitly imported in test. Use `@fs.read_dir` instead.
+warning /work/m0/lib/fs/fs_test.mbt:10:15-10:22 Warning (test_unqualified_package): `is_file` is implicitly imported in test. Use `@fs.is_file` instead.
+warning /work/m0/lib/fs/fs_test.mbt:11:15-11:21 Warning (test_unqualified_package): `is_dir` is implicitly imported in test. Use `@fs.is_dir` instead.
+warning /work/m0/lib/fs/fs_test.mbt:12:15-12:26 Warning (test_unqualified_package): `path_exists` is implicitly imported in test. Use `@fs.path_exists` instead.
+warning /work/m0/lib/fs/fs_test.mbt:13:3-13:14 Warning (test_unqualified_package): `remove_file` is implicitly imported in test. Use `@fs.remove_file` instead.
+warning /work/m0/lib/fs/fs_test.mbt:14:3-14:13 Warning (test_unqualified_package): `remove_dir` is implicitly imported in test. Use `@fs.remove_dir` instead.
+warning /work/m0/lib/fs/fs_test.mbt:15:16-15:27 Warning (test_unqualified_package): `path_exists` is implicitly imported in test. Use `@fs.path_exists` instead.
+warning /work/m0/lib/fs/fs_test.mbt:21:10-21:20 Warning (test_unqualified_package): `create_dir` is implicitly imported in test. Use `@fs.create_dir` instead.
+warning /work/m0/lib/fs/fs_test.mbt:22:10-22:20 Warning (test_unqualified_package): `create_dir` is implicitly imported in test. Use `@fs.create_dir` instead.
+warning /work/m0/lib/fs/fs_test.mbt:23:10-23:20 Warning (test_unqualified_package): `create_dir` is implicitly imported in test. Use `@fs.create_dir` instead.
+warning /work/m0/lib/fs/fs_test.mbt:24:10-24:20 Warning (test_unqualified_package): `create_dir` is implicitly imported in test. Use `@fs.create_dir` instead.
+warning /work/m0/lib/fs/fs_test.mbt:25:3-25:23 Warning (test_unqualified_package): `write_string_to_file` is implicitly imported in test. Use `@fs.write_string_to_file` instead.
+warning /work/m0/lib/fs/fs_test.mbt:26:3-26:23 Warning (test_unqualified_package): `write_string_to_file` is implicitly imported in test. Use `@fs.write_string_to_file` instead.
+warning /work/m0/lib/fs/fs_test.mbt:27:3-27:23 Warning (test_unqualified_package): `write_string_to_file` is implicitly imported in test. Use `@fs.write_string_to_file` instead.
+warning /work/m0/lib/fs/fs_test.mbt:28:3-28:23 Warning (test_unqualified_package): `write_string_to_file` is implicitly imported in test. Use `@fs.write_string_to_file` instead.
+warning /work/m0/lib/fs/fs_test.mbt:29:15-29:19 Warning (test_unqualified_package): `walk` is implicitly imported in test. Use `@fs.walk` instead.
+warning /work/m0/lib/fs/fs_test.mbt:36:3-36:14 Warning (test_unqualified_package): `remove_file` is implicitly imported in test. Use `@fs.remove_file` instead.
+warning /work/m0/lib/fs/fs_test.mbt:37:3-37:14 Warning (test_unqualified_package): `remove_file` is implicitly imported in test. Use `@fs.remove_file` instead.
+warning /work/m0/lib/fs/fs_test.mbt:38:3-38:14 Warning (test_unqualified_package): `remove_file` is implicitly imported in test. Use `@fs.remove_file` instead.
+warning /work/m0/lib/fs/fs_test.mbt:39:3-39:14 Warning (test_unqualified_package): `remove_file` is implicitly imported in test. Use `@fs.remove_file` instead.
+warning /work/m0/lib/fs/fs_test.mbt:40:3-40:13 Warning (test_unqualified_package): `remove_dir` is implicitly imported in test. Use `@fs.remove_dir` instead.
+warning /work/m0/lib/fs/fs_test.mbt:41:3-41:13 Warning (test_unqualified_package): `remove_dir` is implicitly imported in test. Use `@fs.remove_dir` instead.
+warning /work/m0/lib/fs/fs_test.mbt:42:3-42:13 Warning (test_unqualified_package): `remove_dir` is implicitly imported in test. Use `@fs.remove_dir` instead.
+warning /work/m0/lib/fs/fs_test.mbt:43:3-43:13 Warning (test_unqualified_package): `remove_dir` is implicitly imported in test. Use `@fs.remove_dir` instead.
+warning /work/m0/lib/fs/fs_wasm.mbt:67:13-67:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/fs/fs_wasm.mbt:92:13-92:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/lib/fs/fs_wasm.mbt:139:13-139:23 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/lib/fs/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/bytes'
+warning /work/m0/lib/fs/moon.pkg:3:3-3:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/lib/manifest/manifest.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lib/manifest/manifest.mbt:138:30-138:40 Warning (deprecated): Use `Array(capacity=...)` instead
+warning /work/m0/lib/manifest/manifest.mbt:472:13-472:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/manifest/manifest.mbt:472:32-472:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/manifest/manifest.mbt:546:13-546:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/manifest/manifest.mbt:546:32-546:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/manifest/manifest.mbt:583:13-583:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/manifest/manifest.mbt:583:32-583:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/manifest/manifest.mbt:596:13-596:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/manifest/manifest.mbt:596:32-596:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/report/moon.pkg:2:3-2:27 Warning (unused_package): Unused package 'moonbitlang/core/debug'
+warning /work/m0/lib/report/report.mbt:8:10-8:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lib/report/report.mbt:26:10-26:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lib/report/report.mbt:213:13-213:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/report/report.mbt:213:32-213:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/trust/trust.mbt:6:10-6:12 Warning (deprecated_syntax): The syntax `derive(...)` for deriving trait implementations is deprecated. Use `#derive(...)` before the type declaration instead.
+warning /work/m0/lib/trust/trust.mbt:190:13-190:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/trust/trust.mbt:190:32-190:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/trust/trust.mbt:315:13-315:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/trust/trust.mbt:315:32-315:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/trust/trust.mbt:323:16-323:34 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/trust/trust.mbt:323:35-323:44 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/trust/trust.mbt:334:16-334:34 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/trust/trust.mbt:334:35-334:44 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/trust/trust.mbt:388:13-388:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/trust/trust.mbt:388:32-388:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/verify/bench_test.mbt:8:17-8:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/verify/bench_test.mbt:8:36-8:45 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/verify/bench_test.mbt:46:13-46:31 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/verify/bench_test.mbt:46:32-46:41 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/verify/fuzz_test.mbt:82:15-82:33 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/verify/fuzz_test.mbt:82:34-82:43 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/verify/fuzz_test.mbt:104:17-104:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/verify/fuzz_test.mbt:104:36-104:45 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/verify/fuzz_test.mbt:105:17-105:35 Warning (deprecated): Use `StringBuilder()` instead
+warning /work/m0/lib/verify/fuzz_test.mbt:105:36-105:45 Warning (deprecated): Use capacity= instead
+warning /work/m0/lib/verify/verify_test.mbt:4:17-4:33 Warning (test_unqualified_package): `detect_typosquat` is implicitly imported in test. Use `@verify.detect_typosquat` instead.
+warning /work/m0/lib/verify/verify_test.mbt:12:17-12:33 Warning (test_unqualified_package): `detect_typosquat` is implicitly imported in test. Use `@verify.detect_typosquat` instead.
+warning /work/m0/lib/verify/verify_test.mbt:21:17-21:33 Warning (test_unqualified_package): `detect_typosquat` is implicitly imported in test. Use `@verify.detect_typosquat` instead.
+warning /work/m0/lib/verify/verify_test.mbt:29:17-29:33 Warning (test_unqualified_package): `detect_typosquat` is implicitly imported in test. Use `@verify.detect_typosquat` instead.
+warning /work/m0/lib/verify/verify_test.mbt:37:17-37:33 Warning (test_unqualified_package): `detect_typosquat` is implicitly imported in test. Use `@verify.detect_typosquat` instead.
+warning /work/m0/lib/verify/verify_test.mbt:44:17-44:33 Warning (test_unqualified_package): `detect_typosquat` is implicitly imported in test. Use `@verify.detect_typosquat` instead.
+warning /work/m0/lib/verify/verify_test.mbt:52:17-52:38 Warning (test_unqualified_package): `batch_typosquat_check` is implicitly imported in test. Use `@verify.batch_typosquat_check` instead.
+warning /work/m0/lib/verify/verify_test.mbt:63:16-63:30 Warning (test_unqualified_package): `verify_package` is implicitly imported in test. Use `@verify.verify_package` instead.
+warning /work/m0/lib/verify/verify_test.mbt:72:16-72:30 Warning (test_unqualified_package): `verify_package` is implicitly imported in test. Use `@verify.verify_package` instead.
+warning /work/m0/lib/verify/verify_test.mbt:79:16-79:39 Warning (test_unqualified_package): `detect_typosquat_strict` is implicitly imported in test. Use `@verify.detect_typosquat_strict` instead.
+warning /work/m0/lib/verify/verify_test.mbt:86:17-86:40 Warning (test_unqualified_package): `detect_typosquat_strict` is implicitly imported in test. Use `@verify.detect_typosquat_strict` instead.
+warning /work/m0/lib/verify/verify_test.mbt:93:17-93:40 Warning (test_unqualified_package): `detect_typosquat_strict` is implicitly imported in test. Use `@verify.detect_typosquat_strict` instead.
+warning /work/m0/lib/verify/verify_test.mbt:100:17-100:34 Warning (test_unqualified_package): `typosquat_summary` is implicitly imported in test. Use `@verify.typosquat_summary` instead.
+warning /work/m0/lib/verify/verify_test.mbt:144:16-144:29 Warning (test_unqualified_package): `audit_package` is implicitly imported in test. Use `@verify.audit_package` instead.
+warning /work/m0/lib/verify/verify_test.mbt:174:16-174:29 Warning (test_unqualified_package): `audit_package` is implicitly imported in test. Use `@verify.audit_package` instead.
+warning /work/m0/lib/verify/verify_test.mbt:196:16-196:29 Warning (test_unqualified_package): `audit_package` is implicitly imported in test. Use `@verify.audit_package` instead.
+warning /work/m0/lib/verify/verify_test.mbt:228:16-228:29 Warning (test_unqualified_package): `audit_package` is implicitly imported in test. Use `@verify.audit_package` instead.
+{"package":"chenzehaoo/moon_guard/lib/crypto","filename":"ed25519_test.mbt","index":"9","test_name":"ed25519 verify rejects zero signature","message":"Error\n    at @moonbitlang/core/bigint.BigInt::to_octets /moon/lib/core/bigint/bigint_default.mbt:1577 (wasm://wasm/000635c2:wasm-function[108]:0x33af)\n    at @chenzehaoo/moon_guard/lib/crypto.bigint_to_le_bytes /work/m0/lib/crypto/field.mbt:165 (wasm://wasm/000635c2:wasm-function[83]:0x291f)\n    at @chenzehaoo/moon_guard/lib/crypto.scalar_mult /work/m0/lib/crypto/field.mbt:150 (wasm://wasm/000635c2:wasm-function[82]:0x288f)\n    at @chenzehaoo/moon_guard/lib/crypto.verify /work/m0/lib/crypto/ed25519.mbt:150 (wasm://wasm/000635c2:wasm-function[70]:0x21ee)\n    at @chenzehaoo/moon_guard/lib/crypto_blackbox_test.__test_656432353531395f746573742e6d6274_9 /work/m0/lib/crypto/ed25519_test.mbt:108 (wasm://wasm/000635c2:wasm-function[59]:0x1bfa)\n    at @chenzehaoo/moon_guard/lib/crypto_blackbox_test.__test_656432353531395f746573742e6d6274_9.dyncall (wasm://wasm/000635c2:wasm-function[11]:0xdfa)\n    at @chenzehaoo/moon_guard/lib/crypto_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/lib/crypto/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/000635c2:wasm-function[42]:0x13f2)\n    at impl @chenzehaoo/moon_guard/lib/crypto_blackbox_test.MoonBit_Test_Driver for @chenzehaoo/moon_guard/lib/crypto_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/lib/crypto/__generated_driver_for_blackbox_test.mbt:560 (wasm://wasm/000635c2:wasm-function[40]:0x13ac)\n    at @chenzehaoo/moon_guard/lib/crypto_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/lib/crypto/__generated_driver_for_blackbox_test.mbt:738 (wasm://wasm/000635c2:wasm-function[32]:0xef2)\n    at @chenzehaoo/moon_guard/lib/crypto_blackbox_test.moonbit_test_driver_internal_execute /work/m0/lib/crypto/__generated_driver_for_blackbox_test.mbt:665 (wasm://wasm/000635c2:wasm-function[31]:0xe84)"}
+{"package":"chenzehaoo/moon_guard/lib/crypto","filename":"ed25519_test.mbt","index":"11","test_name":"ed25519 rejects small-order public key","message":"Error\n    at @moonbitlang/core/bigint.BigInt::to_octets /moon/lib/core/bigint/bigint_default.mbt:1577 (wasm://wasm/000635c2:wasm-function[108]:0x33af)\n    at @chenzehaoo/moon_guard/lib/crypto.bigint_to_le_bytes /work/m0/lib/crypto/field.mbt:165 (wasm://wasm/000635c2:wasm-function[83]:0x291f)\n    at @chenzehaoo/moon_guard/lib/crypto.scalar_mult /work/m0/lib/crypto/field.mbt:150 (wasm://wasm/000635c2:wasm-function[82]:0x288f)\n    at @chenzehaoo/moon_guard/lib/crypto.verify /work/m0/lib/crypto/ed25519.mbt:150 (wasm://wasm/000635c2:wasm-function[70]:0x21ee)\n    at @chenzehaoo/moon_guard/lib/crypto_blackbox_test.__test_656432353531395f746573742e6d6274_11 /work/m0/lib/crypto/ed25519_test.mbt:136 (wasm://wasm/000635c2:wasm-function[57]:0x1acd)\n    at @chenzehaoo/moon_guard/lib/crypto_blackbox_test.__test_656432353531395f746573742e6d6274_11.dyncall (wasm://wasm/000635c2:wasm-function[24]:0xe46)\n    at @chenzehaoo/moon_guard/lib/crypto_blackbox_test.moonbit_test_driver_internal_catch_error /work/m0/lib/crypto/__generated_driver_for_blackbox_test.mbt:505 (wasm://wasm/000635c2:wasm-function[42]:0x13f2)\n    at impl @chenzehaoo/moon_guard/lib/crypto_blackbox_test.MoonBit_Test_Driver for @chenzehaoo/moon_guard/lib/crypto_blackbox_test.MoonBit_Test_Driver_Internal_No_Args with run_test /work/m0/lib/crypto/__generated_driver_for_blackbox_test.mbt:560 (wasm://wasm/000635c2:wasm-function[40]:0x13ac)\n    at @chenzehaoo/moon_guard/lib/crypto_blackbox_test.moonbit_test_driver_internal_do_execute /work/m0/lib/crypto/__generated_driver_for_blackbox_test.mbt:738 (wasm://wasm/000635c2:wasm-function[32]:0xef2)\n    at @chenzehaoo/moon_guard/lib/crypto_blackbox_test.moonbit_test_driver_internal_execute /work/m0/lib/crypto/__generated_driver_for_blackbox_test.mbt:665 (wasm://wasm/000635c2:wasm-function[31]:0xe84)"}
+Total tests: 97, passed: 95, failed: 2.
+
+[stderr]
+Warning: Unknown configuration key `summary` in `/work/m0/moon.mod`.
+Warning: Unknown configuration key `platform` in `/work/m0/moon.mod`.
+Warning: Unknown configuration key `name` in `/work/m0/moon.pkg`.
+Warning: Unknown configuration key `version` in `/work/m0/moon.pkg`.
+Warning: Unknown configuration key `description` in `/work/m0/moon.pkg`.
+Warning: Unknown configuration key `description` in `/work/m0/examples/basic_audit/moon.pkg`.
+Warning: Unknown configuration key `name` in `/work/m0/examples/basic_audit/moon.pkg`.
+Warning: Unknown configuration key `version` in `/work/m0/examples/basic_audit/moon.pkg`.
+Warning: Unknown configuration key `name` in `/work/m0/lib/moon.pkg`.
+Warning: Unknown configuration key `version` in `/work/m0/lib/moon.pkg`.
+Warning: Unknown configuration key `description` in `/work/m0/lib/moon.pkg`.
+Warning: Unknown configuration key `name` in `/work/m0/lib/crypto/moon.pkg`.
+Warning: Unknown configuration key `version` in `/work/m0/lib/crypto/moon.pkg`.
+Warning: Unknown configuration key `description` in `/work/m0/lib/crypto/moon.pkg`.
+Warning: Unknown configuration key `name` in `/work/m0/lib/fs/moon.pkg`.
+Warning: Unknown configuration key `version` in `/work/m0/lib/fs/moon.pkg`.
+Warning: Unknown configuration key `description` in `/work/m0/lib/fs/moon.pkg`.
+Warning: Unknown configuration key `name` in `/work/m0/lib/manifest/moon.pkg`.
+Warning: Unknown configuration key `version` in `/work/m0/lib/manifest/moon.pkg`.
+Warning: Unknown configuration key `description` in `/work/m0/lib/manifest/moon.pkg`.
+Warning: Unknown configuration key `name` in `/work/m0/lib/report/moon.pkg`.
+Warning: Unknown configuration key `version` in `/work/m0/lib/report/moon.pkg`.
+Warning: Unknown configuration key `description` in `/work/m0/lib/report/moon.pkg`.
+Warning: Unknown configuration key `name` in `/work/m0/lib/trust/moon.pkg`.
+Warning: Unknown configuration key `version` in `/work/m0/lib/trust/moon.pkg`.
+Warning: Unknown configuration key `description` in `/work/m0/lib/trust/moon.pkg`.
+Warning: Unknown configuration key `name` in `/work/m0/lib/verify/moon.pkg`.
+Warning: Unknown configuration key `version` in `/work/m0/lib/verify/moon.pkg`.
+Warning: Unknown configuration key `description` in `/work/m0/lib/verify/moon.pkg`.
+
